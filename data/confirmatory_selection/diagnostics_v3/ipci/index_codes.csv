@@ -1,0 +1,201 @@
+"task_id","role","cohort_id","concept_id","concept_name","vocabulary_id","domain_id","sample_source_vals","n_persons","pct_of_sample"
+"cap_to_mortality_30d","target",5025,255848,"Pneumonia","SNOMED","Condition","|ICPC|R81.00|Pneumonie",24850,99.4
+"cap_to_mortality_30d","target",5025,4112820,"Legionella pneumonia","SNOMED","Condition","|ICPC|R81.01|Legionella pneumonie",97,0.39
+"cap_to_mortality_30d","target",5025,4309106,"Aspiration pneumonia","SNOMED","Condition","|ICPC|R99.05|Aspiratiepneumonie",57,0.23
+"adults_to_incident_af_6m","outcome",405,313217,"Atrial fibrillation","SNOMED","Condition","|IPCI|K78.91|Boezem fibrilleren, |ICPC|K78.00|Boezemfibrilleren/-fladderen",3581,95.14
+"adults_to_incident_af_6m","outcome",405,314665,"Atrial flutter","SNOMED","Condition","|IPCI|K78.92|Boezem fladderen",189,5.02
+"af_to_mortality_1y","target",405,313217,"Atrial fibrillation","SNOMED","Condition","|IPCI|K78.91|Boezem fibrilleren, |ICPC|K78.00|Boezemfibrilleren/-fladderen",23591,94.36
+"af_to_mortality_1y","target",405,314665,"Atrial flutter","SNOMED","Condition","|IPCI|K78.92|Boezem fladderen",1480,5.92
+"hf_to_mortality_1y","target",5005,316139,"Heart failure","SNOMED","Condition","|ICPC|K77.03|Hartfalen met behouden linkerventrike, |ICPC|K77.04|Hartfalen met m",23045,92.18
+"hf_to_mortality_1y","target",5005,442310,"Acute heart failure","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",1353,5.41
+"hf_to_mortality_1y","target",5005,4215802,"Cardiac asthma","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",1353,5.41
+"hf_to_mortality_1y","target",5005,4307356,"Cor pulmonale","SNOMED","Condition","|ICPC|K82.00|Cor pulmonale",712,2.85
+"adults_to_t2dm_1y","outcome",5010,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",5000,100
+"dementia_to_mortality_1y","target",864,4182210,"Dementia","SNOMED","Condition","|ICPC|P70.00|Dementie",14095,56.38
+"dementia_to_mortality_1y","target",864,378419,"Alzheimer's disease","SNOMED","Condition","|ICPC|P70.01|Ziekte van Alzheimer",7607,30.43
+"dementia_to_mortality_1y","target",864,379778,"Multi-infarct dementia","SNOMED","Condition","|ICPC|P70.02|Vasculaire dementie",2251,9
+"dementia_to_mortality_1y","target",864,374888,"Dementia associated with another disease","SNOMED","Condition","|ICD-9|294.11|Dementie bij elders geclassificeerde, |ICD-9|294.10|Dementie bij e",316,1.26
+"dementia_to_mortality_1y","target",864,4196433,"Senile dementia of the Lewy body type","SNOMED","Condition","|IPCI|P70.92|Lewy body dementie",267,1.07
+"dementia_to_mortality_1y","target",864,4288013,"Korsakoff's psychosis","SNOMED","Condition","|ICPC|P15.03|Syndroom van Wernicke-Korsakoff",262,1.05
+"dementia_to_mortality_1y","target",864,4043378,"Frontotemporal dementia","SNOMED","Condition","|IPCI|P70.91|Frontotemporale dementie",170,0.68
+"dementia_to_mortality_1y","target",864,43530666,"Dementia with behavioral disturbance","SNOMED","Condition","|ICD-9|294.11|Dementie bij elders geclassificeerde",129,0.52
+"dementia_to_mortality_1y","target",864,377254,"Multi-infarct dementia, uncomplicated","SNOMED","Condition","|ICD-9|290.40|Vasculaire dementie niet gecomplicee",98,0.39
+"dementia_to_mortality_1y","target",864,375791,"Uncomplicated senile dementia","SNOMED","Condition","|ICD-9|290.0|Seniele dementie, ongecompliceerd",35,0.14
+"copd_to_mortality_1y","target",5003,255573,"Chronic obstructive pulmonary disease","SNOMED","Condition","|ICPC|R95.00|Emfyseem/COPD",25000,100
+"incident_htn_to_hf_3y","target",5021,320128,"Essential hypertension","SNOMED","Condition","|ICPC|K86.00|Essentiële hypertensie zonder orgaanb",22927,91.71
+"incident_htn_to_hf_3y","target",5021,319826,"Secondary hypertension","SNOMED","Condition","|ICPC|K87.00|Hypertensie met orgaanbeschadiging/se",2012,8.05
+"incident_htn_to_hf_3y","target",5021,43020424,"Hypertensive emergency","SNOMED","Condition","|ICPC|K87.00|Hypertensie met orgaanbeschadiging/se",2012,8.05
+"incident_htn_to_hf_3y","target",5021,4167493,"Pregnancy-induced hypertension","SNOMED","Condition","|ICPC|W81.00|Toxicose/(pre-)eclampsie",98,0.39
+"incident_htn_to_hf_3y","target",5021,439393,"Pre-eclampsia","SNOMED","Condition","|ICPC|W81.02|Toxicose/preëclampsie",41,0.16
+"incident_htn_to_hf_3y","target",5021,4311246,"Pre-existing hypertension in obstetric context","SNOMED","Condition","|ICPC|W81.01|Pre-existente hypertensie in zwangers",29,0.12
+"incident_htn_to_hf_3y","target",5021,4316372,"HELLP syndrome","SNOMED","Condition","|ICPC|W81.03|HELLP-syndroom",22,0.09
+"incident_htn_to_hf_3y","outcome",5022,316139,"Heart failure","SNOMED","Condition","|ICPC|K77.03|Hartfalen met behouden linkerventrike, |ICPC|K77.04|Hartfalen met m",4630,92.6
+"incident_htn_to_hf_3y","outcome",5022,4215802,"Cardiac asthma","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",264,5.28
+"incident_htn_to_hf_3y","outcome",5022,442310,"Acute heart failure","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",264,5.28
+"incident_htn_to_hf_3y","outcome",5022,4307356,"Cor pulmonale","SNOMED","Condition","|ICPC|K82.00|Cor pulmonale",135,2.7
+"incident_t2dm_to_mi_3y","target",5008,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"incident_t2dm_to_mi_3y","outcome",5009,312327,"Acute myocardial infarction","SNOMED","Condition","|ICPC|K75.00|Acuut myocardinfarct",2144,100
+"adults_to_copd_3y","outcome",5004,255573,"Chronic obstructive pulmonary disease","SNOMED","Condition","|ICPC|R95.00|Emfyseem/COPD",5000,100
+"incident_t2dm_to_hf_5y","target",5023,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"incident_t2dm_to_hf_5y","outcome",5022,316139,"Heart failure","SNOMED","Condition","|ICPC|K77.03|Hartfalen met behouden linkerventrike, |ICPC|K77.04|Hartfalen met m",4616,92.32
+"incident_t2dm_to_hf_5y","outcome",5022,4215802,"Cardiac asthma","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",299,5.98
+"incident_t2dm_to_hf_5y","outcome",5022,442310,"Acute heart failure","SNOMED","Condition","|ICPC|K77.01|Acute decompensatio cordis/astma card",299,5.98
+"incident_t2dm_to_hf_5y","outcome",5022,4307356,"Cor pulmonale","SNOMED","Condition","|ICPC|K82.00|Cor pulmonale",115,2.3
+"copd_to_acute_exacerbation_180d","target",5003,255573,"Chronic obstructive pulmonary disease","SNOMED","Condition","|ICPC|R95.00|Emfyseem/COPD",25000,100
+"copd_to_acute_exacerbation_180d","outcome",9006,40749476,"prednisolone 30 MG Oral Tablet","RxNorm Extension","Drug","|ZI|15499774|PREDNISOLON MYLAN TABLET 30MG, |PRK|66109|PREDNISOLON TABLET 30MG, ",2870,57.4
+"copd_to_acute_exacerbation_180d","outcome",9006,1550560,"prednisolone 5 MG Oral Tablet","RxNorm","Drug","|ZI|13921355|PREDNISOLON TEVA TABLET 5MG, |ZI|13921398|PREDNISOLON TEVA TABLET 5",938,18.76
+"copd_to_acute_exacerbation_180d","outcome",9006,19106652,"prednisolone 20 MG Oral Tablet","RxNorm","Drug","|ZI|16872789|PREDNISOLON TEVA TABLET 20MG, |ZI|15611620|PREDNISOLON SANDOZ TABLE",524,10.48
+"copd_to_acute_exacerbation_180d","outcome",9006,1551192,"prednisone 5 MG Oral Tablet","RxNorm","Drug","|PRK|8311|PREDNISON TABLET 5MG, |ZI|13744437|PREDNISON SANDOZ TABLET 5MG, |ZI|15",283,5.66
+"copd_to_acute_exacerbation_180d","outcome",9006,1235466,"prednisone 30 MG Oral Tablet","RxNorm Extension","Drug","|GPK|145475|PREDNISON TABLET 30MG, |PRK|110116|PREDNISON TABLET 30MG, |HPK|23801",235,4.7
+"copd_to_acute_exacerbation_180d","outcome",9006,1235462,"prednisolone 41.5 MG Oral Capsule","RxNorm Extension","Drug","|ZI|14168944|PREDNISOLON CAPSULE 40MG FNA MR, |ZI|15264440|PREDNISOLON CAPSULE 4",69,1.38
+"copd_to_acute_exacerbation_180d","outcome",9006,1518292,"dexamethasone 4 MG Oral Tablet","RxNorm","Drug","|PRK|75108|DEXAMETHASON TABLET 4MG, |ZI|14896257|DEXAMETHASON TEVA TABLET 4MG, |",46,0.92
+"copd_to_acute_exacerbation_180d","outcome",9006,1518258,"dexamethasone 0.5 MG Oral Tablet","RxNorm","Drug","|ZI|13940503|DEXAMETHASON TEVA TABLET 0,5MG, |ZI|15769011|DEXAMETHASON APOTEX TA",36,0.72
+"copd_to_acute_exacerbation_180d","outcome",9006,19108490,"prednisolone 10 MG Oral Tablet","RxNorm","Drug","|ZI|14168790|PREDNISOLON CAPSULE 10MG FNA MR, |ZI|15264335|PREDNISOLON CAPSULE 1",33,0.66
+"copd_to_acute_exacerbation_180d","outcome",9006,1551170,"prednisone 20 MG Oral Tablet","RxNorm","Drug","|PRK|110108|PREDNISON TABLET 20MG, |ZI|15962253|PREDNISON TABLET 20MG DMB",29,0.58
+"asthma_to_severe_exacerbation_1y","target",9134,317009,"Asthma","SNOMED","Condition","|ICPC|R96.00|Astma, |NHG45|ASERRQ|Ernst astma=onduidelijk",21191,84.76
+"asthma_to_severe_exacerbation_1y","target",9134,4191479,"Allergic asthma","SNOMED","Condition","|ICPC|R96.02|Allergisch astma",2185,8.74
+"asthma_to_severe_exacerbation_1y","target",9134,1340255,"Exacerbation of asthma","OMOP Extension","Condition","|NHG45|COEXRQ|Nieuwe longaanval COPD/astma=ja",1605,6.42
+"asthma_to_severe_exacerbation_1y","target",9134,4141978,"Intermittent asthma","SNOMED","Condition","|NHG45|ASERRQ|Ernst astma=intermitterend astma",142,0.57
+"asthma_to_severe_exacerbation_1y","target",9134,764677,"Persistent asthma","SNOMED","Condition","|NHG45|ASERRQ|Ernst astma=persisterend astma",109,0.44
+"asthma_to_severe_exacerbation_1y","outcome",9006,40749476,"prednisolone 30 MG Oral Tablet","RxNorm Extension","Drug","|ZI|15499774|PREDNISOLON MYLAN TABLET 30MG, |PRK|66109|PREDNISOLON TABLET 30MG, ",2711,54.83
+"asthma_to_severe_exacerbation_1y","outcome",9006,1550560,"prednisolone 5 MG Oral Tablet","RxNorm","Drug","|ZI|13921355|PREDNISOLON TEVA TABLET 5MG, |ZI|13744429|PREDNISOLON SANDOZ TABLET",610,12.34
+"asthma_to_severe_exacerbation_1y","outcome",9006,19106652,"prednisolone 20 MG Oral Tablet","RxNorm","Drug","|PRK|58173|PREDNISOLON TABLET 20MG, |ZI|15527166|PREDNISOLON MYLAN TABLET 20MG, ",560,11.33
+"asthma_to_severe_exacerbation_1y","outcome",9006,1235466,"prednisone 30 MG Oral Tablet","RxNorm Extension","Drug","|GPK|145475|PREDNISON TABLET 30MG, |PRK|110116|PREDNISON TABLET 30MG, |HPK|23801",327,6.61
+"asthma_to_severe_exacerbation_1y","outcome",9006,19061583,"prednisolone 5 MG/ML Oral Solution","RxNorm","Drug","|ZI|15962482|PREDNISOLON DRANK 5MG/ML DMB, |ZI|16839412|PREDNISOLON DRANK 5MG/ML",184,3.72
+"asthma_to_severe_exacerbation_1y","outcome",9006,1551192,"prednisone 5 MG Oral Tablet","RxNorm","Drug","|PRK|8311|PREDNISON TABLET 5MG, |ZI|15488578|PREDNISON AURO TABLET 5MG, |ZI|1374",170,3.44
+"asthma_to_severe_exacerbation_1y","outcome",9006,1235462,"prednisolone 41.5 MG Oral Capsule","RxNorm Extension","Drug","|PRK|49697|PREDNISOLON CAPSULE 40MG, |ZI|15264440|PREDNISOLON CAPSULE 40MG FNA M",104,2.1
+"asthma_to_severe_exacerbation_1y","outcome",9006,1518258,"dexamethasone 0.5 MG Oral Tablet","RxNorm","Drug","|ZI|13940503|DEXAMETHASON TEVA TABLET 0,5MG, |PRK|42285|DEXAMETHASON TABLET 0,5M",83,1.68
+"asthma_to_severe_exacerbation_1y","outcome",9006,1518292,"dexamethasone 4 MG Oral Tablet","RxNorm","Drug","|ZI|14896257|DEXAMETHASON TEVA TABLET 4MG, |PRK|75108|DEXAMETHASON TABLET 4MG, |",55,1.11
+"asthma_to_severe_exacerbation_1y","outcome",9006,19076135,"dexamethasone 1 MG/ML Oral Solution","RxNorm","Drug","|ZI|15962520|DEXAMETHASON DRANK 1MG/ML DMB, |ZI|17004691|DEXAMETHASON DRANK 1MG/",48,0.97
+"women40_to_breast_cancer_5y","outcome",991,4112853,"Malignant tumor of breast","SNOMED","Condition","|ICPC|X76.00|Maligniteit borst vrouw, |ICPC|Y78.03|Maligniteit borst",4515,90.3
+"women40_to_breast_cancer_5y","outcome",991,4116071,"Carcinoma of breast","SNOMED","Condition","|ICPC|X76.01|Adenocarcinoom mamma vrouw",499,9.98
+"men50_to_prostate_cancer_5y","outcome",1030,4163261,"Malignant tumor of prostate","SNOMED","Condition","|ICPC|Y77.00|Maligniteit prostaat",5000,100
+"adults40_to_ascvd_mace_5y","outcome",9005,381316,"Cerebrovascular accident","SNOMED","Condition","|ICPC|K90.00|Cerebrovasculair accident (CVA)",1022,20.44
+"adults40_to_ascvd_mace_5y","outcome",9005,312327,"Acute myocardial infarction","SNOMED","Condition","|ICPC|K75.00|Acuut myocardinfarct",939,18.78
+"adults40_to_ascvd_mace_5y","outcome",9005,443454,"Cerebral infarction","SNOMED","Condition","|ICPC|K90.03|Cerebraal infarct",241,4.82
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164929,"metformin hydrochloride 500 MG Oral Tablet","RxNorm","Drug","|PRK|1090|METFORMINE TABLET 500MG, |ZI|15600505|METFORMINE HCL VIATRIS TABLET 50",23708,94.83
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164946,"metformin hydrochloride 850 MG Oral Tablet","RxNorm","Drug","|ZI|15862526|METFORMINE HCL SANDOZ TABLET FILMOMHU, |ZI|16628594|METFORMINE HCL ",552,2.21
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164897,"metformin hydrochloride 1000 MG Oral Tablet","RxNorm","Drug","|ZI|15600564|METFORMINE HCL MYLAN TABLET 1000MG, |ZI|16549562|METFORMINE HCL AUR",305,1.22
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164930,"metformin hydrochloride 500 MG Oral Tablet [Glucophage]","RxNorm","Drug","|ZI|13882074|GLUCOPHAGE TABLET 500MG",179,0.72
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164925,"metformin hydrochloride 500 MG Extended Release Oral Tablet","RxNorm","Drug","|PRK|164836|METFORMINE TABLET MGA 500MG, |ZI|17096391|METFORMINE HCL ELC TABLET ",150,0.6
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,21100900,"Metformin 500 MG Extended Release Oral Tablet [Glucient]","RxNorm Extension","Drug","|ZI|16742435|GLUCIENT SR TABLET MVA 500MG, |ZI|17129966|GLUCIENT SR TABLET MVA 5",41,0.16
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164894,"metformin hydrochloride 1000 MG Extended Release Oral Tablet","RxNorm","Drug","|PRK|150665|METFORMINE TABLET MGA 1000MG, |ZI|17063620|METFORMINE HCL FOCUS TABL",29,0.12
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,19106521,"metformin 250 MG Oral Tablet","RxNorm","Drug","|ZI|16159233|METFORMINE HCL TABLET 250MG PHL, |PRK|126659|METFORMINE TABLET 250M",26,0.1
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,41271884,"Metformin 850 MG / sitagliptin 62.1 MG Oral Tablet","RxNorm Extension","Drug","|PRK|87033|SITAGLIPTINE/METFORMINE TABLET 50/ 850M",12,0.05
+"t2dm_metformin_to_glycemic_failure_1y","target",9009,40164939,"metformin hydrochloride 750 MG Extended Release Oral Tablet","RxNorm","Drug","|PRK|150673|METFORMINE TABLET MGA 750MG",9,0.04
+"t2dm_metformin_to_glycemic_failure_1y","outcome",9010,40762352,"Hemoglobin A1c/Hemoglobin.total in Blood by IFCC protocol","LOINC","Measurement","|NHG45|HBACB|HbA1c (glycohemoglobine) IFCC, |NHG45|HBAPB PO|HbA1c (glycohemoglob",4393,87.86
+"t2dm_metformin_to_glycemic_failure_1y","outcome",9010,42869630,"Hemoglobin A1c/Hemoglobin.total [Pure mass fraction] in Blood","LOINC","Measurement","|NHG45|GLHBB|Glycohemoglobine (HbA1c) DCCT",193,3.86
+"lab_ckd3_to_ckd_progression_3y","target",9011,40764999,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|KRECO FB|eGFR volgens CKD-EPI formule",15262,61.05
+"lab_ckd3_to_ckd_progression_3y","target",9011,46236952,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)","LOINC","Measurement","|NHG45|KREMO FB|eGFR volgens MDRD formule",13258,53.03
+"lab_ckd3_to_ckd_progression_3y","target",9011,40771922,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood","LOINC","Measurement","|NHG45|GFR B|Glomerulaire filtratie ratio (GFR)",44,0.18
+"lab_ckd3_to_ckd_progression_3y","target",9011,36660257,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine and Cystatin C-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|EGCCO FB|eGFR-creatinine-cystatin-c CKD-EPI",-5,0.01
+"lab_ckd3_to_ckd_progression_3y","outcome",9012,40764999,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|KRECO FB|eGFR volgens CKD-EPI formule",1834,68.77
+"lab_ckd3_to_ckd_progression_3y","outcome",9012,46236952,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)","LOINC","Measurement","|NHG45|KREMO FB|eGFR volgens MDRD formule",1227,46.01
+"lab_ckd3_to_ckd_progression_3y","outcome",9012,40771922,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood","LOINC","Measurement","|NHG45|GFR B|Glomerulaire filtratie ratio (GFR)",5,0.19
+"t2dm_egfr60_to_lab_ckd_5y","target",9013,46236952,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)","LOINC","Measurement","|NHG45|KREMO FB|eGFR volgens MDRD formule",14945,59.78
+"t2dm_egfr60_to_lab_ckd_5y","target",9013,40764999,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|KRECO FB|eGFR volgens CKD-EPI formule",12972,51.89
+"t2dm_egfr60_to_lab_ckd_5y","target",9013,40771922,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood","LOINC","Measurement","|NHG45|GFR B|Glomerulaire filtratie ratio (GFR)",39,0.16
+"t2dm_egfr60_to_lab_ckd_5y","target",9013,1619025,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)","LOINC","Measurement","|NHG45|KRECO PO|eGFR volgens CKD-EPI POC-test",-5,0
+"t2dm_egfr60_to_lab_ckd_5y","target",9013,36660257,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine and Cystatin C-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|EGCCO FB|eGFR-creatinine-cystatin-c CKD-EPI",-5,0
+"t2dm_egfr60_to_lab_ckd_5y","outcome",9014,40764999,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|KRECO FB|eGFR volgens CKD-EPI formule",3157,67.23
+"t2dm_egfr60_to_lab_ckd_5y","outcome",9014,46236952,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)","LOINC","Measurement","|NHG45|KREMO FB|eGFR volgens MDRD formule",2590,55.15
+"t2dm_egfr60_to_lab_ckd_5y","outcome",9014,40771922,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood","LOINC","Measurement","|NHG45|GFR B|Glomerulaire filtratie ratio (GFR)",9,0.19
+"women_uti_to_recurrent_uti_180d","target",9015,81902,"Urinary tract infectious disease","SNOMED","Condition","|ICPC|U71.02|Urineweginfectie neg [ex. venerisch], |ICPC|U71.00|Cystitis/urinewe",15920,63.68
+"women_uti_to_recurrent_uti_180d","target",9015,195588,"Cystitis","SNOMED","Condition","|ICPC|U71.01|Cystitis",8874,35.5
+"women_uti_to_recurrent_uti_180d","target",9015,4280571,"Acute pyelonephritis","SNOMED","Condition","|IPCI|U70.91|Acute pyelonephritis, |ICPC|U70.00|Acute pyelonephritis/pyelitis",624,2.5
+"women_uti_to_recurrent_uti_180d","target",9015,77340,"Genitourinary tract infection in pregnancy","SNOMED","Condition","|ICPC|W84.01|Urogenitale infectie in zwangerschap",50,0.2
+"women_uti_to_recurrent_uti_180d","outcome",1301,81902,"Urinary tract infectious disease","SNOMED","Condition","|ICPC|U71.00|Cystitis/urineweginfectie, |ICPC|U71.02|Urineweginfectie neg [ex. v",3020,60.4
+"women_uti_to_recurrent_uti_180d","outcome",1301,195588,"Cystitis","SNOMED","Condition","|ICPC|U71.01|Cystitis",1891,37.82
+"women_uti_to_recurrent_uti_180d","outcome",1301,4280571,"Acute pyelonephritis","SNOMED","Condition","|ICPC|U70.00|Acute pyelonephritis/pyelitis, |IPCI|U70.91|Acute pyelonephritis",138,2.76
+"women_uti_to_recurrent_uti_180d","outcome",1301,77340,"Genitourinary tract infection in pregnancy","SNOMED","Condition","|ICPC|W84.01|Urogenitale infectie in zwangerschap",-5,0.06
+"systemic_steroids_to_bone_fracture_3y","target",9136,40749476,"prednisolone 30 MG Oral Tablet","RxNorm Extension","Drug","|ZI|15499774|PREDNISOLON MYLAN TABLET 30MG, |PRK|66109|PREDNISOLON TABLET 30MG, ",10981,43.92
+"systemic_steroids_to_bone_fracture_3y","target",9136,19106652,"prednisolone 20 MG Oral Tablet","RxNorm","Drug","|ZI|15527166|PREDNISOLON MYLAN TABLET 20MG, |ZI|15611620|PREDNISOLON SANDOZ TABL",3661,14.64
+"systemic_steroids_to_bone_fracture_3y","target",9136,1550560,"prednisolone 5 MG Oral Tablet","RxNorm","Drug","|ZI|14051729|PREDNISOLON CF TABLET 5MG, |ZI|13744429|PREDNISOLON SANDOZ TABLET 5",3249,13
+"systemic_steroids_to_bone_fracture_3y","target",9136,1518292,"dexamethasone 4 MG Oral Tablet","RxNorm","Drug","|ZI|14896257|DEXAMETHASON TEVA TABLET 4MG, |PRK|75108|DEXAMETHASON TABLET 4MG, |",1574,6.3
+"systemic_steroids_to_bone_fracture_3y","target",9136,1235466,"prednisone 30 MG Oral Tablet","RxNorm Extension","Drug","|GPK|145475|PREDNISON TABLET 30MG, |PRK|110116|PREDNISON TABLET 30MG, |HPK|23801",1120,4.48
+"systemic_steroids_to_bone_fracture_3y","target",9136,1518258,"dexamethasone 0.5 MG Oral Tablet","RxNorm","Drug","|ZI|13940503|DEXAMETHASON TEVA TABLET 0,5MG, |PRK|42285|DEXAMETHASON TABLET 0,5M",1094,4.38
+"systemic_steroids_to_bone_fracture_3y","target",9136,1551192,"prednisone 5 MG Oral Tablet","RxNorm","Drug","|PRK|8311|PREDNISON TABLET 5MG, |ZI|15488578|PREDNISON AURO TABLET 5MG, |ZI|1374",783,3.13
+"systemic_steroids_to_bone_fracture_3y","target",9136,19076135,"dexamethasone 1 MG/ML Oral Solution","RxNorm","Drug","|ZI|15962520|DEXAMETHASON DRANK 1MG/ML DMB, |ZI|17099366|DEXAMETHASON DRANK 1MG/",559,2.24
+"systemic_steroids_to_bone_fracture_3y","target",9136,19018906,"dexamethasone 1.5 MG Oral Tablet","RxNorm","Drug","|ZI|13190342|ORADEXON TABLET 1,5MG, |HPK|1101366|DEXAMETHASON RP TABLET 1,5MG, |",418,1.67
+"systemic_steroids_to_bone_fracture_3y","target",9136,1551170,"prednisone 20 MG Oral Tablet","RxNorm","Drug","|PRK|110108|PREDNISON TABLET 20MG, |ZI|15962253|PREDNISON TABLET 20MG DMB, |HPK|",361,1.44
+"systemic_steroids_to_bone_fracture_3y","outcome",990,4131595,"Fracture of radius","SNOMED","Condition","|IPCI|L72.91|Fractuur radius",528,10.56
+"systemic_steroids_to_bone_fracture_3y","outcome",990,4174520,"Fracture of vertebral column","SNOMED","Condition","|ICPC|L76.06|Fractuur wervelkolom",466,9.32
+"systemic_steroids_to_bone_fracture_3y","outcome",990,75053,"Fracture of bone","SNOMED","Condition","|ICPC|L76.00|Andere fractuur, |ICPC|L74.00|Fractuur hand/voet",440,8.8
+"systemic_steroids_to_bone_fracture_3y","outcome",990,433856,"Fracture of neck of femur","SNOMED","Condition","|ICPC|L75.01|Fractuur collum femoris",405,8.1
+"systemic_steroids_to_bone_fracture_3y","outcome",990,442560,"Fracture of femur","SNOMED","Condition","|ICPC|L75.00|Fractuur femur",378,7.56
+"systemic_steroids_to_bone_fracture_3y","outcome",990,442619,"Fracture of humerus","SNOMED","Condition","|ICPC|L76.04|Fractuur humerus",340,6.8
+"systemic_steroids_to_bone_fracture_3y","outcome",990,436209,"Fracture of fibula","SNOMED","Condition","|IPCI|L73.92|Fractuur fibula",319,6.38
+"systemic_steroids_to_bone_fracture_3y","outcome",990,4142905,"Fracture of rib","SNOMED","Condition","|ICPC|L76.05|Fractuur rib",313,6.26
+"systemic_steroids_to_bone_fracture_3y","outcome",990,4048393,"Fracture of foot","SNOMED","Condition","|IPCI|L74.92|Fractuur voet",281,5.62
+"systemic_steroids_to_bone_fracture_3y","outcome",990,4058637,"Fracture of phalanx of foot","SNOMED","Condition","|ICPC|L74.02|Fractuur ossa phalanges voet",242,4.84
+"t2dm_to_diabetic_retinopathy_5y","target",5008,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"t2dm_to_diabetic_retinopathy_5y","outcome",9019,4174977,"Retinopathy due to diabetes mellitus","SNOMED","Condition","|ICPC|F83.01|Diabetische retinopathie",3281,93.77
+"t2dm_to_diabetic_retinopathy_5y","outcome",9019,35626088,"Disorder of left macula due to diabetes mellitus","SNOMED","Condition","|NHG45|DMMAFALI|Diabetische maculopathie Li-oog=M1",180,5.14
+"t2dm_to_diabetic_retinopathy_5y","outcome",9019,35626087,"Disorder of right macula due to diabetes mellitus","SNOMED","Condition","|NHG45|DMMAFARE|Diabetische maculopathie Re-oog=M1",175,5
+"depression_antidepressant_to_trd_1y","target",1020,440383,"Depressive disorder","SNOMED","Condition","|ICD-9|311|Depressieve stoornis, niet elders gecla, |ICPC|P76.00|Depressie",21377,85.51
+"depression_antidepressant_to_trd_1y","target",1020,4049623,"Moderate major depression, single episode","SNOMED","Condition","|ICD-9|296.22|Ernstige depressieve stoornis, enkel",1325,5.3
+"depression_antidepressant_to_trd_1y","target",1020,40546087,"Depressed mood","SNOMED","Observation","|ICPC|P03.00|Down/depressief gevoel",1065,4.26
+"depression_antidepressant_to_trd_1y","target",1020,432883,"Recurrent major depressive episodes, moderate","SNOMED","Condition","|ICD-9|296.32|Ernstige depressieve stoornis, herha",627,2.51
+"depression_antidepressant_to_trd_1y","target",1020,4195572,"Mild major depression, single episode","SNOMED","Condition","|ICD-9|296.21|Ernstige depressieve stoornis, enkel",577,2.31
+"depression_antidepressant_to_trd_1y","target",1020,4282096,"Major depression, single episode","SNOMED","Condition","|ICD-9|296.25|Ernstige depressieve stoornis, enkel, |ICD-9|296.20|Ernstige depre",390,1.56
+"depression_antidepressant_to_trd_1y","target",1020,441534,"Severe major depression, single episode, without psychotic features","SNOMED","Condition","|ICD-9|296.23|Ernstige depressieve stoornis, enkel",219,0.88
+"depression_antidepressant_to_trd_1y","target",1020,438998,"Recurrent major depressive episodes, mild","SNOMED","Condition","|ICD-9|296.31|Ernstige depressieve stoornis, herha",161,0.64
+"depression_antidepressant_to_trd_1y","target",1020,435220,"Severe recurrent major depression without psychotic features","SNOMED","Condition","|ICD-9|296.33|Ernstige depressieve stoornis, herha",146,0.58
+"depression_antidepressant_to_trd_1y","target",1020,4025677,"Single episode of major depression in full remission","SNOMED","Condition","|ICD-9|296.26|Ernstige depressieve stoornis, enkel",138,0.55
+"depression_antidepressant_to_trd_1y","outcome",1009,36789238,"quetiapine 25 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15817067|QUETIAPINE AUROBINDO TABLET FILMOMHUL, |PRK|50741|QUETIAPINE TABLET",599,30.1
+"depression_antidepressant_to_trd_1y","outcome",1009,739209,"sertraline 50 MG Oral Tablet","RxNorm","Drug","|ZI|16315421|SERTRALINE SUN TABLET FILMOMHULD 50MG, |ZI|15206491|SERTRALINE SAND",144,7.24
+"depression_antidepressant_to_trd_1y","outcome",1009,725178,"mirtazapine 15 MG Oral Tablet","RxNorm","Drug","|ZI|15206653|MIRTAZAPINE SANDOZ TABLET 15MG, |ZI|16101626|MIRTAZAPINE PCH TABLET",144,7.24
+"depression_antidepressant_to_trd_1y","outcome",1009,19023636,"citalopram 20 MG Oral Tablet","RxNorm","Drug","|ZI|14881497|CITALOPRAM MYLAN TABLET OMHULD 20MG, |HPK|1492217|CITALOPRAM PCH TA",113,5.68
+"depression_antidepressant_to_trd_1y","outcome",1009,19022782,"olanzapine 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|15679683|OLANZAPINE TEVA TABLET FILMOMHULD 2,5, |PRK|61271|OLANZAPINE TABLET",111,5.58
+"depression_antidepressant_to_trd_1y","outcome",1009,42970165,"quetiapine 12.5 MG Oral Tablet","RxNorm Extension","Drug","|ZI|16276035|QUETIAPINE TABLET 12,5MG CEB, |ZI|16262891|QUETIAPINE TABLET 12,5MG",93,4.67
+"depression_antidepressant_to_trd_1y","outcome",1009,19079154,"olanzapine 5 MG Oral Tablet","RxNorm","Drug","|ZI|15716031|OLANZAPINE SANDOZ TABLET FILMOMHULD 5, |HPK|2172623|OLANZAPINE TEVA",93,4.67
+"depression_antidepressant_to_trd_1y","outcome",1009,19103819,"venlafaxine 75 MG Extended Release Oral Capsule","RxNorm","Drug","|ZI|15619702|VENLAFAXINE FOCUS CAPSULE MVA 75MG, |ZI|15806847|VENLAFAXINE MYLAN ",80,4.02
+"depression_antidepressant_to_trd_1y","outcome",1009,19133729,"quetiapine 50 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|16049012|QUETIAPINE ACCORD RETARD TABLET MVA 5, |PRK|84182|QUETIAPINE TABLET",77,3.87
+"depression_antidepressant_to_trd_1y","outcome",1009,19134632,"venlafaxine 37.5 MG Extended Release Oral Capsule","RxNorm","Drug","|ZI|15410293|VENLAFAXINE TEVA RETARD CAPSULE MVA 3, |ZI|15619699|VENLAFAXINE FOC",66,3.32
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,4131595,"Fracture of radius","SNOMED","Condition","|IPCI|L72.91|Fractuur radius",1190,23.8
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,4174520,"Fracture of vertebral column","SNOMED","Condition","|ICPC|L76.06|Fractuur wervelkolom",875,17.5
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,442619,"Fracture of humerus","SNOMED","Condition","|ICPC|L76.04|Fractuur humerus",836,16.72
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,433856,"Fracture of neck of femur","SNOMED","Condition","|ICPC|L75.01|Fractuur collum femoris",783,15.66
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,442560,"Fracture of femur","SNOMED","Condition","|ICPC|L75.00|Fractuur femur",748,14.96
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,4278672,"Fracture of forearm","SNOMED","Condition","|ICPC|L72.00|Fractuur radius/ulna",475,9.5
+"adults50_to_major_osteoporotic_fracture_5y","outcome",101,4182555,"Fracture of ulna","SNOMED","Condition","|IPCI|L72.92|Fractuur ulna",219,4.38
+"adults50_to_colorectal_cancer_5y","outcome",102,4180790,"Malignant tumor of colon","SNOMED","Condition","|IPCI|D75.91|Maligniteit colon",2890,57.8
+"adults50_to_colorectal_cancer_5y","outcome",102,37168850,"Malignant colorectal neoplasm","SNOMED","Condition","|ICPC|D75.00|Maligniteit colon/rectum",1107,22.14
+"adults50_to_colorectal_cancer_5y","outcome",102,443390,"Malignant tumor of rectum","SNOMED","Condition","|IPCI|D75.92|Maligniteit rectum",1061,21.22
+"incident_t2dm_to_af_5y","target",103,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"incident_t2dm_to_af_5y","outcome",104,313217,"Atrial fibrillation","SNOMED","Condition","|IPCI|K78.91|Boezem fibrilleren, |ICPC|K78.00|Boezemfibrilleren/-fladderen",4733,100
+"t2dm_to_stroke_5y","target",105,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"t2dm_to_stroke_5y","outcome",106,381316,"Cerebrovascular accident","SNOMED","Condition","|ICPC|K90.00|Cerebrovasculair accident (CVA)",3297,83.62
+"t2dm_to_stroke_5y","outcome",106,443454,"Cerebral infarction","SNOMED","Condition","|ICPC|K90.03|Cerebraal infarct",783,19.86
+"adults_to_hip_fracture_3y","outcome",108,433856,"Fracture of neck of femur","SNOMED","Condition","|ICPC|L75.01|Fractuur collum femoris",3805,100
+"lab_ckd3_to_hyperkalemia_lab_3y","target",111,40764999,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|KRECO FB|eGFR volgens CKD-EPI formule",15572,62.29
+"lab_ckd3_to_hyperkalemia_lab_3y","target",111,46236952,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (MDRD)","LOINC","Measurement","|NHG45|KREMO FB|eGFR volgens MDRD formule",13430,53.72
+"lab_ckd3_to_hyperkalemia_lab_3y","target",111,40771922,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood","LOINC","Measurement","|NHG45|GFR B|Glomerulaire filtratie ratio (GFR)",44,0.18
+"lab_ckd3_to_hyperkalemia_lab_3y","target",111,36660257,"Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine and Cystatin C-based formula (CKD-EPI)","LOINC","Measurement","|NHG45|EGCCO FB|eGFR-creatinine-cystatin-c CKD-EPI",-5,0.01
+"lab_ckd3_to_hyperkalemia_lab_3y","outcome",112,3005456,"Potassium [Moles/volume] in Blood","LOINC","Measurement","|NHG45|K   B|Kalium",2445,100
+"t2dm_to_diabetic_neuropathy_5y","target",105,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",25000,100
+"t2dm_to_diabetic_neuropathy_5y","outcome",115,4044391,"Neuropathy due to diabetes mellitus","SNOMED","Condition","|ICPC|N94.02|Diabetische neuropathie",1947,100
+"herpes_zoster_to_phn_180d","target",116,443943,"Herpes zoster","SNOMED","Condition","|ICPC|S70.01|Herpes zoster, |ICPC|S70.00|Herpes zoster",25000,100
+"herpes_zoster_to_phn_180d","outcome",117,4071164,"Postherpetic neuralgia","SNOMED","Condition","|ICPC|S70.02|Post-herpetische neuralgie",1228,100
+"pad_to_mace_3y","target",118,442774,"Intermittent claudication","SNOMED","Condition","|ICPC|K92.01|Claudicatio intermittens",10163,40.65
+"pad_to_mace_3y","target",118,4199887,"Ischemic foot","SNOMED","Condition","|NHG45|DBLOLVRE|Doorbloeding rechtervoet=afwijkend, |NHG45|DBLOLVLI|Doorbloeding",8896,35.58
+"pad_to_mace_3y","target",118,317309,"Peripheral arterial occlusive disease","SNOMED","Condition","|ICPC|K92.00|Andere ziekte(n) perifere arteriën",6214,24.86
+"pad_to_mace_3y","target",118,4131908,"Peripheral angiopathy due to diabetes mellitus","SNOMED","Condition","|ICPC|K99.06|Perifere diabetische angiopathie",34,0.14
+"pad_to_mace_3y","outcome",119,381316,"Cerebrovascular accident","SNOMED","Condition","|ICPC|K90.00|Cerebrovasculair accident (CVA)",845,18.58
+"pad_to_mace_3y","outcome",119,312327,"Acute myocardial infarction","SNOMED","Condition","|ICPC|K75.00|Acuut myocardinfarct",608,13.37
+"pad_to_mace_3y","outcome",119,443454,"Cerebral infarction","SNOMED","Condition","|ICPC|K90.03|Cerebraal infarct",193,4.24
+"oac_new_user_to_gi_bleed_3y","target",100,19060033,"acenocoumarol 1 MG Oral Tablet","RxNorm","Drug","|ZI|14292998|ACENOCOUMAROL CF TABLET 1MG, |ZI|16011376|ACENOCOUMAROL TEVA TABLET",7599,30.4
+"oac_new_user_to_gi_bleed_3y","target",100,43013030,"apixaban 5 MG Oral Tablet","RxNorm","Drug","|HPK|2999242|APIXABAN SANDOZ TABLET FILMOMHULD 5MG, |ZI|17111617|APIXABAN SANDOZ",3401,13.6
+"oac_new_user_to_gi_bleed_3y","target",100,43013031,"apixaban 5 MG Oral Tablet [Eliquis]","RxNorm","Drug","|ZI|15804038|ELIQUIS TABLET FILMOMHULD 5MG, |ZI|16089332|ELIQUIS TABLET FILMOMHU",2899,11.6
+"oac_new_user_to_gi_bleed_3y","target",100,40244448,"rivaroxaban 20 MG Oral Tablet","RxNorm","Drug","|PRK|100153|RIVAROXABAN TABLET 20MG, |GPK|138363|RIVAROXABAN TABLET 20MG",1855,7.42
+"oac_new_user_to_gi_bleed_3y","target",100,40244449,"rivaroxaban 20 MG Oral Tablet [Xarelto]","RxNorm","Drug","|ZI|15736415|XARELTO TABLET FILMOMHULD 20MG, |ZI|16410483|XARELTO TABLET FILMOMH",1853,7.41
+"oac_new_user_to_gi_bleed_3y","target",100,40244445,"rivaroxaban 15 MG Oral Tablet [Xarelto]","RxNorm","Drug","|ZI|15736385|XARELTO TABLET FILMOMHULD 15MG, |ZI|15736377|XARELTO TABLET FILMOMH",1039,4.16
+"oac_new_user_to_gi_bleed_3y","target",100,21041627,"edoxaban 60 MG Oral Tablet [Lixiana]","RxNorm Extension","Drug","|ZI|16943856|LIXIANA TABLET FILMOMHULD 60MG, |ZI|16543866|LIXIANA TABLET FILMOMH",863,3.45
+"oac_new_user_to_gi_bleed_3y","target",100,40228158,"dabigatran etexilate 150 MG Oral Capsule [Pradaxa]","RxNorm","Drug","|HPK|2139715|PRADAXA CAPSULE 150MG, |ZI|15861228|PRADAXA CAPSULE 150MG, |ZI|1608",769,3.08
+"oac_new_user_to_gi_bleed_3y","target",100,40241334,"rivaroxaban 10 MG Oral Tablet [Xarelto]","RxNorm","Drug","|ZI|15466345|XARELTO TABLET FILMOMHULD 10MG, |ZI|16166213|XARELTO TABLET FILMOMH",617,2.47
+"oac_new_user_to_gi_bleed_3y","target",100,40244444,"rivaroxaban 15 MG Oral Tablet","RxNorm","Drug","|PRK|100145|RIVAROXABAN TABLET 15MG, |GPK|138355|RIVAROXABAN TABLET 15MG",573,2.29
+"oac_new_user_to_gi_bleed_3y","outcome",101,4026112,"Rectal hemorrhage","SNOMED","Condition","|ICPC|D16.00|Rectaal bloedverlies",1688,74.39
+"oac_new_user_to_gi_bleed_3y","outcome",101,4103703,"Melena","SNOMED","Condition","|ICPC|D15.00|Melaena",452,19.92
+"oac_new_user_to_gi_bleed_3y","outcome",101,26727,"Hematemesis","SNOMED","Condition","|ICPC|D14.00|Haematemesis",142,6.26
+"adults_routine_labs_to_cirrhosis_5y","target",102,40762887,"Creatinine [Moles/volume] in Blood","LOINC","Measurement","|NHG45|KREAB|Creatinine",25000,100
+"adults_routine_labs_to_cirrhosis_5y","outcome",103,4064161,"Cirrhosis of liver","SNOMED","Condition","|ICPC|D97.04|Cirrose",1368,100

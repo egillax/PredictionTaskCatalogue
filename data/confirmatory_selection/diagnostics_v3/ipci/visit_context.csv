@@ -1,0 +1,204 @@
+"task_id","visit_type","n_cases","pct_cases","pct_on_vstart"
+"cap_to_mortality_30d","No_Visit_On_Day",1812,96.4,0
+"cap_to_mortality_30d","Telehealth",38,2,100
+"cap_to_mortality_30d","Home Visit",22,1.2,100
+"cap_to_mortality_30d","Outpatient Visit",13,0.7,100
+"cap_to_mortality_30d","Inpatient Visit",-5,0.2,0
+"adults_to_incident_af_6m","Outpatient Visit",1608,42.7,100
+"adults_to_incident_af_6m","No_Visit_On_Day",1460,38.8,0
+"adults_to_incident_af_6m","Telehealth",485,12.9,100
+"adults_to_incident_af_6m","Home Visit",346,9.2,100
+"adults_to_incident_af_6m","Inpatient Visit",117,3.1,56.4
+"adults_to_incident_af_6m","Emergency Room Visit",77,2,100
+"af_to_mortality_1y","No_Visit_On_Day",3332,97.3,0
+"af_to_mortality_1y","Outpatient Visit",37,1.1,100
+"af_to_mortality_1y","Home Visit",35,1,100
+"af_to_mortality_1y","Telehealth",34,1,100
+"af_to_mortality_1y","Inpatient Visit",7,0.2,0
+"af_to_mortality_1y","Emergency Room Visit",-5,0,100
+"hf_to_mortality_1y","No_Visit_On_Day",4849,97,0
+"hf_to_mortality_1y","Telehealth",64,1.3,100
+"hf_to_mortality_1y","Home Visit",52,1,100
+"hf_to_mortality_1y","Outpatient Visit",51,1,100
+"hf_to_mortality_1y","Inpatient Visit",12,0.2,0
+"hf_to_mortality_1y","Emergency Room and Inpatient Visit",-5,0,0
+"adults_to_t2dm_1y","Outpatient Visit",3013,60.3,100
+"adults_to_t2dm_1y","No_Visit_On_Day",1345,26.9,0
+"adults_to_t2dm_1y","Telehealth",616,12.3,100
+"adults_to_t2dm_1y","Home Visit",158,3.2,100
+"adults_to_t2dm_1y","Inpatient Visit",13,0.3,38.5
+"adults_to_t2dm_1y","Emergency Room Visit",-5,0.1,100
+"dementia_to_mortality_1y","No_Visit_On_Day",2412,97.1,0
+"dementia_to_mortality_1y","Outpatient Visit",26,1,100
+"dementia_to_mortality_1y","Telehealth",25,1,100
+"dementia_to_mortality_1y","Home Visit",23,0.9,100
+"dementia_to_mortality_1y","Inpatient Visit",-5,0,0
+"copd_to_mortality_1y","No_Visit_On_Day",2683,98,0
+"copd_to_mortality_1y","Home Visit",21,0.8,100
+"copd_to_mortality_1y","Outpatient Visit",20,0.7,100
+"copd_to_mortality_1y","Telehealth",19,0.7,100
+"copd_to_mortality_1y","Inpatient Visit",-5,0.1,0
+"incident_htn_to_hf_3y","Outpatient Visit",1998,40,100
+"incident_htn_to_hf_3y","No_Visit_On_Day",1368,27.4,0
+"incident_htn_to_hf_3y","Home Visit",1090,21.8,100
+"incident_htn_to_hf_3y","Telehealth",841,16.8,100
+"incident_htn_to_hf_3y","Inpatient Visit",106,2.1,48.1
+"incident_htn_to_hf_3y","Emergency Room Visit",34,0.7,100
+"incident_t2dm_to_mi_3y","No_Visit_On_Day",952,44.4,0
+"incident_t2dm_to_mi_3y","Outpatient Visit",662,30.9,100
+"incident_t2dm_to_mi_3y","Telehealth",379,17.7,100
+"incident_t2dm_to_mi_3y","Home Visit",159,7.4,100
+"incident_t2dm_to_mi_3y","Inpatient Visit",134,6.3,56.7
+"incident_t2dm_to_mi_3y","Emergency Room Visit",23,1.1,100
+"adults_to_copd_3y","Outpatient Visit",3089,61.8,100
+"adults_to_copd_3y","No_Visit_On_Day",1250,25,0
+"adults_to_copd_3y","Telehealth",430,8.6,100
+"adults_to_copd_3y","Home Visit",375,7.5,100
+"adults_to_copd_3y","Inpatient Visit",52,1,67.3
+"adults_to_copd_3y","Emergency Room Visit",34,0.7,100
+"incident_t2dm_to_hf_5y","Outpatient Visit",1951,39,100
+"incident_t2dm_to_hf_5y","No_Visit_On_Day",1397,27.9,0
+"incident_t2dm_to_hf_5y","Home Visit",1164,23.3,100
+"incident_t2dm_to_hf_5y","Telehealth",825,16.5,100
+"incident_t2dm_to_hf_5y","Inpatient Visit",136,2.7,57.4
+"incident_t2dm_to_hf_5y","Emergency Room Visit",50,1,100
+"copd_to_acute_exacerbation_180d","Outpatient Visit",2532,50.6,100
+"copd_to_acute_exacerbation_180d","No_Visit_On_Day",1372,27.4,0
+"copd_to_acute_exacerbation_180d","Home Visit",713,14.3,100
+"copd_to_acute_exacerbation_180d","Telehealth",578,11.6,100
+"copd_to_acute_exacerbation_180d","Inpatient Visit",54,1.1,9.3
+"copd_to_acute_exacerbation_180d","Emergency Room Visit",6,0.1,100
+"older_adults65_to_mortality_1y","No_Visit_On_Day",4882,97.6,0
+"older_adults65_to_mortality_1y","Home Visit",46,0.9,100
+"older_adults65_to_mortality_1y","Outpatient Visit",45,0.9,100
+"older_adults65_to_mortality_1y","Telehealth",38,0.8,100
+"older_adults65_to_mortality_1y","Emergency Room Visit",-5,0,100
+"older_adults65_to_mortality_1y","Inpatient Visit",-5,0,0
+"asthma_to_severe_exacerbation_1y","Outpatient Visit",2981,60.3,100
+"asthma_to_severe_exacerbation_1y","No_Visit_On_Day",1268,25.6,0
+"asthma_to_severe_exacerbation_1y","Telehealth",535,10.8,100
+"asthma_to_severe_exacerbation_1y","Home Visit",350,7.1,100
+"asthma_to_severe_exacerbation_1y","Inpatient Visit",47,1,8.5
+"asthma_to_severe_exacerbation_1y","Emergency Room Visit",15,0.3,100
+"women40_to_breast_cancer_5y","Outpatient Visit",2374,47.5,100
+"women40_to_breast_cancer_5y","No_Visit_On_Day",1585,31.7,0
+"women40_to_breast_cancer_5y","Telehealth",960,19.2,100
+"women40_to_breast_cancer_5y","Home Visit",272,5.4,100
+"women40_to_breast_cancer_5y","Inpatient Visit",28,0.6,28.6
+"women40_to_breast_cancer_5y","Emergency Room Visit",-5,0.1,100
+"men50_to_prostate_cancer_5y","No_Visit_On_Day",2236,44.7,0
+"men50_to_prostate_cancer_5y","Outpatient Visit",2064,41.3,100
+"men50_to_prostate_cancer_5y","Telehealth",641,12.8,100
+"men50_to_prostate_cancer_5y","Home Visit",165,3.3,100
+"men50_to_prostate_cancer_5y","Inpatient Visit",27,0.5,22.2
+"men50_to_prostate_cancer_5y","Emergency Room Visit",9,0.2,100
+"adults40_to_ascvd_mace_5y","No_Visit_On_Day",3556,71.1,0
+"adults40_to_ascvd_mace_5y","Outpatient Visit",749,15,100
+"adults40_to_ascvd_mace_5y","Telehealth",378,7.6,100
+"adults40_to_ascvd_mace_5y","Home Visit",294,5.9,100
+"adults40_to_ascvd_mace_5y","Inpatient Visit",242,4.8,67.8
+"adults40_to_ascvd_mace_5y","Emergency Room Visit",106,2.1,100
+"t2dm_metformin_to_glycemic_failure_1y","No_Visit_On_Day",3708,74.2,0
+"t2dm_metformin_to_glycemic_failure_1y","Outpatient Visit",1030,20.6,100
+"t2dm_metformin_to_glycemic_failure_1y","Telehealth",306,6.1,100
+"t2dm_metformin_to_glycemic_failure_1y","Home Visit",24,0.5,100
+"t2dm_metformin_to_glycemic_failure_1y","Inpatient Visit",-5,0.1,33.3
+"lab_ckd3_to_ckd_progression_3y","No_Visit_On_Day",1647,61.8,0
+"lab_ckd3_to_ckd_progression_3y","Outpatient Visit",545,20.4,100
+"lab_ckd3_to_ckd_progression_3y","Telehealth",443,16.6,100
+"lab_ckd3_to_ckd_progression_3y","Home Visit",194,7.3,100
+"lab_ckd3_to_ckd_progression_3y","Inpatient Visit",73,2.7,64.4
+"lab_ckd3_to_ckd_progression_3y","Emergency Room Visit",37,1.4,100
+"t2dm_egfr60_to_lab_ckd_5y","No_Visit_On_Day",3906,83.2,0
+"t2dm_egfr60_to_lab_ckd_5y","Outpatient Visit",562,12,100
+"t2dm_egfr60_to_lab_ckd_5y","Telehealth",225,4.8,100
+"t2dm_egfr60_to_lab_ckd_5y","Home Visit",64,1.4,100
+"t2dm_egfr60_to_lab_ckd_5y","Inpatient Visit",-5,0.1,0
+"t2dm_egfr60_to_lab_ckd_5y","Emergency Room Visit",-5,0,100
+"women_uti_to_recurrent_uti_180d","Outpatient Visit",3471,69.4,100
+"women_uti_to_recurrent_uti_180d","Telehealth",1102,22,100
+"women_uti_to_recurrent_uti_180d","No_Visit_On_Day",742,14.8,0
+"women_uti_to_recurrent_uti_180d","Home Visit",120,2.4,100
+"women_uti_to_recurrent_uti_180d","Emergency Room Visit",7,0.1,100
+"women_uti_to_recurrent_uti_180d","Inpatient Visit",-5,0.1,75
+"systemic_steroids_to_bone_fracture_3y","Outpatient Visit",1982,39.6,100
+"systemic_steroids_to_bone_fracture_3y","No_Visit_On_Day",1885,37.7,0
+"systemic_steroids_to_bone_fracture_3y","Telehealth",736,14.7,100
+"systemic_steroids_to_bone_fracture_3y","Home Visit",400,8,100
+"systemic_steroids_to_bone_fracture_3y","Emergency Room Visit",339,6.8,100
+"systemic_steroids_to_bone_fracture_3y","Inpatient Visit",193,3.9,47.2
+"t2dm_to_diabetic_retinopathy_5y","No_Visit_On_Day",2546,72.8,0
+"t2dm_to_diabetic_retinopathy_5y","Outpatient Visit",658,18.8,100
+"t2dm_to_diabetic_retinopathy_5y","Telehealth",326,9.3,100
+"t2dm_to_diabetic_retinopathy_5y","Home Visit",37,1.1,100
+"depression_antidepressant_to_trd_1y","No_Visit_On_Day",1259,63.3,0
+"depression_antidepressant_to_trd_1y","Outpatient Visit",511,25.7,100
+"depression_antidepressant_to_trd_1y","Telehealth",227,11.4,100
+"depression_antidepressant_to_trd_1y","Home Visit",30,1.5,100
+"depression_antidepressant_to_trd_1y","Inpatient Visit",15,0.8,0
+"depression_antidepressant_to_trd_1y","Emergency Room and Inpatient Visit",-5,0.1,0
+"adults50_to_major_osteoporotic_fracture_5y","No_Visit_On_Day",2181,43.6,0
+"adults50_to_major_osteoporotic_fracture_5y","Outpatient Visit",1498,30,100
+"adults50_to_major_osteoporotic_fracture_5y","Telehealth",725,14.5,100
+"adults50_to_major_osteoporotic_fracture_5y","Home Visit",484,9.7,100
+"adults50_to_major_osteoporotic_fracture_5y","Emergency Room Visit",347,6.9,100
+"adults50_to_major_osteoporotic_fracture_5y","Inpatient Visit",312,6.2,59
+"adults50_to_colorectal_cancer_5y","No_Visit_On_Day",2067,41.3,0
+"adults50_to_colorectal_cancer_5y","Outpatient Visit",1853,37.1,100
+"adults50_to_colorectal_cancer_5y","Telehealth",845,16.9,100
+"adults50_to_colorectal_cancer_5y","Home Visit",351,7,100
+"adults50_to_colorectal_cancer_5y","Inpatient Visit",112,2.2,29.5
+"adults50_to_colorectal_cancer_5y","Emergency Room Visit",37,0.7,100
+"incident_t2dm_to_af_5y","Outpatient Visit",1981,41.9,100
+"incident_t2dm_to_af_5y","No_Visit_On_Day",1832,38.7,0
+"incident_t2dm_to_af_5y","Telehealth",696,14.7,100
+"incident_t2dm_to_af_5y","Home Visit",489,10.3,100
+"incident_t2dm_to_af_5y","Inpatient Visit",108,2.3,41.7
+"incident_t2dm_to_af_5y","Emergency Room Visit",41,0.9,100
+"t2dm_to_stroke_5y","No_Visit_On_Day",1452,36.8,0
+"t2dm_to_stroke_5y","Outpatient Visit",1124,28.5,100
+"t2dm_to_stroke_5y","Telehealth",749,19,100
+"t2dm_to_stroke_5y","Home Visit",615,15.6,100
+"t2dm_to_stroke_5y","Inpatient Visit",374,9.5,65.2
+"t2dm_to_stroke_5y","Emergency Room Visit",214,5.4,100
+"adults_to_hip_fracture_3y","No_Visit_On_Day",1808,47.5,0
+"adults_to_hip_fracture_3y","Home Visit",628,16.5,100
+"adults_to_hip_fracture_3y","Inpatient Visit",622,16.3,56.6
+"adults_to_hip_fracture_3y","Outpatient Visit",545,14.3,100
+"adults_to_hip_fracture_3y","Telehealth",487,12.8,100
+"adults_to_hip_fracture_3y","Emergency Room Visit",258,6.8,100
+"lab_ckd3_to_hyperkalemia_lab_3y","No_Visit_On_Day",1719,70.3,0
+"lab_ckd3_to_hyperkalemia_lab_3y","Outpatient Visit",442,18.1,100
+"lab_ckd3_to_hyperkalemia_lab_3y","Telehealth",254,10.4,100
+"lab_ckd3_to_hyperkalemia_lab_3y","Home Visit",76,3.1,100
+"lab_ckd3_to_hyperkalemia_lab_3y","Inpatient Visit",32,1.3,68.8
+"lab_ckd3_to_hyperkalemia_lab_3y","Emergency Room Visit",18,0.7,100
+"t2dm_to_diabetic_neuropathy_5y","Outpatient Visit",1200,61.6,100
+"t2dm_to_diabetic_neuropathy_5y","No_Visit_On_Day",535,27.5,0
+"t2dm_to_diabetic_neuropathy_5y","Telehealth",176,9,100
+"t2dm_to_diabetic_neuropathy_5y","Home Visit",101,5.2,100
+"t2dm_to_diabetic_neuropathy_5y","Inpatient Visit",-5,0.1,0
+"t2dm_to_diabetic_neuropathy_5y","Emergency Room Visit",-5,0.1,100
+"herpes_zoster_to_phn_180d","Outpatient Visit",849,69.1,100
+"herpes_zoster_to_phn_180d","Telehealth",244,19.9,100
+"herpes_zoster_to_phn_180d","Home Visit",111,9,100
+"herpes_zoster_to_phn_180d","No_Visit_On_Day",79,6.4,0
+"herpes_zoster_to_phn_180d","Inpatient Visit",-5,0.2,0
+"pad_to_mace_3y","No_Visit_On_Day",3489,76.7,0
+"pad_to_mace_3y","Outpatient Visit",453,10,100
+"pad_to_mace_3y","Telehealth",333,7.3,100
+"pad_to_mace_3y","Home Visit",257,5.6,100
+"pad_to_mace_3y","Inpatient Visit",173,3.8,58.4
+"pad_to_mace_3y","Emergency Room Visit",100,2.2,100
+"oac_new_user_to_gi_bleed_3y","Outpatient Visit",1151,50.7,100
+"oac_new_user_to_gi_bleed_3y","Telehealth",500,22,100
+"oac_new_user_to_gi_bleed_3y","No_Visit_On_Day",450,19.8,0
+"oac_new_user_to_gi_bleed_3y","Home Visit",285,12.6,100
+"oac_new_user_to_gi_bleed_3y","Inpatient Visit",117,5.2,78.6
+"oac_new_user_to_gi_bleed_3y","Emergency Room Visit",88,3.9,100
+"adults_routine_labs_to_cirrhosis_5y","No_Visit_On_Day",624,45.6,0
+"adults_routine_labs_to_cirrhosis_5y","Outpatient Visit",444,32.5,100
+"adults_routine_labs_to_cirrhosis_5y","Telehealth",260,19,100
+"adults_routine_labs_to_cirrhosis_5y","Home Visit",77,5.6,100
+"adults_routine_labs_to_cirrhosis_5y","Inpatient Visit",30,2.2,46.7
+"adults_routine_labs_to_cirrhosis_5y","Emergency Room Visit",12,0.9,100

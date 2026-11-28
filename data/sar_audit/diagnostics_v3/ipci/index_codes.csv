@@ -1,0 +1,241 @@
+"task_id","role","cohort_id","concept_id","concept_name","vocabulary_id","domain_id","sample_source_vals","n_persons","pct_of_sample"
+"N19","target",200010,19029024,"celecoxib 100 MG Oral Capsule","RxNorm","Drug","|ZI|15996972|CELECOXIB TEVA CAPSULE 100MG, |ZI|16064518|CELECOXIB SANDOZ CAPSULE",1575,18.12
+"N19","target",200010,43174069,"capecitabine 500 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15971813|CAPECITABINE ACCORD TABLET FILMOMHULD, |ZI|15941051|CAPECITABINE CF",1280,14.73
+"N19","target",200010,19029025,"celecoxib 200 MG Oral Capsule","RxNorm","Drug","|ZI|16307844|CELECOXIB AUROBINDO CAPSULE 200MG, |ZI|15997006|CELECOXIB TEVA CAPS",846,9.73
+"N19","target",200010,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|16801075|METHOTREXAAT ACCORD TABLET 2,5MG, |ZI|14571013|METHOTREXAAT TEVA TA",670,7.71
+"N19","target",200010,43206818,"capecitabine 150 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15970418|CAPECITABINE ACTAVIS TABLET FILMOMHUL, |ZI|16051556|CAPECITABINE SU",512,5.89
+"N19","target",200010,43174074,"capecitabine 500 MG Delayed Release Oral Tablet [Xeloda]","RxNorm Extension","Drug","|ZI|14660857|XELODA TABLET FILMOMHULD 500MG, |ZI|15625079|XELODA TABLET FILMOMHU",372,4.28
+"N19","target",200010,1118088,"celecoxib 200 MG Oral Capsule [Celebrex]","RxNorm","Drug","|ZI|14649241|CELEBREX CAPSULE 200MG, |ZI|15531732|CELEBREX CAPSULE 200MG, |ZI|15",276,3.18
+"N19","target",200010,1118087,"celecoxib 100 MG Oral Capsule [Celebrex]","RxNorm","Drug","|HPK|1462903|CELEBREX CAPSULE 100MG, |ZI|14988178|CELEBREX CAPSULE 100MG, |ZI|15",230,2.65
+"N19","outcome",101005,440417,"Pulmonary embolism","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct, |IPCI|K93.91|Longembolie",94,46.53
+"N19","outcome",101005,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition","|ICPC|K94.01|Diepe veneuze trombose benen",59,29.21
+"N19","outcome",101005,444247,"Venous thrombosis","SNOMED","Condition","|ICPC|K94.00|Thrombophlebitis/flebotrombose",37,18.32
+"N19","outcome",101005,254662,"Pulmonary infarction","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct",21,10.4
+"N19","outcome",101005,4085025,"Superficial thrombophlebitis","SNOMED","Condition","|ICPC|K94.02|Oppervlakkige thrombophlebitis",15,7.43
+"N21","target",200011,201826,"Type 2 diabetes mellitus","SNOMED","Condition","|ICPC|T90.02|Diabetes mellitus type 2",20000,100
+"N21","outcome",200055,4180793,"Malignant tumor of pancreas","SNOMED","Condition","|ICPC|D76.00|Maligniteit pancreas",301,100
+"N24","target",200014,4064161,"Cirrhosis of liver","SNOMED","Condition","|ICPC|D97.04|Cirrose",2924,100
+"N29","target",200018,43146651,"Melphalan 2 MG Delayed Release Oral Tablet [Alkeran]","RxNorm Extension","Drug","|ZI|16829484|ALKERAN TABLET FILMOMHULD 2MG, |HPK|201162|ALKERAN TABLET FILMOMHUL",63,18.75
+"N29","target",200018,19137052,"thalidomide 100 MG Oral Tablet","RxNorm","Drug","|PRK|90514|THALIDOMIDE TABLET 100MG, |ZI|15966275|THALIDOMIDE TABLET 100MG DMB, ",48,14.29
+"N29","target",200018,19122473,"lenalidomide 10 MG Oral Capsule","RxNorm","Drug","|ZI|16960440|LENALIDOMIDE MYLAN CAPSULE 10MG, |ZI|17004314|LENALIDOMIDE TEVA CAP",34,10.12
+"N29","target",200018,19124417,"lenalidomide 25 MG Oral Capsule","RxNorm","Drug","|ZI|17075793|LENALIDOMIDE SANDOZ CAPSULE 25MG, |ZI|17004349|LENALIDOMIDE TEVA CA",31,9.23
+"N29","target",200018,19026977,"lenalidomide 10 MG Oral Capsule [Revlimid]","RxNorm","Drug","|HPK|1892282|REVLIMID CAPSULE 10MG, |ZI|16259440|REVLIMID CAPSULE 10MG, |ZI|1578",29,8.63
+"N29","target",200018,21135364,"Thalidomide 50 MG Oral Tablet","RxNorm Extension","Drug","|PRK|90506|THALIDOMIDE TABLET 50MG, |HPK|2045087|THALIDOMIDE TABLET 50MG KNMP-ZN",26,7.74
+"N29","target",200018,19027014,"lenalidomide 25 MG Oral Capsule [Revlimid]","RxNorm","Drug","|HPK|1892304|REVLIMID CAPSULE 25MG, |ZI|16315189|REVLIMID CAPSULE 25MG, |ZI|1529",24,7.14
+"N29","target",200018,43190751,"Melphalan 2 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|PRK|65641|MELFALAN TABLET FO 2MG, |ZI|16085795|MELFALAN TABLET 2MG PA",14,4.17
+"N29","outcome",101005,440417,"Pulmonary embolism","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct, |IPCI|K93.91|Longembolie",8,72.73
+"N29","outcome",101005,254662,"Pulmonary infarction","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct",-5,27.27
+"N29","outcome",101005,4085025,"Superficial thrombophlebitis","SNOMED","Condition","|ICPC|K94.02|Oppervlakkige thrombophlebitis",-5,18.18
+"N29","outcome",101005,444247,"Venous thrombosis","SNOMED","Condition","|ICPC|K94.00|Thrombophlebitis/flebotrombose",-5,9.09
+"N30","target",200019,36785435,"Cisplatin Intravenous Solution","RxNorm Extension","Drug","|ZI|16026853|CISPLATINE VOOR INFUSIE NVZA, |ATC|L01XA01|CISPLATINE, |ZI|13804960",58,42.34
+"N30","target",200019,36779152,"50 ML Cisplatin 1 MG/ML Intravenous Solution","RxNorm Extension","Drug","|ZI|15683354|CISPLATINE ACCORD INFVLST CONC 1MG/ML, |PRK|36331|CISPLATINE INFOPL",48,35.04
+"N30","target",200019,36778692,"100 ML Cisplatin 1 MG/ML Intravenous Solution","RxNorm Extension","Drug","|ZI|15683362|CISPLATINE ACCORD INFVLST CONC 1MG/ML, |ZI|15474321|CISPLATINE PCH ",24,17.52
+"N30","target",200019,36780170,"10 ML Cisplatin 1 MG/ML Intravenous Solution","RxNorm Extension","Drug","|ZI|15683338|CISPLATINE ACCORD INFVLST CONC 1MG/ML, |ZI|15624420|CISPLATINE SAND",8,5.84
+"N35","target",200010,19029024,"celecoxib 100 MG Oral Capsule","RxNorm","Drug","|PRK|58998|CELECOXIB CAPSULE 100MG, |ZI|15996972|CELECOXIB TEVA CAPSULE 100MG, |",1214,17.22
+"N35","target",200010,43174069,"capecitabine 500 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15971813|CAPECITABINE ACCORD TABLET FILMOMHULD, |ZI|15941051|CAPECITABINE CF",1048,14.86
+"N35","target",200010,19029025,"celecoxib 200 MG Oral Capsule","RxNorm","Drug","|ZI|16307844|CELECOXIB AUROBINDO CAPSULE 200MG, |ZI|15997006|CELECOXIB TEVA CAPS",618,8.76
+"N35","target",200010,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|16801075|METHOTREXAAT ACCORD TABLET 2,5MG, |ZI|14571013|METHOTREXAAT TEVA TA",603,8.55
+"N35","target",200010,43206818,"capecitabine 150 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15970418|CAPECITABINE ACTAVIS TABLET FILMOMHUL, |ZI|16051556|CAPECITABINE SU",419,5.94
+"N35","target",200010,43174074,"capecitabine 500 MG Delayed Release Oral Tablet [Xeloda]","RxNorm Extension","Drug","|ZI|14660857|XELODA TABLET FILMOMHULD 500MG, |ZI|15678989|XELODA TABLET FILMOMHU",295,4.18
+"N35","target",200010,1377163,"hydroxyurea 500 MG Oral Capsule","RxNorm","Drug","|ZI|16995279|HYDROXYCARBAMIDE BMODESTO CAPSULE 500, |ZI|15576914|HYDREA CAPSULE ",182,2.58
+"N35","target",200010,1118088,"celecoxib 200 MG Oral Capsule [Celebrex]","RxNorm","Drug","|ZI|15531732|CELEBREX CAPSULE 200MG, |ZI|14649241|CELEBREX CAPSULE 200MG, |ZI|15",180,2.55
+"N35","outcome",200066,9201,"Inpatient Visit","Visit","Visit","Communication",79,74.53
+"N35","outcome",200066,9203,"Emergency Room Visit","Visit","Visit","Communication",40,37.74
+"SAR-189r","target",200043,19029024,"celecoxib 100 MG Oral Capsule","RxNorm","Drug","|ZI|15996972|CELECOXIB TEVA CAPSULE 100MG, |ZI|16064518|CELECOXIB SANDOZ CAPSULE",313,20.61
+"SAR-189r","target",200043,43174069,"capecitabine 500 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|15971813|CAPECITABINE ACCORD TABLET FILMOMHULD, |ZI|15970426|CAPECITABINE AC",216,14.22
+"SAR-189r","target",200043,19029025,"celecoxib 200 MG Oral Capsule","RxNorm","Drug","|ZI|15997006|CELECOXIB TEVA CAPSULE 200MG, |ZI|16307844|CELECOXIB AUROBINDO CAPS",117,7.7
+"SAR-189r","target",200043,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|14571013|METHOTREXAAT TEVA TABLET 2,5MG, |ZI|16801075|METHOTREXAAT ACCORD TA",96,6.32
+"SAR-189r","target",200043,43206818,"capecitabine 150 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|HPK|2387654|CAPECITABINE ACCORD TABLET FILMOMHULD, |ZI|15971805|CAPECITABINE AC",80,5.27
+"SAR-189r","target",200043,45892086,"palbociclib 125 MG Oral Capsule [Ibrance]","RxNorm","Drug","|ZI|16640411|IBRANCE CAPSULE 125MG, |ZI|16638174|IBRANCE CAPSULE 125MG, |HPK|265",58,3.82
+"SAR-189r","target",200043,1594431,"trastuzumab Injection","RxNorm","Drug","|ZI|15739333|TRASTUZUMAB VOOR INJECTIE/INFUSIE NVZ",56,3.69
+"SAR-189r","target",200043,35606511,"cyclophosphamide Injection","RxNorm","Drug","|ZI|16041828|CYCLOFOSFAMIDE VOOR INJECTIE/INFUSIE , |HPK|2441675|CYCLOFOSFAMIDE ",53,3.49
+"SAR-248","target",100119,4066824,"Discoid lupus erythematosus","SNOMED","Condition","|ICPC|S99.05|Discoïde lupus erythematodes",519,84.94
+"SAR-248","target",100119,40184085,"hydroxychloroquine sulfate 200 MG Oral Tablet [Plaquenil]","RxNorm","Drug","|ZI|16281098|PLAQUENIL TABLET OMHULD 200MG, |HPK|13099|PLAQUENIL TABLET OMHULD 2",31,5.07
+"SAR-248","target",100119,40184084,"hydroxychloroquine sulfate 200 MG Oral Tablet","RxNorm","Drug","|ZI|16185439|HYDROXYCHLOROQUINESULFAAT CF TABLET F, |PRK|51|HYDROXYCHLOROQUINE T",26,4.26
+"SAR-248","target",100119,1550560,"prednisolone 5 MG Oral Tablet","RxNorm","Drug","|ZI|14051729|PREDNISOLON CF TABLET 5MG, |ZI|13921355|PREDNISOLON TEVA TABLET 5MG",12,1.96
+"SAR-248","target",100119,40749476,"prednisolone 30 MG Oral Tablet","RxNorm Extension","Drug","|PRK|66109|PREDNISOLON TABLET 30MG, |ZI|15499774|PREDNISOLON MYLAN TABLET 30MG, ",10,1.64
+"SAR-248","target",100119,194133,"Low back pain","SNOMED","Condition","|ICPC|L03.00|Lage-rugpijn zonder uitstraling [ex. ",6,0.98
+"SAR-248","target",100119,19106652,"prednisolone 20 MG Oral Tablet","RxNorm","Drug","|ZI|15611620|PREDNISOLON SANDOZ TABLET 20MG, |PRK|58173|PREDNISOLON TABLET 20MG,",5,0.82
+"SAR-248","target",100119,80809,"Rheumatoid arthritis","SNOMED","Condition","|ICPC|L88.00|Reumatoïde artritis/verwante aandoeni, |ICPC|L88.01|Reumatoïde artr",5,0.82
+"SAR-248","outcome",101005,440417,"Pulmonary embolism","SNOMED","Condition","|IPCI|K93.91|Longembolie, |ICPC|K93.00|Longembolie/longinfarct",-5,36.36
+"SAR-248","outcome",101005,4085025,"Superficial thrombophlebitis","SNOMED","Condition","|ICPC|K94.02|Oppervlakkige thrombophlebitis",-5,27.27
+"SAR-248","outcome",101005,444247,"Venous thrombosis","SNOMED","Condition","|ICPC|K94.00|Thrombophlebitis/flebotrombose",-5,27.27
+"SAR-248","outcome",101005,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition","|ICPC|K94.01|Diepe veneuze trombose benen",-5,18.18
+"SAR-248","outcome",101005,254662,"Pulmonary infarction","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct",-5,18.18
+"N01","target",200001,1103398,"tramadol hydrochloride 50 MG Oral Capsule","RxNorm","Drug","|PRK|35475|TRAMADOL CAPSULE 50MG, |ZI|15951553|TRAMADOL HCL AUROBINDO CAPSULE 50",7353,36.77
+"N01","target",200001,43201344,"Acetaminophen 325 MG / Tramadol 37.5 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|16353102|TRAMADOL HCL/PARACETAM AUR TAB FILMOM, |PRK|69183|TRAMADOL/PARACETA",1886,9.43
+"N01","target",200001,792366,"Abuse-Deterrent oxycodone hydrochloride 5 MG Oral Tablet","RxNorm","Drug","|ZI|15801543|OXYCODON HCL LANNACHER TABLET FILMOMH, |HPK|2264714|OXYCODON HCL LA",1494,7.47
+"N01","target",200001,19062156,"acetaminophen 500 MG / codeine 10 MG Oral Tablet","RxNorm","Drug","|ZI|13908146|PARACETAMOL/CODEINEFOSFAAT TEVA TABLE, |ZI|15685381|PARACETAMOL/COD",1355,6.78
+"N01","target",200001,40232754,"oxycodone hydrochloride 5 MG Oral Capsule","RxNorm","Drug","|ZI|15902153|OXYCODON HCL AUROBINDO CAPSULE 5MG, |ZI|16789830|OXYCODON HCL SANDO",1185,5.92
+"N01","target",200001,1718702,"Abuse-Deterrent 12 HR oxycodone hydrochloride 10 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|15801586|OXYCODON HCL LANNACHER TABLET MVA 10M, |HPK|2429020|OXYCODON HCL AU",1035,5.17
+"N01","target",200001,40232753,"oxycodone hydrochloride 5 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|15391957|OXYCODON HCL SANDOZ RETARD TABLET MVA, |ZI|15801578|OXYCODON HCL LA",1014,5.07
+"N01","target",200001,19135765,"tramadol hydrochloride 50 MG Extended Release Oral Capsule","RxNorm","Drug","|ZI|16827597|TRAMADOLI HYDROCHLORIDUM RETARD CAPSU, |ZI|14340860|TRAMADOLI HYDRO",871,4.36
+"N01","outcome",200050,438120,"Opioid dependence","SNOMED","Condition","|ICD-9|304.00|Verslaving aan opiaten en dergelijke",21,87.5
+"N01","outcome",200050,438130,"Opioid abuse","SNOMED","Condition","|ICD-9|305.50|Misbruik van opiaten, niet gespecifi",-5,12.5
+"N05","target",200004,40167216,"metoprolol succinate 50 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|16225023|METOPROLOLSUCCINAAT MYLAN RET 50 TABL, |ZI|15356213|METOPROLOLSUCCI",7342,36.71
+"N05","target",200004,40167211,"metoprolol succinate 25 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|15715752|METOPROLOLSUCCINAAT SANDOZ RET 25 TAB, |ZI|16932609|METOPROLOLSUCCI",3013,15.06
+"N05","target",200004,40167218,"metoprolol tartrate 50 MG Oral Tablet","RxNorm","Drug","|ZI|15206424|METOPROLOLTARTRAAT SANDOZ TABLET 50MG, |ZI|15485080|METOPROLOLTARTR",2068,10.34
+"N05","target",200004,40167200,"metoprolol succinate 100 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|16189612|METOPROLOLSUCCINAAT MYLAN RET 100 TAB, |ZI|16932587|METOPROLOLSUCCI",1816,9.08
+"N05","target",200004,40166188,"bisoprolol fumarate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|15667987|BISOPROLOLFUMARAAT SANDOZ TABLET 2,5M, |ZI|15661458|BISOPROLOLFUMAR",1160,5.8
+"N05","target",200004,40173995,"sotalol hydrochloride 40 MG Oral Tablet","RxNorm","Drug","|ZI|16592395|SOTALOL HCL AUROBINDO TABLET 40MG, |ZI|15661377|SOTALOL HCL TEVA TA",1071,5.36
+"N05","target",200004,40166187,"bisoprolol fumarate 1.25 MG Oral Tablet","RxNorm","Drug","|GPK|136077|BISOPROLOL TABLET 1,25MG, |ZI|16932420|BISOPROLOLFUMARAAT 1A PHARMA ",583,2.92
+"N05","target",200004,1594705,"sotalol hydrochloride 80 MG Oral Tablet","RxNorm","Drug","|ZI|16637062|SOTALOL HCL AUROBINDO TABLET 80MG, |ZI|15364453|SOTALOL HCL SANDOZ ",448,2.24
+"N05","outcome",200084,4049623,"Moderate major depression, single episode","SNOMED","Condition","|ICD-9|296.22|Ernstige depressieve stoornis, enkel",22,36.67
+"N05","outcome",200084,432883,"Recurrent major depressive episodes, moderate","SNOMED","Condition","|ICD-9|296.32|Ernstige depressieve stoornis, herha",13,21.67
+"N05","outcome",200084,4195572,"Mild major depression, single episode","SNOMED","Condition","|ICD-9|296.21|Ernstige depressieve stoornis, enkel",6,10
+"N05","outcome",200084,438406,"Severe major depression, single episode, with psychotic features","SNOMED","Condition","|ICD-9|296.24|Ernstige depressieve stoornis, enkel",-5,6.67
+"N05","outcome",200084,435220,"Severe recurrent major depression without psychotic features","SNOMED","Condition","|ICD-9|296.33|Ernstige depressieve stoornis, herha",-5,6.67
+"N05","outcome",200084,441534,"Severe major depression, single episode, without psychotic features","SNOMED","Condition","|ICD-9|296.23|Ernstige depressieve stoornis, enkel",-5,6.67
+"N05","outcome",200084,4282096,"Major depression, single episode","SNOMED","Condition","|ICD-9|296.20|Ernstige depressieve stoornis, enkel, |ICD-9|296.25|Ernstige depre",-5,5
+"N05","outcome",200084,4025677,"Single episode of major depression in full remission","SNOMED","Condition","|ICD-9|296.26|Ernstige depressieve stoornis, enkel",-5,1.67
+"N07","target",200005,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|PRK|141631|METHOTREXAAT TABLET 2,5MG, |ZI|14571013|METHOTREXAAT TEVA TABLET 2,5",2832,77.25
+"N07","target",200005,19007333,"methotrexate 10 MG Oral Tablet","RxNorm","Drug","|PRK|140775|METHOTREXAAT TABLET 10MG, |ZI|15547981|METHOTREXAAT SANDOZ TABLET 10",149,4.06
+"N07","target",200005,41405893,"0.3 ML Methotrexate 50 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|16342259|INJEXATE INJVLST 15MG/0,3ML (50MG/ML), |PRK|91561|METHOTREXAAT INJ ",109,2.97
+"N07","target",200005,35785149,"0.3 ML Methotrexate 50 MG/ML Injectable Solution [Metoject]","RxNorm Extension","Drug","|ZI|16060261|METOJECT PEN INJVLST 15MG/0,3ML (50MG, |ZI|16223519|METOJECT INJVLS",89,2.43
+"N07","target",200005,44132891,"0.6 ML Methotrexate 25 MG/ML Injectable Solution","RxNorm Extension","Drug","|PRK|89907|METHOTREXAAT INJ SP 15MG=0,6ML (25MG/ML, |ZI|16282620|METHOTREXAAT TE",70,1.91
+"N07","target",200005,44132693,"0.5 ML Methotrexate 50 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|16342364|INJEXATE INJVLST 25MG/0,5ML (50MG/ML), |PRK|141518|METHOTREXAAT INJ",54,1.47
+"N07","target",200005,41404895,"0.2 ML Methotrexate 50 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|16342151|INJEXATE INJVLST 10MG/0,2ML (50MG/ML), |PRK|119873|METHOTREXAAT INJ",39,1.06
+"N07","target",200005,44132500,"0.4 ML Methotrexate 50 MG/ML Injectable Solution","RxNorm Extension","Drug","|PRK|91588|METHOTREXAAT INJ SP 20MG=0,4ML (50MG/ML, |ZI|16342305|INJEXATE INJVLS",38,1.04
+"N08","target",200006,1332419,"amlodipine 5 MG Oral Tablet","RxNorm","Drug","|ZI|15721450|AMLODIPINE PCH TABLET 5MG (ALS BESILA, |ZI|15218821|AMLODIPINE SAND",3303,16.52
+"N08","target",200006,19106768,"hydrochlorothiazide 12.5 MG Oral Tablet","RxNorm","Drug","|PRK|76333|HYDROCHLOORTHIAZIDE TABLET 12,5MG, |ZI|15279456|HYDROCHLOORTHIAZIDE T",3205,16.02
+"N08","target",200006,19080128,"lisinopril 10 MG Oral Tablet","RxNorm","Drug","|ZI|14779854|LISINOPRIL TEVA TABLET 10MG, |HPK|1506773|LISINOPRIL SANDOZ TABLET ",1355,6.78
+"N08","target",200006,40167216,"metoprolol succinate 50 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|16225023|METOPROLOLSUCCINAAT MYLAN RET 50 TABL, |ZI|15356213|METOPROLOLSUCCI",1169,5.84
+"N08","target",200006,40165762,"enalapril maleate 10 MG Oral Tablet","RxNorm","Drug","|ZI|16829166|ENALAPRIL MALEAAT AUROBINDO TABLET 10, |ZI|15145204|ENALAPRIL MALEA",1040,5.2
+"N08","target",200006,40163271,"perindopril erbumine 4 MG Oral Tablet","RxNorm","Drug","|ZI|16188543|PERINDOPRIL TERT-BUTYLAMINE GLENMARK , |VPK|5474302|Perindopril tbu",892,4.46
+"N08","target",200006,40165789,"enalapril maleate 5 MG Oral Tablet","RxNorm","Drug","|ZI|15145190|ENALAPRIL MALEAAT SANDOZ TABLET 5MG, |ZI|15953572|ENALAPRIL MALEAAT",809,4.04
+"N08","target",200006,1308251,"lisinopril 5 MG Oral Tablet","RxNorm","Drug","|PRK|26611|LISINOPRIL TABLET 5MG, |ZI|16307739|LISINOPRIL AUROBINDO TABLET 5MG, ",729,3.65
+"N08","outcome",100888,4026112,"Rectal hemorrhage","SNOMED","Condition","|ICPC|D16.00|Rectaal bloedverlies",8,50
+"N08","outcome",100888,26727,"Hematemesis","SNOMED","Condition","|ICPC|D14.00|Haematemesis",5,31.25
+"N08","outcome",100888,4198381,"Ulcer of duodenum","SNOMED","Condition","|ICPC|D85.00|Ulcus duodeni",-5,6.25
+"N08","outcome",100888,4027663,"Peptic ulcer","SNOMED","Condition","|ICPC|D86.00|Ander ulcus pepticum",-5,6.25
+"N08","outcome",100888,4265600,"Gastric ulcer","SNOMED","Condition","|ICPC|D86.01|Ulcus ventriculi",-5,6.25
+"N13","target",200008,9201,"Inpatient Visit","Visit","Visit","Communication",19831,99.16
+"N13","target",200008,262,"Emergency Room and Inpatient Visit","Visit","Visit","Communication",193,0.96
+"N13","outcome",200054,9201,"Inpatient Visit","Visit","Visit","Communication",4974,99.48
+"N13","outcome",200054,262,"Emergency Room and Inpatient Visit","Visit","Visit","Communication",28,0.56
+"N17b","target",200009,4015701,"Cesarean section","SNOMED","Procedure","|ICPC|W92.01|Sectio caesarea",6759,100
+"N17b","outcome",200090,440383,"Depressive disorder","SNOMED","Condition","|ICPC|P76.00|Depressie",69,50.36
+"N17b","outcome",200090,4239471,"Postpartum depression","SNOMED","Condition","|ICPC|P76.01|Post-partum depressie",58,42.34
+"N17b","outcome",200090,4049623,"Moderate major depression, single episode","SNOMED","Condition","|ICD-9|296.22|Ernstige depressieve stoornis, enkel",-5,2.92
+"N17b","outcome",200090,4195572,"Mild major depression, single episode","SNOMED","Condition","|ICD-9|296.21|Ernstige depressieve stoornis, enkel",-5,2.19
+"N17b","outcome",200090,432883,"Recurrent major depressive episodes, moderate","SNOMED","Condition","|ICD-9|296.32|Ernstige depressieve stoornis, herha",-5,0.73
+"N17b","outcome",200090,4282096,"Major depression, single episode","SNOMED","Condition","|ICD-9|296.20|Ernstige depressieve stoornis, enkel",-5,0.73
+"N17b","outcome",200090,433440,"Dysthymia","SNOMED","Condition","|ICPC|P76.02|Dysthymie",-5,0.73
+"N17b","outcome",200090,4282316,"Recurrent major depression","SNOMED","Condition","|ICD-9|296.30|Ernstige depressieve stoornis, herha",-5,0.73
+"N51","target",200032,373503,"Transient cerebral ischemia","SNOMED","Condition","|ICPC|K89.00|Passagère cerebrale ischemie/TIA",20000,100
+"N51","outcome",100944,443454,"Cerebral infarction","SNOMED","Condition","|ICPC|K90.03|Cerebraal infarct",12,100
+"N52","target",200033,443454,"Cerebral infarction","SNOMED","Condition","|ICPC|K90.03|Cerebraal infarct",931,96.18
+"N52","target",200033,379778,"Multi-infarct dementia","SNOMED","Condition","|ICPC|P70.02|Vasculaire dementie",36,3.72
+"N52","target",200033,377254,"Multi-infarct dementia, uncomplicated","SNOMED","Condition","|ICD-9|290.40|Vasculaire dementie niet gecomplicee",-5,0.21
+"N53","target",200034,1103398,"tramadol hydrochloride 50 MG Oral Capsule","RxNorm","Drug","|GPK|88668|TRAMADOL CAPSULE 50MG, |ZI|14700875|TRAMADOL HCL PCH CAPSULE 50MG, |Z",7787,38.94
+"N53","target",200034,43201344,"Acetaminophen 325 MG / Tramadol 37.5 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|ZI|16628403|TRAMADOL HCL/PARACETAM AUR TAB FILMOM, |ZI|17132606|TRAMADOL HCL/PA",1955,9.78
+"N53","target",200034,19062156,"acetaminophen 500 MG / codeine 10 MG Oral Tablet","RxNorm","Drug","|ZI|14655632|PARACETAMOL/CODEINEFOSFAAT AUROBINDO , |PRK|41696|PARACETAMOL/CODEI",1449,7.25
+"N53","target",200034,792366,"Abuse-Deterrent oxycodone hydrochloride 5 MG Oral Tablet","RxNorm","Drug","|HPK|2264714|OXYCODON HCL LANNACHER TABLET FILMOMH, |PRK|102040|OXYCODON TABLET ",1373,6.87
+"N53","target",200034,40232754,"oxycodone hydrochloride 5 MG Oral Capsule","RxNorm","Drug","|ZI|16107160|OXYCODON HCL TEVA CAPSULE 5MG, |HPK|2316382|OXYCODON HCL AUROBINDO ",1078,5.39
+"N53","target",200034,1718702,"Abuse-Deterrent 12 HR oxycodone hydrochloride 10 MG Extended Release Oral Tablet","RxNorm","Drug","|GPK|111430|OXYCODON TABLET MGA 10MG, |ZI|15391965|OXYCODON HCL SANDOZ RETARD TA",998,4.99
+"N53","target",200034,19135765,"tramadol hydrochloride 50 MG Extended Release Oral Capsule","RxNorm","Drug","|HPK|1203061|TRAMADOLI HYDROCHLORIDUM RETARD CAPSU, |GPK|109738|TRAMADOL CAPSULE",942,4.71
+"N53","target",200034,40232753,"oxycodone hydrochloride 5 MG Extended Release Oral Tablet","RxNorm","Drug","|ZI|16026632|OXYCODON HCL AUROBINDO RETARD TABLET , |HPK|1960636|OXYCODON HCL SA",938,4.69
+"N54","target",200035,4238682,"Physical AND emotional exhaustion state","SNOMED","Condition","|ICPC|P78.00|Overspanning, |ICPC|Z29.01|Burn-out",4344,21.72
+"N54","target",200035,4099956,"Acute panic state due to acute stress reaction","SNOMED","Condition","|ICPC|P02.00|Crisis/voorbijgaande stressreactie",3204,16.02
+"N54","target",200035,440383,"Depressive disorder","SNOMED","Condition","|ICD-9|311|Depressieve stoornis, niet elders gecla, |ICPC|P76.00|Depressie",3017,15.09
+"N54","target",200035,442077,"Anxiety disorder","SNOMED","Condition","|ICPC|P74.00|Angststoornis/angsttoestand",2299,11.49
+"N54","target",200035,438409,"Attention deficit hyperactivity disorder","SNOMED","Condition","|ICD-9|314.9|Niet gespecificeerd hyperkinetisch sy, |ICD-9|314.0|Stoornis met te",1386,6.93
+"N54","target",200035,436676,"Posttraumatic stress disorder","SNOMED","Condition","|ICPC|P02.01|Post-traumatische stressstoornis, |ICD-9|309.81|Posttraumatische st",848,4.24
+"N54","target",200035,4182210,"Dementia","SNOMED","Condition","|ICPC|P70.00|Dementie",808,4.04
+"N54","target",200035,432586,"Mental disorder","SNOMED","Condition","|ICPC|P99.00|Andere psychische stoornissen",598,2.99
+"N54","outcome",200077,436073,"Psychotic disorder","SNOMED","Condition","|ICPC|P98.00|Andere/niet gespecificeerde psychose(, |ICD-9|298.9|Niet gespecific",947,43.03
+"N54","outcome",200077,4100247,"Organic psychotic condition","SNOMED","Condition","|ICPC|P71.00|Andere organische psychose(n)",795,36.12
+"N54","outcome",200077,40480415,"Affective psychosis","SNOMED","Condition","|ICPC|P73.00|Affectieve psychose",228,10.36
+"N54","outcome",200077,435783,"Schizophrenia","SNOMED","Condition","|ICPC|P72.00|Schizofrenie, |ICD-9|295.9|Niet gespecificeerde schizofrenie, |ICD-",140,6.36
+"N54","outcome",200077,435237,"Reactive psychoses","SNOMED","Condition","|ICD-9|298.8|Andere en niet gespecificeerde reacti",53,2.41
+"N54","outcome",200077,4288013,"Korsakoff's psychosis","SNOMED","Condition","|ICPC|P15.03|Syndroom van Wernicke-Korsakoff",25,1.14
+"N54","outcome",200077,4286201,"Schizoaffective disorder","SNOMED","Condition","|ICD-9|295.7|Schizoaffectieve stoornis, |ICD-9|295.70|Schizoaffectieve stoornis,",16,0.73
+"N54","outcome",200077,433450,"Paranoid schizophrenia","SNOMED","Condition","|ICD-9|295.30|Schizofrene stoornissen, paranoide v, |ICD-9|295.3|Schizofrene sto",9,0.41
+"N57","target",200014,4064161,"Cirrhosis of liver","SNOMED","Condition","|ICPC|D97.04|Cirrose",2836,100
+"N57","outcome",200068,200528,"Ascites","SNOMED","Condition","|ICPC|D29.01|Ascites",75,100
+"N60","target",200037,317009,"Asthma","SNOMED","Condition","|ICPC|R96.00|Astma, |NHG45|ASERRQ|Ernst astma=onduidelijk",16287,81.44
+"N60","target",200037,4191479,"Allergic asthma","SNOMED","Condition","|ICPC|R96.02|Allergisch astma",2077,10.38
+"N60","target",200037,1340255,"Exacerbation of asthma","OMOP Extension","Condition","|NHG45|COEXRQ|Nieuwe longaanval COPD/astma=ja",1152,5.76
+"N60","target",200037,4141978,"Intermittent asthma","SNOMED","Condition","|NHG45|ASERRQ|Ernst astma=intermitterend astma",431,2.15
+"N60","target",200037,764677,"Persistent asthma","SNOMED","Condition","|NHG45|ASERRQ|Ernst astma=persisterend astma",347,1.74
+"N60","outcome",200079,317009,"Asthma","SNOMED","Condition","|ICPC|R96.00|Astma",75,80.65
+"N60","outcome",200079,1340255,"Exacerbation of asthma","OMOP Extension","Condition","|NHG45|COEXRQ|Nieuwe longaanval COPD/astma=ja",11,11.83
+"N60","outcome",200079,4191479,"Allergic asthma","SNOMED","Condition","|ICPC|R96.02|Allergisch astma",7,7.53
+"N61","target",200038,256449,"Bronchiectasis","SNOMED","Condition","|ICPC|R91.02|Bronchiëctasieën",916,100
+"N61","outcome",200080,256449,"Bronchiectasis","SNOMED","Condition","|ICPC|R91.02|Bronchiëctasieën",5,100
+"N65","target",200040,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition","|ICPC|K94.01|Diepe veneuze trombose benen",9114,52.33
+"N65","target",200040,440417,"Pulmonary embolism","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct, |IPCI|K93.91|Longembolie",8366,48.03
+"N65","target",200040,435887,"Antepartum deep vein thrombosis","SNOMED","Condition","|ICPC|W77.03|Diep veneuze trombose in zwangerschap",26,0.15
+"N65","outcome",200083,440417,"Pulmonary embolism","SNOMED","Condition","|ICPC|K93.00|Longembolie/longinfarct, |IPCI|K93.91|Longembolie",71,61.21
+"N65","outcome",200083,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition","|ICPC|K94.01|Diepe veneuze trombose benen",46,39.66
+"SAR-043r","target",200047,45763854,"Chronic kidney disease stage 3A","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",6321,76.41
+"SAR-043r","target",200047,45763855,"Chronic kidney disease stage 3B","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",1641,19.84
+"SAR-043r","target",200047,443612,"Chronic kidney disease stage 4","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",315,3.81
+"SAR-065r","target",200041,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|14571013|METHOTREXAAT TEVA TABLET 2,5MG, |ZI|16801075|METHOTREXAAT ACCORD TA",1220,55.56
+"SAR-065r","target",200041,19010522,"cyclosporine, modified 100 MG Oral Capsule","RxNorm","Drug","|ZI|15214028|CICLOSPORINE PCH CAPSULE 100MG, |HPK|1943464|CICLOSPORINE AUROBINDO",100,4.55
+"SAR-065r","target",200041,19022171,"acitretin 25 MG Oral Capsule","RxNorm","Drug","|HPK|2425696|ACITRETINE CF CAPSULE 25MG, |ZI|15973751|ACITRETINE CF CAPSULE 25MG",74,3.37
+"SAR-065r","target",200041,19007333,"methotrexate 10 MG Oral Tablet","RxNorm","Drug","|PRK|140775|METHOTREXAAT TABLET 10MG, |ZI|15547981|METHOTREXAAT SANDOZ TABLET 10",70,3.19
+"SAR-065r","target",200041,21121852,"Acitretin 25 MG Oral Capsule [Neotigason]","RxNorm Extension","Drug","|HPK|635375|NEOTIGASON CAPSULE 25MG, |ZI|14320967|NEOTIGASON CAPSULE 25MG, |ZI|1",63,2.87
+"SAR-065r","target",200041,929639,"acitretin 10 MG Oral Capsule","RxNorm","Drug","|PRK|29866|ACITRETINE CAPSULE 10MG, |HPK|2425688|ACITRETINE CF CAPSULE 10MG, |ZI",50,2.28
+"SAR-065r","target",200041,21053263,"Acitretin 10 MG Oral Capsule [Neotigason]","RxNorm Extension","Drug","|HPK|635367|NEOTIGASON CAPSULE 10MG, |ZI|14320959|NEOTIGASON CAPSULE 10MG, |ZI|1",48,2.19
+"SAR-065r","target",200041,19010484,"cyclosporine 25 MG Oral Capsule","RxNorm","Drug","|ZI|15369390|CICLOSPORINE AUROBINDO CAPSULE 25MG, |HPK|1943456|CICLOSPORINE AURO",46,2.09
+"N28","target",200017,40443308,"Polycystic ovary syndrome","SNOMED","Condition","|ICPC|T99.06|Polycysteus ovariumsyndroom",3194,56.89
+"N28","target",200017,197610,"Cyst of ovary","SNOMED","Condition","|ICPC|X99.03|Ovariumcyste",2428,43.25
+"N28","outcome",200061,4181351,"Malignant tumor of ovary","SNOMED","Condition","|ICPC|X77.02|Maligniteit ovarium",14,100
+"N32","target",200021,138379,"Chronic lymphoid leukemia, disease","SNOMED","Condition","|IPCI|B73.93|Chronische lymfatische leukemie (CLL)",1171,100
+"N32","outcome",200064,36786553,"Chlorambucil 2 MG Delayed Release Oral Tablet [Leukeran]","RxNorm Extension","Drug","|HPK|51063|LEUKERAN TABLET FILMOMHULD 2MG, |ZI|12316245|LEUKERAN TABLET FILMOMHU",19,17.12
+"N32","outcome",200064,19007236,"cyclophosphamide 50 MG Oral Tablet [Endoxana]","RxNorm","Drug","|ZI|12118249|ENDOXAN DRAGEE 50MG, |HPK|29297|ENDOXAN DRAGEE 50MG, |ZI|17090113|E",16,14.41
+"N32","outcome",200064,21040554,"fludarabine 10 MG Oral Tablet [Fludara]","RxNorm Extension","Drug","|ZI|15501094|FLUDARA TABLET OMHULD 10MG, |ZI|14733307|FLUDARA ORAAL TABLET OMHUL",14,12.61
+"N32","outcome",200064,44507851,"ibrutinib 140 MG Oral Capsule [Imbruvica]","RxNorm","Drug","|HPK|2441152|IMBRUVICA CAPSULE 140MG, |ZI|16040996|IMBRUVICA CAPSULE 140MG, |ZI|",9,8.11
+"N32","outcome",200064,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|14571013|METHOTREXAAT TEVA TABLET 2,5MG, |ZI|16801075|METHOTREXAAT ACCORD TA",9,8.11
+"N32","outcome",200064,36786555,"Chlorambucil 2 MG Delayed Release Oral Tablet","RxNorm Extension","Drug","|PRK|1694|CHLOORAMBUCIL TABLET FO 2MG",9,8.11
+"N32","outcome",200064,964078,"ibrutinib 420 MG Oral Tablet [Imbruvica]","RxNorm","Drug","|ZI|16812115|IMBRUVICA TABLET FILMOMHULD 420MG",7,6.31
+"N32","outcome",200064,40743729,"venetoclax 100 MG Oral Tablet [VENCLYXTO]","RxNorm Extension","Drug","|ZI|16892038|VENCLYXTO TABLET FILMOMHULD 100MG, |ZI|16276876|VENCLYXTO TABLET FI",5,4.5
+"N42","target",200026,441267,"Cystic fibrosis","SNOMED","Condition","|ICPC|T99.10|Cystic fibrosis",69,100
+"N48","target",200031,9201,"Inpatient Visit","Visit","Visit","Communication",1477,99.6
+"N48","target",200031,262,"Emergency Room and Inpatient Visit","Visit","Visit","Communication",7,0.47
+"SAR-013r","target",100770,320128,"Essential hypertension","SNOMED","Condition","|ICPC|K86.00|Essentiële hypertensie zonder orgaanb",20000,100
+"SAR-013r","outcome",200093,376713,"Cerebral hemorrhage","SNOMED","Condition","|ICPC|K90.02|Intracerebrale bloeding",6,60
+"SAR-013r","outcome",200093,432923,"Subarachnoid hemorrhage","SNOMED","Condition","|ICPC|K90.01|Subarachnoïdale bloeding",-5,40
+"SAR-015","target",100770,320128,"Essential hypertension","SNOMED","Condition","|ICPC|K86.00|Essentiële hypertensie zonder orgaanb",20000,100
+"SAR-015","outcome",100405,313217,"Atrial fibrillation","SNOMED","Condition","|IPCI|K78.91|Boezem fibrilleren, |ICPC|K78.00|Boezemfibrilleren/-fladderen",1499,95.42
+"SAR-015","outcome",100405,314665,"Atrial flutter","SNOMED","Condition","|IPCI|K78.92|Boezem fladderen",77,4.9
+"SAR-045r","target",200047,45763854,"Chronic kidney disease stage 3A","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",6318,76.43
+"SAR-045r","target",200047,45763855,"Chronic kidney disease stage 3B","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",1640,19.84
+"SAR-045r","target",200047,443612,"Chronic kidney disease stage 4","SNOMED","Condition","|NHG45|NIEFUN|Stadium nierfunctie (Stndrd nierscha",313,3.79
+"SAR-071","target",100775,81893,"Ulcerative colitis","SNOMED","Condition","|ICPC|D94.00|Colitis ulcerosa/chronische enteritis, |ICPC|D94.01|Colitis ulceros",7323,71.92
+"SAR-071","target",100775,201606,"Crohn's disease","SNOMED","Condition","|ICPC|D94.00|Colitis ulcerosa/chronische enteritis, |ICPC|D94.02|Ziekte van Croh",7057,69.31
+"SAR-081r","target",200048,80502,"Osteoporosis","SNOMED","Condition","|ICPC|L95.00|Osteoporose, |ICPC|L95.02|Osteoporose",20000,100
+"SAR-081r","outcome",2007,433856,"Fracture of neck of femur","SNOMED","Condition","|ICPC|L75.01|Fractuur collum femoris",154,100
+"SAR-091","target",100864,4182210,"Dementia","SNOMED","Condition","|ICPC|P70.00|Dementie",11230,56.15
+"SAR-091","target",100864,378419,"Alzheimer's disease","SNOMED","Condition","|ICPC|P70.01|Ziekte van Alzheimer",6194,30.97
+"SAR-091","target",100864,379778,"Multi-infarct dementia","SNOMED","Condition","|ICPC|P70.02|Vasculaire dementie",1740,8.7
+"SAR-091","target",100864,374888,"Dementia associated with another disease","SNOMED","Condition","|ICD-9|294.11|Dementie bij elders geclassificeerde, |ICD-9|294.10|Dementie bij e",248,1.24
+"SAR-091","target",100864,4288013,"Korsakoff's psychosis","SNOMED","Condition","|ICPC|P15.03|Syndroom van Wernicke-Korsakoff",214,1.07
+"SAR-091","target",100864,4196433,"Senile dementia of the Lewy body type","SNOMED","Condition","|IPCI|P70.92|Lewy body dementie",202,1.01
+"SAR-091","target",100864,4043378,"Frontotemporal dementia","SNOMED","Condition","|IPCI|P70.91|Frontotemporale dementie",136,0.68
+"SAR-091","target",100864,43530666,"Dementia with behavioral disturbance","SNOMED","Condition","|ICD-9|294.11|Dementie bij elders geclassificeerde",106,0.53
+"SAR-091","outcome",100095,373995,"Delirium","SNOMED","Condition","|ICPC|P71.04|Delier [ex.P15.02], |ICD-9|293.0|Delier veroorzaakt door  elders ge",531,96.72
+"SAR-091","outcome",100095,377830,"Alcohol withdrawal delirium","SNOMED","Condition","|ICD-9|291.0|Delirium te wijten aan alcohol ontwen, |ICPC|P15.02|Delirium tremen",16,2.91
+"SAR-091","outcome",100095,376946,"Senile dementia with delirium","SNOMED","Condition","|ICD-9|290.3|Seniele dementie met delier",-5,0.36
+"SAR-091","outcome",100095,444091,"Multi-infarct dementia with delirium","SNOMED","Condition","|ICD-9|290.41|Vasculaire dementie met delier",-5,0.18
+"SAR-108r","target",200042,43013030,"apixaban 5 MG Oral Tablet","RxNorm","Drug","|GPK|141992|APIXABAN TABLET 5MG, |ZI|17111617|APIXABAN SANDOZ TABLET FILMOMHULD ",4604,23.02
+"SAR-108r","target",200042,40244448,"rivaroxaban 20 MG Oral Tablet","RxNorm","Drug","|PRK|100153|RIVAROXABAN TABLET 20MG, |GPK|138363|RIVAROXABAN TABLET 20MG",3062,15.31
+"SAR-108r","target",200042,43013031,"apixaban 5 MG Oral Tablet [Eliquis]","RxNorm","Drug","|ZI|16613910|ELIQUIS TABLET FILMOMHULD 5MG, |ZI|15804046|ELIQUIS TABLET FILMOMHU",2775,13.88
+"SAR-108r","target",200042,40244449,"rivaroxaban 20 MG Oral Tablet [Xarelto]","RxNorm","Drug","|ZI|15736407|XARELTO TABLET FILMOMHULD 20MG, |HPK|2214350|XARELTO TABLET FILMOMH",2302,11.51
+"SAR-108r","target",200042,40228158,"dabigatran etexilate 150 MG Oral Capsule [Pradaxa]","RxNorm","Drug","|ZI|15908909|PRADAXA CAPSULE 150MG, |ZI|15685527|PRADAXA CAPSULE 150MG, |ZI|1637",1064,5.32
+"SAR-108r","target",200042,21041627,"edoxaban 60 MG Oral Tablet [Lixiana]","RxNorm Extension","Drug","|ZI|17004683|LIXIANA TABLET FILMOMHULD 60MG, |ZI|16164512|LIXIANA TABLET FILMOMH",934,4.67
+"SAR-108r","target",200042,43013026,"apixaban 2.5 MG Oral Tablet","RxNorm","Drug","|ZI|17111609|APIXABAN SANDOZ TABLET FILMOMHULD 2,5, |ZI|17111625|APIXABAN SANDOZ",746,3.73
+"SAR-108r","target",200042,35606210,"dabigatran etexilate 110 MG Oral Capsule [Pradaxa]","RxNorm","Drug","|ZI|15908895|PRADAXA CAPSULE 110MG, |HPK|1929461|PRADAXA CAPSULE 110MG, |ZI|1560",698,3.49
+"SAR-108r","outcome",100888,4026112,"Rectal hemorrhage","SNOMED","Condition","|ICPC|D16.00|Rectaal bloedverlies",19,86.36
+"SAR-108r","outcome",100888,4198381,"Ulcer of duodenum","SNOMED","Condition","|ICPC|D85.00|Ulcus duodeni",-5,9.09
+"SAR-108r","outcome",100888,26727,"Hematemesis","SNOMED","Condition","|ICPC|D14.00|Haematemesis",-5,4.55
+"SAR-212r","target",200045,36037553,"25 ML doxorubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15661415|DOXORUBICINE HCL PCH INFVLST CONC 2MG, |PRK|33995|DOXORUBICINE INJV",51,29.82
+"SAR-212r","target",200045,42629343,"doxorubicin Injection","RxNorm","Drug","|HPK|2460874|DOXORUBICINE VOOR INJECTIE/INFUSIE NV, |PRK|120820|DOXORUBICINE INJ",41,23.98
+"SAR-212r","target",200045,43865861,"100 ML Doxorubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15661423|DOXORUBICINE HCL PCH INFVLST CONC 2MG, |ZI|15808149|DOXORUBICINE HC",17,9.94
+"SAR-212r","target",200045,43753513,"5 ML Doxorubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15661393|DOXORUBICINE HCL PCH INFVLST CONC 2MG, |ZI|15690512|DOXORUBICINE HC",16,9.36
+"SAR-212r","target",200045,40032338,"doxorubicin Injectable Solution","RxNorm","Drug","|ATC|L01DB01|DOXORUBICINE",15,8.77
+"SAR-212r","target",200045,43665911,"50 ML Doxorubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15808130|DOXORUBICINE HCL AUROB INFVLST CONC 2, |ZI|15413519|DOXORUBICINE HC",14,8.19
+"SAR-212r","target",200045,36896287,"100 ML Epirubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15507483|EPIRUBICINE HCL FRES KABI INJVLST 2MG, |ZI|15210839|EPIRUBICIN HCL ",6,3.51
+"SAR-212r","target",200045,43807321,"5 ML Epirubicin 2 MG/ML Injectable Solution","RxNorm Extension","Drug","|ZI|15401375|EPIRUBICINE HCL HIKMA INJVLST 2MG/ML ",5,2.92
+"SAR-231","target",100780,314962,"Raynaud's disease","SNOMED","Condition","|ICPC|K92.02|Syndroom van Raynaud",7512,100

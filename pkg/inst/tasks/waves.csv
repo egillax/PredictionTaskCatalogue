@@ -1,0 +1,4 @@
+"wave","title","description","nTasks","nCohorts","status"
+"wave1","Wave-1 Complete Audited Big-Six Battery (44 Tasks = Wave-1A + Wave-1B)","All 44 BOTH_IN_PL Big-Six tasks (17 verbatim clean + 27 repaired causal; 0 look-ahead targets, 38 6/6 + 3 5/6 + 3 3/6).",44,62,"ready"
+"wave1a","Wave-1A Verbatim PhenotypeLibrary Clean Core (17 Tasks)","Strictly causal t<=0 verbatim PhenotypeLibrary v3.37.0 tasks (15 6/6 claims-universal + 2 3/6 DOD mortality).",17,26,"ready"
+"wave1b","Wave-1B Surgically Repaired Causal PhenotypeLibrary Tasks (27 Tasks)","27 surgically repaired tasks: 10 look-ahead targets fixed, 4 drug-start wrappers, 6 discharge/outpatient anchors, COVID-free flu, alcohol-free overdose, DrugEra 3rd-ASM DRE, Limit=All recurrent SBO.",27,44,"ready"

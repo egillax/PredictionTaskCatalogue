@@ -1,0 +1,325 @@
+"task_id","role","cohort_id","concept_id","concept_name","domain_id","vocabulary_id","person_count"
+"N19","outcome",101005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"N19","outcome",101005,312327,"Acute myocardial infarction","Condition","SNOMED",71716
+"N19","outcome",101005,443454,"Cerebral infarction","Condition","SNOMED",22357
+"N19","outcome",101005,315296,"Preinfarction syndrome","Condition","SNOMED",14610
+"N19","outcome",101005,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N19","outcome",101005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"N21","target",200011,201820,"Diabetes mellitus","Condition","SNOMED",149411
+"N21","target",200011,201254,"Type 1 diabetes mellitus","Condition","SNOMED",20988
+"N21","target",200011,4174977,"Retinopathy due to diabetes mellitus","Condition","SNOMED",17916
+"N21","target",200011,4024659,"Gestational diabetes mellitus","Condition","SNOMED",13777
+"N21","target",200011,4044391,"Neuropathy due to diabetes mellitus","Condition","SNOMED",10238
+"N21","target",200011,35626088,"Disorder of left macula due to diabetes mellitus","Condition","SNOMED",801
+"N21","outcome",200055,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"N21","outcome",200055,4142502,"Fear of getting cancer","Condition","SNOMED",18176
+"N21","outcome",200055,37110257,"Fear of genital cancer","Condition","SNOMED",15922
+"N21","outcome",200055,36716689,"Fear of having cancer of digestive system","Condition","SNOMED",6847
+"N21","outcome",200055,36716869,"Fear of cancer of respiratory system","Condition","SNOMED",3830
+"N21","outcome",200055,36716894,"Fear of hematological cancer","Condition","SNOMED",1615
+"N24","target",200014,4112752,"Basal cell carcinoma of skin","Condition","SNOMED",95206
+"N24","target",200014,4111921,"Squamous cell carcinoma of skin","Condition","SNOMED",16000
+"N24","target",200014,4116071,"Carcinoma of breast","Condition","SNOMED",7738
+"N24","target",200014,4110871,"Endometrial carcinoma","Condition","SNOMED",4120
+"N24","outcome",200058,4112752,"Basal cell carcinoma of skin","Condition","SNOMED",95206
+"N24","outcome",200058,4111921,"Squamous cell carcinoma of skin","Condition","SNOMED",16000
+"N24","outcome",200058,4116071,"Carcinoma of breast","Condition","SNOMED",7738
+"N24","outcome",200058,4110871,"Endometrial carcinoma","Condition","SNOMED",4120
+"N26b","outcome",200059,4096313,"Multiple injuries","Condition","SNOMED",8511
+"N26b","outcome",200059,374919,"Multiple sclerosis","Condition","SNOMED",6944
+"N26b","outcome",200059,4080184,"Boils of multiple sites","Condition","SNOMED",5688
+"N26b","outcome",200059,4088985,"Multiple premature ventricular complexes","Condition","SNOMED",5347
+"N26b","outcome",200059,4248251,"Familial multiple polyposis syndrome","Condition","SNOMED",2073
+"N26b","outcome",200059,4220238,"Multiple congenital cysts of kidney","Condition","SNOMED",1514
+"N27","target",200016,44803155,"Cytology of organ NOC","Procedure","SNOMED",11470
+"N27","outcome",200060,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"N27","outcome",200060,4142502,"Fear of getting cancer","Condition","SNOMED",18176
+"N27","outcome",200060,37110257,"Fear of genital cancer","Condition","SNOMED",15922
+"N27","outcome",200060,36716689,"Fear of having cancer of digestive system","Condition","SNOMED",6847
+"N27","outcome",200060,36716869,"Fear of cancer of respiratory system","Condition","SNOMED",3830
+"N27","outcome",200060,36716894,"Fear of hematological cancer","Condition","SNOMED",1615
+"N29","outcome",101005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"N29","outcome",101005,312327,"Acute myocardial infarction","Condition","SNOMED",71716
+"N29","outcome",101005,443454,"Cerebral infarction","Condition","SNOMED",22357
+"N29","outcome",101005,315296,"Preinfarction syndrome","Condition","SNOMED",14610
+"N29","outcome",101005,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N29","outcome",101005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"N30","target",200019,36778757,"100 ML zoledronic acid 0.05 MG/ML Intravenous Solution [Aclasta]","Drug","RxNorm Extension",1011
+"N30","target",200019,36780763,"5 ML zoledronic acid 0.8 MG/ML Intravenous Solution","Drug","RxNorm Extension",748
+"N30","target",200019,36778193,"200 ML Immunoglobulin G 100 MG/ML Intravenous Solution","Drug","RxNorm Extension",613
+"N30","outcome",200062,440921,"Traumatic injury","Condition","SNOMED",397781
+"N30","outcome",200062,4022201,"Injury of musculoskeletal system","Condition","SNOMED",375349
+"N30","outcome",200062,36683647,"Injury to skin caused by trauma","Condition","SNOMED",218945
+"N30","outcome",200062,375415,"Injury of head","Condition","SNOMED",180740
+"N30","outcome",200062,4053826,"Injury of integument","Condition","SNOMED",97133
+"N30","outcome",200062,4217497,"Injury of flank","Condition","SNOMED",90319
+"N40","target",200024,195856,"Cholangitis","Condition","SNOMED",2706
+"N43","target",200027,320128,"Essential hypertension","Condition","SNOMED",466450
+"N43","outcome",200071,317309,"Peripheral arterial occlusive disease","Condition","SNOMED",41093
+"N43","outcome",200071,4278217,"Arterial thrombosis","Condition","SNOMED",40661
+"N43","outcome",200071,444247,"Venous thrombosis","Condition","SNOMED",35547
+"N43","outcome",200071,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N43","outcome",200071,35615124,"Thrombosis of aorta","Condition","SNOMED",2551
+"N44","target",200028,40443308,"Polycystic ovary syndrome","Condition","SNOMED",10040
+"N44","target",200028,4149353,"Attention deficit hyperactivity disorder, predominantly inattentive type","Condition","SNOMED",7338
+"N44","outcome",200072,4097985,"Cryotherapy","Procedure","SNOMED",263575
+"N44","outcome",200072,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"N44","outcome",200072,198124,"Kidney disease","Condition","SNOMED",79056
+"N44","outcome",200072,3019794,"Maximum expiratory gas flow Respiratory system airway by Peak flow meter --post therapy","Measurement","LOINC",74117
+"N44","outcome",200072,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"N44","outcome",200072,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"N45","outcome",200073,138379,"Chronic lymphoid leukemia, disease","Condition","SNOMED",2510
+"N45","outcome",200073,317510,"Leukemia","Condition","SNOMED",2471
+"N45","outcome",200073,134305,"Acute lymphoid leukemia","Condition","SNOMED",673
+"N45","outcome",200073,134603,"Chronic myeloid leukemia","Condition","SNOMED",649
+"N47","target",200030,198124,"Kidney disease","Condition","SNOMED",79056
+"N47","target",200030,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"N47","target",200030,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"N47","target",200030,45763854,"Chronic kidney disease stage 3A","Condition","SNOMED",9361
+"N47","target",200030,196653,"Malignant tumor of kidney","Condition","SNOMED",6332
+"N47","target",200030,45763855,"Chronic kidney disease stage 3B","Condition","SNOMED",3409
+"N47","outcome",200072,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"N47","outcome",200072,198124,"Kidney disease","Condition","SNOMED",79056
+"N47","outcome",200072,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"N47","outcome",200072,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"N47","outcome",200072,45763854,"Chronic kidney disease stage 3A","Condition","SNOMED",9361
+"N47","outcome",200072,196653,"Malignant tumor of kidney","Condition","SNOMED",6332
+"SAR-189r","outcome",100208,440735,"Rheumatic fever without heart involvement","Condition","SNOMED",697
+"SAR-225","target",100769,317576,"Coronary arteriosclerosis","Condition","SNOMED",16756
+"SAR-225","target",100769,40479625,"Atherosclerosis of artery","Condition","SNOMED",12966
+"SAR-225","target",100769,374919,"Multiple sclerosis","Condition","SNOMED",6944
+"SAR-225","target",100769,4102124,"Carotid atherosclerosis","Condition","SNOMED",3004
+"SAR-225","target",100769,439035,"Otosclerosis","Condition","SNOMED",2541
+"SAR-225","target",100769,373182,"Amyotrophic lateral sclerosis","Condition","SNOMED",726
+"SAR-225","outcome",100747,320128,"Essential hypertension","Condition","SNOMED",466450
+"SAR-225","outcome",100747,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"SAR-225","outcome",100747,319826,"Secondary hypertension","Condition","SNOMED",67503
+"SAR-225","outcome",100747,317309,"Peripheral arterial occlusive disease","Condition","SNOMED",41093
+"SAR-225","outcome",100747,4278217,"Arterial thrombosis","Condition","SNOMED",40661
+"SAR-225","outcome",100747,440417,"Pulmonary embolism","Condition","SNOMED",27686
+"SAR-248","outcome",101005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"SAR-248","outcome",101005,312327,"Acute myocardial infarction","Condition","SNOMED",71716
+"SAR-248","outcome",101005,443454,"Cerebral infarction","Condition","SNOMED",22357
+"SAR-248","outcome",101005,315296,"Preinfarction syndrome","Condition","SNOMED",14610
+"SAR-248","outcome",101005,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"SAR-248","outcome",101005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"N04","target",200002,4032793,"Elective immunization for international travel","Procedure","SNOMED",54139
+"N04","outcome",101005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"N04","outcome",101005,312327,"Acute myocardial infarction","Condition","SNOMED",71716
+"N04","outcome",101005,443454,"Cerebral infarction","Condition","SNOMED",22357
+"N04","outcome",101005,315296,"Preinfarction syndrome","Condition","SNOMED",14610
+"N04","outcome",101005,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N04","outcome",101005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"N05","outcome",200084,440383,"Depressive disorder","Condition","SNOMED",251526
+"N07","outcome",100944,373503,"Transient cerebral ischemia","Condition","SNOMED",64983
+"N07","outcome",100944,4187067,"Disorder of coronary artery","Condition","SNOMED",33632
+"N07","outcome",100944,440417,"Pulmonary embolism","Condition","SNOMED",27686
+"N07","outcome",100944,40479625,"Atherosclerosis of artery","Condition","SNOMED",12966
+"N07","outcome",100944,376713,"Cerebral hemorrhage","Condition","SNOMED",4222
+"N07","outcome",100944,4269019,"Carotid artery finding","Condition","SNOMED",1147
+"N08","outcome",100888,138463,"Aphthous ulcer of mouth","Condition","SNOMED",56621
+"N08","outcome",100888,4302474,"Subconjunctival hemorrhage","Condition","SNOMED",37804
+"N08","outcome",100888,4262920,"Skin ulcer","Condition","SNOMED",30648
+"N08","outcome",100888,81893,"Ulcerative colitis","Condition","SNOMED",22631
+"N08","outcome",100888,46272749,"Ulcer of skin of lower extremity","Condition","SNOMED",20736
+"N08","outcome",100888,373202,"Corneal ulcer","Condition","SNOMED",16464
+"N17b","outcome",200090,443929,"Postpartum hemorrhage","Condition","SNOMED",4208
+"N17b","outcome",200090,4041280,"Postpartum finding","Condition","SNOMED",3605
+"N51","target",200032,4012109,"Fear of heart attack","Condition","SNOMED",11055
+"N51","target",200032,4219627,"Agoraphobia without history of panic disorder without limited symptom attacks","Condition","SNOMED",1228
+"N51","outcome",100944,373503,"Transient cerebral ischemia","Condition","SNOMED",64983
+"N51","outcome",100944,4187067,"Disorder of coronary artery","Condition","SNOMED",33632
+"N51","outcome",100944,440417,"Pulmonary embolism","Condition","SNOMED",27686
+"N51","outcome",100944,40479625,"Atherosclerosis of artery","Condition","SNOMED",12966
+"N51","outcome",100944,376713,"Cerebral hemorrhage","Condition","SNOMED",4222
+"N51","outcome",100944,4269019,"Carotid artery finding","Condition","SNOMED",1147
+"N52","target",200033,4090535,"Sunstroke","Condition","SNOMED",1952
+"N52","outcome",200075,4090535,"Sunstroke","Condition","SNOMED",1952
+"N53","outcome",200076,438120,"Opioid dependence","Condition","SNOMED",730
+"N54","target",200035,4172646,"Urinary incontinence of non-organic origin","Condition","SNOMED",31853
+"N54","outcome",200077,4172646,"Urinary incontinence of non-organic origin","Condition","SNOMED",31853
+"N54","outcome",200077,435220,"Severe recurrent major depression without psychotic features","Condition","SNOMED",2616
+"N54","outcome",200077,441534,"Severe major depression, single episode, without psychotic features","Condition","SNOMED",2475
+"N54","outcome",200077,374009,"Organic mental disorder","Condition","SNOMED",1867
+"N54","outcome",200077,438406,"Severe major depression, single episode, with psychotic features","Condition","SNOMED",574
+"N60","target",200037,4215802,"Cardiac asthma","Condition","SNOMED",5962
+"N60","outcome",200079,4215802,"Cardiac asthma","Condition","SNOMED",5962
+"N60","outcome",200079,435220,"Severe recurrent major depression without psychotic features","Condition","SNOMED",2616
+"N60","outcome",200079,441534,"Severe major depression, single episode, without psychotic features","Condition","SNOMED",2475
+"N60","outcome",200079,438406,"Severe major depression, single episode, with psychotic features","Condition","SNOMED",574
+"N60","outcome",200079,434911,"Recurrent major depressive episodes, severe, with psychosis","Condition","SNOMED",566
+"N61","target",200038,40443308,"Polycystic ovary syndrome","Condition","SNOMED",10040
+"N61","outcome",200080,1340255,"Exacerbation of asthma","Condition","OMOP Extension",9384
+"N62b","outcome",200091,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"N64b","outcome",200092,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"N64b","outcome",200092,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",165754
+"N64b","outcome",200092,77960,"Joint finding","Condition","SNOMED",136732
+"N64b","outcome",200092,4179314,"Finding of temporomandibular joint","Condition","SNOMED",109009
+"N64b","outcome",200092,4029043,"Infection of skin","Condition","SNOMED",104546
+"N64b","outcome",200092,141216,"Molluscum contagiosum infection","Condition","SNOMED",100891
+"N65","target",200040,444247,"Venous thrombosis","Condition","SNOMED",35547
+"N65","target",200040,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N65","target",200040,439703,"Active infantile autism","Condition","SNOMED",7372
+"N65","target",200040,435237,"Reactive psychoses","Condition","SNOMED",1412
+"N65","outcome",200083,444247,"Venous thrombosis","Condition","SNOMED",35547
+"N65","outcome",200083,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"N65","outcome",200083,432883,"Recurrent major depressive episodes, moderate","Condition","SNOMED",8291
+"N65","outcome",200083,435220,"Severe recurrent major depression without psychotic features","Condition","SNOMED",2616
+"N65","outcome",200083,433991,"Recurrent major depression in remission","Condition","SNOMED",2223
+"N65","outcome",200083,438998,"Recurrent major depressive episodes, mild","Condition","SNOMED",1818
+"SAR-043r","target",200047,198124,"Kidney disease","Condition","SNOMED",79056
+"SAR-043r","target",200047,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"SAR-043r","target",200047,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"SAR-043r","target",200047,196653,"Malignant tumor of kidney","Condition","SNOMED",6332
+"SAR-043r","target",200047,4139587,"Congenital hypoplasia of kidney","Condition","SNOMED",1597
+"SAR-043r","target",200047,46271739,"Contracted kidney","Condition","SNOMED",1597
+"SAR-043r","outcome",200086,4097985,"Cryotherapy","Procedure","SNOMED",263575
+"SAR-043r","outcome",200086,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"SAR-043r","outcome",200086,3019794,"Maximum expiratory gas flow Respiratory system airway by Peak flow meter --post therapy","Measurement","LOINC",74117
+"SAR-043r","outcome",200086,44809577,"Compression therapy","Procedure","SNOMED",8109
+"SAR-043r","outcome",200086,4145042,"Thrombolytic therapy","Procedure","SNOMED",1944
+"SAR-043r","outcome",200086,4279532,"Desensitization therapy","Procedure","SNOMED",745
+"SAR-065r","outcome",101074,4010024,"Localized abdominal pain","Condition","SNOMED",536409
+"SAR-065r","outcome",101074,197988,"Generalized abdominal pain","Condition","SNOMED",428479
+"SAR-065r","outcome",101074,440751,"Peritonsillar abscess","Condition","SNOMED",56665
+"SAR-065r","outcome",101074,194997,"Prostatitis","Condition","SNOMED",27218
+"SAR-065r","outcome",101074,192438,"Abdominal mass","Condition","SNOMED",24113
+"SAR-065r","outcome",101074,199860,"Hernia of abdominal cavity","Condition","SNOMED",24081
+"SAR-264","target",100872,4248822,"Excisional debridement of burn","Procedure","SNOMED",10611
+"SAR-264","outcome",100852,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"SAR-264","outcome",100852,444187,"Open wound","Condition","SNOMED",508185
+"SAR-264","outcome",100852,4173025,"Insect bite - wound","Condition","SNOMED",242173
+"SAR-264","outcome",100852,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",165754
+"SAR-264","outcome",100852,4029043,"Infection of skin","Condition","SNOMED",104546
+"SAR-264","outcome",100852,141216,"Molluscum contagiosum infection","Condition","SNOMED",100891
+"SAR-265","target",100872,4248822,"Excisional debridement of burn","Procedure","SNOMED",10611
+"SAR-265","outcome",100362,4030518,"Renal impairment","Condition","SNOMED",103122
+"SAR-265","outcome",100362,316139,"Heart failure","Condition","SNOMED",97686
+"SAR-265","outcome",100362,201690,"Renal colic","Condition","SNOMED",7630
+"SAR-265","outcome",100362,442310,"Acute heart failure","Condition","SNOMED",5962
+"SAR-265","outcome",100362,193170,"Renal glycosuria","Condition","SNOMED",4361
+"SAR-265","outcome",100362,435508,"Adrenal cortical hypofunction","Condition","SNOMED",613
+"N09","target",200007,4066824,"Discoid lupus erythematosus","Condition","SNOMED",3835
+"N09","outcome",200053,4280571,"Acute pyelonephritis","Condition","SNOMED",40127
+"N09","outcome",200053,4263367,"Glomerulonephritis","Condition","SNOMED",4917
+"N09","outcome",200053,4066824,"Discoid lupus erythematosus","Condition","SNOMED",3835
+"N22","target",200012,4204047,"Neurological symptom","Condition","SNOMED",22963
+"N22","target",200012,37110550,"Fear of neurological disease","Condition","SNOMED",2885
+"N22","target",200012,4011630,"Neurological finding","Condition","SNOMED",996
+"N22","outcome",200056,81902,"Urinary tract infectious disease","Condition","SNOMED",531263
+"N22","outcome",200056,4085184,"Fear of contracting sexually transmitted disease","Condition","SNOMED",196901
+"N22","outcome",200056,197672,"Urinary incontinence","Condition","SNOMED",95470
+"N22","outcome",200056,4170143,"Respiratory tract infection","Condition","SNOMED",89992
+"N22","outcome",200056,4084717,"Fear of contracting disease","Condition","SNOMED",87198
+"N22","outcome",200056,197917,"Disorder of biliary tract","Condition","SNOMED",71201
+"N23","target",200013,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"N23","target",200013,4020346,"Finding of upper limb","Condition","SNOMED",193114
+"N23","target",200013,4214970,"Finding of gastrointestinal tract gas","Condition","SNOMED",8546
+"N23","target",200013,4106203,"Gastrointestinal and digestive injury","Condition","SNOMED",8493
+"N23","outcome",200057,4023183,"Gastric reflux","Condition","SNOMED",106915
+"N23","outcome",200057,4144111,"Gastroesophageal reflux disease without esophagitis","Condition","SNOMED",69174
+"N23","outcome",200057,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"N23","outcome",200057,4142502,"Fear of getting cancer","Condition","SNOMED",18176
+"N23","outcome",200057,37110257,"Fear of genital cancer","Condition","SNOMED",15922
+"N23","outcome",200057,36716689,"Fear of having cancer of digestive system","Condition","SNOMED",6847
+"N28","outcome",200061,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"N28","outcome",200061,4142502,"Fear of getting cancer","Condition","SNOMED",18176
+"N28","outcome",200061,37110257,"Fear of genital cancer","Condition","SNOMED",15922
+"N28","outcome",200061,36716689,"Fear of having cancer of digestive system","Condition","SNOMED",6847
+"N28","outcome",200061,36716869,"Fear of cancer of respiratory system","Condition","SNOMED",3830
+"N28","outcome",200061,36716894,"Fear of hematological cancer","Condition","SNOMED",1615
+"N33b","target",200088,80767,"Breast lump","Condition","SNOMED",143676
+"N33b","target",200088,73819,"Pain of breast","Condition","SNOMED",93220
+"N33b","target",200088,4022933,"Breast finding","Condition","SNOMED",87167
+"N33b","target",200088,77030,"Disorder of breast","Condition","SNOMED",54951
+"N33b","target",200088,4112853,"Malignant tumor of breast","Condition","SNOMED",43093
+"N33b","target",200088,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"N42","target",200026,40443308,"Polycystic ovary syndrome","Condition","SNOMED",10040
+"N42","outcome",200070,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",139029
+"N42","outcome",200070,440417,"Pulmonary embolism","Condition","SNOMED",27686
+"N42","outcome",200070,254662,"Pulmonary infarction","Condition","SNOMED",10893
+"N42","outcome",200070,1340255,"Exacerbation of asthma","Condition","OMOP Extension",9384
+"N48","outcome",200074,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"N48","outcome",200074,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",165754
+"N48","outcome",200074,4029043,"Infection of skin","Condition","SNOMED",104546
+"N48","outcome",200074,141216,"Molluscum contagiosum infection","Condition","SNOMED",100891
+"N48","outcome",200074,4170143,"Respiratory tract infection","Condition","SNOMED",89992
+"N48","outcome",200074,201093,"Infection of skin and/or subcutaneous tissue","Condition","SNOMED",71538
+"N59","target",200036,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"N59","target",200036,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",165754
+"N59","target",200036,4029043,"Infection of skin","Condition","SNOMED",104546
+"N59","target",200036,141216,"Molluscum contagiosum infection","Condition","SNOMED",100891
+"N59","target",200036,4170143,"Respiratory tract infection","Condition","SNOMED",89992
+"N59","target",200036,201093,"Infection of skin and/or subcutaneous tissue","Condition","SNOMED",71538
+"SAR-013r","target",100770,43020424,"Hypertensive emergency","Condition","SNOMED",67503
+"SAR-013r","target",100770,319826,"Secondary hypertension","Condition","SNOMED",67503
+"SAR-013r","target",100770,4009719,"Fear of hypertension","Condition","SNOMED",25767
+"SAR-013r","target",100770,381290,"Ocular hypertension","Condition","SNOMED",12154
+"SAR-013r","target",100770,4167493,"Pregnancy-induced hypertension","Condition","SNOMED",4763
+"SAR-013r","target",100770,376965,"Hypertensive retinopathy","Condition","SNOMED",1998
+"SAR-013r","outcome",200093,4026112,"Rectal hemorrhage","Condition","SNOMED",117191
+"SAR-013r","outcome",200093,4302474,"Subconjunctival hemorrhage","Condition","SNOMED",37804
+"SAR-013r","outcome",200093,443929,"Postpartum hemorrhage","Condition","SNOMED",4208
+"SAR-013r","outcome",200093,434089,"Antepartum hemorrhage","Condition","SNOMED",673
+"SAR-015","target",100770,43020424,"Hypertensive emergency","Condition","SNOMED",67503
+"SAR-015","target",100770,319826,"Secondary hypertension","Condition","SNOMED",67503
+"SAR-015","target",100770,4009719,"Fear of hypertension","Condition","SNOMED",25767
+"SAR-015","target",100770,381290,"Ocular hypertension","Condition","SNOMED",12154
+"SAR-015","target",100770,4167493,"Pregnancy-induced hypertension","Condition","SNOMED",4763
+"SAR-015","target",100770,376965,"Hypertensive retinopathy","Condition","SNOMED",1998
+"SAR-015","outcome",100405,4289309,"Atrial septal defect","Condition","SNOMED",2131
+"SAR-045r","target",200047,198124,"Kidney disease","Condition","SNOMED",79056
+"SAR-045r","target",200047,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"SAR-045r","target",200047,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"SAR-045r","target",200047,196653,"Malignant tumor of kidney","Condition","SNOMED",6332
+"SAR-045r","target",200047,46271739,"Contracted kidney","Condition","SNOMED",1597
+"SAR-045r","target",200047,4139587,"Congenital hypoplasia of kidney","Condition","SNOMED",1597
+"SAR-045r","outcome",100940,3005456,"Potassium [Moles/volume] in Blood","Measurement","LOINC",1256867
+"SAR-045r","outcome",100940,42870429,"Left eye Diabetic retinopathy severity level by Ophthalmoscopy","Measurement","LOINC",140682
+"SAR-045r","outcome",100940,42870430,"Right eye Diabetic retinopathy severity level by Ophthalmoscopy","Measurement","LOINC",140617
+"SAR-045r","outcome",100940,44811255,"Blood glucose level after breakfast","Measurement","SNOMED",39534
+"SAR-045r","outcome",100940,44811253,"Blood glucose level after lunch","Measurement","SNOMED",36587
+"SAR-045r","outcome",100940,45770631,"Blood glucose level after evening meal","Measurement","SNOMED",33667
+"SAR-071","target",100775,440005,"Complication of medical care","Condition","SNOMED",45808
+"SAR-071","target",100775,440795,"Complication occurring during labor and delivery","Condition","SNOMED",25302
+"SAR-071","target",100775,376555,"Open wound of ear drum without complication","Condition","SNOMED",4725
+"SAR-071","target",100775,4025198,"Hemorrhagic complication of pregnancy","Condition","SNOMED",3950
+"SAR-071","target",100775,435875,"Complication of pregnancy, childbirth and/or puerperium","Condition","SNOMED",2679
+"SAR-071","target",100775,36713391,"Fear of complications of pregnancy","Condition","SNOMED",1468
+"SAR-071","outcome",101296,4248822,"Excisional debridement of burn","Procedure","SNOMED",10611
+"SAR-081r","outcome",2007,4131595,"Fracture of radius","Condition","SNOMED",74428
+"SAR-081r","outcome",2007,75053,"Fracture of bone","Condition","SNOMED",72274
+"SAR-081r","outcome",2007,4278672,"Fracture of forearm","Condition","SNOMED",39131
+"SAR-081r","outcome",2007,436209,"Fracture of fibula","Condition","SNOMED",36160
+"SAR-081r","outcome",2007,4048393,"Fracture of foot","Condition","SNOMED",35813
+"SAR-081r","outcome",2007,4226282,"Fracture of phalanx of hand","Condition","SNOMED",35810
+"SAR-091","outcome",100095,141932,"Senile hyperkeratosis","Condition","SNOMED",204223
+"SAR-091","outcome",100095,381295,"Senile cataract","Condition","SNOMED",28894
+"SAR-091","outcome",100095,4182210,"Dementia","Condition","SNOMED",25369
+"SAR-091","outcome",100095,379778,"Multi-infarct dementia","Condition","SNOMED",4983
+"SAR-091","outcome",100095,374888,"Dementia associated with another disease","Condition","SNOMED",1292
+"SAR-091","outcome",100095,4196433,"Senile dementia of the Lewy body type","Condition","SNOMED",589
+"SAR-108r","outcome",100888,138463,"Aphthous ulcer of mouth","Condition","SNOMED",56621
+"SAR-108r","outcome",100888,4302474,"Subconjunctival hemorrhage","Condition","SNOMED",37804
+"SAR-108r","outcome",100888,4262920,"Skin ulcer","Condition","SNOMED",30648
+"SAR-108r","outcome",100888,81893,"Ulcerative colitis","Condition","SNOMED",22631
+"SAR-108r","outcome",100888,46272749,"Ulcer of skin of lower extremity","Condition","SNOMED",20736
+"SAR-108r","outcome",100888,373202,"Corneal ulcer","Condition","SNOMED",16464
+"SAR-193r","outcome",100208,440735,"Rheumatic fever without heart involvement","Condition","SNOMED",697
+"SAR-214r","target",200046,1235849,"tetanus immune globulin / tetanus toxoid vaccine, inactivated Injectable Solution","Drug","RxNorm Extension",37524
+"SAR-214r","target",200046,43039266,"2 ML Tetanus immune globulin 125 UNT/ML Injectable Solution","Drug","RxNorm Extension",3325
+"SAR-214r","target",200046,43823935,"1 ML Tetanus immune globulin 250 UNT/ML Injectable Solution","Drug","RxNorm Extension",1241
+"SAR-214r","target",200046,41337179,"1 ML Tetanus immune globulin 250 UNT/ML Injectable Solution [Tetagam]","Drug","RxNorm Extension",864
+"SAR-214r","target",200046,789807,"immune globulin subcutaneous (human) - hipp 165 MG/ML Injection","Drug","RxNorm",636
+"SAR-226","target",100769,317576,"Coronary arteriosclerosis","Condition","SNOMED",16756
+"SAR-226","target",100769,40479625,"Atherosclerosis of artery","Condition","SNOMED",12966
+"SAR-226","target",100769,374919,"Multiple sclerosis","Condition","SNOMED",6944
+"SAR-226","target",100769,4102124,"Carotid atherosclerosis","Condition","SNOMED",3004
+"SAR-226","target",100769,439035,"Otosclerosis","Condition","SNOMED",2541
+"SAR-226","target",100769,373182,"Amyotrophic lateral sclerosis","Condition","SNOMED",726
+"SAR-231","outcome",100769,317576,"Coronary arteriosclerosis","Condition","SNOMED",16756
+"SAR-231","outcome",100769,40479625,"Atherosclerosis of artery","Condition","SNOMED",12966
+"SAR-231","outcome",100769,374919,"Multiple sclerosis","Condition","SNOMED",6944
+"SAR-231","outcome",100769,4102124,"Carotid atherosclerosis","Condition","SNOMED",3004
+"SAR-231","outcome",100769,439035,"Otosclerosis","Condition","SNOMED",2541
+"SAR-231","outcome",100769,373182,"Amyotrophic lateral sclerosis","Condition","SNOMED",726

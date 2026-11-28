@@ -1,0 +1,95 @@
+"task_id","visit_type","n_cases","pct_cases","pct_on_vstart"
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Inpatient Visit",222,86,100
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Emergency Room Visit",106,41.1,100
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Outpatient Visit",73,28.3,100
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Home Visit",68,26.4,100
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Telehealth",18,7,100
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","Emergency Room and Inpatient Visit",-5,NA,NA
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","Inpatient Visit",94,86.2,100
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","Emergency Room Visit",46,42.2,100
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","Home Visit",30,27.5,100
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","Outpatient Visit",26,23.9,100
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","Telehealth",7,6.4,100
+"big6_cv_htn_to_ischemic_stroke_3y","Inpatient Visit",55,90.2,67.3
+"big6_cv_htn_to_ischemic_stroke_3y","Emergency Room Visit",23,37.7,100
+"big6_cv_htn_to_ischemic_stroke_3y","Outpatient Visit",17,27.9,100
+"big6_cv_htn_to_ischemic_stroke_3y","Home Visit",9,14.8,100
+"big6_cv_htn_to_ischemic_stroke_3y","Telehealth",-5,NA,NA
+"big6_cv_htn_to_ischemic_stroke_3y","No_Visit_On_Day",-5,NA,NA
+"big6_cv_post_stroke_no_af_to_incident_af_2y","No_Visit_On_Day",26,37.1,0
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Outpatient Visit",22,31.4,100
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Inpatient Visit",16,22.9,6.2
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Home Visit",5,7.1,100
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Telehealth",-5,NA,NA
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Emergency Room and Inpatient Visit",-5,NA,NA
+"big6_idrs_peds_febrile_seizure_recur_2y","No_Visit_On_Day",212,52,0
+"big6_idrs_peds_febrile_seizure_recur_2y","Outpatient Visit",118,28.9,100
+"big6_idrs_peds_febrile_seizure_recur_2y","Telehealth",78,19.1,100
+"big6_idrs_peds_febrile_seizure_recur_2y","Home Visit",14,3.4,100
+"big6_idrs_peds_febrile_seizure_recur_2y","Emergency Room Visit",8,2,100
+"big6_idrs_peds_febrile_seizure_recur_2y","Inpatient Visit",-5,NA,NA
+"big6_idrs_uti_outpt_hosp_30d","Inpatient Visit",2276,99.3,100
+"big6_idrs_uti_outpt_hosp_30d","Emergency Room Visit",805,35.1,100
+"big6_idrs_uti_outpt_hosp_30d","Outpatient Visit",520,22.7,100
+"big6_idrs_uti_outpt_hosp_30d","Home Visit",370,16.2,100
+"big6_idrs_uti_outpt_hosp_30d","Telehealth",178,7.8,100
+"big6_idrs_uti_outpt_hosp_30d","Emergency Room and Inpatient Visit",20,0.9,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Outpatient Visit",26,39.4,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","No_Visit_On_Day",24,36.4,0
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Telehealth",15,22.7,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Home Visit",11,16.7,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Emergency Room Visit",-5,NA,NA
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Inpatient Visit",-5,NA,NA
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Inpatient Visit",25,96.2,40
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Outpatient Visit",7,26.9,100
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Telehealth",-5,NA,NA
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Emergency Room Visit",-5,NA,NA
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Home Visit",-5,NA,NA
+"big6_np_bipolar_lithium_to_ckd_3y","Outpatient Visit",22,88,100
+"big6_np_bipolar_lithium_to_ckd_3y","Home Visit",-5,NA,NA
+"big6_np_bipolar_lithium_to_ckd_3y","No_Visit_On_Day",-5,NA,NA
+"big6_np_bipolar_lithium_to_ckd_3y","Telehealth",-5,NA,NA
+"big6_np_epilepsy_asm_to_dre_2y","No_Visit_On_Day",1019,57.1,0
+"big6_np_epilepsy_asm_to_dre_2y","Outpatient Visit",460,25.8,100
+"big6_np_epilepsy_asm_to_dre_2y","Telehealth",253,14.2,100
+"big6_np_epilepsy_asm_to_dre_2y","Inpatient Visit",57,3.2,1.8
+"big6_np_epilepsy_asm_to_dre_2y","Home Visit",47,2.6,100
+"big6_np_epilepsy_asm_to_dre_2y","Emergency Room Visit",8,0.4,100
+"big6_np_ich_to_late_seizure_2y","No_Visit_On_Day",9,52.9,0
+"big6_np_ich_to_late_seizure_2y","Inpatient Visit",-5,NA,NA
+"big6_np_ich_to_late_seizure_2y","Outpatient Visit",-5,NA,NA
+"big6_np_ich_to_late_seizure_2y","Telehealth",-5,NA,NA
+"big6_np_ich_to_late_seizure_2y","Emergency Room Visit",-5,NA,NA
+"big6_np_mdd_antidepressant_to_trd_1y","No_Visit_On_Day",1259,63.3,0
+"big6_np_mdd_antidepressant_to_trd_1y","Outpatient Visit",511,25.7,100
+"big6_np_mdd_antidepressant_to_trd_1y","Telehealth",227,11.4,100
+"big6_np_mdd_antidepressant_to_trd_1y","Home Visit",30,1.5,100
+"big6_np_mdd_antidepressant_to_trd_1y","Inpatient Visit",15,0.8,0
+"big6_np_mdd_antidepressant_to_trd_1y","Emergency Room and Inpatient Visit",-5,NA,NA
+"big6_np_mh_outpatient_to_suicide_attempt_90d","No_Visit_On_Day",191,38.2,0
+"big6_np_mh_outpatient_to_suicide_attempt_90d","Outpatient Visit",161,32.2,100
+"big6_np_mh_outpatient_to_suicide_attempt_90d","Telehealth",142,28.4,100
+"big6_np_mh_outpatient_to_suicide_attempt_90d","Home Visit",33,6.6,100
+"big6_np_mh_outpatient_to_suicide_attempt_90d","Inpatient Visit",28,5.6,53.6
+"big6_np_mh_outpatient_to_suicide_attempt_90d","Emergency Room Visit",15,3,100
+"big6_np_psych_discharge_to_readmission_30d","Inpatient Visit",1419,99.1,100
+"big6_np_psych_discharge_to_readmission_30d","Emergency Room Visit",420,29.3,100
+"big6_np_psych_discharge_to_readmission_30d","Outpatient Visit",270,18.9,100
+"big6_np_psych_discharge_to_readmission_30d","Home Visit",181,12.6,100
+"big6_np_psych_discharge_to_readmission_30d","Telehealth",126,8.8,100
+"big6_np_psych_discharge_to_readmission_30d","Emergency Room and Inpatient Visit",16,1.1,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Inpatient Visit",108,100,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Outpatient Visit",19,17.6,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Emergency Room Visit",18,16.7,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Telehealth",6,5.6,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Home Visit",5,4.6,100
+"big6_np_stimulant_ud_to_overdose_1y","Outpatient Visit",8,40,100
+"big6_np_stimulant_ud_to_overdose_1y","No_Visit_On_Day",7,35,0
+"big6_np_stimulant_ud_to_overdose_1y","Telehealth",-5,NA,NA
+"big6_np_stimulant_ud_to_overdose_1y","Emergency Room Visit",-5,NA,NA
+"big6_np_stimulant_ud_to_overdose_1y","Home Visit",-5,NA,NA
+"big6_np_stimulant_ud_to_overdose_1y","Inpatient Visit",-5,NA,NA
+"big6_surg_sentinel_fx_to_imminent_mof_2y","No_Visit_On_Day",2780,55.6,0
+"big6_surg_sentinel_fx_to_imminent_mof_2y","Outpatient Visit",1500,30,100
+"big6_surg_sentinel_fx_to_imminent_mof_2y","Telehealth",689,13.8,100
+"big6_surg_sentinel_fx_to_imminent_mof_2y","Home Visit",127,2.5,100

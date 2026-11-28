@@ -1,0 +1,30 @@
+{
+  "run_date": "2026-11-10",
+  "strings_version": "draft-2026-11-10",
+  "streams": {
+    "A": {
+      "name": "Systematic reviews of prediction models",
+      "term": "(\"prediction model*\"[tiab] OR \"prognostic model*\"[tiab] OR \"risk prediction\"[tiab] OR \"risk score*\"[tiab] OR \"prediction rule*\"[tiab] OR \"risk model*\"[tiab]) AND (\"systematic review\"[pt] OR \"systematic review\"[tiab] OR \"meta-analysis\"[pt])",
+      "count_reported": 5301,
+      "pmids_retrieved": 5301
+    },
+    "B": {
+      "name": "Prediction studies in routinely collected data",
+      "term": "(\"prediction model*\"[tiab] OR \"prognostic model*\"[tiab] OR \"risk prediction\"[tiab] OR \"risk score*\"[tiab] OR \"prediction rule*\"[tiab] OR \"risk model*\"[tiab]) AND (\"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR claims[tiab] OR \"administrative data*\"[tiab] OR \"primary care database*\"[tiab] OR \"routinely collected\"[tiab] OR \"real-world data\"[tiab] OR registry[tiab]) NOT review[pt]",
+      "count_reported": 10796,
+      "pmids_retrieved": 10796
+    },
+    "C": {
+      "name": "OMOP and OHDSI prediction studies",
+      "term": "(\"OMOP\"[tiab] OR \"OHDSI\"[tiab] OR \"observational medical outcomes partnership\"[tiab] OR \"common data model\"[tiab]) AND predict*[tiab]",
+      "count_reported": 176,
+      "pmids_retrieved": 176
+    }
+  },
+  "unique_records": 16184,
+  "assigned_by_priority": {
+    "B": 10709,
+    "A": 5299,
+    "C": 176
+  }
+}

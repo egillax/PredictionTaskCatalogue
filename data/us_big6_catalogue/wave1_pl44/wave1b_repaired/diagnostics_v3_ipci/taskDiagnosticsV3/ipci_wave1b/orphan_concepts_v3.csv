@@ -1,0 +1,197 @@
+"task_id","role","cohort_id","concept_id","concept_name","domain_id","vocabulary_id","person_count"
+"big6_cv_post_stroke_no_af_to_incident_af_2y","outcome",405,4289309,"Atrial septal defect","Condition","SNOMED",2131
+"big6_idrs_hiv_art_mace_5y","target",91036,3008105,"Epstein Barr virus capsid IgM Ab [Presence] in Serum","Measurement","LOINC",158306
+"big6_idrs_hiv_art_mace_5y","target",91036,3006585,"Epstein Barr virus capsid IgG Ab [Presence] in Serum","Measurement","LOINC",153847
+"big6_idrs_hiv_art_mace_5y","target",91036,3019284,"Hepatitis B virus surface Ag [Presence] in Serum","Measurement","LOINC",111009
+"big6_idrs_hiv_art_mace_5y","target",91036,4094808,"Human bite - wound","Condition","SNOMED",86442
+"big6_idrs_hiv_art_mace_5y","target",91036,3013332,"Cytomegalovirus IgM Ab [Presence] in Serum or Plasma","Measurement","LOINC",83424
+"big6_idrs_hiv_art_mace_5y","target",91036,3021849,"Epstein Barr virus nuclear IgG Ab [Presence] in Serum","Measurement","LOINC",75735
+"big6_idrs_hiv_art_mace_5y","target",91036,3016284,"Epstein Barr virus nuclear Ab [Units/volume] in Serum","Measurement","LOINC",70828
+"big6_idrs_hiv_art_mace_5y","target",91036,3017121,"Hepatitis B virus core Ab [Units/volume] in Serum","Measurement","LOINC",69160
+"big6_idrs_hiv_art_mace_5y","outcome",965,315296,"Preinfarction syndrome","Condition","SNOMED",14553
+"big6_idrs_hiv_art_mace_5y","outcome",965,254662,"Pulmonary infarction","Condition","SNOMED",10893
+"big6_idrs_hiv_art_mace_5y","outcome",965,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"big6_idrs_hiv_art_mace_5y","outcome",965,4012100,"Fear of death","Condition","SNOMED",2090
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3008105,"Epstein Barr virus capsid IgM Ab [Presence] in Serum","Measurement","LOINC",158306
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3006585,"Epstein Barr virus capsid IgG Ab [Presence] in Serum","Measurement","LOINC",153847
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3019284,"Hepatitis B virus surface Ag [Presence] in Serum","Measurement","LOINC",111009
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3013332,"Cytomegalovirus IgM Ab [Presence] in Serum or Plasma","Measurement","LOINC",83424
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3021849,"Epstein Barr virus nuclear IgG Ab [Presence] in Serum","Measurement","LOINC",75735
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3016284,"Epstein Barr virus nuclear Ab [Units/volume] in Serum","Measurement","LOINC",70828
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3017121,"Hepatitis B virus core Ab [Units/volume] in Serum","Measurement","LOINC",69160
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,3016816,"Cytomegalovirus IgG Ab [Presence] in Serum or Plasma","Measurement","LOINC",58653
+"big6_idrs_postpartum_vte_42d","target",92433,440795,"Complication occurring during labor and delivery","Condition","SNOMED",25300
+"big6_idrs_postpartum_vte_42d","target",92433,4049623,"Moderate major depression, single episode","Condition","SNOMED",9942
+"big6_idrs_postpartum_vte_42d","target",92433,4088927,"Pregnancy, childbirth and puerperium finding","Condition","SNOMED",7214
+"big6_idrs_postpartum_vte_42d","target",92433,4195572,"Mild major depression, single episode","Condition","SNOMED",3791
+"big6_idrs_postpartum_vte_42d","target",92433,4282096,"Major depression, single episode","Condition","SNOMED",3589
+"big6_idrs_postpartum_vte_42d","target",92433,435875,"Complication of pregnancy, childbirth and/or puerperium","Condition","SNOMED",2679
+"big6_idrs_postpartum_vte_42d","target",92433,441534,"Severe major depression, single episode, without psychotic features","Condition","SNOMED",2475
+"big6_idrs_postpartum_vte_42d","target",92433,4025677,"Single episode of major depression in full remission","Condition","SNOMED",1802
+"big6_idrs_postpartum_vte_42d","outcome",1005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",94584
+"big6_idrs_postpartum_vte_42d","outcome",1005,312327,"Acute myocardial infarction","Condition","SNOMED",67133
+"big6_idrs_postpartum_vte_42d","outcome",1005,443454,"Cerebral infarction","Condition","SNOMED",20916
+"big6_idrs_postpartum_vte_42d","outcome",1005,315296,"Preinfarction syndrome","Condition","SNOMED",14553
+"big6_idrs_postpartum_vte_42d","outcome",1005,321596,"Peripheral venous insufficiency","Condition","SNOMED",10174
+"big6_idrs_postpartum_vte_42d","outcome",1005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"big6_idrs_uti_outpt_hosp_30d","target",92301,4211852,"Gastroenteritis presumed infectious","Condition","SNOMED",359595
+"big6_idrs_uti_outpt_hosp_30d","target",92301,4085184,"Fear of contracting sexually transmitted disease","Condition","SNOMED",196901
+"big6_idrs_uti_outpt_hosp_30d","target",92301,197672,"Urinary incontinence","Condition","SNOMED",95470
+"big6_idrs_uti_outpt_hosp_30d","target",92301,4170143,"Respiratory tract infection","Condition","SNOMED",89992
+"big6_idrs_uti_outpt_hosp_30d","target",92301,4084717,"Fear of contracting disease","Condition","SNOMED",87198
+"big6_idrs_uti_outpt_hosp_30d","target",92301,197917,"Disorder of biliary tract","Condition","SNOMED",71201
+"big6_idrs_uti_outpt_hosp_30d","target",92301,432250,"Infectious disease","Condition","SNOMED",56182
+"big6_idrs_uti_outpt_hosp_30d","target",92301,437784,"Infectious mononucleosis","Condition","SNOMED",41846
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",91957,201820,"Diabetes mellitus","Condition","SNOMED",61796
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",91957,201254,"Type 1 diabetes mellitus","Condition","SNOMED",20754
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",91957,4024659,"Gestational diabetes mellitus","Condition","SNOMED",13586
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",91957,4044391,"Neuropathy due to diabetes mellitus","Condition","SNOMED",10238
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",91957,4159742,"Diabetic foot ulcer","Condition","SNOMED",1178
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","outcome",999,4218733,"Strapping of ankle","Procedure","SNOMED",7741
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",91957,201820,"Diabetes mellitus","Condition","SNOMED",61796
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",91957,201254,"Type 1 diabetes mellitus","Condition","SNOMED",20754
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",91957,4024659,"Gestational diabetes mellitus","Condition","SNOMED",13586
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",91957,4044391,"Neuropathy due to diabetes mellitus","Condition","SNOMED",10238
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",91957,4159742,"Diabetic foot ulcer","Condition","SNOMED",1178
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,201826,"Type 2 diabetes mellitus","Condition","SNOMED",188758
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,201820,"Diabetes mellitus","Condition","SNOMED",61796
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,30361,"Hypoglycemic disorder","Condition","SNOMED",32688
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,201254,"Type 1 diabetes mellitus","Condition","SNOMED",20754
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,4174977,"Retinopathy due to diabetes mellitus","Condition","SNOMED",17916
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,4024659,"Gestational diabetes mellitus","Condition","SNOMED",13586
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,4044391,"Neuropathy due to diabetes mellitus","Condition","SNOMED",10238
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",91996,35626088,"Disorder of left macula due to diabetes mellitus","Condition","SNOMED",801
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,3035529,"Creatinine renal clearance predicted by Cockcroft-Gault formula","Measurement","LOINC",205888
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,3044031,"Creatinine 24H renal clearance panel","Measurement","LOINC",31316
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,45763854,"Chronic kidney disease stage 3A","Condition","SNOMED",9361
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","outcome",91930,201690,"Renal colic","Condition","SNOMED",7630
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",91923,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",91923,317585,"Aortic aneurysm","Condition","SNOMED",17386
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",91923,201690,"Renal colic","Condition","SNOMED",7630
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",91923,193170,"Renal glycosuria","Condition","SNOMED",4361
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",91923,435508,"Adrenal cortical hypofunction","Condition","SNOMED",613
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,316139,"Heart failure","Condition","SNOMED",65230
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,201690,"Renal colic","Condition","SNOMED",7630
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,442310,"Acute heart failure","Condition","SNOMED",5923
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,193170,"Renal glycosuria","Condition","SNOMED",4361
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","outcome",91267,435508,"Adrenal cortical hypofunction","Condition","SNOMED",613
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",91923,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",91923,317585,"Aortic aneurysm","Condition","SNOMED",17386
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",91923,201690,"Renal colic","Condition","SNOMED",7630
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",91923,193170,"Renal glycosuria","Condition","SNOMED",4361
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",91923,435508,"Adrenal cortical hypofunction","Condition","SNOMED",613
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,315296,"Preinfarction syndrome","Condition","SNOMED",14553
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,254662,"Pulmonary infarction","Condition","SNOMED",10893
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,4012100,"Fear of death","Condition","SNOMED",2090
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,3035529,"Creatinine renal clearance predicted by Cockcroft-Gault formula","Measurement","LOINC",205888
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,608557,"Kidney Failure Risk Equation (4 Variable)","Measurement","SNOMED",83329
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,443614,"Chronic kidney disease stage 1","Condition","SNOMED",32388
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,443601,"Chronic kidney disease stage 2","Condition","SNOMED",32117
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,3044031,"Creatinine 24H renal clearance panel","Measurement","LOINC",31316
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,45763854,"Chronic kidney disease stage 3A","Condition","SNOMED",9361
+"big6_mrgi_14_incident_hemodialysis_to_mortality_1y","target",91930,201690,"Renal colic","Condition","SNOMED",7630
+"big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y","outcome",986,4192640,"Pancreatitis","Condition","SNOMED",8723
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,2936828,"polyethylene glycol 3350 13100 MG / potassium chloride 46.6 MG / sodium bicarbonate 179 MG / sodium chloride 351 MG Powder for Oral Solution","Drug","RxNorm Extension",375270
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,43173489,"POLYETHYLENE GLYCOL 3350 13100 MG / Potassium Chloride 50 MG / Sodium Bicarbonate 179 MG / Sodium Chloride 351 MG Powder for Oral Solution","Drug","RxNorm Extension",212772
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,2936823,"polyethylene glycol 3350 13100 MG / potassium chloride 46.6 MG / sodium bicarbonate 179 MG / sodium chloride 351 MG Powder for Oral Solution [Movicol]","Drug","RxNorm Extension",137635
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,36780852,"5 ML sodium citrate 90 MG/ML / SODIUM LAURYL SULFOACETATE 9 MG/ML / Sorbitol 625 MG/ML Rectal Solution [Microlax]","Drug","RxNorm Extension",109160
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,43184329,"POLYETHYLENE GLYCOL 3350 59000 MG / Potassium Chloride 740 MG / Sodium Bicarbonate 1700 MG / Sodium Chloride 1470 MG / sodium sulfate 5690 MG Powder for Oral Solution [Klean-Prep]","Drug","RxNorm Extension",54980
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,2936826,"polyethylene glycol 3350 13100 MG / potassium chloride 46.6 MG / sodium bicarbonate 179 MG / sodium chloride 351 MG Powder for Oral Solution [Molaxole]","Drug","RxNorm Extension",40080
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,43514739,"POLYETHYLENE GLYCOL 3350 6560 MG / Potassium Chloride 25 MG / Sodium Bicarbonate 89.3 MG / Sodium Chloride 180 MG Powder for Oral Solution","Drug","RxNorm Extension",36536
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,36265412,"polyethylene glycol 4000 64000 MG / Potassium Chloride 750 MG / Sodium Bicarbonate 1680 MG / Sodium Chloride 1460 MG / sodium sulfate 5700 MG Powder for Oral Solution [Colofort]","Drug","RxNorm Extension",32677
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",91923,4030518,"Renal impairment","Condition","SNOMED",103115
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",91923,317585,"Aortic aneurysm","Condition","SNOMED",17386
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",91923,201690,"Renal colic","Condition","SNOMED",7630
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",91923,193170,"Renal glycosuria","Condition","SNOMED",4361
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",91923,435508,"Adrenal cortical hypofunction","Condition","SNOMED",613
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40162346,"diclofenac sodium 50 MG Delayed Release Oral Tablet","Drug","RxNorm",946632
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,2936828,"polyethylene glycol 3350 13100 MG / potassium chloride 46.6 MG / sodium bicarbonate 179 MG / sodium chloride 351 MG Powder for Oral Solution","Drug","RxNorm Extension",375270
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,43173489,"POLYETHYLENE GLYCOL 3350 13100 MG / Potassium Chloride 50 MG / Sodium Bicarbonate 179 MG / Sodium Chloride 351 MG Powder for Oral Solution","Drug","RxNorm Extension",212772
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40162362,"diclofenac sodium 75 MG Extended Release Oral Tablet","Drug","RxNorm",195394
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,2936823,"polyethylene glycol 3350 13100 MG / potassium chloride 46.6 MG / sodium bicarbonate 179 MG / sodium chloride 351 MG Powder for Oral Solution [Movicol]","Drug","RxNorm Extension",137635
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40162335,"diclofenac sodium 25 MG Delayed Release Oral Tablet","Drug","RxNorm",121084
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40162328,"diclofenac sodium 100 MG Rectal Suppository","Drug","RxNorm",111997
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,36780852,"5 ML sodium citrate 90 MG/ML / SODIUM LAURYL SULFOACETATE 9 MG/ML / Sorbitol 625 MG/ML Rectal Solution [Microlax]","Drug","RxNorm Extension",109160
+"big6_np_mg_to_myasthenic_crisis_1y","target",92021,321319,"Cardiomyopathy","Condition","SNOMED",7749
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,257011,"Acute upper respiratory infection","Condition","SNOMED",966124
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,4170143,"Respiratory tract infection","Condition","SNOMED",89992
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,316139,"Heart failure","Condition","SNOMED",65230
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,42536525,"Allergic disorder of respiratory tract","Condition","SNOMED",26497
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,320136,"Disorder of respiratory system","Condition","SNOMED",20013
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,4094822,"Foreign body in respiratory tract","Condition","SNOMED",16839
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,4024567,"Respiratory finding","Condition","SNOMED",14140
+"big6_np_mg_to_myasthenic_crisis_1y","outcome",403,36716868,"Fear of respiratory disease","Condition","SNOMED",13501
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,443361,"Developmental language disorder","Condition","SNOMED",45981
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,4148091,"Developmental disorder of motor function","Condition","SNOMED",23726
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,42538608,"Fear of mental disorder","Condition","SNOMED",4557
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,374009,"Organic mental disorder","Condition","SNOMED",1867
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,436077,"Developmental delay","Condition","SNOMED",1424
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",91350,40483111,"Mental disorder caused by drug","Condition","SNOMED",586
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,440921,"Traumatic injury","Condition","SNOMED",397781
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,4022201,"Injury of musculoskeletal system","Condition","SNOMED",375349
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,36683647,"Injury to skin caused by trauma","Condition","SNOMED",218945
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,375415,"Injury of head","Condition","SNOMED",180740
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,4053826,"Injury of integument","Condition","SNOMED",97133
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,4217497,"Injury of flank","Condition","SNOMED",90319
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,4304969,"Injury of groin","Condition","SNOMED",63097
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",91123,4231941,"Injury of ligament of knee","Condition","SNOMED",35034
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,1595801,"ferrous fumarate 200 MG Oral Tablet","Drug","RxNorm",234751
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40166188,"bisoprolol fumarate 2.5 MG Oral Tablet","Drug","RxNorm",38880
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40162878,"bisoprolol fumarate 5 MG Oral Tablet","Drug","RxNorm",33698
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,19077276,"ferrous fumarate 100 MG Oral Tablet","Drug","RxNorm",18183
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,19077278,"ferrous fumarate 20 MG/ML Oral Suspension","Drug","RxNorm",17080
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40166187,"bisoprolol fumarate 1.25 MG Oral Tablet","Drug","RxNorm",14339
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40162867,"bisoprolol fumarate 10 MG Oral Tablet","Drug","RxNorm",6652
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,36405977,"Dimethyl Sulfoxide 0.5 MG/MG Topical Cream","Drug","RxNorm Extension",5240
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,4010024,"Localized abdominal pain","Condition","SNOMED",536409
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,197988,"Generalized abdominal pain","Condition","SNOMED",428479
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,440751,"Peritonsillar abscess","Condition","SNOMED",56665
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,194997,"Prostatitis","Condition","SNOMED",27218
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,192438,"Abdominal mass","Condition","SNOMED",24113
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,199860,"Hernia of abdominal cavity","Condition","SNOMED",24081
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,4222003,"Abscess of nose","Condition","SNOMED",18019
+"big6_np_ms_dmt_to_serious_infection_1y","outcome",1074,199861,"Perianal abscess","Condition","SNOMED",17603
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,36683647,"Injury to skin caused by trauma","Condition","SNOMED",218945
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,40492401,"Infection of vagina caused by Chlamydia trachomatis","Condition","SNOMED",22866
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,46273592,"Enteritis caused by Yersinia enterocolitica","Condition","SNOMED",7375
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,46270383,"Headache caused by drug","Condition","SNOMED",2672
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,4303710,"Infection caused by Entamoeba histolytica","Condition","SNOMED",1943
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,438068,"Disease caused by Enterovirus","Condition","SNOMED",986
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,40483111,"Mental disorder caused by drug","Condition","SNOMED",586
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,36683647,"Injury to skin caused by trauma","Condition","SNOMED",218945
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,442562,"Poisoning","Condition","SNOMED",24680
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,438028,"Poisoning by drug AND/OR medicinal substance","Condition","SNOMED",23290
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,40492401,"Infection of vagina caused by Chlamydia trachomatis","Condition","SNOMED",22866
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,46273592,"Enteritis caused by Yersinia enterocolitica","Condition","SNOMED",7375
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,46270383,"Headache caused by drug","Condition","SNOMED",2672
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,4303710,"Infection caused by Entamoeba histolytica","Condition","SNOMED",1943
+"big6_np_stimulant_ud_to_overdose_1y","outcome",92330,438068,"Disease caused by Enterovirus","Condition","SNOMED",986
+"big6_onc_crc_resection_to_distant_met_3y","target",91813,4248822,"Excisional debridement of burn","Procedure","SNOMED",10611
+"big6_surg_asbo_to_recurrent_sbo_2y","outcome",92805,4214970,"Finding of gastrointestinal tract gas","Condition","SNOMED",8546
+"big6_surg_asbo_to_recurrent_sbo_2y","outcome",92805,4106203,"Gastrointestinal and digestive injury","Condition","SNOMED",8493
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,319826,"Secondary hypertension","Condition","SNOMED",67498
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,43020424,"Hypertensive emergency","Condition","SNOMED",67498
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,4009719,"Fear of hypertension","Condition","SNOMED",25767
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,381290,"Ocular hypertension","Condition","SNOMED",12101
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,4167493,"Pregnancy-induced hypertension","Condition","SNOMED",3646
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,376965,"Hypertensive retinopathy","Condition","SNOMED",1998
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,4311246,"Pre-existing hypertension in obstetric context","Condition","SNOMED",1543
+"big6_surg_psa_to_mace_3y","target",91748,4079750,"Osteoarthritis of knee","Condition","SNOMED",133076
+"big6_surg_psa_to_mace_3y","target",91748,4079749,"Osteoarthritis of hip","Condition","SNOMED",84670
+"big6_surg_psa_to_mace_3y","target",91748,140168,"Psoriasis","Condition","SNOMED",84546
+"big6_surg_psa_to_mace_3y","target",91748,80180,"Osteoarthritis","Condition","SNOMED",60803
+"big6_surg_psa_to_mace_3y","target",91748,80809,"Rheumatoid arthritis","Condition","SNOMED",48871
+"big6_surg_psa_to_mace_3y","target",91748,1075348,"Arthritis of joint of hand","Condition","SNOMED",46550
+"big6_surg_psa_to_mace_3y","target",91748,1075350,"Arthritis of joint of foot","Condition","SNOMED",9636
+"big6_surg_psa_to_mace_3y","target",91748,1075361,"Arthritis of shoulder region joint","Condition","SNOMED",8616
+"big6_surg_psa_to_mace_3y","outcome",965,315296,"Preinfarction syndrome","Condition","SNOMED",14553
+"big6_surg_psa_to_mace_3y","outcome",965,254662,"Pulmonary infarction","Condition","SNOMED",10893
+"big6_surg_psa_to_mace_3y","outcome",965,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"big6_surg_psa_to_mace_3y","outcome",965,4012100,"Fear of death","Condition","SNOMED",2090

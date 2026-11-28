@@ -1,0 +1,158 @@
+test_that("bundled waves (wave1, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
+  waves <- listCatalogueWaves()
+  expect_true(is.data.frame(waves))
+  expect_true(all(c("wave1", "wave1a", "wave1b") %in% waves$wave))
+
+  t1a <- getCatalogueTasks("wave1a")
+  t1b <- getCatalogueTasks("wave1b")
+  t1  <- getCatalogueTasks("wave1")
+  expect_equal(nrow(t1a), 17L)
+  expect_equal(nrow(t1b), 27L)
+  expect_equal(nrow(t1),  44L)
+  expect_length(intersect(t1a$taskId, t1b$taskId), 0L)
+  expect_true(all(c("taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd", "removePriorOutcome") %in% names(t1)))
+
+  # Verified PhenotypeLibrary target cohorts with future look-ahead leakage must NEVER appear as targets in any wave
+  lookaheadIds <- c(36L, 54L, 730L, 748L, 813L, 923L, 930L, 957L, 1021L, 1433L)
+  expect_length(intersect(t1$targetId, lookaheadIds), 0L)
+
+  cohorts <- getCatalogueCohorts("wave1")
+  expect_equal(nrow(cohorts), 62L)
+  expect_true(all(c(t1$targetId, t1$outcomeId) %in% cohorts$cohortId))
+  expect_true(all(nzchar(cohorts$json)))
+  expect_true(all(nzchar(cohorts$sql)))
+
+  # Subsetting by onlyTasks loads only the matching task and its cohorts
+  subTasks <- getCatalogueTasks("wave1a", onlyTasks = "big6_surg_ra_to_ild_3y")
+  expect_equal(nrow(subTasks), 1L)
+  subCoh <- getCatalogueCohorts("wave1a", onlyTasks = "big6_surg_ra_to_ild_3y")
+  expect_equal(sort(subCoh$cohortId), c(858L, 1272L))
+
+  expect_error(getCatalogueTasks("nonexistent_wave"), "Unknown wave")
+  expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
+})
+
+test_that("all 62 wave1 pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+  cohorts <- getCatalogueCohorts("wave1")
+  dialects <- c("spark", "postgresql", "redshift", "snowflake", "bigquery", "sql server", "oracle", "duckdb")
+  for (d in dialects) {
+    for (i in seq_len(nrow(cohorts))) {
+      rendered <- SqlRender::render(
+        cohorts$sql[i],
+        cdm_database_schema = "cdm",
+        vocabulary_database_schema = "cdm",
+        target_database_schema = "scratch",
+        results_database_schema = "scratch",
+        target_cohort_table = "ptc_test",
+        target_cohort_id = cohorts$cohortId[i],
+        warnOnMissingParameters = FALSE
+      )
+      translated <- SqlRender::translate(rendered, targetDialect = d, tempEmulationSchema = "scratch")
+      expect_true(nzchar(translated))
+    }
+  }
+})
+
+test_that("small-cell privacy censoring and assertNoSmallCells gate block uncensored cells and back-calculation", {
+  df <- data.frame(
+    task_id = c("t1", "t2"),
+    population = c(100, 3),
+    events = c(4, 2),
+    event_rate_pct = c(4.0, 66.7),
+    mean_age = c(62.5, 55.0),
+    n_orphan_candidates = c(2L, 1L),
+    stringsAsFactors = FALSE
+  )
+  cens <- PredictionTaskCatalogue:::v3CensorCounts(df, minCellCount = 5L)
+  expect_equal(cens$population, c(100, -5))
+  expect_equal(cens$events, c(-5, -5))
+  expect_true(all(is.na(cens$event_rate_pct)))
+  expect_equal(cens$mean_age[1], 62.5)
+  expect_true(is.na(cens$mean_age[2]))
+  expect_equal(cens$n_orphan_candidates, c(2L, 1L))
+
+  tmpClean <- tempfile(fileext = ".csv")
+  tmpDirty <- tempfile(fileext = ".csv")
+  on.exit(unlink(c(tmpClean, tmpDirty)), add = TRUE)
+  utils::write.csv(cens, tmpClean, row.names = FALSE)
+  utils::write.csv(df, tmpDirty, row.names = FALSE)
+
+  expect_true(assertNoSmallCells(tmpClean, minCellCount = 5L))
+  expect_error(assertNoSmallCells(tmpDirty, minCellCount = 5L), "Privacy gate blocked export")
+})
+
+test_that("end-to-end runCatalogueScreening works on synthetic DuckDB and enforces minCellCount = 5", {
+  skip_if_not_installed("duckdb")
+  skip_if_not_installed("DBI")
+
+  tmpDir <- tempfile("ptc_test_e2e_")
+  dir.create(tmpDir, recursive = TRUE)
+  on.exit(unlink(tmpDir, recursive = TRUE), add = TRUE)
+  dbFile <- file.path(tmpDir, "synthetic_cdm.duckdb")
+
+  con <- DBI::dbConnect(duckdb::duckdb(), dbdir = dbFile)
+  DBI::dbExecute(con, "CREATE SCHEMA cdm; CREATE SCHEMA scratch;")
+  DBI::dbExecute(con, "
+    CREATE TABLE cdm.person (person_id BIGINT, gender_concept_id INT, year_of_birth INT, care_site_id BIGINT);
+    CREATE TABLE cdm.observation_period (observation_period_id BIGINT, person_id BIGINT, observation_period_start_date DATE, observation_period_end_date DATE);
+    CREATE TABLE cdm.condition_occurrence (condition_occurrence_id BIGINT, person_id BIGINT, condition_concept_id INT, condition_start_date DATE, condition_end_date DATE, condition_type_concept_id INT, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.visit_occurrence (visit_occurrence_id BIGINT, person_id BIGINT, visit_concept_id INT, visit_start_date DATE, visit_end_date DATE, care_site_id BIGINT);
+    CREATE TABLE cdm.drug_exposure (drug_exposure_id BIGINT, person_id BIGINT, drug_concept_id INT, drug_exposure_start_date DATE, drug_exposure_end_date DATE, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.procedure_occurrence (procedure_occurrence_id BIGINT, person_id BIGINT, procedure_concept_id INT, procedure_date DATE, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.measurement (measurement_id BIGINT, person_id BIGINT, measurement_concept_id INT, measurement_date DATE, unit_concept_id INT, value_as_number DOUBLE, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.observation (observation_id BIGINT, person_id BIGINT, observation_concept_id INT, observation_date DATE, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.device_exposure (device_exposure_id BIGINT, person_id BIGINT, device_concept_id INT, device_exposure_start_date DATE, visit_occurrence_id BIGINT);
+    CREATE TABLE cdm.death (person_id BIGINT, death_date DATE);
+    CREATE TABLE cdm.concept (concept_id INT, concept_name VARCHAR, domain_id VARCHAR, vocabulary_id VARCHAR, concept_class_id VARCHAR, standard_concept VARCHAR, concept_code VARCHAR, invalid_reason VARCHAR);
+    CREATE TABLE cdm.concept_ancestor (ancestor_concept_id INT, descendant_concept_id INT, min_levels_of_separation INT, max_levels_of_separation INT);
+    CREATE TABLE cdm.concept_relationship (concept_id_1 INT, concept_id_2 INT, relationship_id VARCHAR, invalid_reason VARCHAR);
+  ")
+  DBI::dbExecute(con, "
+    INSERT INTO cdm.concept VALUES
+      (435783, 'Schizophrenia', 'Condition', 'SNOMED', 'Clinical Finding', 'S', '58214004', NULL),
+      (9201,   'Inpatient Visit', 'Visit', 'Visit', 'Visit', 'S', 'IP', NULL),
+      (262,    'Emergency Room and Inpatient Visit', 'Visit', 'Visit', 'Visit', 'S', 'ERIP', NULL);
+    INSERT INTO cdm.concept_ancestor VALUES (435783, 435783, 0, 0), (9201, 9201, 0, 0), (262, 262, 0, 0);
+    INSERT INTO cdm.person
+    SELECT i, CASE WHEN i % 2 = 0 THEN 8532 ELSE 8507 END, 1970 + (i % 15), CASE WHEN i <= 10 THEN 1 ELSE 2 END
+    FROM range(1, 21) t(i);
+    INSERT INTO cdm.observation_period
+    SELECT i, i, DATE '2016-01-01', DATE '2024-12-31' FROM range(1, 21) t(i);
+    INSERT INTO cdm.condition_occurrence
+    SELECT i, i, 435783, DATE '2020-01-15', DATE '2020-01-15', 32817, NULL FROM range(1, 18) t(i);
+    INSERT INTO cdm.visit_occurrence
+    SELECT i, i, 9201, DATE '2020-06-01', DATE '2020-06-05', 1 FROM range(1, 4) t(i);
+  ")
+  DBI::dbDisconnect(con, shutdown = TRUE)
+
+  cd <- DatabaseConnector::createConnectionDetails(dbms = "duckdb", server = dbFile)
+  zipPath <- runCatalogueScreening(
+    connectionDetails    = cd,
+    cdmDatabaseSchema    = "cdm",
+    cohortDatabaseSchema = "scratch",
+    databaseName         = "TEST_DB",
+    outputFolder         = file.path(tmpDir, "out"),
+    wave                 = "wave1a",
+    onlyTasks            = "big6_np_schizophrenia_to_relapse_hosp_1y",
+    minCellCount         = 5L,
+    runOrphanScan        = TRUE,
+    incremental          = TRUE
+  )
+  expect_true(file.exists(zipPath))
+  expect_match(basename(zipPath), "^PredictionTaskCatalogue_wave1a_TEST_DB_\\d{8}\\.zip$")
+
+  unzDir <- file.path(tmpDir, "unz")
+  utils::unzip(zipPath, exdir = unzDir)
+  csvs <- list.files(unzDir, "\\.csv$", full.names = TRUE)
+  expect_true(all(c("summary_v3.csv", "cohort_counts_v3.csv", "run_metadata.csv") %in% basename(csvs)))
+  expect_true(assertNoSmallCells(csvs, minCellCount = 5L))
+
+  sm <- utils::read.csv(file.path(unzDir, "summary_v3.csv"), stringsAsFactors = FALSE)
+  expect_equal(sm$population[1], 17)
+  expect_equal(sm$events[1], -5)
+  expect_true(is.na(sm$event_rate_pct[1]))
+
+  cc <- utils::read.csv(file.path(unzDir, "cohort_counts_v3.csv"), stringsAsFactors = FALSE)
+  expect_equal(cc$cohort_subjects[cc$cohort_id == 571], 17)
+  expect_equal(cc$cohort_subjects[cc$cohort_id == 23], -5)
+})

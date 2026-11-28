@@ -1,0 +1,289 @@
+task_id,domain,concept_id,concept_name,pct_m365_m31,pct_m30_m1,pct_day0,pct_p1_p30,any_n
+N19,Condition,320128,Essential hypertension,42.2,23.4,40.7,13.1,172
+N19,Condition,432867,Hyperlipidemia,31.9,16.4,26.4,10.9,133
+N19,Condition,3654548,Nicotine dependence in remission,18.2,11.2,22.2,7.6,85
+N19,Condition,440417,Pulmonary embolism,0.0,0.0,22.2,3.0,73
+N19,Condition,442019,Complication of procedure,13.7,2.7,19.5,5.5,110
+N19,Drug_ATC4,21601195,Electrolyte solutions,85.7,74.5,67.8,97.0,329
+N19,Drug_ATC4,21601179,Salt solutions,85.7,74.2,65.7,96.0,329
+N19,Drug_ATC4,21600972,Heparin group,82.4,65.7,62.9,93.0,326
+N19,Drug_ATC4,21600885,Sodium,84.8,69.9,58.1,90.9,329
+N21,Condition,201826,Type 2 diabetes mellitus,55.2,36.4,80.0,23.6,160
+N21,Condition,320128,Essential hypertension,33.9,24.8,55.8,18.2,116
+N21,Condition,432867,Hyperlipidemia,25.5,15.8,47.9,11.5,103
+N21,Condition,440649,Primary malignant neoplasm of head of pancreas,0.0,0.0,43.6,9.7,75
+N21,Condition,199754,Primary malignant neoplasm of pancreas,0.0,0.0,40.0,9.1,72
+N21,Drug_ATC4,21601195,Electrolyte solutions,51.5,36.4,58.8,92.1,162
+N21,Drug_ATC4,21604255,Natural opium alkaloids,33.3,24.2,49.7,73.9,151
+N21,Drug_ATC4,21601179,Salt solutions,50.3,35.8,49.1,88.5,161
+N21,Drug_ATC4,21600728,"Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",42.4,34.5,48.5,70.9,147
+N24,Condition,4001171,Liver cell carcinoma,0.0,0.0,100.0,14.8,142
+N24,Condition,4064161,Cirrhosis of liver,30.3,10.6,52.1,9.2,90
+N24,Condition,192680,Portal hypertension,31.7,9.2,43.0,7.7,85
+N24,Condition,196463,Alcoholic cirrhosis,28.2,10.6,41.5,11.3,65
+N24,Condition,201826,Type 2 diabetes mellitus,27.5,7.7,40.8,10.6,62
+N24,Drug_ATC4,21601195,Electrolyte solutions,60.6,24.6,70.4,93.7,141
+N24,Drug_ATC4,21601179,Salt solutions,60.6,23.9,67.6,92.3,141
+N24,Drug_ATC4,21600885,Sodium,59.2,23.9,66.2,90.8,141
+N24,Drug_ATC4,21600565,Osmotically acting laxatives,50.0,19.0,46.5,82.4,130
+N26b,Condition,437233,Multiple myeloma,0.0,0.0,100.0,26.5,34
+N26b,Condition,432867,Hyperlipidemia,23.5,5.9,38.2,11.8,19
+N26b,Condition,201826,Type 2 diabetes mellitus,20.6,11.8,32.4,11.8,12
+N26b,Condition,4002359,Monoclonal gammopathy (clinical),47.1,23.5,29.4,20.6,26
+N26b,Condition,319835,Congestive heart failure,20.6,0.0,29.4,11.8,10
+N26b,Drug_ATC4,21601195,Electrolyte solutions,55.9,32.4,58.8,94.1,34
+N26b,Drug_ATC4,21604343,Anilides,61.8,29.4,55.9,73.5,33
+N26b,Drug_ATC4,21601179,Salt solutions,55.9,29.4,52.9,94.1,34
+N26b,Drug_ATC4,21600885,Sodium,55.9,26.5,52.9,88.2,34
+N43,Condition,320128,Essential hypertension,54.6,20.6,42.3,12.4,63
+N43,Condition,432867,Hyperlipidemia,39.2,18.6,36.1,15.5,47
+N43,Condition,197320,Acute kidney injury,37.1,10.3,27.8,3.1,53
+N43,Condition,3654548,Nicotine dependence in remission,22.7,7.2,22.7,2.1,26
+N43,Condition,201826,Type 2 diabetes mellitus,18.6,10.3,20.6,4.1,25
+N43,Drug_ATC4,21601195,Electrolyte solutions,83.5,47.4,58.8,94.8,97
+N43,Drug_ATC4,21601179,Salt solutions,83.5,47.4,55.7,92.8,97
+N43,Drug_ATC4,21605126,Other ophthalmologicals,77.3,41.2,55.7,81.4,94
+N43,Drug_ATC4,21600972,Heparin group,78.4,39.2,54.6,84.5,95
+N45,Condition,140352,"Acute myeloid leukemia, disease",0.0,0.0,98.1,17.3,51
+N45,Condition,320128,Essential hypertension,38.5,17.3,46.2,9.6,32
+N45,Condition,432867,Hyperlipidemia,42.3,9.6,46.2,13.5,30
+N45,Condition,437663,Fever,32.7,3.8,38.5,13.5,29
+N45,Condition,432870,Thrombocytopenic disorder,26.9,9.6,36.5,0.0,25
+N45,Drug_ATC4,21601195,Electrolyte solutions,76.9,40.4,71.2,96.2,51
+N45,Drug_ATC4,21601179,Salt solutions,76.9,40.4,69.2,96.2,51
+N45,Drug_ATC4,21600885,Sodium,76.9,38.5,65.4,90.4,51
+N45,Drug_ATC4,21604343,Anilides,78.8,34.6,50.0,76.9,51
+N01,Condition,438120,Opioid dependence,0.0,0.0,34.0,4.4,269
+N01,Condition,438130,Harmful pattern of use of opioid,0.0,0.0,31.7,3.0,245
+N01,Condition,436096,Chronic pain,17.6,9.0,25.5,6.8,283
+N01,Condition,320128,Essential hypertension,21.6,10.7,25.0,7.0,262
+N01,Condition,437264,Tobacco dependence syndrome,13.1,5.7,18.9,4.4,199
+N01,Drug_ATC4,21601195,Electrolyte solutions,59.7,37.2,49.2,71.4,670
+N01,Drug_ATC4,21604255,Natural opium alkaloids,63.0,38.5,49.0,58.3,634
+N01,Drug_ATC4,21601179,Salt solutions,59.6,36.9,47.8,69.3,667
+N01,Drug_ATC4,21600885,Sodium,57.8,35.4,45.4,64.5,665
+N05,Condition,4282096,"Major depression, single episode",0.0,0.0,93.3,7.6,502
+N05,Condition,432867,Hyperlipidemia,44.4,13.6,51.9,8.4,348
+N05,Condition,201826,Type 2 diabetes mellitus,31.5,12.3,39.2,6.0,236
+N05,Condition,764123,Atherosclerosis of coronary artery without angina pectoris,23.7,11.2,38.2,5.6,246
+N05,Condition,3654548,Nicotine dependence in remission,24.1,10.3,38.1,4.9,251
+N05,Drug_ATC4,21601195,Electrolyte solutions,77.2,37.5,62.7,92.4,535
+N05,Drug_ATC4,21601179,Salt solutions,76.9,37.1,60.4,91.6,535
+N05,Drug_ATC4,21600885,Sodium,76.3,36.8,58.8,89.9,535
+N05,Drug_ATC4,21604343,Anilides,72.6,33.8,51.1,76.7,527
+N08,Condition,320128,Essential hypertension,70.8,37.3,70.8,15.9,944
+N08,Condition,192671,Gastrointestinal hemorrhage,0.8,0.0,47.4,3.8,477
+N08,Condition,434894,Acute posthemorrhagic anemia,7.8,5.6,45.8,3.8,494
+N08,Condition,432867,Hyperlipidemia,32.1,17.7,37.4,7.9,494
+N08,Condition,197320,Acute kidney injury,22.3,10.1,29.1,5.7,455
+N08,Drug_ATC4,21601195,Electrolyte solutions,71.9,48.0,66.1,94.4,966
+N08,Drug_ATC4,21601179,Salt solutions,71.6,47.9,63.7,93.0,966
+N08,Drug_ATC4,21600885,Sodium,70.3,46.3,60.7,86.2,966
+N08,Drug_ATC4,21600095,Proton pump inhibitors,41.8,27.5,58.1,85.8,916
+N13,Condition,320128,Essential hypertension,1.9,37.4,36.7,8.5,2279
+N13,Condition,432867,Hyperlipidemia,0.7,27.7,27.2,5.4,1743
+N13,Condition,201826,Type 2 diabetes mellitus,1.0,17.5,17.6,4.3,1053
+N13,Condition,197320,Acute kidney injury,0.3,13.2,14.7,3.4,1156
+N13,Condition,313217,Atrial fibrillation,0.3,11.6,12.7,3.1,805
+N13,Drug_ATC4,21601195,Electrolyte solutions,2.3,93.5,62.9,81.4,4888
+N13,Drug_ATC4,21601179,Salt solutions,2.2,92.7,60.8,78.9,4879
+N13,Drug_ATC4,21600885,Sodium,2.2,89.7,56.2,71.2,4842
+N13,Drug_ATC4,21604343,Anilides,3.3,78.8,50.0,65.2,4670
+N17b,Condition,4060424,"Mental disorders during pregnancy, childbirth and the puerperium",0.0,0.0,52.2,7.8,48
+N17b,Condition,440383,Depressive disorder,0.0,0.0,33.3,2.2,31
+N17b,Condition,4282096,"Major depression, single episode",0.0,0.0,28.9,0.0,26
+N17b,Condition,442077,Anxiety disorder,2.2,1.1,26.7,1.1,25
+N17b,Condition,444094,Finding related to pregnancy,22.2,17.8,23.3,3.3,43
+N17b,Drug_ATC4,21604343,Anilides,62.2,45.6,34.4,45.6,88
+N17b,Drug_ATC4,21601195,Electrolyte solutions,53.3,37.8,25.6,33.3,83
+N17b,Drug_ATC4,21601179,Salt solutions,51.1,37.8,24.4,31.1,83
+N17b,Drug_ATC4,21600533,"Softeners, emollients",58.9,43.3,22.2,27.8,90
+N52,Condition,377091,Seizure,0.0,0.0,67.7,6.2,109
+N52,Condition,320128,Essential hypertension,59.0,18.0,52.8,9.3,118
+N52,Condition,432867,Hyperlipidemia,47.8,14.3,42.9,6.2,100
+N52,Condition,201826,Type 2 diabetes mellitus,36.6,18.0,33.5,5.0,74
+N52,Condition,434056,Late effects of cerebrovascular disease,9.9,5.0,24.2,1.2,52
+N52,Drug_ATC4,21601195,Electrolyte solutions,83.9,44.7,62.1,90.1,161
+N52,Drug_ATC4,21601179,Salt solutions,83.9,44.1,61.5,89.4,161
+N52,Drug_ATC4,21600885,Sodium,83.2,42.2,59.0,82.6,161
+N52,Drug_ATC4,21605126,Other ophthalmologicals,81.4,40.4,49.7,72.7,160
+N54,Condition,436073,Psychotic disorder,0.0,0.0,29.9,2.2,342
+N54,Condition,320128,Essential hypertension,22.2,11.6,29.1,8.5,447
+N54,Condition,4273391,Suicidal thoughts,10.9,11.5,21.1,5.1,370
+N54,Condition,432590,Delusional disorder,0.0,0.0,18.9,1.6,222
+N54,Condition,201826,Type 2 diabetes mellitus,12.2,6.0,15.6,3.8,224
+N54,Drug_ATC4,21604343,Anilides,40.1,22.2,36.5,47.2,901
+N54,Drug_ATC4,21604565,Benzodiazepine derivatives,29.9,20.0,32.0,42.6,790
+N54,Drug_ATC4,21604304,Salicylic acid and derivatives,29.3,19.0,27.8,30.5,652
+N54,Drug_ATC4,21601195,Electrolyte solutions,38.9,22.5,26.2,41.9,728
+N57,Condition,200528,Ascites,0.0,0.0,58.6,10.6,479
+N57,Condition,192680,Portal hypertension,25.0,8.4,43.7,10.3,462
+N57,Condition,196463,Alcoholic cirrhosis,25.1,10.2,41.6,9.3,365
+N57,Condition,320128,Essential hypertension,32.4,11.9,36.3,8.6,414
+N57,Condition,201826,Type 2 diabetes mellitus,21.6,10.8,32.2,8.7,303
+N57,Drug_ATC4,21601195,Electrolyte solutions,67.0,32.8,63.0,93.4,803
+N57,Drug_ATC4,21601179,Salt solutions,66.6,31.8,60.1,90.6,803
+N57,Drug_ATC4,21600885,Sodium,65.5,30.7,56.9,85.6,801
+N57,Drug_ATC4,21600095,Proton pump inhibitors,48.4,23.2,47.3,69.2,676
+N60,Condition,317009,Asthma,32.6,21.8,47.4,5.5,370
+N60,Condition,45768910,Uncomplicated asthma,19.1,17.6,37.0,6.3,268
+N60,Condition,320128,Essential hypertension,30.4,14.3,33.7,6.0,312
+N60,Condition,432867,Hyperlipidemia,16.1,6.4,21.6,4.0,193
+N60,Condition,318800,Gastroesophageal reflux disease,12.2,6.9,17.6,3.1,162
+N60,Drug_ATC4,21603255,Selective beta-2-adrenoreceptor agonists,40.7,22.8,51.1,39.9,532
+N60,Drug_ATC4,21604343,Anilides,43.5,22.1,49.6,59.2,602
+N60,Drug_ATC4,21601195,Electrolyte solutions,46.2,22.7,48.3,62.9,528
+N60,Drug_ATC4,21601179,Salt solutions,44.0,21.3,46.6,60.2,519
+N62b,Condition,193782,End-stage renal disease,27.0,43.2,37.8,8.1,30
+N62b,Condition,44782690,Chronic kidney disease stage 5 due to hypertension,32.4,37.8,29.7,8.1,25
+N62b,Condition,199991,Disorder of transplanted kidney,37.8,54.1,13.5,8.1,30
+N62b,Condition,432867,Hyperlipidemia,24.3,24.3,13.5,2.7,17
+N62b,Condition,442019,Complication of procedure,21.6,16.2,13.5,2.7,17
+N62b,Drug_ATC4,21601179,Salt solutions,64.9,64.9,81.1,89.2,37
+N62b,Drug_ATC4,21601195,Electrolyte solutions,64.9,64.9,81.1,89.2,37
+N62b,Drug_ATC4,21600885,Sodium,62.2,62.2,64.9,75.7,37
+N62b,Drug_ATC4,21601154,Solutions for parenteral nutrition,51.4,54.1,62.2,56.8,36
+N64b,Condition,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft",0.0,0.0,96.3,18.3,79
+N64b,Condition,434814,Late effect of medical and surgical care complication,17.1,11.0,75.6,17.1,67
+N64b,Condition,435149,Complication of internal device,12.2,7.3,68.3,14.6,64
+N64b,Condition,320128,Essential hypertension,43.9,26.8,56.1,19.5,58
+N64b,Condition,432867,Hyperlipidemia,17.1,11.0,26.8,9.8,31
+N64b,Drug_ATC4,21604255,Natural opium alkaloids,64.6,50.0,70.7,95.1,82
+N64b,Drug_ATC4,21601195,Electrolyte solutions,67.1,48.8,70.7,91.5,82
+N64b,Drug_ATC4,21601179,Salt solutions,67.1,46.3,69.5,90.2,82
+N64b,Drug_ATC4,21600885,Sodium,64.6,43.9,64.6,86.6,82
+N65,Condition,320128,Essential hypertension,35.1,7.6,31.5,8.2,248
+N65,Condition,432867,Hyperlipidemia,28.5,5.4,28.3,5.0,204
+N65,Condition,43531681,Acute deep vein thrombosis of lower limb,16.9,0.0,24.9,1.6,168
+N65,Condition,201826,Type 2 diabetes mellitus,25.3,6.6,23.9,6.4,162
+N65,Condition,197320,Acute kidney injury,27.3,3.2,21.1,4.0,207
+N65,Drug_ATC4,21601195,Electrolyte solutions,74.1,18.5,51.8,85.1,480
+N65,Drug_ATC4,21601179,Salt solutions,73.9,18.1,48.4,83.5,479
+N65,Drug_ATC4,21600885,Sodium,72.5,17.1,44.8,78.5,475
+N65,Drug_ATC4,21600972,Heparin group,69.7,15.5,44.6,78.9,470
+SAR-043r,Condition,193782,End-stage renal disease,12.5,27.4,30.6,16.3,363
+SAR-043r,Condition,201826,Type 2 diabetes mellitus,37.9,25.8,19.7,8.4,325
+SAR-043r,Condition,432867,Hyperlipidemia,41.2,30.5,18.9,10.1,375
+SAR-043r,Condition,45768812,Anemia in chronic kidney disease,32.5,24.9,18.9,8.6,340
+SAR-043r,Condition,43531578,Chronic kidney disease due to type 2 diabetes mellitus,17.7,7.4,17.3,4.0,153
+SAR-043r,Drug_ATC4,21601195,Electrolyte solutions,72.7,72.7,72.7,90.1,592
+SAR-043r,Drug_ATC4,21601179,Salt solutions,72.1,72.6,71.5,89.4,592
+SAR-043r,Drug_ATC4,21605126,Other ophthalmologicals,68.5,69.4,67.5,86.2,590
+SAR-043r,Drug_ATC4,21600972,Heparin group,67.3,66.3,60.4,82.0,587
+SAR-265,Condition,197320,Acute kidney injury,0.0,0.0,97.5,5.0,39
+SAR-265,Condition,320128,Essential hypertension,25.0,62.5,55.0,10.0,28
+SAR-265,Condition,42537748,Acquired absence of organ,0.0,10.0,45.0,7.5,21
+SAR-265,Condition,435796,Dehydration,2.5,2.5,42.5,12.5,22
+SAR-265,Condition,432867,Hyperlipidemia,15.0,45.0,32.5,5.0,20
+SAR-265,Drug_ATC4,21601195,Electrolyte solutions,27.5,100.0,55.0,97.5,40
+SAR-265,Drug_ATC4,21601179,Salt solutions,27.5,100.0,55.0,92.5,40
+SAR-265,Drug_ATC4,21600972,Heparin group,17.5,100.0,52.5,85.0,40
+SAR-265,Drug_ATC4,21600885,Sodium,27.5,95.0,52.5,87.5,40
+N09,Condition,4285717,SLE glomerulonephritis syndrome,0.0,0.0,100.0,13.8,29
+N09,Condition,197320,Acute kidney injury,13.8,0.0,44.8,6.9,16
+N09,Condition,320128,Essential hypertension,13.8,0.0,31.0,6.9,12
+N09,Condition,44782429,Chronic kidney disease due to hypertension,6.9,0.0,27.6,3.4,8
+N09,Condition,432867,Hyperlipidemia,13.8,0.0,20.7,6.9,10
+N09,Drug_ATC4,21604343,Anilides,55.2,6.9,58.6,89.7,28
+N09,Drug_ATC4,21601195,Electrolyte solutions,48.3,0.0,55.2,93.1,27
+N09,Drug_ATC4,21601179,Salt solutions,48.3,0.0,51.7,93.1,27
+N09,Drug_ATC4,21602728,Glucocorticoids,48.3,0.0,48.3,72.4,22
+N22,Condition,196360,Primary malignant neoplasm of urinary bladder,0.0,0.0,44.2,2.3,20
+N22,Condition,432867,Hyperlipidemia,39.5,18.6,37.2,4.7,24
+N22,Condition,198985,Primary malignant neoplasm of kidney,0.0,0.0,34.9,2.3,15
+N22,Condition,197320,Acute kidney injury,30.2,23.3,32.6,4.7,23
+N22,Condition,320128,Essential hypertension,39.5,20.9,30.2,4.7,25
+N22,Drug_ATC4,21604343,Anilides,69.8,48.8,69.8,76.7,43
+N22,Drug_ATC4,21601195,Electrolyte solutions,69.8,48.8,67.4,81.4,43
+N22,Drug_ATC4,21601179,Salt solutions,69.8,48.8,67.4,79.1,43
+N22,Drug_ATC4,21600885,Sodium,69.8,46.5,67.4,74.4,43
+N32,Condition,4173824,B-cell chronic lymphocytic leukemia variant,16.4,38.3,11.7,10.2,66
+N32,Condition,320128,Essential hypertension,20.3,35.2,10.2,14.8,60
+N32,Condition,432867,Hyperlipidemia,16.4,28.9,7.8,14.8,54
+N32,Condition,138379,"Chronic lymphoid leukemia, disease",23.4,36.7,7.0,16.4,59
+N32,Condition,201826,Type 2 diabetes mellitus,9.4,22.7,4.7,8.6,36
+N32,Drug_ATC4,21601195,Electrolyte solutions,43.0,72.7,87.5,89.1,128
+N32,Drug_ATC4,21601179,Salt solutions,43.0,72.7,85.9,87.5,128
+N32,Drug_ATC4,21600885,Sodium,42.2,71.9,60.9,76.6,127
+N32,Drug_ATC4,21602728,Glucocorticoids,10.2,33.6,56.3,53.1,91
+N33b,Condition,4162253,Primary malignant neoplasm of breast,78.8,15.4,53.8,11.5,49
+N33b,Condition,320128,Essential hypertension,44.2,7.7,40.4,7.7,25
+N33b,Condition,438112,Neoplastic disease,34.6,3.8,34.6,9.6,30
+N33b,Condition,436096,Chronic pain,36.5,3.8,32.7,9.6,31
+N33b,Condition,254061,Pleural effusion,21.2,1.9,23.1,3.8,18
+N33b,Drug_ATC4,21604255,Natural opium alkaloids,71.2,23.1,57.7,67.3,45
+N33b,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,59.6,15.4,44.2,51.9,45
+N33b,Drug_ATC4,21601195,Electrolyte solutions,82.7,23.1,42.3,86.5,52
+N33b,Drug_ATC4,21601179,Salt solutions,82.7,23.1,40.4,86.5,52
+N59,Condition,193688,Clostridioides difficile infection,36.9,42.0,76.8,12.0,446
+N59,Condition,320128,Essential hypertension,38.7,22.3,34.7,12.0,304
+N59,Condition,432867,Hyperlipidemia,36.6,20.6,33.3,9.1,277
+N59,Condition,197320,Acute kidney injury,38.3,18.5,27.4,8.7,331
+N59,Condition,319835,Congestive heart failure,23.3,12.0,25.1,5.9,198
+N59,Drug_ATC4,21601195,Electrolyte solutions,84.0,78.9,59.4,95.6,574
+N59,Drug_ATC4,21601179,Salt solutions,83.6,78.2,56.4,93.0,574
+N59,Drug_ATC4,21600885,Sodium,82.8,74.0,51.4,84.3,574
+N59,Drug_ATC4,21605126,Other ophthalmologicals,79.4,71.1,46.3,83.8,566
+SAR-013r,Condition,320128,Essential hypertension,72.3,32.9,71.4,11.1,342
+SAR-013r,Condition,432867,Hyperlipidemia,35.3,19.2,44.3,7.6,210
+SAR-013r,Condition,376713,Cerebral hemorrhage,0.0,0.0,38.8,0.9,133
+SAR-013r,Condition,376690,Cerebral edema,2.6,5.8,26.8,2.3,106
+SAR-013r,Condition,201826,Type 2 diabetes mellitus,24.2,9.6,26.5,4.7,120
+SAR-013r,Drug_ATC4,21601195,Electrolyte solutions,69.4,36.4,67.3,90.7,340
+SAR-013r,Drug_ATC4,21601179,Salt solutions,69.4,36.4,66.2,89.8,340
+SAR-013r,Drug_ATC4,21600885,Sodium,68.2,35.6,63.0,84.0,340
+SAR-013r,Drug_ATC4,21604343,Anilides,63.3,32.4,54.5,74.6,333
+SAR-015,Condition,313217,Atrial fibrillation,0.0,0.0,84.2,10.4,1578
+SAR-015,Condition,320128,Essential hypertension,69.0,36.8,66.9,12.1,1839
+SAR-015,Condition,432867,Hyperlipidemia,31.8,18.1,47.8,8.7,1111
+SAR-015,Condition,201826,Type 2 diabetes mellitus,19.7,10.4,26.8,5.3,583
+SAR-015,Condition,319835,Congestive heart failure,11.4,6.0,26.3,5.2,568
+SAR-015,Drug_ATC4,21601195,Electrolyte solutions,62.5,40.3,66.9,88.4,1827
+SAR-015,Drug_ATC4,21601179,Salt solutions,62.0,39.9,64.9,85.9,1825
+SAR-015,Drug_ATC4,21600885,Sodium,60.6,38.3,61.7,79.9,1822
+SAR-015,Drug_ATC4,21604304,Salicylic acid and derivatives,48.9,29.3,50.5,64.0,1609
+SAR-045r,Condition,434610,Hyperkalemia,0.0,0.0,100.0,5.6,623
+SAR-045r,Condition,197320,Acute kidney injury,58.7,19.3,65.7,11.2,546
+SAR-045r,Condition,319835,Congestive heart failure,45.1,17.7,49.1,10.1,377
+SAR-045r,Condition,201826,Type 2 diabetes mellitus,45.6,17.2,46.2,9.8,357
+SAR-045r,Condition,432867,Hyperlipidemia,48.8,17.7,46.1,10.3,414
+SAR-045r,Drug_ATC4,21601195,Electrolyte solutions,85.6,42.9,60.4,93.4,622
+SAR-045r,Drug_ATC4,21601179,Salt solutions,85.1,42.5,54.3,92.3,622
+SAR-045r,Drug_ATC4,21600885,Sodium,84.1,41.4,50.4,86.4,622
+SAR-045r,Drug_ATC4,21604304,Salicylic acid and derivatives,68.1,30.0,46.5,61.8,543
+SAR-071,Condition,81893,Ulcerative colitis,17.5,20.6,7.5,5.9,110
+SAR-071,Condition,320128,Essential hypertension,8.8,12.8,7.2,1.3,66
+SAR-071,Condition,432867,Hyperlipidemia,5.6,7.5,5.9,1.3,45
+SAR-071,Condition,201606,Crohn's disease,20.9,12.5,5.3,5.9,105
+SAR-071,Condition,195585,Crohn's disease of small intestine,9.1,9.1,5.3,0.0,59
+SAR-071,Drug_ATC4,21601195,Electrolyte solutions,55.3,71.6,93.8,95.6,319
+SAR-071,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,47.5,62.2,93.4,87.5,319
+SAR-071,Drug_ATC4,21604255,Natural opium alkaloids,38.4,46.6,92.2,88.8,319
+SAR-071,Drug_ATC4,21605126,Other ophthalmologicals,48.4,64.1,91.9,82.2,319
+SAR-081r,Condition,80502,Osteoporosis,82.0,20.0,74.0,8.0,48
+SAR-081r,Condition,434500,Closed fracture of neck of femur,0.0,0.0,52.0,0.0,26
+SAR-081r,Condition,320128,Essential hypertension,50.0,4.0,38.0,2.0,29
+SAR-081r,Condition,432867,Hyperlipidemia,44.0,14.0,32.0,4.0,30
+SAR-081r,Condition,436247,Closed fracture of midcervical section of femur,0.0,0.0,32.0,2.0,16
+SAR-081r,Drug_ATC4,21604343,Anilides,74.0,24.0,64.0,86.0,50
+SAR-081r,Drug_ATC4,21604255,Natural opium alkaloids,52.0,14.0,62.0,84.0,48
+SAR-081r,Drug_ATC4,21601195,Electrolyte solutions,84.0,28.0,56.0,90.0,50
+SAR-081r,Drug_ATC4,21601179,Salt solutions,84.0,26.0,56.0,86.0,50
+SAR-091,Condition,373995,Delirium,0.0,0.0,91.0,2.0,362
+SAR-091,Condition,320128,Essential hypertension,45.0,16.8,43.7,6.0,246
+SAR-091,Condition,432867,Hyperlipidemia,41.2,19.1,41.7,4.5,235
+SAR-091,Condition,197320,Acute kidney injury,29.4,11.3,31.9,3.5,202
+SAR-091,Condition,81902,Urinary tract infectious disease,28.4,12.1,31.4,2.8,208
+SAR-091,Drug_ATC4,21601195,Electrolyte solutions,75.9,41.7,52.3,95.0,398
+SAR-091,Drug_ATC4,21601179,Salt solutions,75.1,41.5,49.2,92.0,398
+SAR-091,Drug_ATC4,21604343,Anilides,68.6,38.2,47.2,76.9,393
+SAR-091,Drug_ATC4,21600885,Sodium,74.4,40.2,46.0,85.4,397
+SAR-108r,Condition,313217,Atrial fibrillation,58.7,32.0,66.1,13.7,347
+SAR-108r,Condition,434894,Acute posthemorrhagic anemia,13.7,8.2,58.4,4.6,269
+SAR-108r,Condition,192671,Gastrointestinal hemorrhage,0.0,0.2,57.5,3.8,246
+SAR-108r,Condition,319835,Congestive heart failure,42.8,22.1,50.7,10.6,269
+SAR-108r,Condition,432867,Hyperlipidemia,44.5,22.4,47.8,9.6,275
+SAR-108r,Drug_ATC4,21601195,Electrolyte solutions,77.9,51.7,59.1,96.4,416
+SAR-108r,Drug_ATC4,21600095,Proton pump inhibitors,46.9,29.3,57.2,87.7,396
+SAR-108r,Drug_ATC4,21601179,Salt solutions,77.6,50.7,56.5,95.9,416
+SAR-108r,Drug_ATC4,21600885,Sodium,77.2,49.8,53.8,92.5,416

@@ -1,0 +1,406 @@
+task_id,role,cohort_id,concept_id,concept_name,vocabulary_id,domain_id,sample_source_vals,n_persons,pct_of_sample
+mimic_acs_discharge_to_readmit_30d,target,1001,314666,Old myocardial infarction,SNOMED,Condition,"412, I252",9841,48.82
+mimic_acs_discharge_to_readmit_30d,target,1001,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,I214,3728,18.49
+mimic_acs_discharge_to_readmit_30d,target,1001,444406,Acute subendocardial infarction,SNOMED,Condition,"41072, 41070, 41071",3423,16.98
+mimic_acs_discharge_to_readmit_30d,target,1001,37309626,Myocardial infarction due to demand ischemia,SNOMED,Condition,I21A1,1938,9.61
+mimic_acs_discharge_to_readmit_30d,target,1001,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,"I2119, I213, I2129, I2109",782,3.88
+mimic_acs_discharge_to_readmit_30d,target,1001,312327,Acute myocardial infarction,SNOMED,Condition,"41082, 41092, I219, 41090, 41091, 41081",750,3.72
+mimic_acs_discharge_to_readmit_30d,target,1001,438170,Acute myocardial infarction of inferior wall,SNOMED,Condition,"41042, 41041, 41040",360,1.79
+mimic_acs_discharge_to_readmit_30d,target,1001,434376,Acute myocardial infarction of anterior wall,SNOMED,Condition,"41012, 41010, 41011",297,1.47
+mimic_acs_discharge_to_readmit_30d,target,1001,46270163,Acute ST segment elevation myocardial infarction due to right coronary artery occlusion,SNOMED,Condition,I2111,107,0.53
+mimic_acs_discharge_to_readmit_30d,target,1001,43020460,Acute ST segment elevation myocardial infarction involving left anterior descending coronary artery,SNOMED,Condition,I2102,103,0.51
+mimic_acs_discharge_to_readmit_30d,outcome,1002,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT OBSERVATION, OBSERVATION ADMIT, EW EMER., DIRECT EMER., URGENT",2184,71.79
+mimic_acs_discharge_to_readmit_30d,outcome,1002,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., EW EMER., DIRECT OBSERVATION, URGENT, SURGICAL SAME DAY ADMISSION,",858,28.21
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,196463,Alcoholic cirrhosis,SNOMED,Condition,"5712, K7030, K7031",2984,44.14
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,194692,Cirrhosis - non-alcoholic,SNOMED,Condition,5715,1939,28.68
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4064161,Cirrhosis of liver,SNOMED,Condition,"K7469, K7460",1782,26.36
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,46269816,Ascites due to alcoholic cirrhosis,SNOMED,Condition,K7031,930,13.76
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,192675,Biliary cirrhosis,SNOMED,Condition,"K745, 5716",107,1.58
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4135822,Primary biliary cholangitis,SNOMED,Condition,K743,95,1.41
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4046016,Toxic cirrhosis,SNOMED,Condition,K717,5,0.07
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4046123,Secondary biliary cirrhosis,SNOMED,Condition,K744,-5,0.06
+mimic_cirrhosis_discharge_to_readmit_30d,outcome,1004,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, DIRECT EMER., EW EMER., URGENT, DIRECT OBSERVATION",1089,74.23
+mimic_cirrhosis_discharge_to_readmit_30d,outcome,1004,9201,Inpatient Visit,Visit,Visit,"SURGICAL SAME DAY ADMISSION, EW EMER., DIRECT EMER., URGENT, ELECTIVE, DIRECT OB",378,25.77
+mimic_admit_to_mort_30d,target,1005,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT EMER., ELECTIVE, URGENT, OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, ",15372,61.49
+mimic_admit_to_mort_30d,target,1005,9201,Inpatient Visit,Visit,Visit,"URGENT, OBSERVATION ADMIT, ELECTIVE, DIRECT EMER., EW EMER., DIRECT OBSERVATION,",9629,38.52
+mimic_admit_to_mort_30d,outcome,1006,32817,EHR,OMOP,Death,,3573,71.46
+mimic_admit_to_mort_30d,outcome,1006,32879,Registry,OMOP,Death,,1427,28.54
+mimic_ed_to_mort_30d,target,1007,9203,Emergency Room Visit,Visit,Visit,ED,15955,63.82
+mimic_ed_to_mort_30d,target,1007,262,Emergency Room and Inpatient Visit,Visit,Visit,"EW EMER., DIRECT EMER., OBSERVATION ADMIT, DIRECT OBSERVATION, ELECTIVE, URGENT",9057,36.23
+mimic_ed_to_mort_30d,outcome,1008,32817,EHR,OMOP,Death,,3130,62.6
+mimic_ed_to_mort_30d,outcome,1008,32879,Registry,OMOP,Death,,1870,37.4
+mimic_sepsis_discharge_to_readmit_30d,target,1009,132797,Sepsis,SNOMED,Condition,"A4189, 99591, A419, 0388, R6520, 0389, T8144XA, T8144XD",10921,74.48
+mimic_sepsis_discharge_to_readmit_30d,target,1009,196236,Septic shock,SNOMED,Condition,"R6521, 78552",4645,31.68
+mimic_sepsis_discharge_to_readmit_30d,target,1009,37394658,Severe sepsis,SNOMED,Condition,99592,3094,21.1
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40487064,Sepsis caused by Escherichia coli,SNOMED,Condition,"03842, A4151",1755,11.97
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40493038,Sepsis caused by Gram negative bacteria,SNOMED,Condition,"A4150, A4159, 03840, 03849",942,6.42
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40491960,Sepsis caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,"A4101, 03812, A4102",813,5.54
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40489908,Sepsis caused by Streptococcus,SNOMED,Condition,"A408, 0380, A409",654,4.46
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40489907,Sepsis caused by Staphylococcus aureus,SNOMED,Condition,03811,369,2.52
+mimic_sepsis_discharge_to_readmit_30d,target,1009,46269946,Sepsis caused by Enterococcus,SNOMED,Condition,A4181,291,1.98
+mimic_sepsis_discharge_to_readmit_30d,target,1009,40487059,Sepsis caused by Staphylococcus,SNOMED,Condition,"03819, 03810, A411, A412",258,1.76
+mimic_sepsis_discharge_to_readmit_30d,outcome,1010,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT OBSERVATION, EW EMER., ELECTIVE, URGENT, DIRECT EMER., OBSERVATION ADMIT",2314,78.81
+mimic_sepsis_discharge_to_readmit_30d,outcome,1010,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., SURGICAL SAME DAY ADMISSION, DIRECT OBSERVATION, ELECTIVE, EW EMER",622,21.19
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,255848,Pneumonia,SNOMED,Condition,"4848, J189, J168, J17, 4838, J188, 486",15483,75.93
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,257315,Bacterial pneumonia,SNOMED,Condition,"48289, 4829, J159, J158",1697,8.32
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,261326,Viral pneumonia,SNOMED,Condition,"J129, J1289, 4808, 4809",795,3.9
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,J1282,734,3.6
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,259992,Ventilator associated pneumonia,SNOMED,Condition,"J95851, 99731",483,2.37
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,46274035,Pneumonia caused by methicillin susceptible Staphylococcus aureus,SNOMED,Condition,"48241, J15211",461,2.26
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,258180,Pneumonia caused by Gram negative bacteria,SNOMED,Condition,"48283, J156",307,1.51
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,46270027,Pneumonia caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,"48242, J15212",302,1.48
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,252351,Pneumonia caused by Pseudomonas,SNOMED,Condition,"4821, J151",299,1.47
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,258785,Pneumococcal pneumonia,SNOMED,Condition,"J13, 481",255,1.25
+mimic_pneumonia_discharge_to_readmit_30d,outcome,1012,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, URGENT, ELECTIVE, DIRECT EMER., EW EMER., DIRECT OBSERVATION",2767,75.93
+mimic_pneumonia_discharge_to_readmit_30d,outcome,1012,9201,Inpatient Visit,Visit,Visit,"EW EMER., SURGICAL SAME DAY ADMISSION, OBSERVATION ADMIT, ELECTIVE, DIRECT OBSER",877,24.07
+mimic_stroke_to_mort_90d,target,1013,443454,Cerebral infarction,SNOMED,Condition,"I63542, I638, I63532, I63523, I6350, I63529, I63513, I63533, 43301, I63549, I635",3160,34.6
+mimic_stroke_to_mort_90d,target,1013,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,"I6340, I63449, I63423, I63433, I63422, I63421, I63439, I6349, I63429, 43411, I63",2555,27.97
+mimic_stroke_to_mort_90d,target,1013,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,"43491, I63332, I63333, I63349, I6330, I63321, I63342, I63331, 43401, I6339, I633",2392,26.19
+mimic_stroke_to_mort_90d,target,1013,372924,Cerebral artery occlusion,SNOMED,Condition,"43491, 43490",2321,25.41
+mimic_stroke_to_mort_90d,target,1013,375557,Cerebral embolism,SNOMED,Condition,"43410, 43411",1509,16.52
+mimic_stroke_to_mort_90d,target,1013,45772786,Cerebral infarction due to embolism of middle cerebral artery,SNOMED,Condition,"I63411, I63413, I63419, I63412",966,10.58
+mimic_stroke_to_mort_90d,target,1013,377254,"Multi-infarct dementia, uncomplicated",SNOMED,Condition,29040,517,5.66
+mimic_stroke_to_mort_90d,target,1013,4110190,Cerebral infarction due to embolism of precerebral arteries,SNOMED,Condition,"I63139, I63119, I63132, I63113, I63111, I63112, I6319, I63133, I6310, I63131, I6",315,3.45
+mimic_stroke_to_mort_90d,target,1013,1076484,Iatrogenic ischemic cerebral infarction,SNOMED,Condition,"I97821, I97820",232,2.54
+mimic_stroke_to_mort_90d,target,1013,4043731,Infarction - precerebral,SNOMED,Condition,"I6320, I63233, I63232, I6329, I63231, I63239",191,2.09
+mimic_stroke_to_mort_90d,outcome,1014,32817,EHR,OMOP,Death,,1032,56.77
+mimic_stroke_to_mort_90d,outcome,1014,32879,Registry,OMOP,Death,,786,43.23
+mimic_acs_to_mort_1y,target,1015,314666,Old myocardial infarction,SNOMED,Condition,"I252, 412",9841,48.82
+mimic_acs_to_mort_1y,target,1015,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,I214,3728,18.49
+mimic_acs_to_mort_1y,target,1015,444406,Acute subendocardial infarction,SNOMED,Condition,"41072, 41070, 41071",3423,16.98
+mimic_acs_to_mort_1y,target,1015,37309626,Myocardial infarction due to demand ischemia,SNOMED,Condition,I21A1,1938,9.61
+mimic_acs_to_mort_1y,target,1015,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,"I213, I2129, I2109, I2119",782,3.88
+mimic_acs_to_mort_1y,target,1015,312327,Acute myocardial infarction,SNOMED,Condition,"I219, 41090, 41081, 41092, 41091, 41082",750,3.72
+mimic_acs_to_mort_1y,target,1015,438170,Acute myocardial infarction of inferior wall,SNOMED,Condition,"41041, 41040, 41042",360,1.79
+mimic_acs_to_mort_1y,target,1015,434376,Acute myocardial infarction of anterior wall,SNOMED,Condition,"41010, 41011, 41012",297,1.47
+mimic_acs_to_mort_1y,target,1015,46270163,Acute ST segment elevation myocardial infarction due to right coronary artery occlusion,SNOMED,Condition,I2111,107,0.53
+mimic_acs_to_mort_1y,target,1015,43020460,Acute ST segment elevation myocardial infarction involving left anterior descending coronary artery,SNOMED,Condition,I2102,103,0.51
+mimic_acs_to_mort_1y,outcome,1016,32879,Registry,OMOP,Death,,2786,81.82
+mimic_acs_to_mort_1y,outcome,1016,32817,EHR,OMOP,Death,,619,18.18
+mimic_hf_to_mort_1y,target,1017,319835,Congestive heart failure,SNOMED,Condition,"I5043, I5030, I5021, I5040, I5032, I5023, 4280, I5020, I5031, I5041, I5033, I504",20199,80.8
+mimic_hf_to_mort_1y,target,1017,444101,Hypertensive heart failure,SNOMED,Condition,I110,4969,19.88
+mimic_hf_to_mort_1y,target,1017,40479576,Chronic diastolic heart failure,SNOMED,Condition,"I5032, 42832",4286,17.14
+mimic_hf_to_mort_1y,target,1017,40481043,Acute on chronic diastolic heart failure,SNOMED,Condition,"42833, I5033",3941,15.76
+mimic_hf_to_mort_1y,target,1017,40479192,Chronic systolic heart failure,SNOMED,Condition,"I5022, 42822",3365,13.46
+mimic_hf_to_mort_1y,target,1017,439696,Hypertensive heart and renal disease with (congestive) heart failure,SNOMED,Condition,I130,2849,11.4
+mimic_hf_to_mort_1y,target,1017,4195892,Chronic cor pulmonale,SNOMED,Condition,"4169, 4168, I2781",2667,10.67
+mimic_hf_to_mort_1y,target,1017,40480602,Acute on chronic systolic heart failure,SNOMED,Condition,"42823, I5023",2611,10.44
+mimic_hf_to_mort_1y,target,1017,316139,Heart failure,SNOMED,Condition,"I509, I5089, I5084, 4289",2028,8.11
+mimic_hf_to_mort_1y,target,1017,40480603,Acute systolic heart failure,SNOMED,Condition,"I5021, 42821",1763,7.05
+mimic_hf_to_mort_1y,outcome,1018,32879,Registry,OMOP,Death,,4114,82.28
+mimic_hf_to_mort_1y,outcome,1018,32817,EHR,OMOP,Death,,886,17.72
+mimic_admit_to_icu_transfer_7d,target,1019,262,Emergency Room and Inpatient Visit,Visit,Visit,"ELECTIVE, OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, EW EMER., DIRECT OBSER",15351,61.4
+mimic_admit_to_icu_transfer_7d,target,1019,9201,Inpatient Visit,Visit,Visit,"ELECTIVE, DIRECT EMER., OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, DIRECT O",9650,38.6
+mimic_admit_to_icu_transfer_7d,outcome,1020,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,1430,28.6
+mimic_admit_to_icu_transfer_7d,outcome,1020,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,851,17.02
+mimic_admit_to_icu_transfer_7d,outcome,1020,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,777,15.54
+mimic_admit_to_icu_transfer_7d,outcome,1020,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,717,14.34
+mimic_admit_to_icu_transfer_7d,outcome,1020,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,672,13.44
+mimic_admit_to_icu_transfer_7d,outcome,1020,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,494,9.88
+mimic_admit_to_icu_transfer_7d,outcome,1020,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,225,4.5
+mimic_admit_to_icu_transfer_7d,outcome,1020,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,-5,0.02
+mimic_gi_bleed_to_mort_30d,target,1021,192671,Gastrointestinal hemorrhage,SNOMED,Condition,"5789, K2991, K922",5100,39.22
+mimic_gi_bleed_to_mort_30d,target,1021,4103703,Melena,SNOMED,Condition,K921,2127,16.36
+mimic_gi_bleed_to_mort_30d,target,1021,26727,Hematemesis,SNOMED,Condition,"5780, K920",1440,11.08
+mimic_gi_bleed_to_mort_30d,target,1021,197925,Hemorrhage of rectum and anus,SNOMED,Condition,"5693, K625",1146,8.81
+mimic_gi_bleed_to_mort_30d,target,1021,28779,Bleeding esophageal varices,SNOMED,Condition,"45620, I8501, 4560, I8511",593,4.56
+mimic_gi_bleed_to_mort_30d,target,1021,4291649,Upper gastrointestinal bleeding,SNOMED,Condition,"53783, 53551, K31811, 53784",545,4.19
+mimic_gi_bleed_to_mort_30d,target,1021,46269907,Intestinal hemorrhage with diverticulosis,SNOMED,Condition,"K5791, K5731, K5733",509,3.91
+mimic_gi_bleed_to_mort_30d,target,1021,316457,Mallory-Weiss syndrome,SNOMED,Condition,"5307, K226",492,3.78
+mimic_gi_bleed_to_mort_30d,target,1021,4211001,Chronic gastric ulcer with hemorrhage,SNOMED,Condition,K254,483,3.71
+mimic_gi_bleed_to_mort_30d,target,1021,4232181,Chronic duodenal ulcer with hemorrhage,SNOMED,Condition,K264,429,3.3
+mimic_gi_bleed_to_mort_30d,outcome,1022,32817,EHR,OMOP,Death,,1142,73.92
+mimic_gi_bleed_to_mort_30d,outcome,1022,32879,Registry,OMOP,Death,,403,26.08
+mimic_icu_to_mort_30d,target,1023,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,5199,20.8
+mimic_icu_to_mort_30d,target,1023,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,4837,19.35
+mimic_icu_to_mort_30d,target,1023,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,4225,16.9
+mimic_icu_to_mort_30d,target,1023,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,3971,15.88
+mimic_icu_to_mort_30d,target,1023,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,3576,14.3
+mimic_icu_to_mort_30d,target,1023,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3144,12.58
+mimic_icu_to_mort_30d,target,1023,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,1042,4.17
+mimic_icu_to_mort_30d,target,1023,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,6,0.02
+mimic_icu_to_mort_30d,outcome,1024,32817,EHR,OMOP,Death,,3996,79.92
+mimic_icu_to_mort_30d,outcome,1024,32879,Registry,OMOP,Death,,1004,20.08
+mimic_pneumonia_to_mort_30d,target,1025,255848,Pneumonia,SNOMED,Condition,"J189, J168, 4838, 486, 4848, J188, J17",17342,75.3
+mimic_pneumonia_to_mort_30d,target,1025,257315,Bacterial pneumonia,SNOMED,Condition,"48289, 4829, J159, J158",1837,7.98
+mimic_pneumonia_to_mort_30d,target,1025,261326,Viral pneumonia,SNOMED,Condition,"J129, 4809, J1289, 4808",926,4.02
+mimic_pneumonia_to_mort_30d,target,1025,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,J1282,871,3.78
+mimic_pneumonia_to_mort_30d,target,1025,259992,Ventilator associated pneumonia,SNOMED,Condition,"99731, J95851",659,2.86
+mimic_pneumonia_to_mort_30d,target,1025,46274035,Pneumonia caused by methicillin susceptible Staphylococcus aureus,SNOMED,Condition,"48241, J15211",568,2.47
+mimic_pneumonia_to_mort_30d,target,1025,258180,Pneumonia caused by Gram negative bacteria,SNOMED,Condition,"48283, J156",377,1.64
+mimic_pneumonia_to_mort_30d,target,1025,46270027,Pneumonia caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,"48242, J15212",373,1.62
+mimic_pneumonia_to_mort_30d,target,1025,252351,Pneumonia caused by Pseudomonas,SNOMED,Condition,"J151, 4821",364,1.58
+mimic_pneumonia_to_mort_30d,target,1025,258785,Pneumococcal pneumonia,SNOMED,Condition,"481, J13",284,1.23
+mimic_pneumonia_to_mort_30d,outcome,1026,32817,EHR,OMOP,Death,,2510,73.67
+mimic_pneumonia_to_mort_30d,outcome,1026,32879,Registry,OMOP,Death,,897,26.33
+mimic_sepsis_to_mort_30d,target,1027,132797,Sepsis,SNOMED,Condition,"A4189, 99591, A419, 0388, T8144XD, 0389, T8144XA, R6520",13951,75.62
+mimic_sepsis_to_mort_30d,target,1027,196236,Septic shock,SNOMED,Condition,"R6521, 78552",7368,39.94
+mimic_sepsis_to_mort_30d,target,1027,37394658,Severe sepsis,SNOMED,Condition,99592,4472,24.24
+mimic_sepsis_to_mort_30d,target,1027,40487064,Sepsis caused by Escherichia coli,SNOMED,Condition,"03842, A4151",1888,10.23
+mimic_sepsis_to_mort_30d,target,1027,40493038,Sepsis caused by Gram negative bacteria,SNOMED,Condition,"A4150, 03849, A4159, 03840",1115,6.04
+mimic_sepsis_to_mort_30d,target,1027,40491960,Sepsis caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,"A4101, A4102, 03812",988,5.36
+mimic_sepsis_to_mort_30d,target,1027,40489908,Sepsis caused by Streptococcus,SNOMED,Condition,"A408, A409, 0380",745,4.04
+mimic_sepsis_to_mort_30d,target,1027,40489907,Sepsis caused by Staphylococcus aureus,SNOMED,Condition,03811,440,2.39
+mimic_sepsis_to_mort_30d,target,1027,46269946,Sepsis caused by Enterococcus,SNOMED,Condition,A4181,366,1.98
+mimic_sepsis_to_mort_30d,target,1027,40487059,Sepsis caused by Staphylococcus,SNOMED,Condition,"03819, A411, A412, 03810",308,1.67
+mimic_sepsis_to_mort_30d,outcome,1028,32817,EHR,OMOP,Death,,3506,83.1
+mimic_sepsis_to_mort_30d,outcome,1028,32879,Registry,OMOP,Death,,713,16.9
+mimic_ich_to_mort_30d,target,1029,4134162,Subarachnoid hemorrhage due to traumatic injury,SNOMED,Condition,"S066X3A, S066X5A, 85201, S066X0A, 85209, S066X7A, 85206, S066X8A, 85200, 85203, ",2130,29.31
+mimic_ich_to_mort_30d,target,1029,376713,Cerebral hemorrhage,SNOMED,Condition,431,1845,25.39
+mimic_ich_to_mort_30d,target,1029,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,"I611, I613, I629, I618, I619",1629,22.42
+mimic_ich_to_mort_30d,target,1029,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,"I6010, I602, I606, I609, I6052, I6051, I608",735,10.11
+mimic_ich_to_mort_30d,target,1029,432923,Subarachnoid hemorrhage,SNOMED,Condition,"I6022, I6021, 430",728,10.02
+mimic_ich_to_mort_30d,target,1029,4144154,Non-traumatic intracerebral ventricular hemorrhage,SNOMED,Condition,I615,499,6.87
+mimic_ich_to_mort_30d,target,1029,4176892,Cortical hemorrhage,SNOMED,Condition,I611,495,6.81
+mimic_ich_to_mort_30d,target,1029,42535423,Spontaneous hemorrhage of deep cerebral hemisphere,SNOMED,Condition,I610,244,3.36
+mimic_ich_to_mort_30d,target,1029,43530674,Spontaneous cerebellar hemorrhage,SNOMED,Condition,I614,172,2.37
+mimic_ich_to_mort_30d,target,1029,42535425,Spontaneous hemorrhage of cerebral hemisphere,SNOMED,Condition,I612,90,1.24
+mimic_ich_to_mort_30d,outcome,1030,32817,EHR,OMOP,Death,,1205,79.75
+mimic_ich_to_mort_30d,outcome,1030,32879,Registry,OMOP,Death,,306,20.25
+mimic_major_surgery_to_aki_30d,target,1031,2788032,"Performance of Cardiac Output, Continuous",ICD10PCS,Procedure,5A1221Z,2881,11.52
+mimic_major_surgery_to_aki_30d,target,1031,2724740,"Bypass Coronary Artery, One Artery from Left Internal Mammary, Open Approach",ICD10PCS,Procedure,02100Z9,1632,6.53
+mimic_major_surgery_to_aki_30d,target,1031,2735488,"Excision of Left Saphenous Vein, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,06BQ4ZZ,919,3.68
+mimic_major_surgery_to_aki_30d,target,1031,2001449,Open and other replacement of aortic valve with tissue graft,ICD9Proc,Procedure,3521,756,3.02
+mimic_major_surgery_to_aki_30d,target,1031,2753505,"Resection of Gallbladder, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0FT44ZZ,656,2.62
+mimic_major_surgery_to_aki_30d,target,1031,2786058,"Ultrasonography of Heart with Aorta, Transesophageal",ICD10PCS,Procedure,B24BZZ4,581,2.32
+mimic_major_surgery_to_aki_30d,target,1031,2726864,"Replacement of Aortic Valve with Zooplastic Tissue, Open Approach",ICD10PCS,Procedure,02RF08Z,578,2.31
+mimic_major_surgery_to_aki_30d,target,1031,2725227,"Bypass Coronary Artery, Two Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,021109W,563,2.25
+mimic_major_surgery_to_aki_30d,target,1031,2788815,"Robotic Assisted Procedure of Trunk Region, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,8E0W4CZ,547,2.19
+mimic_major_surgery_to_aki_30d,target,1031,2735482,"Excision of Right Saphenous Vein, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,06BP4ZZ,543,2.17
+mimic_major_surgery_to_aki_30d,outcome,1032,3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,Measurement,50912,4995,99.9
+mimic_major_surgery_to_aki_30d,outcome,1032,4013964,"Creatinine measurement, serum",SNOMED,Measurement,220615,2219,44.38
+mimic_major_surgery_to_aki_30d,outcome,1032,3051825,Creatinine [Mass/volume] in Blood,LOINC,Measurement,52024,49,0.98
+mimic_nephrotoxin_to_aki_30d,target,1033,40221350,200 ML vancomycin 5 MG/ML Injection,RxNorm,Drug,"Acyclovir, Ampicillin, Levalbuterol Neb, Vancomycin, Acetaminophen IV, Polymyxin",15217,60.87
+mimic_nephrotoxin_to_aki_30d,target,1033,1707687,vancomycin,RxNorm,Drug,225798,6134,24.54
+mimic_nephrotoxin_to_aki_30d,target,1033,46275446,piperacillin 4000 MG / tazobactam 500 MG Injection [Zosyn],RxNorm,Drug,"Piperacillin-Tazobactam Na, Fluconazole, Insulin, Piperacillin-Tazobactam, Album",5452,21.81
+mimic_nephrotoxin_to_aki_30d,target,1033,19057568,vancomycin 100 MG/ML Injectable Solution,RxNorm,Drug,"vancomycin, Enoxaparin Sodium, Vancomycin Oral Liquid, Vancomyci 1000mg/200mL 20",4237,16.95
+mimic_nephrotoxin_to_aki_30d,target,1033,40221358,vancomycin 500 MG Injection,RxNorm,Drug,"Vancomycin, Vancomycin Desensitization, Vancomycin 1mg/0.1mL, Vancomycin Enema, ",3025,12.1
+mimic_nephrotoxin_to_aki_30d,target,1033,46275429,piperacillin / tazobactam Injection [Zosyn],RxNorm,Drug,225893,1446,5.78
+mimic_nephrotoxin_to_aki_30d,target,1033,46275430,piperacillin 2000 MG / tazobactam 250 MG Injection [Zosyn],RxNorm,Drug,"Piperacillin-Tazobactam Na, Piperacillin-Tazobactam",1200,4.8
+mimic_nephrotoxin_to_aki_30d,target,1033,40221352,150 ML vancomycin 5 MG/ML Injection,RxNorm,Drug,Vancomycin,1007,4.03
+mimic_nephrotoxin_to_aki_30d,target,1033,46275444,piperacillin 4000 MG / tazobactam 500 MG Injection,RxNorm,Drug,"Piperacillin-Tazobactam Na***, Piperacillin-Tazobactam Na, Piperacilli 4.5g/100m",958,3.83
+mimic_nephrotoxin_to_aki_30d,target,1033,40221353,100 ML vancomycin 5 MG/ML Injection,RxNorm,Drug,Vancomycin,398,1.59
+mimic_nephrotoxin_to_aki_30d,outcome,1034,3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,Measurement,"51081, 50912",4994,99.88
+mimic_nephrotoxin_to_aki_30d,outcome,1034,4013964,"Creatinine measurement, serum",SNOMED,Measurement,220615,2304,46.08
+mimic_nephrotoxin_to_aki_30d,outcome,1034,3051825,Creatinine [Mass/volume] in Blood,LOINC,Measurement,52024,47,0.94
+mimic_cirrhosis_to_mort_90d,target,1035,196463,Alcoholic cirrhosis,SNOMED,Condition,"K7031, 5712, K7030",3451,45.53
+mimic_cirrhosis_to_mort_90d,target,1035,194692,Cirrhosis - non-alcoholic,SNOMED,Condition,5715,2122,27.99
+mimic_cirrhosis_to_mort_90d,target,1035,4064161,Cirrhosis of liver,SNOMED,Condition,"K7460, K7469",1953,25.77
+mimic_cirrhosis_to_mort_90d,target,1035,46269816,Ascites due to alcoholic cirrhosis,SNOMED,Condition,K7031,1155,15.24
+mimic_cirrhosis_to_mort_90d,target,1035,192675,Biliary cirrhosis,SNOMED,Condition,"5716, K745",113,1.49
+mimic_cirrhosis_to_mort_90d,target,1035,4135822,Primary biliary cholangitis,SNOMED,Condition,K743,102,1.35
+mimic_cirrhosis_to_mort_90d,target,1035,4046016,Toxic cirrhosis,SNOMED,Condition,K717,5,0.07
+mimic_cirrhosis_to_mort_90d,target,1035,4046123,Secondary biliary cirrhosis,SNOMED,Condition,K744,-5,0.05
+mimic_cirrhosis_to_mort_90d,outcome,1036,32817,EHR,OMOP,Death,,1011,62.87
+mimic_cirrhosis_to_mort_90d,outcome,1036,32879,Registry,OMOP,Death,,597,37.13
+mimic_cancer_discharge_to_mort_180d,target,1037,200962,Primary malignant neoplasm of prostate,SNOMED,Condition,"185, C61",1880,7.52
+mimic_cancer_discharge_to_mort_180d,target,1037,438383,Essential thrombocythemia,SNOMED,Condition,"D473, 23871",1401,5.6
+mimic_cancer_discharge_to_mort_180d,target,1037,4162253,Primary malignant neoplasm of breast,SNOMED,Condition,"C50921, C50122, 1740, C50911, C50912, C50121, 1749, 1759, C50919, 1748",1212,4.85
+mimic_cancer_discharge_to_mort_180d,target,1037,4311499,Primary malignant neoplasm of respiratory tract,SNOMED,Condition,"1628, 1629, C3492, C3491, C3490",1009,4.04
+mimic_cancer_discharge_to_mort_180d,target,1037,198985,Primary malignant neoplasm of kidney,SNOMED,Condition,"1890, C649, C642, C641",987,3.95
+mimic_cancer_discharge_to_mort_180d,target,1037,443392,Malignant neoplastic disease,SNOMED,Condition,"1991, O9A13, G130, 3573, J910, R530, 51181",939,3.76
+mimic_cancer_discharge_to_mort_180d,target,1037,440649,Primary malignant neoplasm of head of pancreas,SNOMED,Condition,"C250, 1570",735,2.94
+mimic_cancer_discharge_to_mort_180d,target,1037,437233,Multiple myeloma,SNOMED,Condition,"20300, 20302, C9000, C9002, 20301, C9001",699,2.8
+mimic_cancer_discharge_to_mort_180d,target,1037,4092216,Malignant neoplasm of upper lobe of lung,SNOMED,Condition,"C3410, C3412, C3411",655,2.62
+mimic_cancer_discharge_to_mort_180d,target,1037,4157454,"Primary malignant neoplasm of lower lobe, bronchus or lung",SNOMED,Condition,"C3431, 1625, C3432",634,2.54
+mimic_cancer_discharge_to_mort_180d,outcome,1038,32879,Registry,OMOP,Death,,4055,81.1
+mimic_cancer_discharge_to_mort_180d,outcome,1038,32817,EHR,OMOP,Death,,945,18.9
+mimic_af_to_mort_1y,target,1039,313217,Atrial fibrillation,SNOMED,Condition,"42731, I4891",18894,75.58
+mimic_af_to_mort_1y,target,1039,4154290,Paroxysmal atrial fibrillation,SNOMED,Condition,I480,3702,14.81
+mimic_af_to_mort_1y,target,1039,314665,Atrial flutter,SNOMED,Condition,"42732, I4892",2683,10.73
+mimic_af_to_mort_1y,target,1039,4141360,Chronic atrial fibrillation,SNOMED,Condition,"I482, I4820",999,4.0
+mimic_af_to_mort_1y,target,1039,4232697,Persistent atrial fibrillation,SNOMED,Condition,"I4819, I481",630,2.52
+mimic_af_to_mort_1y,target,1039,4232691,Permanent atrial fibrillation,SNOMED,Condition,I4821,187,0.75
+mimic_af_to_mort_1y,target,1039,36714994,Typical atrial flutter,SNOMED,Condition,I483,163,0.65
+mimic_af_to_mort_1y,target,1039,36712986,Atypical atrial flutter,SNOMED,Condition,I484,65,0.26
+mimic_af_to_mort_1y,target,1039,45768480,Longstanding persistent atrial fibrillation,SNOMED,Condition,I4811,33,0.13
+mimic_af_to_mort_1y,outcome,1040,32879,Registry,OMOP,Death,,4175,83.5
+mimic_af_to_mort_1y,outcome,1040,32817,EHR,OMOP,Death,,825,16.5
+mimic_anticoag_to_gi_bleed_1y,target,1041,40163555,warfarin sodium 5 MG Oral Tablet [Coumadin],RxNorm,Drug,"Coumadin, Warfarin",9237,36.95
+mimic_anticoag_to_gi_bleed_1y,target,1041,40163511,warfarin sodium 1 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,7154,28.62
+mimic_anticoag_to_gi_bleed_1y,target,1041,40163525,warfarin sodium 2 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,5670,22.68
+mimic_anticoag_to_gi_bleed_1y,target,1041,43013031,apixaban 5 MG Oral Tablet [Eliquis],RxNorm,Drug,"apixaban, INV-Apixaban, Methimazole, Apixaban, INV apixaban, Eliquis",5459,21.84
+mimic_anticoag_to_gi_bleed_1y,target,1041,40163535,warfarin sodium 2.5 MG Oral Tablet [Coumadin],RxNorm,Drug,"Acyclovir, Warfarin",5148,20.59
+mimic_anticoag_to_gi_bleed_1y,target,1041,43013027,apixaban 2.5 MG Oral Tablet [Eliquis],RxNorm,Drug,"Eliquis, Apixaban, apixaban",1575,6.3
+mimic_anticoag_to_gi_bleed_1y,target,1041,40244449,rivaroxaban 20 MG Oral Tablet [Xarelto],RxNorm,Drug,"Rivaroxaban, Xarelto, rivaroxaban, Sotalol",1491,5.96
+mimic_anticoag_to_gi_bleed_1y,target,1041,40244445,rivaroxaban 15 MG Oral Tablet [Xarelto],RxNorm,Drug,"Rivaroxaban, rivaroxaban, Xarelto",897,3.59
+mimic_anticoag_to_gi_bleed_1y,target,1041,40163554,warfarin sodium 5 MG Oral Tablet,RxNorm,Drug,"Jantoven, Coumadin, Warfarin 5mg TAB, warfarin [Coumadin], warfarin [Jantoven], ",706,2.82
+mimic_anticoag_to_gi_bleed_1y,target,1041,40228158,dabigatran etexilate 150 MG Oral Capsule [Pradaxa],RxNorm,Drug,"dabigatran etexilate [Pradaxa], Dabigatran Etexilate, dabigatran etexilate, Prad",505,2.02
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,192671,Gastrointestinal hemorrhage,SNOMED,Condition,"5789, K922",330,44.53
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,4103703,Melena,SNOMED,Condition,K921,158,21.32
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,197925,Hemorrhage of rectum and anus,SNOMED,Condition,"5693, K625",68,9.18
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,26727,Hematemesis,SNOMED,Condition,"5780, K920",51,6.88
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,4291649,Upper gastrointestinal bleeding,SNOMED,Condition,"K31811, 53551, 53783, 53784",44,5.94
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,46269907,Intestinal hemorrhage with diverticulosis,SNOMED,Condition,"K5731, K5791, K5733",30,4.05
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,4211001,Chronic gastric ulcer with hemorrhage,SNOMED,Condition,K254,30,4.05
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,193250,Gastric hemorrhage,SNOMED,Condition,"K2961, K2971, 53541",25,3.37
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,45757543,Hemorrhage of colon due to diverticulosis,SNOMED,Condition,56212,24,3.24
+mimic_anticoag_to_gi_bleed_1y,outcome,1042,4232181,Chronic duodenal ulcer with hemorrhage,SNOMED,Condition,K264,22,2.97
+mimic_discharge_to_mort_1y,target,1043,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, EW EMER., DIRECT OBSERVATION, DI",15292,61.17
+mimic_discharge_to_mort_1y,target,1043,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., SURGICAL SAME DAY ADMISSION, ELECTIVE, DIRECT OBSERVATION, EW EMER",9709,38.84
+mimic_discharge_to_mort_1y,outcome,1044,32879,Registry,OMOP,Death,,4170,83.4
+mimic_discharge_to_mort_1y,outcome,1044,32817,EHR,OMOP,Death,,830,16.6
+mimic_hip_fracture_to_mort_1y,target,1045,136834,Closed intertrochanteric fracture,SNOMED,Condition,"S72143A, S72142A, S72145A, S72142D, 82021, S72142P, 82020, S72144A, S72141A, S72",1490,23.27
+mimic_hip_fracture_to_mort_1y,target,1045,434500,Closed fracture of neck of femur,SNOMED,Condition,"S72001K, S72001D, S72002K, S72001P, S72001A, S72002A, S72009D, 8208, S72009A, S7",1138,17.77
+mimic_hip_fracture_to_mort_1y,target,1045,76240,Closed fracture pubis,SNOMED,Condition,"S32509A, S32591A, S32501A, S32502A, S32592A, 8082, S32599A",930,14.52
+mimic_hip_fracture_to_mort_1y,target,1045,438887,Closed fracture of shaft of femur,SNOMED,Condition,"S72301A, S72392A, S72391P, S72362A, S72361A, S72332A, S72342A, 82101, S72392K, S",546,8.53
+mimic_hip_fracture_to_mort_1y,target,1045,81696,Closed fracture of acetabulum,SNOMED,Condition,"S32409A, S32402A, S32491A, S32401A, 8080, S32492A",521,8.14
+mimic_hip_fracture_to_mort_1y,target,1045,4009610,"Closed fracture proximal femur, subtrochanteric",SNOMED,Condition,"82022, S7224XA, S7225XA, S7221XD, S7222XK, S7221XK, S7221XA, S7222XA",403,6.29
+mimic_hip_fracture_to_mort_1y,target,1045,436247,Closed fracture of midcervical section of femur,SNOMED,Condition,"S72034A, 82009, S72035A, 82002, S72032A, S72031A",403,6.29
+mimic_hip_fracture_to_mort_1y,target,1045,440548,"Closed fracture of femur, distal end",SNOMED,Condition,"S72401D, S72492K, S72402K, S72401A, 82120, S72401K, S72491A, S72402A, S72402D, S",386,6.03
+mimic_hip_fracture_to_mort_1y,target,1045,46270166,Periprosthetic fracture of hip,SNOMED,Condition,"M9702XA, M9702XD, M9701XA, M9701XD",285,4.45
+mimic_hip_fracture_to_mort_1y,target,1045,4138412,Fracture of proximal end of femur,SNOMED,Condition,"S72091A, S72092A, S72099A, S72091D, S72092D",210,3.28
+mimic_hip_fracture_to_mort_1y,outcome,1046,32879,Registry,OMOP,Death,,1013,75.37
+mimic_hip_fracture_to_mort_1y,outcome,1046,32817,EHR,OMOP,Death,,331,24.63
+mimic_hf_to_readmit_30d,target,1047,319835,Congestive heart failure,SNOMED,Condition,"I5042, I5043, I5031, I5041, I5030, I5020, I5040, I5032, I5021, I5033, 4280, I502",20199,80.8
+mimic_hf_to_readmit_30d,target,1047,444101,Hypertensive heart failure,SNOMED,Condition,I110,4969,19.88
+mimic_hf_to_readmit_30d,target,1047,40479576,Chronic diastolic heart failure,SNOMED,Condition,"42832, I5032",4286,17.14
+mimic_hf_to_readmit_30d,target,1047,40481043,Acute on chronic diastolic heart failure,SNOMED,Condition,"I5033, 42833",3941,15.76
+mimic_hf_to_readmit_30d,target,1047,40479192,Chronic systolic heart failure,SNOMED,Condition,"I5022, 42822",3365,13.46
+mimic_hf_to_readmit_30d,target,1047,439696,Hypertensive heart and renal disease with (congestive) heart failure,SNOMED,Condition,I130,2849,11.4
+mimic_hf_to_readmit_30d,target,1047,4195892,Chronic cor pulmonale,SNOMED,Condition,"4168, I2781, 4169",2667,10.67
+mimic_hf_to_readmit_30d,target,1047,40480602,Acute on chronic systolic heart failure,SNOMED,Condition,"42823, I5023",2611,10.44
+mimic_hf_to_readmit_30d,target,1047,316139,Heart failure,SNOMED,Condition,"4289, I5089, I509, I5084",2028,8.11
+mimic_hf_to_readmit_30d,target,1047,40480603,Acute systolic heart failure,SNOMED,Condition,"I5021, 42821",1763,7.05
+mimic_hf_to_readmit_30d,outcome,1048,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT OBSERVATION, EW EMER., DIRECT EMER., OBSERVATION ADMIT, SURGICAL SAME DAY",3621,72.42
+mimic_hf_to_readmit_30d,outcome,1048,9201,Inpatient Visit,Visit,Visit,"EW EMER., ELECTIVE, DIRECT OBSERVATION, DIRECT EMER., URGENT, OBSERVATION ADMIT,",1379,27.58
+mimic_discharge_to_readmit_30d,target,1049,262,Emergency Room and Inpatient Visit,Visit,Visit,"EW EMER., DIRECT OBSERVATION, OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, UR",15292,61.17
+mimic_discharge_to_readmit_30d,target,1049,9201,Inpatient Visit,Visit,Visit,"SURGICAL SAME DAY ADMISSION, DIRECT EMER., DIRECT OBSERVATION, ELECTIVE, EW EMER",9709,38.84
+mimic_discharge_to_readmit_30d,outcome,1050,262,Emergency Room and Inpatient Visit,Visit,Visit,"EW EMER., DIRECT OBSERVATION, OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, UR",3128,62.56
+mimic_discharge_to_readmit_30d,outcome,1050,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., SURGICAL SAME DAY ADMISSION, ELECTIVE, EW EMER., OBSERVATION ADMIT",1872,37.44
+mimic_ed_to_revisit_or_admit_30d,target,1051,9203,Emergency Room Visit,Visit,Visit,ED,25000,100.0
+mimic_ed_to_revisit_or_admit_30d,outcome,1052,9203,Emergency Room Visit,Visit,Visit,ED,3132,62.64
+mimic_ed_to_revisit_or_admit_30d,outcome,1052,262,Emergency Room and Inpatient Visit,Visit,Visit,"EW EMER., DIRECT OBSERVATION, DIRECT EMER., OBSERVATION ADMIT, URGENT",1169,23.38
+mimic_ed_to_revisit_or_admit_30d,outcome,1052,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., EW EMER., ELECTIVE, OBSERVATION ADMIT, DIRECT OBSERVATION, URGENT,",703,14.06
+mimic_copd_to_mort_or_readmit_90d,target,1053,255573,Chronic obstructive pulmonary disease,SNOMED,Condition,"49320, J449, J44, 496",13829,72.54
+mimic_copd_to_mort_or_readmit_90d,target,1053,261325,Pulmonary emphysema,SNOMED,Condition,"4928, J430, J438, J439",2064,10.83
+mimic_copd_to_mort_or_readmit_90d,target,1053,46270376,Acute exacerbation of chronic obstructive bronchitis,SNOMED,Condition,"49122, 49121",1218,6.39
+mimic_copd_to_mort_or_readmit_90d,target,1053,257004,Acute exacerbation of chronic obstructive pulmonary disease,SNOMED,Condition,J441,1018,5.34
+mimic_copd_to_mort_or_readmit_90d,target,1053,43530693,Acute exacerbation of chronic obstructive pulmonary disease with asthma,SNOMED,Condition,"49321, 49322",474,2.49
+mimic_copd_to_mort_or_readmit_90d,target,1053,4110056,Chronic obstructive pulmonary disease with acute lower respiratory infection,SNOMED,Condition,J440,463,2.43
+mimic_copd_to_mort_or_readmit_90d,target,1053,440748,Interstitial emphysema of lung,SNOMED,Condition,"5181, J982",222,1.16
+mimic_copd_to_mort_or_readmit_90d,target,1053,4286497,Centriacinar emphysema,SNOMED,Condition,J432,110,0.58
+mimic_copd_to_mort_or_readmit_90d,target,1053,258780,Emphysematous bronchitis,SNOMED,Condition,49120,103,0.54
+mimic_copd_to_mort_or_readmit_90d,target,1053,259043,Emphysematous bleb of lung,SNOMED,Condition,4920,97,0.51
+mimic_copd_to_mort_or_readmit_90d,outcome,1054,262,Emergency Room and Inpatient Visit,Visit,Visit,"EW EMER., URGENT, OBSERVATION ADMIT, DIRECT OBSERVATION, DIRECT EMER.",2820,56.4
+mimic_copd_to_mort_or_readmit_90d,outcome,1054,9201,Inpatient Visit,Visit,Visit,"SURGICAL SAME DAY ADMISSION, OBSERVATION ADMIT, DIRECT EMER., ELECTIVE, EW EMER.",1215,24.3
+mimic_copd_to_mort_or_readmit_90d,outcome,1054,0,Death (cdm.death),OMOP,Death,death_date,969,19.38
+mimic_admit_to_prolonged_los_7d,target,1055,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, EW EMER., DIRECT EMER., DIRECT O",15372,61.49
+mimic_admit_to_prolonged_los_7d,target,1055,9201,Inpatient Visit,Visit,Visit,"ELECTIVE, DIRECT OBSERVATION, URGENT, DIRECT EMER., SURGICAL SAME DAY ADMISSION,",9629,38.52
+mimic_admit_to_prolonged_los_7d,outcome,1056,9201,Prolonged Inpatient Stay (LOS > 7 days),Visit,Visit,"DATEDIFF(day, visit_start, visit_end) > 7",5000,100.0
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,5021,20.08
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,4841,19.36
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,4168,16.67
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,3824,15.3
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,3528,14.11
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3012,12.05
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,971,3.88
+mimic_icu_discharge_to_icu_readmit_7d,target,1057,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,8,0.03
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,1143,22.86
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,1020,20.4
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,797,15.94
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,730,14.6
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,669,13.38
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,590,11.8
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,200,4.0
+mimic_icu_discharge_to_icu_readmit_7d,outcome,1058,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,11,0.22
+mimic_icu_to_mech_vent_7d,target,1059,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,5787,23.15
+mimic_icu_to_mech_vent_7d,target,1059,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,5206,20.82
+mimic_icu_to_mech_vent_7d,target,1059,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,4228,16.91
+mimic_icu_to_mech_vent_7d,target,1059,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3814,15.26
+mimic_icu_to_mech_vent_7d,target,1059,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,3395,13.58
+mimic_icu_to_mech_vent_7d,target,1059,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,2504,10.02
+mimic_icu_to_mech_vent_7d,target,1059,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,949,3.8
+mimic_icu_to_mech_vent_7d,target,1059,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,6,0.02
+mimic_icu_to_mech_vent_7d,outcome,1060,37158404,Invasive mechanical ventilation,SNOMED,Procedure,225792,3355,84.25
+mimic_icu_to_mech_vent_7d,outcome,1060,4202832,Intubation,SNOMED,Procedure,224385,1688,42.39
+mimic_icu_to_mech_vent_7d,outcome,1060,2008008,Continuous invasive mechanical ventilation for less than 96 consecutive hours,ICD9Proc,Procedure,9671,593,14.89
+mimic_icu_to_mech_vent_7d,outcome,1060,2008009,Continuous invasive mechanical ventilation for 96 consecutive hours or more,ICD9Proc,Procedure,9672,547,13.74
+mimic_icu_to_mech_vent_7d,outcome,1060,2788038,"Respiratory Ventilation, Greater than 96 Consecutive Hours",ICD10PCS,Procedure,5A1955Z,517,12.98
+mimic_icu_to_mech_vent_7d,outcome,1060,2788037,"Respiratory Ventilation, 24-96 Consecutive Hours",ICD10PCS,Procedure,5A1945Z,449,11.28
+mimic_icu_to_mech_vent_7d,outcome,1060,2788036,"Respiratory Ventilation, Less than 24 Consecutive Hours",ICD10PCS,Procedure,5A1935Z,165,4.14
+mimic_icu_to_mech_vent_7d,outcome,1060,2007912,Other intubation of respiratory tract,ICD9Proc,Procedure,9605,60,1.51
+mimic_icu_to_vasopressor_7d,target,1061,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,5909,23.64
+mimic_icu_to_vasopressor_7d,target,1061,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,5003,20.01
+mimic_icu_to_vasopressor_7d,target,1061,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,4841,19.36
+mimic_icu_to_vasopressor_7d,target,1061,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,4068,16.27
+mimic_icu_to_vasopressor_7d,target,1061,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3356,13.42
+mimic_icu_to_vasopressor_7d,target,1061,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,1452,5.81
+mimic_icu_to_vasopressor_7d,target,1061,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,1287,5.15
+mimic_icu_to_vasopressor_7d,target,1061,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,6,0.02
+mimic_icu_to_vasopressor_7d,outcome,1062,1135766,phenylephrine,RxNorm,Drug,"229632, PHENYLEPHrin 60mg/250mL 250mL NS, 221749, 229630",1885,37.7
+mimic_icu_to_vasopressor_7d,outcome,1062,1321341,norepinephrine,RxNorm,Drug,"221906, Norepinephrine",1733,34.66
+mimic_icu_to_vasopressor_7d,outcome,1062,46287545,1 ML phenylephrine hydrochloride 10 MG/ML Injection,RxNorm,Drug,"Phenylephrine, PHENYLEPHrine, phenylephrine HCl",1659,33.18
+mimic_icu_to_vasopressor_7d,outcome,1062,40072394,norepinephrine Injectable Solution,RxNorm,Drug,"NORepinephrine, NORepinephri 8mg/250mL 250mL BAG, NORepinephrine (in NS), Norepi",946,18.92
+mimic_icu_to_vasopressor_7d,outcome,1062,740244,250 ML norepinephrine 0.032 MG/ML Injection,RxNorm,Drug,"NORepinephrine, NORepinephri 8mg/250mL 250mL BAG",940,18.8
+mimic_icu_to_vasopressor_7d,outcome,1062,36405156,Phenylephrine 0.2 MG/ML Injectable Solution,RxNorm Extension,Drug,"PHENYLEPHrin 50mg/250mL 250mL NS, PHENYLEPHrine, PHENYLephrine",734,14.68
+mimic_icu_to_vasopressor_7d,outcome,1062,1321363,4 ML norepinephrine 1 MG/ML Injection,RxNorm,Drug,"Norepinephrine Bitartrate, NORepinephrine, Norepinephrine",469,9.38
+mimic_icu_to_vasopressor_7d,outcome,1062,1507835,vasopressin (USP),RxNorm,Drug,"Vasopressin, 222315",390,7.8
+mimic_icu_to_vasopressor_7d,outcome,1062,42707287,1 ML phenylephrine hydrochloride 10 MG/ML Injection [Neo-Synephrine],RxNorm,Drug,"Phenylephrine, PHENYLEPHrine",335,6.7
+mimic_icu_to_vasopressor_7d,outcome,1062,35202043,1 ML vasopressin (USP) 20 UNT/ML Injection [Vasostrict],RxNorm,Drug,Vasopressin,332,6.64
+mimic_icu_to_aki_stage23_7d,target,1063,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,5198,20.79
+mimic_icu_to_aki_stage23_7d,target,1063,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,4837,19.35
+mimic_icu_to_aki_stage23_7d,target,1063,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,4224,16.9
+mimic_icu_to_aki_stage23_7d,target,1063,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,3971,15.88
+mimic_icu_to_aki_stage23_7d,target,1063,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,3577,14.31
+mimic_icu_to_aki_stage23_7d,target,1063,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3144,12.58
+mimic_icu_to_aki_stage23_7d,target,1063,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,1043,4.17
+mimic_icu_to_aki_stage23_7d,target,1063,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,6,0.02
+mimic_icu_to_aki_stage23_7d,outcome,1064,3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,Measurement,50912,4992,99.84
+mimic_icu_to_aki_stage23_7d,outcome,1064,4013964,"Creatinine measurement, serum",SNOMED,Measurement,220615,3882,77.64
+mimic_icu_to_aki_stage23_7d,outcome,1064,3051825,Creatinine [Mass/volume] in Blood,LOINC,Measurement,52024,85,1.7
+mimic_admit_to_hypoglycemia_14d,target,1065,19078557,"insulin, regular, human 100 UNT/ML Injectable Solution [Humulin R]",RxNorm,Drug,"Insulin, Insulin (Regular) for Hyperkalemia, Insulin Human Regular, Acetaminophe",9696,38.78
+mimic_admit_to_hypoglycemia_14d,target,1065,1567198,"insulin aspart, human",RxNorm,Drug,"Acetaminophen IV, Insulin",9056,36.22
+mimic_admit_to_hypoglycemia_14d,target,1065,40166274,insulin lispro 100 UNT/ML Injectable Solution [Humalog],RxNorm,Drug,"Insulin, HumaLOG Insulin, insulin, HumaLOG, Insulin Lispro, Acetaminophen IV, in",6348,25.39
+mimic_admit_to_hypoglycemia_14d,target,1065,1596977,"insulin, regular, human",RxNorm,Drug,223258,4444,17.78
+mimic_admit_to_hypoglycemia_14d,target,1065,19071700,insulin glargine 100 UNT/ML Injectable Solution [Lantus],RxNorm,Drug,"Lantus U-100 Insulin, Lantus, Insulin Glargine, Ampicillin-Sulbactam, Lantus Sol",2843,11.37
+mimic_admit_to_hypoglycemia_14d,target,1065,19078530,"insulin isophane, human 100 UNT/ML Injectable Suspension [Humulin N]",RxNorm,Drug,"Humulin N, insulin, Insulin",521,2.08
+mimic_admit_to_hypoglycemia_14d,target,1065,1502905,insulin glargine,RxNorm,Drug,223260,244,0.98
+mimic_admit_to_hypoglycemia_14d,target,1065,19078555,"insulin, regular, human 100 UNT/ML Injectable Solution",RxNorm,Drug,"insulin regular human [Humulin R], Humulin R U-100, Insulin Human Regular, insul",231,0.92
+mimic_admit_to_hypoglycemia_14d,target,1065,19009384,"insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",RxNorm,Drug,Insulin,211,0.84
+mimic_admit_to_hypoglycemia_14d,target,1065,1502910,3 ML insulin glargine 100 UNT/ML Pen Injector [Lantus],RxNorm,Drug,"insulin glargine [Basaglar KwikPen U-100 Insulin], Basaglar KwikPen, LanTUS, ins",171,0.68
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3004501,Glucose [Mass/volume] in Serum or Plasma,LOINC,Measurement,50931,4911,98.22
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3001501,Glucose [Moles/volume] in Capillary blood by Glucometer,LOINC,Measurement,225664,2444,48.88
+mimic_admit_to_hypoglycemia_14d,outcome,1066,4331286,"Glucose measurement, serum",SNOMED,Measurement,220621,2424,48.48
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3000483,Glucose [Mass/volume] in Blood,LOINC,Measurement,50809,1130,22.6
+mimic_admit_to_hypoglycemia_14d,outcome,1066,4144235,"Glucose measurement, blood",SNOMED,Measurement,226537,1060,21.2
+mimic_admit_to_aki_14d,target,1067,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, EW EMER., URGENT, DIRECT OBSERVA",15370,61.48
+mimic_admit_to_aki_14d,target,1067,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., EW EMER., DIRECT OBSERVATION, URGENT, ELECTIVE, OBSERVATION ADMIT,",9631,38.52
+mimic_admit_to_aki_14d,outcome,1068,3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,Measurement,"50912, 51081",4994,99.88
+mimic_admit_to_aki_14d,outcome,1068,4013964,"Creatinine measurement, serum",SNOMED,Measurement,220615,1843,36.86
+mimic_admit_to_aki_14d,outcome,1068,3051825,Creatinine [Mass/volume] in Blood,LOINC,Measurement,52024,43,0.86
+mimic_icu_to_rrt_14d,target,1069,761775437,Medical Intensive Care Unit (MICU),CareSite,Visit,visit_detail_concept_id=32037,4999,20.0
+mimic_icu_to_rrt_14d,target,1069,1641465559,Cardiac Vascular Intensive Care Unit (CVICU),CareSite,Visit,visit_detail_concept_id=32037,4911,19.64
+mimic_icu_to_rrt_14d,target,1069,1767540319,Medical/Surgical Intensive Care Unit (MICU/SICU),CareSite,Visit,visit_detail_concept_id=32037,4268,17.07
+mimic_icu_to_rrt_14d,target,1069,1794692017,Surgical Intensive Care Unit (SICU),CareSite,Visit,visit_detail_concept_id=32037,3955,15.82
+mimic_icu_to_rrt_14d,target,1069,1907053428,Trauma SICU (TSICU),CareSite,Visit,visit_detail_concept_id=32037,3646,14.58
+mimic_icu_to_rrt_14d,target,1069,1065669119,Coronary Care Unit (CCU),CareSite,Visit,visit_detail_concept_id=32037,3119,12.48
+mimic_icu_to_rrt_14d,target,1069,2057879309,Neuro Surgical Intensive Care Unit (Neuro SICU),CareSite,Visit,visit_detail_concept_id=32037,1061,4.24
+mimic_icu_to_rrt_14d,target,1069,2134259288,Intensive Care Unit (ICU),CareSite,Visit,visit_detail_concept_id=32037,7,0.03
+mimic_icu_to_rrt_14d,outcome,1070,4267880,"Insertion of cannula for hemodialysis, vein to vein",SNOMED,Procedure,224270,1105,87.35
+mimic_icu_to_rrt_14d,outcome,1070,37018292,Continuous renal replacement therapy,SNOMED,Procedure,225802,670,52.96
+mimic_icu_to_rrt_14d,outcome,1070,4120120,Hemodialysis,SNOMED,Procedure,"225441, 3995",404,31.94
+mimic_icu_to_rrt_14d,outcome,1070,4289454,Venous catheterization for renal dialysis,SNOMED,Procedure,3895,301,23.79
+mimic_major_surgery_to_mort_30d,target,1071,2788032,"Performance of Cardiac Output, Continuous",ICD10PCS,Procedure,5A1221Z,2916,11.66
+mimic_major_surgery_to_mort_30d,target,1071,2724740,"Bypass Coronary Artery, One Artery from Left Internal Mammary, Open Approach",ICD10PCS,Procedure,02100Z9,1650,6.6
+mimic_major_surgery_to_mort_30d,target,1071,2735488,"Excision of Left Saphenous Vein, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,06BQ4ZZ,941,3.76
+mimic_major_surgery_to_mort_30d,target,1071,2001449,Open and other replacement of aortic valve with tissue graft,ICD9Proc,Procedure,3521,751,3.0
+mimic_major_surgery_to_mort_30d,target,1071,2753505,"Resection of Gallbladder, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0FT44ZZ,650,2.6
+mimic_major_surgery_to_mort_30d,target,1071,2786058,"Ultrasonography of Heart with Aorta, Transesophageal",ICD10PCS,Procedure,B24BZZ4,595,2.38
+mimic_major_surgery_to_mort_30d,target,1071,2726864,"Replacement of Aortic Valve with Zooplastic Tissue, Open Approach",ICD10PCS,Procedure,02RF08Z,586,2.34
+mimic_major_surgery_to_mort_30d,target,1071,2725227,"Bypass Coronary Artery, Two Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,021109W,566,2.26
+mimic_major_surgery_to_mort_30d,target,1071,2735482,"Excision of Right Saphenous Vein, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,06BP4ZZ,544,2.18
+mimic_major_surgery_to_mort_30d,target,1071,2726239,"Insertion of Pacemaker Lead into Right Ventricle, Percutaneous Approach",ICD10PCS,Procedure,02HK3JZ,529,2.12
+mimic_major_surgery_to_mort_30d,outcome,1072,32817,EHR,OMOP,Death,,982,77.57
+mimic_major_surgery_to_mort_30d,outcome,1072,32879,Registry,OMOP,Death,,284,22.43
+mimic_admit_to_hyperkalemia_30d,target,1073,262,Emergency Room and Inpatient Visit,Visit,Visit,"ELECTIVE, EW EMER., OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, DIRECT EMER.",15069,60.28
+mimic_admit_to_hyperkalemia_30d,target,1073,9201,Inpatient Visit,Visit,Visit,"DIRECT EMER., EW EMER., OBSERVATION ADMIT, DIRECT OBSERVATION, URGENT, ELECTIVE,",9932,39.73
+mimic_admit_to_hyperkalemia_30d,outcome,1074,3023103,Potassium [Moles/volume] in Serum or Plasma,LOINC,Measurement,"50971, 51677",4867,97.34
+mimic_admit_to_hyperkalemia_30d,outcome,1074,3005456,Potassium [Moles/volume] in Blood,LOINC,Measurement,50822,2227,44.54
+mimic_admit_to_hyperkalemia_30d,outcome,1074,4154489,Serum potassium measurement,SNOMED,Measurement,227442,2106,42.12
+mimic_admit_to_hyperkalemia_30d,outcome,1074,4207483,Blood potassium measurement,SNOMED,Measurement,227464,1365,27.3
+mimic_lab_aki_to_mort_90d,target,1075,3016723,Creatinine [Mass/volume] in Serum or Plasma,LOINC,Measurement,"51081, 50912, 52546",24981,99.92
+mimic_lab_aki_to_mort_90d,target,1075,4013964,"Creatinine measurement, serum",SNOMED,Measurement,220615,7825,31.3
+mimic_lab_aki_to_mort_90d,target,1075,3051825,Creatinine [Mass/volume] in Blood,LOINC,Measurement,52024,203,0.81
+mimic_lab_aki_to_mort_90d,outcome,1076,32817,EHR,OMOP,Death,,2985,59.7
+mimic_lab_aki_to_mort_90d,outcome,1076,32879,Registry,OMOP,Death,,2015,40.3

@@ -1,0 +1,44 @@
+"task_id","role","cohort_id","concept_id","clinical_drug_form","n_persons","pct_of_sample"
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000556,"lithium carbonate Extended Release Oral Tablet",284,71.72
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000564,"lithium carbonate Oral Tablet",123,31.06
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000560,"lithium carbonate Oral Capsule",7,1.77
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,36891542,"Levetiracetam Delayed Release Oral Tablet",1884,53.3
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40154894,"valproate Extended Release Oral Tablet",436,12.33
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40058137,"lamotrigine Disintegrating Oral Tablet",201,5.69
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40052545,"levetiracetam Oral Solution",191,5.4
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40154890,"valproate Delayed Release Oral Tablet",135,3.82
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40154898,"valproate Oral Solution",122,3.45
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40021196,"carbamazepine Oral Tablet",101,2.86
+"big6_np_epilepsy_asm_to_dre_2y","target",92007,40021191,"carbamazepine Extended Release Oral Tablet",99,2.8
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,36891542,"Levetiracetam Delayed Release Oral Tablet",141,27.22
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40058137,"lamotrigine Disintegrating Oral Tablet",101,19.5
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40154894,"valproate Extended Release Oral Tablet",82,15.83
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40094674,"clobazam Oral Tablet",61,11.78
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40154977,"lacosamide Oral Tablet",33,6.37
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40154898,"valproate Oral Solution",32,6.18
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40021191,"carbamazepine Extended Release Oral Tablet",26,5.02
+"big6_np_epilepsy_asm_to_dre_2y","outcome",91254,40052545,"levetiracetam Oral Solution",25,4.83
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40029129,"citalopram Oral Tablet",5120,27.5
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40081943,"sertraline Oral Tablet",2787,14.97
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40065515,"mirtazapine Oral Tablet",2028,10.89
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40041668,"escitalopram Oral Tablet",1472,7.91
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40071301,"paroxetine Oral Tablet",1408,7.56
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40008931,"amitriptyline Oral Tablet",1186,6.37
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,40100730,"venlafaxine Extended Release Oral Capsule",1039,5.58
+"big6_np_mdd_antidepressant_to_trd_1y","target",92020,42478928,"Fluoxetine Disintegrating Oral Tablet",607,3.26
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,36789318,"quetiapine Delayed Release Oral Tablet",384,38.95
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40101922,"olanzapine Oral Tablet",113,11.46
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40029129,"citalopram Oral Tablet",96,9.74
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40081943,"sertraline Oral Tablet",96,9.74
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40065515,"mirtazapine Oral Tablet",81,8.22
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40100730,"venlafaxine Extended Release Oral Capsule",77,7.81
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40080296,"risperidone Oral Tablet",74,7.51
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40098114,"quetiapine Oral Tablet",73,7.4
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,43526433,"dimethyl fumarate Delayed Release Oral Capsule",151,30.32
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40056941,"interferon beta-1a Injectable Solution",76,15.26
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40044205,"glatiramer Injectable Solution",68,13.65
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,42900593,"teriflunomide Oral Tablet",48,9.64
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,40226584,"fingolimod Oral Capsule",34,6.83
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,46233846,"interferon beta-1a Injection",26,5.22
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,44081459,"peginterferon beta-1a Injectable Solution",25,5.02
+"big6_np_ms_dmt_to_serious_infection_1y","target",92026,740125,"ponesimod Oral Tablet",17,3.41

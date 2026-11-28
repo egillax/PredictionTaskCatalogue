@@ -1,0 +1,21 @@
+"task_id","role","cohort_id","concept_id","concept_name","domain_id","vocabulary_id","person_count"
+"incident_htn_to_hf_3y","target",5021,4009719,"Fear of hypertension","Condition","SNOMED",25767
+"incident_htn_to_hf_3y","target",5021,381290,"Ocular hypertension","Condition","SNOMED",12154
+"incident_t2dm_to_mi_3y","outcome",5009,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"asthma_to_severe_exacerbation_1y","target",9134,42529247,"How often did your asthma symptoms (wheezing, coughing, shortness of breath, chest tightness or pain) wake you up at night or earlier than usual in the morning during the past 4 weeks [ACT]","Observation","LOINC",95504
+"asthma_to_severe_exacerbation_1y","target",9134,4214589,"Asthma follow-up","Observation","SNOMED",65144
+"asthma_to_severe_exacerbation_1y","target",9134,4015948,"Asthma limiting activities","Observation","SNOMED",53235
+"asthma_to_severe_exacerbation_1y","target",9134,40764832,"I felt wheezy because of my asthma in past 7 days [PROMIS]","Observation","LOINC",53010
+"asthma_to_severe_exacerbation_1y","target",9134,40545672,"Number of asthma exacerbations in past year","Observation","SNOMED",46854
+"asthma_to_severe_exacerbation_1y","target",9134,4215802,"Cardiac asthma","Condition","SNOMED",5962
+"women40_to_breast_cancer_5y","outcome",991,37110258,"Fear of breast cancer","Condition","SNOMED",26314
+"women40_to_breast_cancer_5y","outcome",991,4179963,"Family history of breast cancer","Observation","SNOMED",15982
+"adults40_to_ascvd_mace_5y","outcome",9005,314666,"Old myocardial infarction","Condition","SNOMED",7640
+"women_uti_to_recurrent_uti_180d","target",9015,192956,"Cholecystitis","Condition","SNOMED",11820
+"women_uti_to_recurrent_uti_180d","target",9015,439025,"Dacryocystitis","Condition","SNOMED",3681
+"women_uti_to_recurrent_uti_180d","outcome",1301,192956,"Cholecystitis","Condition","SNOMED",11820
+"women_uti_to_recurrent_uti_180d","outcome",1301,439025,"Dacryocystitis","Condition","SNOMED",3681
+"t2dm_to_diabetic_retinopathy_5y","outcome",9019,376965,"Hypertensive retinopathy","Condition","SNOMED",1998
+"incident_t2dm_to_af_5y","outcome",104,314665,"Atrial flutter","Condition","SNOMED",6702
+"adults_to_hip_fracture_3y","outcome",108,442560,"Fracture of femur","Condition","SNOMED",22053
+"pad_to_mace_3y","outcome",119,314666,"Old myocardial infarction","Condition","SNOMED",7640

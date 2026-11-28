@@ -1,0 +1,19 @@
+{
+  "version": "draft-2026-11-10",
+  "note": "Draft strings for the pilot. Final strings will use the Ingui filter as updated by Geersing et al. 2012.",
+  "building_blocks": {
+    "P": "(\"prediction model*\"[tiab] OR \"prognostic model*\"[tiab] OR \"risk prediction\"[tiab] OR \"risk score*\"[tiab] OR \"prediction rule*\"[tiab] OR \"risk model*\"[tiab])",
+    "SR": "(\"systematic review\"[pt] OR \"systematic review\"[tiab] OR \"meta-analysis\"[pt])",
+    "ROUTINE": "(\"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR claims[tiab] OR \"administrative data*\"[tiab] OR \"primary care database*\"[tiab] OR \"routinely collected\"[tiab] OR \"real-world data\"[tiab] OR registry[tiab])",
+    "OMOP": "(\"OMOP\"[tiab] OR \"OHDSI\"[tiab] OR \"observational medical outcomes partnership\"[tiab] OR \"common data model\"[tiab])"
+  },
+  "streams": {
+    "A": {"name": "Systematic reviews of prediction models", "term": "{P} AND {SR}"},
+    "B": {"name": "Prediction studies in routinely collected data", "term": "{P} AND {ROUTINE} NOT review[pt]"},
+    "C": {"name": "OMOP and OHDSI prediction studies", "term": "{OMOP} AND predict*[tiab]"}
+  },
+  "dedup_priority": ["C", "A", "B"],
+  "pilot_only": {
+    "X": {"name": "Prediction studies outside the routine-data terms (measures what stream B's restriction loses)", "term": "{P} NOT review[pt] NOT {ROUTINE}"}
+  }
+}

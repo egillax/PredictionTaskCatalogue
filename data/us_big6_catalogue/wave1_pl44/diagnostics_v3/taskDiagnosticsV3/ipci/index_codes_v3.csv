@@ -1,0 +1,220 @@
+"task_id","role","cohort_id","concept_id","concept_name","vocabulary_id","domain_id","n_persons","pct_of_sample"
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","target",405,313217,"Atrial fibrillation","SNOMED","Condition",23618,94.47
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","target",405,314665,"Atrial flutter","SNOMED","Condition",1444,5.78
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","outcome",938,9201,"Inpatient Visit","Visit","Visit",222,86.05
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","outcome",938,9203,"Emergency Room Visit","Visit","Visit",106,41.09
+"big6_cv_af_no_hf_to_incident_hf_hosp_3y","outcome",938,262,"Emergency Room and Inpatient Visit","Visit","Visit",-5,NA
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,312327,"Acute myocardial infarction","SNOMED","Condition",8567,34.27
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,321318,"Angina pectoris","SNOMED","Condition",7905,31.62
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,40479625,"Atherosclerosis of artery","SNOMED","Condition",2078,8.31
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,4119942,"Stable angina","SNOMED","Condition",1916,7.66
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,317576,"Coronary arteriosclerosis","SNOMED","Condition",1896,7.58
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,315296,"Preinfarction syndrome","SNOMED","Condition",1307,5.23
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,315286,"Chronic ischemic heart disease","SNOMED","Condition",1295,5.18
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","target",1031,314666,"Old myocardial infarction","SNOMED","Condition",905,3.62
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","outcome",938,9201,"Inpatient Visit","Visit","Visit",94,86.24
+"big6_cv_cad_no_hf_to_incident_hf_hosp_3y","outcome",938,9203,"Emergency Room Visit","Visit","Visit",46,42.2
+"big6_cv_htn_to_ischemic_stroke_3y","target",770,320128,"Essential hypertension","SNOMED","Condition",25000,100
+"big6_cv_htn_to_ischemic_stroke_3y","outcome",75,443454,"Cerebral infarction","SNOMED","Condition",60,98.36
+"big6_cv_htn_to_ischemic_stroke_3y","outcome",75,379778,"Multi-infarct dementia","SNOMED","Condition",-5,NA
+"big6_cv_post_stroke_no_af_to_incident_af_2y","target",75,443454,"Cerebral infarction","SNOMED","Condition",973,95.96
+"big6_cv_post_stroke_no_af_to_incident_af_2y","target",75,379778,"Multi-infarct dementia","SNOMED","Condition",40,3.94
+"big6_cv_post_stroke_no_af_to_incident_af_2y","target",75,377254,"Multi-infarct dementia, uncomplicated","SNOMED","Condition",-5,NA
+"big6_cv_post_stroke_no_af_to_incident_af_2y","outcome",405,313217,"Atrial fibrillation","SNOMED","Condition",69,98.57
+"big6_cv_post_stroke_no_af_to_incident_af_2y","outcome",405,314665,"Atrial flutter","SNOMED","Condition",-5,NA
+"big6_idrs_hiv_art_mace_5y","target",36,439727,"Human immunodeficiency virus infection","SNOMED","Condition",769,80.69
+"big6_idrs_hiv_art_mace_5y","target",36,4241530,"Asymptomatic human immunodeficiency virus infection","SNOMED","Condition",128,13.43
+"big6_idrs_hiv_art_mace_5y","target",36,43531586,"Symptomatic human immunodeficiency virus infection","SNOMED","Condition",64,6.72
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,4266367,"Influenza","SNOMED","Condition",21098,84.39
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,757685,"SARS-CoV+SARS-CoV-2 (COVID-19) Ag [Presence] in Respiratory system specimen by Rapid immunoassay","LOINC","Measurement",3891,15.56
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,706163,"SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory system specimen by NAA with probe detection","LOINC","Measurement",9,0.04
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3016669,"Influenza virus A Ab [Presence] in Serum","LOINC","Measurement",-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3038288,"Influenza virus B RNA [Presence] in Specimen by NAA with probe detection","LOINC","Measurement",-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3042988,"Influenza virus B Ab [Presence] in Serum","LOINC","Measurement",-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3044938,"Influenza virus A RNA [Presence] in Specimen by NAA with probe detection","LOINC","Measurement",-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3965997,"Influenza virus A RNA [Presence] in Throat by NAA with non-probe detection","LOINC","Measurement",-5,NA
+"big6_idrs_peds_febrile_seizure_recur_2y","target",54,444413,"Febrile convulsion","SNOMED","Condition",2443,97.33
+"big6_idrs_peds_febrile_seizure_recur_2y","target",54,377091,"Seizure","SNOMED","Condition",182,7.25
+"big6_idrs_peds_febrile_seizure_recur_2y","target",54,380378,"Epilepsy","SNOMED","Condition",30,1.2
+"big6_idrs_peds_febrile_seizure_recur_2y","outcome",54,444413,"Febrile convulsion","SNOMED","Condition",394,96.57
+"big6_idrs_peds_febrile_seizure_recur_2y","outcome",54,377091,"Seizure","SNOMED","Condition",25,6.13
+"big6_idrs_peds_febrile_seizure_recur_2y","outcome",54,380378,"Epilepsy","SNOMED","Condition",-5,NA
+"big6_idrs_uti_outpt_hosp_30d","target",1301,81902,"Urinary tract infectious disease","SNOMED","Condition",14798,59.19
+"big6_idrs_uti_outpt_hosp_30d","target",1301,195588,"Cystitis","SNOMED","Condition",10165,40.66
+"big6_idrs_uti_outpt_hosp_30d","target",1301,4280571,"Acute pyelonephritis","SNOMED","Condition",537,2.15
+"big6_idrs_uti_outpt_hosp_30d","target",1301,77340,"Genitourinary tract infection in pregnancy","SNOMED","Condition",-5,NA
+"big6_idrs_uti_outpt_hosp_30d","outcome",23,9201,"Inpatient Visit","Visit","Visit",2276,99.35
+"big6_idrs_uti_outpt_hosp_30d","outcome",23,262,"Emergency Room and Inpatient Visit","Visit","Visit",20,0.87
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",957,201826,"Type 2 diabetes mellitus","SNOMED","Condition",24700,98.8
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",957,4174977,"Retinopathy due to diabetes mellitus","SNOMED","Condition",301,1.2
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",957,35626087,"Disorder of right macula due to diabetes mellitus","SNOMED","Condition",-5,NA
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","target",957,35626088,"Disorder of left macula due to diabetes mellitus","SNOMED","Condition",-5,NA
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",957,201826,"Type 2 diabetes mellitus","SNOMED","Condition",24700,98.8
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",957,4174977,"Retinopathy due to diabetes mellitus","SNOMED","Condition",301,1.2
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",957,35626087,"Disorder of right macula due to diabetes mellitus","SNOMED","Condition",-5,NA
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","target",957,35626088,"Disorder of left macula due to diabetes mellitus","SNOMED","Condition",-5,NA
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","outcome",996,24609,"Hypoglycemia","SNOMED","Condition",66,100
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,443614,"Chronic kidney disease stage 1","SNOMED","Condition",11871,50.51
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,443601,"Chronic kidney disease stage 2","SNOMED","Condition",7957,33.86
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,45763854,"Chronic kidney disease stage 3A","SNOMED","Condition",2260,9.62
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,45763855,"Chronic kidney disease stage 3B","SNOMED","Condition",814,3.46
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,195314,"Nephrotic syndrome","SNOMED","Condition",504,2.14
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,4263367,"Glomerulonephritis","SNOMED","Condition",504,2.14
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,443612,"Chronic kidney disease stage 4","SNOMED","Condition",134,0.57
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","target",923,443611,"Chronic kidney disease stage 5","SNOMED","Condition",10,0.04
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,443614,"Chronic kidney disease stage 1","SNOMED","Condition",11860,50.55
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,443601,"Chronic kidney disease stage 2","SNOMED","Condition",7940,33.84
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,45763854,"Chronic kidney disease stage 3A","SNOMED","Condition",2252,9.6
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,45763855,"Chronic kidney disease stage 3B","SNOMED","Condition",809,3.45
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,195314,"Nephrotic syndrome","SNOMED","Condition",504,2.15
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,4263367,"Glomerulonephritis","SNOMED","Condition",504,2.15
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,443612,"Chronic kidney disease stage 4","SNOMED","Condition",134,0.57
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","target",923,443611,"Chronic kidney disease stage 5","SNOMED","Condition",10,0.04
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,312327,"Acute myocardial infarction","SNOMED","Condition",19,73.08
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,376713,"Cerebral hemorrhage","SNOMED","Condition",-5,NA
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,443454,"Cerebral infarction","SNOMED","Condition",-5,NA
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","outcome",965,432923,"Subarachnoid hemorrhage","SNOMED","Condition",-5,NA
+"big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y","target",730,9201,"Inpatient Visit","Visit","Visit",366,82.62
+"big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y","target",730,9203,"Emergency Room Visit","Visit","Visit",270,60.95
+"big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y","target",730,9202,"Outpatient Visit","Visit","Visit",193,43.57
+"big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y","target",730,262,"Emergency Room and Inpatient Visit","Visit","Visit",-5,NA
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4109691,"Persistent alcohol abuse","SNOMED","Condition",11292,45.17
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4104431,"Alcohol intoxication","SNOMED","Condition",5965,23.86
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4038560,"Problem drinker","SNOMED","Observation",3035,12.14
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4218106,"Alcoholism","SNOMED","Condition",2315,9.26
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,435243,"Alcohol dependence","SNOMED","Condition",1528,6.11
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,433753,"Alcohol abuse","SNOMED","Condition",773,3.09
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4035931,"Drinking binge","SNOMED","Observation",299,1.2
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,4288013,"Korsakoff's psychosis","SNOMED","Condition",139,0.56
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,37164793,"Organic mental disorder caused by ethanol","SNOMED","Condition",74,0.3
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,607208,"Acute alcohol intoxication","SNOMED","Condition",12,0.05
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,436665,"Bipolar disorder","SNOMED","Condition",2338,78.46
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,440078,"Bipolar affective disorder, current episode manic","SNOMED","Condition",144,4.83
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,439256,"Bipolar affective disorder, currently manic, severe, with psychosis","SNOMED","Condition",88,2.95
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,432876,"Bipolar I disorder","SNOMED","Condition",83,2.79
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,439254,"Bipolar affective disorder, current episode depression","SNOMED","Condition",70,2.35
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,442570,"Severe depressed bipolar I disorder without psychotic features","SNOMED","Condition",51,1.71
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,437528,"Bipolar affective disorder, currently depressed, moderate","SNOMED","Condition",49,1.64
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,443797,"Severe manic bipolar I disorder without psychotic features","SNOMED","Condition",39,1.31
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,433992,"Bipolar affective disorder, currently manic, moderate","SNOMED","Condition",37,1.24
+"big6_np_bipolar_lithium_to_ckd_3y","target",576,436386,"Severe depressed bipolar I disorder with psychotic features","SNOMED","Condition",16,0.54
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",923,443614,"Chronic kidney disease stage 1","SNOMED","Condition",17,68
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",923,443601,"Chronic kidney disease stage 2","SNOMED","Condition",-5,NA
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",923,45763854,"Chronic kidney disease stage 3A","SNOMED","Condition",-5,NA
+"big6_np_bipolar_lithium_to_ckd_3y","outcome",923,45763855,"Chronic kidney disease stage 3B","SNOMED","Condition",-5,NA
+"big6_np_epilepsy_asm_to_dre_2y","target",1007,380378,"Epilepsy","SNOMED","Condition",10812,100
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,36884986,"Levetiracetam 500 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",878,49.22
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,380378,"Epilepsy","SNOMED","Condition",563,31.56
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,43185118,"Levetiracetam 250 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",241,13.51
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40238256,"divalproex sodium 500 MG Extended Release Oral Tablet","RxNorm","Drug",126,7.06
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,43138997,"Valproate 500 MG Extended Release Oral Tablet [DEPAKINE]","RxNorm Extension","Drug",58,3.25
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,19020051,"lamotrigine 25 MG Disintegrating Oral Tablet","RxNorm","Drug",53,2.97
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,36887099,"Levetiracetam 500 MG Delayed Release Oral Tablet [Keppra]","RxNorm Extension","Drug",48,2.69
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40238254,"divalproex sodium 500 MG Delayed Release Oral Tablet","RxNorm","Drug",37,2.07
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,19074697,"carbamazepine 200 MG Oral Tablet","RxNorm","Drug",25,1.4
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,43163246,"Levetiracetam 250 MG Delayed Release Oral Tablet [Keppra]","RxNorm Extension","Drug",18,1.01
+"big6_np_ich_to_late_seizure_2y","target",74,376713,"Cerebral hemorrhage","SNOMED","Condition",294,63.09
+"big6_np_ich_to_late_seizure_2y","target",74,432923,"Subarachnoid hemorrhage","SNOMED","Condition",173,37.12
+"big6_np_ich_to_late_seizure_2y","outcome",1007,380378,"Epilepsy","SNOMED","Condition",17,100
+"big6_np_ischemic_stroke_to_recurrent_stroke_1y","target",249,443454,"Cerebral infarction","SNOMED","Condition",931,100
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,440383,"Depressive disorder","SNOMED","Condition",22210,88.84
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,40546087,"Depressed mood","SNOMED","Observation",1409,5.64
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,4049623,"Moderate major depression, single episode","SNOMED","Condition",1021,4.08
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,432883,"Recurrent major depressive episodes, moderate","SNOMED","Condition",527,2.11
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,4195572,"Mild major depression, single episode","SNOMED","Condition",461,1.84
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,4282096,"Major depression, single episode","SNOMED","Condition",243,0.97
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,441534,"Severe major depression, single episode, without psychotic features","SNOMED","Condition",157,0.63
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,438998,"Recurrent major depressive episodes, mild","SNOMED","Condition",147,0.59
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,4025677,"Single episode of major depression in full remission","SNOMED","Condition",109,0.44
+"big6_np_mdd_antidepressant_to_trd_1y","target",1020,435220,"Severe recurrent major depression without psychotic features","SNOMED","Condition",108,0.43
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,36789238,"quetiapine 25 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",599,30.1
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,725178,"mirtazapine 15 MG Oral Tablet","RxNorm","Drug",144,7.24
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,739209,"sertraline 50 MG Oral Tablet","RxNorm","Drug",144,7.24
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19023636,"citalopram 20 MG Oral Tablet","RxNorm","Drug",113,5.68
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19022782,"olanzapine 2.5 MG Oral Tablet","RxNorm","Drug",111,5.58
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19079154,"olanzapine 5 MG Oral Tablet","RxNorm","Drug",93,4.67
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,42970165,"quetiapine 12.5 MG Oral Tablet","RxNorm Extension","Drug",93,4.67
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19103819,"venlafaxine 75 MG Extended Release Oral Capsule","RxNorm","Drug",80,4.02
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19133729,"quetiapine 50 MG Extended Release Oral Tablet","RxNorm","Drug",77,3.87
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,19134632,"venlafaxine 37.5 MG Extended Release Oral Capsule","RxNorm","Drug",66,3.32
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,76685,"Myasthenia gravis","SNOMED","Condition",298,78.22
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,43273714,"Pyridostigmine 10 MG Oral Tablet [Mestinon]","RxNorm Extension","Drug",53,13.91
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,40173889,"pyridostigmine bromide 60 MG Oral Tablet [Mestinon]","RxNorm","Drug",32,8.4
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,759762,"pyridostigmine 10 MG Oral Tablet","RxNorm","Drug",23,6.04
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,40173888,"pyridostigmine bromide 60 MG Oral Tablet","RxNorm","Drug",22,5.77
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,4099956,"Acute panic state due to acute stress reaction","SNOMED","Condition",5020,20.08
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,4238682,"Physical AND emotional exhaustion state","SNOMED","Condition",4336,17.34
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,440383,"Depressive disorder","SNOMED","Condition",3505,14.02
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,442077,"Anxiety disorder","SNOMED","Condition",2643,10.57
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,438409,"Attention deficit hyperactivity disorder","SNOMED","Condition",2511,10.04
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,4182210,"Dementia","SNOMED","Condition",940,3.76
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,436676,"Posttraumatic stress disorder","SNOMED","Condition",800,3.2
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,378419,"Alzheimer's disease","SNOMED","Condition",586,2.34
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,439776,"Autism spectrum disorder","SNOMED","Condition",556,2.22
+"big6_np_mh_outpatient_to_suicide_attempt_90d","target",1350,432586,"Mental disorder","SNOMED","Condition",549,2.2
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",123,4219484,"Suicide attempt","SNOMED","Observation",448,89.6
+"big6_np_mh_outpatient_to_suicide_attempt_90d","outcome",123,440925,"Suicide","SNOMED","Observation",55,11
+"big6_np_ms_dmt_to_serious_infection_1y","target",1026,374919,"Multiple sclerosis","SNOMED","Condition",1336,100
+"big6_np_psych_discharge_to_readmission_30d","target",1350,4099956,"Acute panic state due to acute stress reaction","SNOMED","Condition",5020,20.08
+"big6_np_psych_discharge_to_readmission_30d","target",1350,4238682,"Physical AND emotional exhaustion state","SNOMED","Condition",4336,17.34
+"big6_np_psych_discharge_to_readmission_30d","target",1350,440383,"Depressive disorder","SNOMED","Condition",3505,14.02
+"big6_np_psych_discharge_to_readmission_30d","target",1350,442077,"Anxiety disorder","SNOMED","Condition",2643,10.57
+"big6_np_psych_discharge_to_readmission_30d","target",1350,438409,"Attention deficit hyperactivity disorder","SNOMED","Condition",2511,10.04
+"big6_np_psych_discharge_to_readmission_30d","target",1350,4182210,"Dementia","SNOMED","Condition",940,3.76
+"big6_np_psych_discharge_to_readmission_30d","target",1350,436676,"Posttraumatic stress disorder","SNOMED","Condition",800,3.2
+"big6_np_psych_discharge_to_readmission_30d","target",1350,378419,"Alzheimer's disease","SNOMED","Condition",586,2.34
+"big6_np_psych_discharge_to_readmission_30d","target",1350,439776,"Autism spectrum disorder","SNOMED","Condition",556,2.22
+"big6_np_psych_discharge_to_readmission_30d","target",1350,432586,"Mental disorder","SNOMED","Condition",549,2.2
+"big6_np_psych_discharge_to_readmission_30d","outcome",23,9201,"Inpatient Visit","Visit","Visit",1419,99.09
+"big6_np_psych_discharge_to_readmission_30d","outcome",23,262,"Emergency Room and Inpatient Visit","Visit","Visit",16,1.12
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,435783,"Schizophrenia","SNOMED","Condition",2700,87.38
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,433450,"Paranoid schizophrenia","SNOMED","Condition",347,11.23
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,441828,"Disorganized schizophrenia","SNOMED","Condition",62,2.01
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,439004,"Residual schizophrenia","SNOMED","Condition",29,0.94
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,433996,"Catatonic schizophrenia","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,434332,"Catatonic schizophrenia in remission","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,436944,"Chronic paranoid schizophrenia","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,434318,"Paraphrenia","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,434901,"Acute exacerbation of subchronic paranoid schizophrenia","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","target",571,436067,"Simple schizophrenia","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_relapse_hosp_1y","outcome",23,9201,"Inpatient Visit","Visit","Visit",108,100
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,436389,"Cocaine dependence","SNOMED","Condition",981,58.67
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,443274,"Psychostimulant dependence","SNOMED","Condition",471,28.17
+"big6_np_stimulant_ud_to_overdose_1y","target",1367,432303,"Cocaine abuse","SNOMED","Condition",333,19.92
+"big6_np_stimulant_ud_to_overdose_1y","outcome",1330,4104431,"Alcohol intoxication","SNOMED","Condition",20,100
+"big6_surg_asbo_to_recurrent_sbo_2y","target",805,193518,"Intestinal obstruction","SNOMED","Condition",3910,100
+"big6_surg_htn_adults_to_injurious_fall_1y","target",770,320128,"Essential hypertension","SNOMED","Condition",25000,100
+"big6_surg_psa_to_mace_3y","target",748,40319772,"Psoriatic arthritis","SNOMED","Condition",649,59.38
+"big6_surg_psa_to_mace_3y","target",748,80809,"Rheumatoid arthritis","SNOMED","Condition",424,38.79
+"big6_surg_psa_to_mace_3y","target",748,437082,"Ankylosing spondylitis","SNOMED","Condition",370,33.85
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,41336593,"1 ML Etanercept 50 MG/ML Injectable Solution [Enbrel]","RxNorm Extension","Drug",228,20.34
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,41328889,"1 ML Etanercept 50 MG/ML Injectable Solution","RxNorm Extension","Drug",139,12.4
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,44132961,"0.8 ML adalimumab 50 MG/ML Injectable Solution","RxNorm Extension","Drug",113,10.08
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,43846025,"0.4 ML adalimumab 100 MG/ML Injection [Humira]","RxNorm Extension","Drug",85,7.58
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,42922665,"0.8 ML adalimumab 50 MG/ML Injectable Solution [Humira]","RxNorm Extension","Drug",84,7.49
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,36808624,"0.8 ML adalimumab 50 MG/ML Injectable Solution [Amgevita]","RxNorm Extension","Drug",80,7.14
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,35777391,"1 ML Etanercept 50 MG/ML Injectable Solution [Benepali]","RxNorm Extension","Drug",65,5.8
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,43611946,"0.4 ML adalimumab 100 MG/ML Injectable Solution","RxNorm Extension","Drug",63,5.62
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,36808627,"0.8 ML adalimumab 50 MG/ML Injectable Solution [Hyrimoz]","RxNorm Extension","Drug",36,3.21
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,40719590,"0.5 ML golimumab 100 MG/ML Injectable Solution [Simponi]","RxNorm Extension","Drug",27,2.41
+"big6_surg_ra_to_ild_3y","target",858,80809,"Rheumatoid arthritis","SNOMED","Condition",10979,100
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4131595,"Fracture of radius","SNOMED","Condition",3265,13.06
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,75053,"Fracture of bone","SNOMED","Condition",2723,10.89
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4278672,"Fracture of forearm","SNOMED","Condition",1769,7.08
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,442619,"Fracture of humerus","SNOMED","Condition",1666,6.66
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,436209,"Fracture of fibula","SNOMED","Condition",1610,6.44
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4048393,"Fracture of foot","SNOMED","Condition",1537,6.15
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4071876,"Fracture of hand","SNOMED","Condition",1508,6.03
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4226282,"Fracture of phalanx of hand","SNOMED","Condition",1460,5.84
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4058637,"Fracture of phalanx of foot","SNOMED","Condition",1370,5.48
+"big6_surg_sentinel_fx_to_imminent_mof_2y","target",990,4237458,"Fracture of clavicle","SNOMED","Condition",1343,5.37
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,4131595,"Fracture of radius","SNOMED","Condition",541,10.82
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,442619,"Fracture of humerus","SNOMED","Condition",492,9.84
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,436209,"Fracture of fibula","SNOMED","Condition",436,8.72
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,4174520,"Fracture of vertebral column","SNOMED","Condition",382,7.64
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,75053,"Fracture of bone","SNOMED","Condition",363,7.26
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,442560,"Fracture of femur","SNOMED","Condition",341,6.82
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,433856,"Fracture of neck of femur","SNOMED","Condition",328,6.56
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,440543,"Fracture of tibia","SNOMED","Condition",259,5.18
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,4048393,"Fracture of foot","SNOMED","Condition",245,4.9
+"big6_surg_sentinel_fx_to_imminent_mof_2y","outcome",990,4071876,"Fracture of hand","SNOMED","Condition",234,4.68

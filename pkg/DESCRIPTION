@@ -1,0 +1,28 @@
+Package: PredictionTaskCatalogue
+Type: Package
+Title: OMOP CDM Prediction Task Catalogue and Phenotype Screening
+Version: 0.2.0
+Authors@R: person("Egill", "Fridgeirsson", email = "egillax@gmail.com", role = c("aut", "cre"))
+Description: Versioned, literature-driven catalogue of OMOP CDM patient-level
+    prediction tasks with pre-compiled causal cohort definitions and
+    multi-dialect aggregate-only phenotype diagnostics (Modules M1-M7,
+    minCellCount enforcement). Designed for frictionless production screening
+    across Databricks/Spark, PostgreSQL, Redshift, Snowflake, BigQuery,
+    SQL Server, Oracle, and DuckDB OMOP databases.
+License: Apache License 2.0
+Encoding: UTF-8
+Imports:
+    CohortGenerator,
+    DatabaseConnector,
+    jsonlite,
+    SqlRender,
+    utils,
+    zip
+Suggests:
+    DBI,
+    duckdb,
+    roxygen2,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0

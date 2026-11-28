@@ -1,0 +1,419 @@
+task_id,domain,concept_id,concept_name,pct_m365_m31,pct_m30_m1,pct_day0,pct_p1_p30,any_n
+mimic_acs_discharge_to_readmit_30d,Condition,432867,Hyperlipidemia,21.3,44.1,51.9,11.8,2081
+mimic_acs_discharge_to_readmit_30d,Condition,320128,Essential hypertension,17.7,38.3,40.2,9.3,1748
+mimic_acs_discharge_to_readmit_30d,Condition,319835,Congestive heart failure,17.5,32.3,39.1,10.6,1581
+mimic_acs_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,16.6,30.3,37.4,9.3,1335
+mimic_acs_discharge_to_readmit_30d,Condition,314666,Old myocardial infarction,7.4,41.4,36.8,8.8,1803
+mimic_acs_discharge_to_readmit_30d,Condition,317576,Coronary arteriosclerosis,9.4,33.1,30.3,6.7,1309
+mimic_acs_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,37.2,96.7,67.3,89.1,3039
+mimic_acs_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,37.0,95.7,65.3,87.0,3038
+mimic_acs_discharge_to_readmit_30d,Drug_ATC4,21600885,Sodium,36.5,93.3,62.1,81.6,3031
+mimic_acs_discharge_to_readmit_30d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,28.7,78.1,58.3,62.5,2653
+mimic_acs_discharge_to_readmit_30d,Drug_ATC4,21604304,Salicylic acid and derivatives,33.1,84.2,58.2,69.3,2898
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,196463,Alcoholic cirrhosis,11.6,32.9,38.2,12.1,693
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,320128,Essential hypertension,16.0,29.0,33.1,10.2,685
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,197320,Acute kidney injury,15.0,20.2,31.8,10.8,759
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,192680,Portal hypertension,14.4,27.2,31.6,9.7,770
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,12.5,23.0,29.7,10.0,517
+mimic_cirrhosis_discharge_to_readmit_30d,Condition,200528,Ascites,11.2,22.4,27.1,10.4,604
+mimic_cirrhosis_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,37.8,96.9,63.1,93.6,1465
+mimic_cirrhosis_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,37.6,95.5,60.8,91.3,1465
+mimic_cirrhosis_discharge_to_readmit_30d,Drug_ATC4,21600885,Sodium,37.2,92.8,57.5,86.6,1463
+mimic_cirrhosis_discharge_to_readmit_30d,Drug_ATC4,21600095,Proton pump inhibitors,28.3,65.8,46.8,67.6,1194
+mimic_cirrhosis_discharge_to_readmit_30d,Drug_ATC4,21605126,Other ophthalmologicals,32.1,77.7,41.4,76.1,1390
+mimic_admit_to_mort_30d,Condition,4023059,Psychological finding,0.0,34.6,5.7,0.2,1954
+mimic_admit_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,0.0,27.6,4.9,0.2,1577
+mimic_admit_to_mort_30d,Condition,44790675,Patient unable to rate pain,0.0,23.6,4.3,0.2,1358
+mimic_admit_to_mort_30d,Condition,321042,Cardiac arrest,0.0,10.8,3.3,0.0,669
+mimic_admit_to_mort_30d,Condition,4195428,Impaired skin integrity,0.0,18.8,2.7,0.0,979
+mimic_admit_to_mort_30d,Condition,4125274,Difficulty swallowing,0.0,25.3,2.0,0.0,1321
+mimic_admit_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,1.2,93.0,49.3,4.2,4938
+mimic_admit_to_mort_30d,Drug_ATC4,21601179,Salt solutions,1.1,92.7,48.5,4.1,4932
+mimic_admit_to_mort_30d,Drug_ATC4,21600885,Sodium,1.0,91.1,44.2,2.9,4850
+mimic_admit_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,0.4,81.6,41.5,1.6,4388
+mimic_admit_to_mort_30d,Drug_ATC4,21601154,Solutions for parenteral nutrition,0.4,81.9,40.2,3.5,4437
+mimic_ed_to_mort_30d,Condition,4023059,Psychological finding,0.6,29.9,5.4,0.2,1729
+mimic_ed_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,0.5,24.3,4.6,0.2,1421
+mimic_ed_to_mort_30d,Condition,321042,Cardiac arrest,0.1,9.2,4.2,0.0,652
+mimic_ed_to_mort_30d,Condition,44790675,Patient unable to rate pain,0.5,20.2,4.0,0.2,1200
+mimic_ed_to_mort_30d,Condition,4195428,Impaired skin integrity,0.8,15.5,2.0,0.0,827
+mimic_ed_to_mort_30d,Condition,320128,Essential hypertension,4.0,38.6,1.8,0.0,2072
+mimic_ed_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,8.8,85.9,41.1,3.7,4602
+mimic_ed_to_mort_30d,Drug_ATC4,21601179,Salt solutions,8.7,85.5,40.2,3.6,4580
+mimic_ed_to_mort_30d,Drug_ATC4,21600885,Sodium,8.4,83.8,36.7,2.6,4499
+mimic_ed_to_mort_30d,Drug_ATC4,21604255,Natural opium alkaloids,6.1,60.1,35.5,0.2,3643
+mimic_ed_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,6.0,73.3,33.7,1.6,4000
+mimic_sepsis_discharge_to_readmit_30d,Condition,320128,Essential hypertension,30.3,23.8,33.9,9.1,1479
+mimic_sepsis_discharge_to_readmit_30d,Condition,432867,Hyperlipidemia,28.0,24.2,33.1,8.4,1397
+mimic_sepsis_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,23.9,18.9,29.8,8.8,1078
+mimic_sepsis_discharge_to_readmit_30d,Condition,197320,Acute kidney injury,30.7,26.7,27.8,6.5,1751
+mimic_sepsis_discharge_to_readmit_30d,Condition,319835,Congestive heart failure,18.3,16.5,23.1,6.9,970
+mimic_sepsis_discharge_to_readmit_30d,Condition,313217,Atrial fibrillation,14.1,13.5,18.8,5.2,807
+mimic_sepsis_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,67.1,97.7,59.8,95.3,2936
+mimic_sepsis_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,66.7,97.0,57.1,93.9,2936
+mimic_sepsis_discharge_to_readmit_30d,Drug_ATC4,21600885,Sodium,66.0,94.4,53.0,88.7,2936
+mimic_sepsis_discharge_to_readmit_30d,Drug_ATC4,21604343,Anilides,62.2,85.0,47.3,75.2,2893
+mimic_sepsis_discharge_to_readmit_30d,Drug_ATC4,21605126,Other ophthalmologicals,62.9,90.7,44.3,83.0,2909
+mimic_pneumonia_discharge_to_readmit_30d,Condition,320128,Essential hypertension,28.2,27.0,33.9,10.5,1869
+mimic_pneumonia_discharge_to_readmit_30d,Condition,432867,Hyperlipidemia,24.7,25.9,33.8,8.5,1710
+mimic_pneumonia_discharge_to_readmit_30d,Condition,319835,Congestive heart failure,17.5,21.6,27.6,7.8,1374
+mimic_pneumonia_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,19.2,18.8,26.0,8.0,1189
+mimic_pneumonia_discharge_to_readmit_30d,Condition,197320,Acute kidney injury,24.9,21.2,25.9,6.9,1870
+mimic_pneumonia_discharge_to_readmit_30d,Condition,255848,Pneumonia,20.0,59.3,20.7,4.4,3033
+mimic_pneumonia_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,61.3,96.7,63.4,92.8,3642
+mimic_pneumonia_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,60.9,95.9,61.0,91.0,3640
+mimic_pneumonia_discharge_to_readmit_30d,Drug_ATC4,21600885,Sodium,60.2,91.5,55.8,84.6,3632
+mimic_pneumonia_discharge_to_readmit_30d,Drug_ATC4,21605126,Other ophthalmologicals,56.7,83.7,46.4,77.6,3550
+mimic_pneumonia_discharge_to_readmit_30d,Drug_ATC4,21600972,Heparin group,56.3,82.2,45.3,74.9,3533
+mimic_stroke_to_mort_90d,Condition,4023059,Psychological finding,10.7,35.4,2.3,0.1,820
+mimic_stroke_to_mort_90d,Condition,4023989,Cognitive perceptual pattern,7.8,27.8,2.0,0.1,645
+mimic_stroke_to_mort_90d,Condition,44790675,Patient unable to rate pain,6.8,24.3,1.7,0.0,564
+mimic_stroke_to_mort_90d,Condition,4195428,Impaired skin integrity,6.8,19.7,1.7,0.0,442
+mimic_stroke_to_mort_90d,Condition,321042,Cardiac arrest,1.0,6.3,1.2,0.0,149
+mimic_stroke_to_mort_90d,Condition,201826,Type 2 diabetes mellitus,15.1,24.4,0.7,0.0,593
+mimic_stroke_to_mort_90d,Drug_ATC4,21604255,Natural opium alkaloids,23.9,62.3,35.4,0.2,1451
+mimic_stroke_to_mort_90d,Drug_ATC4,21601195,Electrolyte solutions,43.7,86.9,32.8,2.1,1803
+mimic_stroke_to_mort_90d,Drug_ATC4,21601179,Salt solutions,43.5,86.8,32.2,2.0,1803
+mimic_stroke_to_mort_90d,Drug_ATC4,21600885,Sodium,42.9,85.5,28.9,1.1,1793
+mimic_stroke_to_mort_90d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,33.8,76.2,26.5,0.7,1642
+mimic_acs_to_mort_1y,Condition,4023059,Psychological finding,15.9,11.5,1.0,0.0,873
+mimic_acs_to_mort_1y,Condition,4195428,Impaired skin integrity,12.8,9.5,0.9,0.0,667
+mimic_acs_to_mort_1y,Condition,321042,Cardiac arrest,2.1,2.2,0.9,0.0,167
+mimic_acs_to_mort_1y,Condition,4023989,Cognitive perceptual pattern,11.3,7.9,0.8,0.0,623
+mimic_acs_to_mort_1y,Condition,4125274,Difficulty swallowing,27.7,13.4,0.6,0.0,1275
+mimic_acs_to_mort_1y,Condition,44790675,Patient unable to rate pain,9.5,6.6,0.6,0.0,529
+mimic_acs_to_mort_1y,Drug_ATC4,21601195,Electrolyte solutions,85.6,49.7,11.4,0.6,3395
+mimic_acs_to_mort_1y,Drug_ATC4,21601179,Salt solutions,85.5,49.4,11.3,0.6,3390
+mimic_acs_to_mort_1y,Drug_ATC4,21600885,Sodium,84.8,48.2,10.6,0.4,3374
+mimic_acs_to_mort_1y,Drug_ATC4,21604255,Natural opium alkaloids,49.9,34.1,10.3,0.1,2321
+mimic_acs_to_mort_1y,Drug_ATC4,21605126,Other ophthalmologicals,79.7,45.6,8.6,0.1,3219
+mimic_hf_to_mort_1y,Condition,4023059,Psychological finding,15.3,10.4,1.2,0.0,1235
+mimic_hf_to_mort_1y,Condition,4023989,Cognitive perceptual pattern,11.0,7.1,1.0,0.0,879
+mimic_hf_to_mort_1y,Condition,4195428,Impaired skin integrity,12.9,9.2,0.9,0.0,992
+mimic_hf_to_mort_1y,Condition,44790675,Patient unable to rate pain,8.8,5.6,0.8,0.0,713
+mimic_hf_to_mort_1y,Condition,321042,Cardiac arrest,1.5,2.0,0.8,0.0,206
+mimic_hf_to_mort_1y,Condition,4125274,Difficulty swallowing,25.7,12.8,0.5,0.0,1773
+mimic_hf_to_mort_1y,Drug_ATC4,21601195,Electrolyte solutions,86.0,47.3,11.3,0.4,4976
+mimic_hf_to_mort_1y,Drug_ATC4,21601179,Salt solutions,85.6,47.0,11.1,0.4,4963
+mimic_hf_to_mort_1y,Drug_ATC4,21600885,Sodium,84.8,45.7,10.2,0.3,4917
+mimic_hf_to_mort_1y,Drug_ATC4,21604255,Natural opium alkaloids,48.5,31.6,9.8,0.1,3257
+mimic_hf_to_mort_1y,Drug_ATC4,21605126,Other ophthalmologicals,78.0,42.1,8.7,0.1,4607
+mimic_admit_to_icu_transfer_7d,Condition,4125274,Difficulty swallowing,1.7,1.8,36.3,14.1,2234
+mimic_admit_to_icu_transfer_7d,Condition,40491502,Unintentional weight loss,1.6,1.7,30.6,12.1,1902
+mimic_admit_to_icu_transfer_7d,Condition,4023059,Psychological finding,0.8,1.0,27.8,10.8,1672
+mimic_admit_to_icu_transfer_7d,Condition,4023989,Cognitive perceptual pattern,0.6,0.8,21.5,8.2,1280
+mimic_admit_to_icu_transfer_7d,Condition,44790675,Patient unable to rate pain,0.6,0.6,17.9,6.7,1055
+mimic_admit_to_icu_transfer_7d,Condition,4195428,Impaired skin integrity,0.9,1.2,9.1,14.1,1008
+mimic_admit_to_icu_transfer_7d,Drug_ATC4,21601195,Electrolyte solutions,3.9,58.9,98.4,94.1,4995
+mimic_admit_to_icu_transfer_7d,Drug_ATC4,21601179,Salt solutions,3.8,56.8,97.2,93.0,4988
+mimic_admit_to_icu_transfer_7d,Drug_ATC4,21600885,Sodium,3.7,54.7,94.9,90.9,4971
+mimic_admit_to_icu_transfer_7d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,2.9,20.6,90.6,80.8,4811
+mimic_admit_to_icu_transfer_7d,Drug_ATC4,21605126,Other ophthalmologicals,3.3,42.6,88.9,82.2,4875
+mimic_gi_bleed_to_mort_30d,Condition,4023059,Psychological finding,3.4,34.4,5.3,0.0,627
+mimic_gi_bleed_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,2.2,26.1,3.9,0.0,475
+mimic_gi_bleed_to_mort_30d,Condition,44790675,Patient unable to rate pain,2.1,21.9,3.6,0.0,409
+mimic_gi_bleed_to_mort_30d,Condition,4195428,Impaired skin integrity,2.4,25.2,3.0,0.0,415
+mimic_gi_bleed_to_mort_30d,Condition,321042,Cardiac arrest,0.4,9.8,2.9,0.0,188
+mimic_gi_bleed_to_mort_30d,Condition,4125274,Difficulty swallowing,5.8,32.2,1.8,0.0,570
+mimic_gi_bleed_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,34.0,95.8,53.0,3.3,1541
+mimic_gi_bleed_to_mort_30d,Drug_ATC4,21601179,Salt solutions,33.8,95.6,52.6,3.2,1539
+mimic_gi_bleed_to_mort_30d,Drug_ATC4,21600885,Sodium,33.4,94.6,48.5,1.9,1532
+mimic_gi_bleed_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,25.0,87.9,42.4,0.6,1454
+mimic_gi_bleed_to_mort_30d,Drug_ATC4,21605126,Other ophthalmologicals,30.6,91.8,42.1,0.5,1497
+mimic_icu_to_mort_30d,Condition,4023059,Psychological finding,0.1,41.6,6.5,0.2,2340
+mimic_icu_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,0.0,32.0,5.6,0.2,1829
+mimic_icu_to_mort_30d,Condition,44790675,Patient unable to rate pain,0.0,26.5,4.8,0.2,1526
+mimic_icu_to_mort_30d,Condition,321042,Cardiac arrest,0.2,11.8,3.7,0.0,745
+mimic_icu_to_mort_30d,Condition,4195428,Impaired skin integrity,0.1,23.9,3.0,0.0,1239
+mimic_icu_to_mort_30d,Condition,4125274,Difficulty swallowing,0.3,34.1,2.5,0.0,1782
+mimic_icu_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,23.6,93.4,56.2,4.6,4964
+mimic_icu_to_mort_30d,Drug_ATC4,21601179,Salt solutions,23.4,93.0,55.4,4.5,4960
+mimic_icu_to_mort_30d,Drug_ATC4,21600885,Sodium,22.7,92.1,50.8,2.9,4912
+mimic_icu_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,13.9,88.6,48.5,1.4,4780
+mimic_icu_to_mort_30d,Drug_ATC4,21601154,Solutions for parenteral nutrition,15.9,88.1,47.0,4.0,4781
+mimic_pneumonia_to_mort_30d,Condition,4023059,Psychological finding,3.4,37.0,3.0,0.0,1391
+mimic_pneumonia_to_mort_30d,Condition,4195428,Impaired skin integrity,2.6,24.5,3.0,0.0,899
+mimic_pneumonia_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,2.4,28.1,2.3,0.0,1065
+mimic_pneumonia_to_mort_30d,Condition,44790675,Patient unable to rate pain,1.8,22.9,2.1,0.0,870
+mimic_pneumonia_to_mort_30d,Condition,321042,Cardiac arrest,0.4,7.8,1.8,0.0,320
+mimic_pneumonia_to_mort_30d,Condition,4125274,Difficulty swallowing,6.3,32.6,1.6,0.0,1250
+mimic_pneumonia_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,30.7,97.6,49.3,2.9,3403
+mimic_pneumonia_to_mort_30d,Drug_ATC4,21601179,Salt solutions,30.5,97.4,48.4,2.9,3400
+mimic_pneumonia_to_mort_30d,Drug_ATC4,21600885,Sodium,29.9,96.0,44.6,1.5,3366
+mimic_pneumonia_to_mort_30d,Drug_ATC4,21604255,Natural opium alkaloids,19.6,69.8,42.3,0.2,2786
+mimic_pneumonia_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,21.7,89.0,40.6,0.4,3199
+mimic_sepsis_to_mort_30d,Condition,4023059,Psychological finding,3.7,40.1,5.9,0.1,1946
+mimic_sepsis_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,2.7,30.2,5.1,0.1,1506
+mimic_sepsis_to_mort_30d,Condition,4195428,Impaired skin integrity,3.1,30.2,4.2,0.0,1358
+mimic_sepsis_to_mort_30d,Condition,44790675,Patient unable to rate pain,2.3,24.7,4.0,0.0,1236
+mimic_sepsis_to_mort_30d,Condition,4125274,Difficulty swallowing,7.2,31.9,2.7,0.0,1561
+mimic_sepsis_to_mort_30d,Condition,132797,Sepsis,0.0,78.7,2.4,0.0,3415
+mimic_sepsis_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,35.5,95.9,61.1,4.6,4208
+mimic_sepsis_to_mort_30d,Drug_ATC4,21601179,Salt solutions,35.2,95.7,60.4,4.6,4205
+mimic_sepsis_to_mort_30d,Drug_ATC4,21600885,Sodium,34.5,94.7,55.9,2.4,4176
+mimic_sepsis_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,26.3,91.1,50.8,0.6,4079
+mimic_sepsis_to_mort_30d,Drug_ATC4,21605126,Other ophthalmologicals,31.8,92.9,50.1,1.0,4123
+mimic_ich_to_mort_30d,Condition,4023059,Psychological finding,1.6,47.5,9.2,0.0,841
+mimic_ich_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,1.2,40.2,8.3,0.1,724
+mimic_ich_to_mort_30d,Condition,44790675,Patient unable to rate pain,1.1,36.3,7.4,0.0,651
+mimic_ich_to_mort_30d,Condition,377550,Compression of brain,0.3,31.4,3.0,0.0,522
+mimic_ich_to_mort_30d,Condition,320128,Essential hypertension,7.8,52.7,2.8,0.0,863
+mimic_ich_to_mort_30d,Condition,4028689,Electrocerebral silence,0.0,2.9,2.3,0.1,73
+mimic_ich_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,14.7,89.8,50.9,5.2,1489
+mimic_ich_to_mort_30d,Drug_ATC4,21604255,Natural opium alkaloids,9.7,62.7,50.3,0.3,1265
+mimic_ich_to_mort_30d,Drug_ATC4,21601179,Salt solutions,14.6,89.7,50.2,5.0,1488
+mimic_ich_to_mort_30d,Drug_ATC4,21600885,Sodium,14.4,88.9,45.9,4.2,1478
+mimic_ich_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,10.2,81.8,43.3,4.0,1389
+mimic_major_surgery_to_aki_30d,Condition,4023059,Psychological finding,1.6,23.4,5.4,7.9,1486
+mimic_major_surgery_to_aki_30d,Condition,4195428,Impaired skin integrity,1.2,13.2,5.3,13.8,1171
+mimic_major_surgery_to_aki_30d,Condition,4023989,Cognitive perceptual pattern,1.2,18.4,4.2,6.2,1160
+mimic_major_surgery_to_aki_30d,Condition,44790675,Patient unable to rate pain,1.0,16.9,3.7,5.4,1035
+mimic_major_surgery_to_aki_30d,Condition,4125274,Difficulty swallowing,3.6,17.4,3.3,6.9,1233
+mimic_major_surgery_to_aki_30d,Condition,40491502,Unintentional weight loss,3.2,14.1,2.8,5.4,1025
+mimic_major_surgery_to_aki_30d,Drug_ATC4,21601195,Electrolyte solutions,21.9,98.3,87.5,89.4,4996
+mimic_major_surgery_to_aki_30d,Drug_ATC4,21601179,Salt solutions,21.6,97.4,83.6,86.9,4988
+mimic_major_surgery_to_aki_30d,Drug_ATC4,21600885,Sodium,21.2,96.0,80.0,84.6,4959
+mimic_major_surgery_to_aki_30d,Drug_ATC4,21604343,Anilides,20.5,92.1,67.2,79.8,4916
+mimic_major_surgery_to_aki_30d,Drug_ATC4,21605126,Other ophthalmologicals,18.4,91.4,62.6,68.9,4805
+mimic_nephrotoxin_to_aki_30d,Condition,4195428,Impaired skin integrity,0.8,13.6,6.1,15.6,1222
+mimic_nephrotoxin_to_aki_30d,Condition,4023059,Psychological finding,1.2,26.3,4.1,7.8,1598
+mimic_nephrotoxin_to_aki_30d,Condition,4125274,Difficulty swallowing,2.8,23.8,3.7,8.9,1562
+mimic_nephrotoxin_to_aki_30d,Condition,4023989,Cognitive perceptual pattern,0.7,20.2,3.2,5.9,1215
+mimic_nephrotoxin_to_aki_30d,Condition,40491502,Unintentional weight loss,2.5,19.8,3.0,7.0,1303
+mimic_nephrotoxin_to_aki_30d,Condition,44790675,Patient unable to rate pain,0.6,17.3,2.5,4.9,1033
+mimic_nephrotoxin_to_aki_30d,Drug_ATC4,21601195,Electrolyte solutions,23.5,99.1,81.8,86.5,4998
+mimic_nephrotoxin_to_aki_30d,Drug_ATC4,21601179,Salt solutions,23.3,98.7,77.9,84.2,4996
+mimic_nephrotoxin_to_aki_30d,Drug_ATC4,21600885,Sodium,22.7,97.6,69.7,78.7,4977
+mimic_nephrotoxin_to_aki_30d,Drug_ATC4,21605126,Other ophthalmologicals,20.0,93.4,61.8,72.9,4895
+mimic_nephrotoxin_to_aki_30d,Drug_ATC4,21601154,Solutions for parenteral nutrition,14.8,96.3,54.4,66.1,4948
+mimic_cirrhosis_to_mort_90d,Condition,4023059,Psychological finding,5.3,28.0,3.7,0.0,562
+mimic_cirrhosis_to_mort_90d,Condition,4023989,Cognitive perceptual pattern,3.6,22.1,3.3,0.0,447
+mimic_cirrhosis_to_mort_90d,Condition,44790675,Patient unable to rate pain,3.2,17.5,2.7,0.0,360
+mimic_cirrhosis_to_mort_90d,Condition,4195428,Impaired skin integrity,5.6,24.9,2.2,0.0,471
+mimic_cirrhosis_to_mort_90d,Condition,321042,Cardiac arrest,0.4,5.0,1.9,0.0,109
+mimic_cirrhosis_to_mort_90d,Condition,197320,Acute kidney injury,19.5,45.3,1.1,0.0,961
+mimic_cirrhosis_to_mort_90d,Drug_ATC4,21601195,Electrolyte solutions,41.1,87.4,44.7,3.5,1603
+mimic_cirrhosis_to_mort_90d,Drug_ATC4,21601179,Salt solutions,40.9,87.3,44.1,3.4,1601
+mimic_cirrhosis_to_mort_90d,Drug_ATC4,21600885,Sodium,40.6,85.6,40.3,1.9,1587
+mimic_cirrhosis_to_mort_90d,Drug_ATC4,21605126,Other ophthalmologicals,35.8,82.9,35.3,0.7,1542
+mimic_cirrhosis_to_mort_90d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,29.8,75.4,35.0,0.4,1442
+mimic_cancer_discharge_to_mort_180d,Condition,4023059,Psychological finding,8.5,7.8,0.8,0.0,801
+mimic_cancer_discharge_to_mort_180d,Condition,4023989,Cognitive perceptual pattern,5.7,5.4,0.7,0.0,548
+mimic_cancer_discharge_to_mort_180d,Condition,44790675,Patient unable to rate pain,4.4,3.9,0.5,0.0,418
+mimic_cancer_discharge_to_mort_180d,Condition,321042,Cardiac arrest,0.4,1.2,0.5,0.0,100
+mimic_cancer_discharge_to_mort_180d,Condition,4125274,Difficulty swallowing,16.4,13.2,0.4,0.0,1371
+mimic_cancer_discharge_to_mort_180d,Condition,4195428,Impaired skin integrity,5.1,5.1,0.4,0.0,471
+mimic_cancer_discharge_to_mort_180d,Drug_ATC4,21604255,Natural opium alkaloids,56.6,48.8,11.5,0.1,3961
+mimic_cancer_discharge_to_mort_180d,Drug_ATC4,21601195,Electrolyte solutions,79.5,60.4,10.8,0.6,4973
+mimic_cancer_discharge_to_mort_180d,Drug_ATC4,21601179,Salt solutions,79.2,60.1,10.6,0.6,4966
+mimic_cancer_discharge_to_mort_180d,Drug_ATC4,21600885,Sodium,78.0,57.9,9.3,0.4,4913
+mimic_cancer_discharge_to_mort_180d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,61.2,46.1,7.2,0.0,4140
+mimic_af_to_mort_1y,Condition,4023059,Psychological finding,16.0,10.4,1.1,0.0,1249
+mimic_af_to_mort_1y,Condition,321042,Cardiac arrest,1.3,1.7,1.0,0.0,190
+mimic_af_to_mort_1y,Condition,4195428,Impaired skin integrity,13.1,9.2,0.9,0.0,1005
+mimic_af_to_mort_1y,Condition,4023989,Cognitive perceptual pattern,11.0,7.3,0.9,0.0,882
+mimic_af_to_mort_1y,Condition,44790675,Patient unable to rate pain,8.6,5.9,0.7,0.0,713
+mimic_af_to_mort_1y,Condition,313217,Atrial fibrillation,64.0,28.2,0.6,0.0,4001
+mimic_af_to_mort_1y,Drug_ATC4,21601195,Electrolyte solutions,83.8,47.1,10.4,0.5,4978
+mimic_af_to_mort_1y,Drug_ATC4,21601179,Salt solutions,83.5,46.7,10.1,0.5,4966
+mimic_af_to_mort_1y,Drug_ATC4,21604255,Natural opium alkaloids,49.2,32.7,9.9,0.1,3370
+mimic_af_to_mort_1y,Drug_ATC4,21600885,Sodium,82.7,45.6,9.3,0.3,4929
+mimic_af_to_mort_1y,Drug_ATC4,21601154,Solutions for parenteral nutrition,68.6,38.6,8.0,0.6,4260
+mimic_anticoag_to_gi_bleed_1y,Condition,434894,Acute posthemorrhagic anemia,14.7,4.3,51.4,4.9,437
+mimic_anticoag_to_gi_bleed_1y,Condition,432867,Hyperlipidemia,49.3,14.0,44.7,8.4,457
+mimic_anticoag_to_gi_bleed_1y,Condition,192671,Gastrointestinal hemorrhage,0.9,0.3,44.5,2.8,340
+mimic_anticoag_to_gi_bleed_1y,Condition,313217,Atrial fibrillation,40.6,12.0,41.8,7.3,398
+mimic_anticoag_to_gi_bleed_1y,Condition,319835,Congestive heart failure,40.8,12.0,40.9,8.5,395
+mimic_anticoag_to_gi_bleed_1y,Condition,201826,Type 2 diabetes mellitus,35.6,10.9,33.7,8.4,305
+mimic_anticoag_to_gi_bleed_1y,Drug_ATC4,21601195,Electrolyte solutions,92.8,41.2,59.6,96.1,741
+mimic_anticoag_to_gi_bleed_1y,Drug_ATC4,21601179,Salt solutions,92.6,40.6,58.2,94.7,741
+mimic_anticoag_to_gi_bleed_1y,Drug_ATC4,21600095,Proton pump inhibitors,55.2,24.7,55.5,85.7,691
+mimic_anticoag_to_gi_bleed_1y,Drug_ATC4,21600885,Sodium,91.9,39.4,54.8,90.4,741
+mimic_anticoag_to_gi_bleed_1y,Drug_ATC4,21604343,Anilides,84.3,34.8,38.5,71.7,716
+mimic_discharge_to_mort_1y,Condition,4023059,Psychological finding,13.0,9.1,0.8,0.0,1065
+mimic_discharge_to_mort_1y,Condition,4195428,Impaired skin integrity,8.5,7.0,0.7,0.0,707
+mimic_discharge_to_mort_1y,Condition,321042,Cardiac arrest,0.8,1.6,0.6,0.0,148
+mimic_discharge_to_mort_1y,Condition,4023989,Cognitive perceptual pattern,9.0,6.5,0.5,0.0,753
+mimic_discharge_to_mort_1y,Condition,4125274,Difficulty swallowing,18.2,11.1,0.4,0.0,1360
+mimic_discharge_to_mort_1y,Condition,44790675,Patient unable to rate pain,7.2,4.9,0.4,0.0,592
+mimic_discharge_to_mort_1y,Drug_ATC4,21601195,Electrolyte solutions,83.4,46.1,10.3,0.5,4960
+mimic_discharge_to_mort_1y,Drug_ATC4,21601179,Salt solutions,82.9,45.8,10.0,0.5,4942
+mimic_discharge_to_mort_1y,Drug_ATC4,21604255,Natural opium alkaloids,51.3,34.7,10.0,0.1,3461
+mimic_discharge_to_mort_1y,Drug_ATC4,21600885,Sodium,81.8,44.3,9.1,0.4,4895
+mimic_discharge_to_mort_1y,Drug_ATC4,21601154,Solutions for parenteral nutrition,62.5,36.4,7.7,0.5,3976
+mimic_hip_fracture_to_mort_1y,Condition,4023059,Psychological finding,9.1,10.0,1.7,0.2,265
+mimic_hip_fracture_to_mort_1y,Condition,4195428,Impaired skin integrity,7.1,8.9,1.5,0.1,207
+mimic_hip_fracture_to_mort_1y,Condition,321042,Cardiac arrest,0.5,3.5,1.2,0.0,66
+mimic_hip_fracture_to_mort_1y,Condition,4023989,Cognitive perceptual pattern,6.4,7.1,1.0,0.2,191
+mimic_hip_fracture_to_mort_1y,Condition,4125274,Difficulty swallowing,11.5,10.0,0.7,0.0,267
+mimic_hip_fracture_to_mort_1y,Condition,40491502,Unintentional weight loss,10.0,7.4,0.7,0.0,221
+mimic_hip_fracture_to_mort_1y,Drug_ATC4,21604255,Natural opium alkaloids,70.3,42.9,16.4,0.1,1280
+mimic_hip_fracture_to_mort_1y,Drug_ATC4,21601195,Electrolyte solutions,76.4,49.0,16.2,1.1,1330
+mimic_hip_fracture_to_mort_1y,Drug_ATC4,21601179,Salt solutions,76.2,48.8,15.8,1.1,1329
+mimic_hip_fracture_to_mort_1y,Drug_ATC4,21600885,Sodium,75.2,47.9,14.1,0.7,1315
+mimic_hip_fracture_to_mort_1y,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,64.2,39.6,12.6,0.1,1192
+mimic_hf_to_readmit_30d,Condition,319835,Congestive heart failure,18.4,66.1,61.7,14.7,4410
+mimic_hf_to_readmit_30d,Condition,432867,Hyperlipidemia,18.8,37.1,44.6,10.9,2978
+mimic_hf_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,14.8,27.3,33.8,8.9,2023
+mimic_hf_to_readmit_30d,Condition,313217,Atrial fibrillation,11.7,24.8,32.6,7.9,2074
+mimic_hf_to_readmit_30d,Condition,320128,Essential hypertension,18.8,25.5,30.8,8.5,2378
+mimic_hf_to_readmit_30d,Condition,197320,Acute kidney injury,16.1,25.2,30.3,7.7,2660
+mimic_hf_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,40.1,96.8,66.0,90.6,4999
+mimic_hf_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,39.6,95.7,63.6,88.7,4999
+mimic_hf_to_readmit_30d,Drug_ATC4,21600885,Sodium,38.9,92.3,59.7,82.8,4993
+mimic_hf_to_readmit_30d,Drug_ATC4,21604304,Salicylic acid and derivatives,32.5,69.9,48.4,61.6,4414
+mimic_hf_to_readmit_30d,Drug_ATC4,21604343,Anilides,35.4,76.6,46.7,68.3,4781
+mimic_discharge_to_readmit_30d,Condition,320128,Essential hypertension,7.6,32.6,37.5,9.1,2344
+mimic_discharge_to_readmit_30d,Condition,432867,Hyperlipidemia,5.3,24.8,28.3,5.8,1835
+mimic_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,4.6,15.2,19.2,4.7,1122
+mimic_discharge_to_readmit_30d,Condition,197320,Acute kidney injury,4.3,11.5,16.2,3.8,1303
+mimic_discharge_to_readmit_30d,Condition,313217,Atrial fibrillation,2.8,10.3,14.1,3.3,884
+mimic_discharge_to_readmit_30d,Condition,319835,Congestive heart failure,3.0,9.2,12.9,3.2,844
+mimic_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,15.9,92.9,63.9,85.3,4910
+mimic_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,15.7,91.5,62.1,83.0,4903
+mimic_discharge_to_readmit_30d,Drug_ATC4,21600885,Sodium,15.4,87.6,57.3,75.3,4869
+mimic_discharge_to_readmit_30d,Drug_ATC4,21604343,Anilides,14.5,77.5,48.4,67.1,4712
+mimic_discharge_to_readmit_30d,Drug_ATC4,21605126,Other ophthalmologicals,13.8,73.0,40.8,65.4,4427
+mimic_ed_to_revisit_or_admit_30d,Condition,320128,Essential hypertension,9.1,9.2,15.1,4.7,1187
+mimic_ed_to_revisit_or_admit_30d,Condition,432867,Hyperlipidemia,5.8,3.1,8.9,2.6,680
+mimic_ed_to_revisit_or_admit_30d,Condition,201826,Type 2 diabetes mellitus,4.4,4.5,7.4,2.2,544
+mimic_ed_to_revisit_or_admit_30d,Condition,197320,Acute kidney injury,4.8,1.2,4.5,1.5,490
+mimic_ed_to_revisit_or_admit_30d,Condition,3654548,Nicotine dependence in remission,2.4,1.0,4.0,1.1,287
+mimic_ed_to_revisit_or_admit_30d,Condition,81902,Urinary tract infectious disease,2.7,2.4,3.8,1.3,397
+mimic_ed_to_revisit_or_admit_30d,Drug_ATC4,21604343,Anilides,17.8,22.2,26.4,30.4,2744
+mimic_ed_to_revisit_or_admit_30d,Drug_ATC4,21601195,Electrolyte solutions,19.1,13.0,24.6,33.6,2410
+mimic_ed_to_revisit_or_admit_30d,Drug_ATC4,21601179,Salt solutions,19.0,12.0,23.8,32.5,2370
+mimic_ed_to_revisit_or_admit_30d,Drug_ATC4,21600885,Sodium,18.5,11.4,21.9,29.8,2298
+mimic_ed_to_revisit_or_admit_30d,Drug_ATC4,21604255,Natural opium alkaloids,12.8,17.1,20.5,22.0,1983
+mimic_copd_to_mort_or_readmit_90d,Condition,255573,Chronic obstructive pulmonary disease,37.5,36.8,44.3,9.2,4061
+mimic_copd_to_mort_or_readmit_90d,Condition,320128,Essential hypertension,28.1,22.2,33.7,7.6,2673
+mimic_copd_to_mort_or_readmit_90d,Condition,432867,Hyperlipidemia,27.1,20.3,32.5,6.7,2573
+mimic_copd_to_mort_or_readmit_90d,Condition,319835,Congestive heart failure,21.9,15.4,25.7,5.0,2025
+mimic_copd_to_mort_or_readmit_90d,Condition,201826,Type 2 diabetes mellitus,18.7,13.7,22.3,4.8,1599
+mimic_copd_to_mort_or_readmit_90d,Condition,197320,Acute kidney injury,18.1,11.7,18.6,3.7,1937
+mimic_copd_to_mort_or_readmit_90d,Drug_ATC4,21601195,Electrolyte solutions,59.6,60.1,52.2,71.5,4984
+mimic_copd_to_mort_or_readmit_90d,Drug_ATC4,21601179,Salt solutions,59.1,59.3,49.9,69.5,4975
+mimic_copd_to_mort_or_readmit_90d,Drug_ATC4,21600885,Sodium,58.1,57.6,47.0,64.4,4954
+mimic_copd_to_mort_or_readmit_90d,Drug_ATC4,21604343,Anilides,51.4,49.4,37.4,54.8,4645
+mimic_copd_to_mort_or_readmit_90d,Drug_ATC4,21605126,Other ophthalmologicals,51.9,51.1,35.5,58.6,4722
+mimic_admit_to_prolonged_los_7d,Condition,4195428,Impaired skin integrity,0.1,10.7,2.5,7.4,752
+mimic_admit_to_prolonged_los_7d,Condition,4023059,Psychological finding,0.0,20.1,1.1,5.0,1158
+mimic_admit_to_prolonged_los_7d,Condition,4125274,Difficulty swallowing,0.0,22.0,0.9,5.4,1258
+mimic_admit_to_prolonged_los_7d,Condition,40491502,Unintentional weight loss,0.0,19.2,0.8,4.6,1092
+mimic_admit_to_prolonged_los_7d,Condition,4023989,Cognitive perceptual pattern,0.0,15.3,0.8,3.8,869
+mimic_admit_to_prolonged_los_7d,Condition,44790675,Patient unable to rate pain,0.0,13.3,0.7,3.2,747
+mimic_admit_to_prolonged_los_7d,Drug_ATC4,21601195,Electrolyte solutions,1.4,95.1,70.5,78.6,4783
+mimic_admit_to_prolonged_los_7d,Drug_ATC4,21601179,Salt solutions,1.3,94.6,65.6,75.6,4764
+mimic_admit_to_prolonged_los_7d,Drug_ATC4,21600885,Sodium,1.2,93.0,60.1,70.3,4715
+mimic_admit_to_prolonged_los_7d,Drug_ATC4,21605126,Other ophthalmologicals,1.1,86.7,48.6,61.3,4492
+mimic_admit_to_prolonged_los_7d,Drug_ATC4,21600972,Heparin group,1.1,86.2,44.1,61.0,4485
+mimic_icu_discharge_to_icu_readmit_7d,Condition,4125274,Difficulty swallowing,0.2,46.6,29.1,18.8,2831
+mimic_icu_discharge_to_icu_readmit_7d,Condition,40491502,Unintentional weight loss,0.2,39.2,24.0,15.2,2378
+mimic_icu_discharge_to_icu_readmit_7d,Condition,4023059,Psychological finding,0.3,31.7,17.6,13.3,2029
+mimic_icu_discharge_to_icu_readmit_7d,Condition,4023989,Cognitive perceptual pattern,0.2,23.9,12.6,9.8,1522
+mimic_icu_discharge_to_icu_readmit_7d,Condition,44790675,Patient unable to rate pain,0.2,19.9,10.5,7.9,1273
+mimic_icu_discharge_to_icu_readmit_7d,Condition,4195428,Impaired skin integrity,0.6,20.1,10.2,23.0,1716
+mimic_icu_discharge_to_icu_readmit_7d,Drug_ATC4,21601195,Electrolyte solutions,17.7,97.6,95.7,95.9,4998
+mimic_icu_discharge_to_icu_readmit_7d,Drug_ATC4,21601179,Salt solutions,17.5,97.1,93.2,94.6,4996
+mimic_icu_discharge_to_icu_readmit_7d,Drug_ATC4,21600885,Sodium,17.0,96.1,90.1,92.6,4992
+mimic_icu_discharge_to_icu_readmit_7d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,9.6,92.3,84.2,85.6,4937
+mimic_icu_discharge_to_icu_readmit_7d,Drug_ATC4,21605126,Other ophthalmologicals,14.7,94.5,83.0,87.0,4967
+mimic_icu_to_mech_vent_7d,Condition,4125274,Difficulty swallowing,0.2,49.7,28.2,20.6,2438
+mimic_icu_to_mech_vent_7d,Condition,40491502,Unintentional weight loss,0.2,42.7,24.8,18.1,2109
+mimic_icu_to_mech_vent_7d,Condition,4023059,Psychological finding,0.1,16.3,17.1,11.6,1288
+mimic_icu_to_mech_vent_7d,Condition,4195428,Impaired skin integrity,0.4,8.7,12.2,28.9,1418
+mimic_icu_to_mech_vent_7d,Condition,4023989,Cognitive perceptual pattern,0.0,9.8,12.1,7.5,862
+mimic_icu_to_mech_vent_7d,Condition,44790675,Patient unable to rate pain,0.0,6.7,9.6,6.0,658
+mimic_icu_to_mech_vent_7d,Drug_ATC4,21601195,Electrolyte solutions,15.9,91.3,98.2,95.5,3979
+mimic_icu_to_mech_vent_7d,Drug_ATC4,21601179,Salt solutions,15.8,89.8,97.2,94.9,3978
+mimic_icu_to_mech_vent_7d,Drug_ATC4,21600885,Sodium,15.2,87.1,93.7,93.3,3968
+mimic_icu_to_mech_vent_7d,Drug_ATC4,21605126,Other ophthalmologicals,13.3,86.7,93.1,91.3,3964
+mimic_icu_to_mech_vent_7d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,9.3,84.4,92.7,92.0,3934
+mimic_icu_to_vasopressor_7d,Condition,4125274,Difficulty swallowing,0.2,39.7,23.1,15.0,2582
+mimic_icu_to_vasopressor_7d,Condition,40491502,Unintentional weight loss,0.1,34.0,19.9,13.2,2213
+mimic_icu_to_vasopressor_7d,Condition,4023059,Psychological finding,0.0,22.7,18.1,12.0,1961
+mimic_icu_to_vasopressor_7d,Condition,4023989,Cognitive perceptual pattern,0.0,16.2,13.8,8.9,1454
+mimic_icu_to_vasopressor_7d,Condition,44790675,Patient unable to rate pain,0.1,14.0,11.5,7.5,1235
+mimic_icu_to_vasopressor_7d,Condition,4195428,Impaired skin integrity,0.4,9.2,11.0,24.5,1572
+mimic_icu_to_vasopressor_7d,Drug_ATC4,21600280,Adrenergic and dopaminergic agents,1.2,3.9,98.7,59.0,4951
+mimic_icu_to_vasopressor_7d,Drug_ATC4,21601195,Electrolyte solutions,16.3,88.6,98.1,94.1,4997
+mimic_icu_to_vasopressor_7d,Drug_ATC4,21601179,Salt solutions,16.1,86.9,97.3,93.4,4995
+mimic_icu_to_vasopressor_7d,Drug_ATC4,21600885,Sodium,15.6,84.1,92.9,91.5,4964
+mimic_icu_to_vasopressor_7d,Drug_ATC4,21605126,Other ophthalmologicals,13.8,83.8,91.1,88.3,4952
+mimic_icu_to_aki_stage23_7d,Condition,4195428,Impaired skin integrity,0.5,17.5,9.1,24.1,1707
+mimic_icu_to_aki_stage23_7d,Condition,4023059,Psychological finding,0.1,35.0,7.6,11.4,2083
+mimic_icu_to_aki_stage23_7d,Condition,4125274,Difficulty swallowing,0.2,35.9,6.5,10.1,2074
+mimic_icu_to_aki_stage23_7d,Condition,4023989,Cognitive perceptual pattern,0.0,27.0,5.7,8.7,1601
+mimic_icu_to_aki_stage23_7d,Condition,40491502,Unintentional weight loss,0.2,29.8,5.1,8.1,1709
+mimic_icu_to_aki_stage23_7d,Condition,44790675,Patient unable to rate pain,0.0,22.4,4.6,7.2,1319
+mimic_icu_to_aki_stage23_7d,Drug_ATC4,21601195,Electrolyte solutions,20.8,99.2,90.9,89.4,4999
+mimic_icu_to_aki_stage23_7d,Drug_ATC4,21601179,Salt solutions,20.7,98.9,88.5,87.9,4999
+mimic_icu_to_aki_stage23_7d,Drug_ATC4,21600885,Sodium,20.3,98.0,82.6,83.8,4986
+mimic_icu_to_aki_stage23_7d,Drug_ATC4,21605126,Other ophthalmologicals,17.3,96.7,77.5,79.6,4962
+mimic_icu_to_aki_stage23_7d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,10.8,95.6,73.6,73.0,4934
+mimic_admit_to_hypoglycemia_14d,Condition,4195428,Impaired skin integrity,0.6,14.9,6.8,15.7,1238
+mimic_admit_to_hypoglycemia_14d,Condition,4125274,Difficulty swallowing,1.4,23.9,4.3,7.5,1463
+mimic_admit_to_hypoglycemia_14d,Condition,4023059,Psychological finding,0.5,23.6,4.3,7.6,1438
+mimic_admit_to_hypoglycemia_14d,Condition,40491502,Unintentional weight loss,1.1,20.0,3.5,6.2,1230
+mimic_admit_to_hypoglycemia_14d,Condition,4023989,Cognitive perceptual pattern,0.4,18.3,3.2,5.8,1119
+mimic_admit_to_hypoglycemia_14d,Condition,44790675,Patient unable to rate pain,0.2,16.3,2.9,5.2,974
+mimic_admit_to_hypoglycemia_14d,Drug_ATC4,21601195,Electrolyte solutions,9.8,98.4,78.8,81.4,4989
+mimic_admit_to_hypoglycemia_14d,Drug_ATC4,21601179,Salt solutions,9.5,97.8,74.2,78.2,4982
+mimic_admit_to_hypoglycemia_14d,Drug_ATC4,21600885,Sodium,9.2,95.5,67.1,72.0,4925
+mimic_admit_to_hypoglycemia_14d,Drug_ATC4,21605126,Other ophthalmologicals,8.0,90.8,61.5,65.9,4818
+mimic_admit_to_hypoglycemia_14d,Drug_ATC4,21600728,"Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",1.7,99.8,57.3,64.7,4996
+mimic_admit_to_aki_14d,Condition,4125274,Difficulty swallowing,0.0,18.6,5.3,8.1,1305
+mimic_admit_to_aki_14d,Condition,4023059,Psychological finding,0.0,17.3,5.1,6.9,1186
+mimic_admit_to_aki_14d,Condition,40491502,Unintentional weight loss,0.0,16.0,4.7,6.7,1110
+mimic_admit_to_aki_14d,Condition,4195428,Impaired skin integrity,0.1,7.6,3.9,10.8,800
+mimic_admit_to_aki_14d,Condition,4023989,Cognitive perceptual pattern,0.0,13.4,3.8,5.2,901
+mimic_admit_to_aki_14d,Condition,44790675,Patient unable to rate pain,0.0,12.0,3.4,4.4,783
+mimic_admit_to_aki_14d,Drug_ATC4,21601195,Electrolyte solutions,1.6,93.1,79.0,81.4,4978
+mimic_admit_to_aki_14d,Drug_ATC4,21601179,Salt solutions,1.6,91.9,75.3,78.7,4966
+mimic_admit_to_aki_14d,Drug_ATC4,21600885,Sodium,1.5,89.7,66.5,72.5,4910
+mimic_admit_to_aki_14d,Drug_ATC4,21605126,Other ophthalmologicals,1.5,81.5,55.9,65.1,4659
+mimic_admit_to_aki_14d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,0.4,65.3,44.7,53.4,4106
+mimic_icu_to_rrt_14d,Condition,4195428,Impaired skin integrity,0.9,22.8,15.1,40.6,611
+mimic_icu_to_rrt_14d,Condition,4023059,Psychological finding,0.0,35.7,12.6,15.2,593
+mimic_icu_to_rrt_14d,Condition,4023989,Cognitive perceptual pattern,0.0,27.3,10.4,11.6,461
+mimic_icu_to_rrt_14d,Condition,44790675,Patient unable to rate pain,0.1,23.1,9.4,10.3,397
+mimic_icu_to_rrt_14d,Condition,4125274,Difficulty swallowing,0.1,33.4,8.1,11.4,494
+mimic_icu_to_rrt_14d,Condition,40491502,Unintentional weight loss,0.1,27.9,6.7,9.6,416
+mimic_icu_to_rrt_14d,Drug_ATC4,21601195,Electrolyte solutions,16.4,96.3,97.5,94.7,1265
+mimic_icu_to_rrt_14d,Drug_ATC4,21601179,Salt solutions,16.1,96.0,96.1,94.5,1265
+mimic_icu_to_rrt_14d,Drug_ATC4,21605126,Other ophthalmologicals,13.0,93.8,95.9,93.3,1263
+mimic_icu_to_rrt_14d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,8.0,93.9,94.2,89.5,1257
+mimic_icu_to_rrt_14d,Drug_ATC4,21601154,Solutions for parenteral nutrition,12.0,93.0,93.2,91.5,1261
+mimic_major_surgery_to_mort_30d,Condition,4195428,Impaired skin integrity,3.0,35.2,5.5,0.0,465
+mimic_major_surgery_to_mort_30d,Condition,4023059,Psychological finding,3.2,40.4,3.9,0.0,557
+mimic_major_surgery_to_mort_30d,Condition,4023989,Cognitive perceptual pattern,2.0,31.9,3.6,0.0,444
+mimic_major_surgery_to_mort_30d,Condition,321042,Cardiac arrest,0.9,10.0,3.1,0.0,163
+mimic_major_surgery_to_mort_30d,Condition,44790675,Patient unable to rate pain,1.7,28.2,2.6,0.0,386
+mimic_major_surgery_to_mort_30d,Condition,4125274,Difficulty swallowing,6.6,26.1,1.5,0.0,380
+mimic_major_surgery_to_mort_30d,Drug_ATC4,21601195,Electrolyte solutions,28.3,99.1,58.5,3.3,1263
+mimic_major_surgery_to_mort_30d,Drug_ATC4,21601179,Salt solutions,27.9,99.1,57.7,3.2,1263
+mimic_major_surgery_to_mort_30d,Drug_ATC4,21600885,Sodium,27.8,98.4,52.2,2.4,1256
+mimic_major_surgery_to_mort_30d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,20.1,95.7,47.7,1.3,1238
+mimic_major_surgery_to_mort_30d,Drug_ATC4,21605126,Other ophthalmologicals,24.8,96.7,47.5,1.7,1238
+mimic_admit_to_hyperkalemia_30d,Condition,4023059,Psychological finding,0.0,13.0,9.7,7.6,1215
+mimic_admit_to_hyperkalemia_30d,Condition,4125274,Difficulty swallowing,0.0,15.4,9.5,9.4,1336
+mimic_admit_to_hyperkalemia_30d,Condition,4023989,Cognitive perceptual pattern,0.0,9.7,8.2,5.7,949
+mimic_admit_to_hyperkalemia_30d,Condition,40491502,Unintentional weight loss,0.0,13.6,7.7,7.7,1134
+mimic_admit_to_hyperkalemia_30d,Condition,44790675,Patient unable to rate pain,0.0,8.2,7.4,4.8,816
+mimic_admit_to_hyperkalemia_30d,Condition,4195428,Impaired skin integrity,0.1,6.8,6.7,13.0,966
+mimic_admit_to_hyperkalemia_30d,Drug_ATC4,21601195,Electrolyte solutions,1.5,89.0,79.8,83.4,4970
+mimic_admit_to_hyperkalemia_30d,Drug_ATC4,21601179,Salt solutions,1.4,88.2,77.0,81.4,4963
+mimic_admit_to_hyperkalemia_30d,Drug_ATC4,21600885,Sodium,1.3,85.9,70.2,76.5,4910
+mimic_admit_to_hyperkalemia_30d,Drug_ATC4,21605126,Other ophthalmologicals,1.1,76.5,62.5,69.5,4685
+mimic_admit_to_hyperkalemia_30d,Drug_ATC4,21601154,Solutions for parenteral nutrition,0.5,64.3,53.6,60.7,4418
+mimic_lab_aki_to_mort_90d,Condition,4195428,Impaired skin integrity,6.6,23.1,2.8,0.0,1389
+mimic_lab_aki_to_mort_90d,Condition,4023059,Psychological finding,8.6,29.0,1.9,0.0,1815
+mimic_lab_aki_to_mort_90d,Condition,4023989,Cognitive perceptual pattern,6.3,22.4,1.4,0.0,1391
+mimic_lab_aki_to_mort_90d,Condition,321042,Cardiac arrest,1.0,8.0,1.4,0.0,497
+mimic_lab_aki_to_mort_90d,Condition,44790675,Patient unable to rate pain,5.5,18.5,1.1,0.0,1152
+mimic_lab_aki_to_mort_90d,Condition,4125274,Difficulty swallowing,11.9,25.7,0.8,0.0,1726
+mimic_lab_aki_to_mort_90d,Drug_ATC4,21601195,Electrolyte solutions,52.1,87.6,40.1,2.6,4993
+mimic_lab_aki_to_mort_90d,Drug_ATC4,21601179,Salt solutions,51.8,87.5,39.5,2.5,4993
+mimic_lab_aki_to_mort_90d,Drug_ATC4,21600885,Sodium,51.2,86.0,35.8,1.5,4971
+mimic_lab_aki_to_mort_90d,Drug_ATC4,21604255,Natural opium alkaloids,33.4,64.4,32.9,0.1,4141
+mimic_lab_aki_to_mort_90d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,40.9,78.1,32.4,0.6,4661

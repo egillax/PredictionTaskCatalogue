@@ -1,0 +1,8 @@
+"task_id","role","cohort_id","concept_id","concept_name","unit_concept_id","unit_name","n_rows","n_persons","mean_val"
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,757685,"SARS-CoV+SARS-CoV-2 (COVID-19) Ag [Presence] in Respiratory system specimen by Rapid immunoassay",0,"NO_UNIT",3893,3891,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,706163,"SARS-CoV-2 (COVID-19) RNA [Presence] in Respiratory system specimen by NAA with probe detection",0,"NO_UNIT",9,9,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3016669,"Influenza virus A Ab [Presence] in Serum",0,"NO_UNIT",-5,-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3038288,"Influenza virus B RNA [Presence] in Specimen by NAA with probe detection",0,"NO_UNIT",-5,-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3042988,"Influenza virus B Ab [Presence] in Serum",0,"NO_UNIT",-5,-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3044938,"Influenza virus A RNA [Presence] in Specimen by NAA with probe detection",0,"NO_UNIT",-5,-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",72,3965997,"Influenza virus A RNA [Presence] in Throat by NAA with non-probe detection",0,"NO_UNIT",-5,-5,NA

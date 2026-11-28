@@ -1,0 +1,57 @@
+task_id,role,cohort_id,concept_id,concept_name,domain_id,vocabulary_id,person_count
+mimic_acs_discharge_to_readmit_30d,target,1001,36712982,Unstable angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2138
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,192680,Portal hypertension,Condition,SNOMED,4196
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4245975,Hepatic failure,Condition,SNOMED,3250
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4340386,Alcoholic hepatic failure,Condition,SNOMED,676
+mimic_cirrhosis_discharge_to_readmit_30d,target,1003,4340390,Chronic hepatic failure,Condition,SNOMED,273
+mimic_sepsis_discharge_to_readmit_30d,target,1009,132736,Bacteremia,Condition,SNOMED,5551
+mimic_pneumonia_discharge_to_readmit_30d,target,1011,436339,Bacterial infection caused by Klebsiella pneumoniae,Condition,SNOMED,3385
+mimic_stroke_to_mort_90d,target,1013,434056,Late effects of cerebrovascular disease,Condition,SNOMED,3332
+mimic_stroke_to_mort_90d,target,1013,43530742,Paralytic syndrome on one side of the body as late effect of cerebrovascular accident,Condition,SNOMED,1998
+mimic_stroke_to_mort_90d,target,1013,40480002,Aphasia as late effect of cerebrovascular disease,Condition,SNOMED,1017
+mimic_stroke_to_mort_90d,target,1013,40481762,Hemiplegia as late effect of cerebrovascular disease,Condition,SNOMED,826
+mimic_stroke_to_mort_90d,target,1013,381591,Cerebrovascular disease,Condition,SNOMED,800
+mimic_stroke_to_mort_90d,target,1013,43530687,Dysarthria as late effects of cerebrovascular disease,Condition,SNOMED,505
+mimic_stroke_to_mort_90d,target,1013,381316,Cerebrovascular accident,Condition,SNOMED,416
+mimic_stroke_to_mort_90d,target,1013,40482301,Residual cognitive deficit as late effect of cerebrovascular accident,Condition,SNOMED,378
+mimic_acs_to_mort_1y,target,1015,36712982,Unstable angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2138
+mimic_hf_to_mort_1y,target,1017,321319,Cardiomyopathy,Condition,SNOMED,3074
+mimic_hf_to_mort_1y,target,1017,4232495,Primary cardiomyopathy,Condition,SNOMED,2917
+mimic_hf_to_mort_1y,target,1017,4163710,Dilated cardiomyopathy,Condition,SNOMED,895
+mimic_hf_to_mort_1y,target,1017,319034,Hypertensive heart disease without congestive heart failure,Condition,SNOMED,878
+mimic_hf_to_mort_1y,target,1017,40479589,Takotsubo cardiomyopathy,Condition,SNOMED,715
+mimic_hf_to_mort_1y,target,1017,320746,Cardiomyopathy associated with another disorder,Condition,SNOMED,599
+mimic_hf_to_mort_1y,target,1017,4124693,Hypertrophic cardiomyopathy,Condition,SNOMED,490
+mimic_hf_to_mort_1y,target,1017,316428,Hypertrophic obstructive cardiomyopathy,Condition,SNOMED,368
+mimic_pneumonia_to_mort_30d,target,1025,436339,Bacterial infection caused by Klebsiella pneumoniae,Condition,SNOMED,3385
+mimic_sepsis_to_mort_30d,target,1027,132736,Bacteremia,Condition,SNOMED,5551
+mimic_major_surgery_to_aki_30d,outcome,1032,2212294,Creatinine; blood,Measurement,CPT4,1769
+mimic_major_surgery_to_aki_30d,outcome,1032,3005770,Creatinine renal clearance in 24 hour Urine and Serum or Plasma,Measurement,LOINC,453
+mimic_nephrotoxin_to_aki_30d,outcome,1034,2212294,Creatinine; blood,Measurement,CPT4,1769
+mimic_nephrotoxin_to_aki_30d,outcome,1034,3005770,Creatinine renal clearance in 24 hour Urine and Serum or Plasma,Measurement,LOINC,453
+mimic_cirrhosis_to_mort_90d,target,1035,192680,Portal hypertension,Condition,SNOMED,4196
+mimic_cirrhosis_to_mort_90d,target,1035,4245975,Hepatic failure,Condition,SNOMED,3250
+mimic_cirrhosis_to_mort_90d,target,1035,4340386,Alcoholic hepatic failure,Condition,SNOMED,676
+mimic_cirrhosis_to_mort_90d,target,1035,4340390,Chronic hepatic failure,Condition,SNOMED,273
+mimic_cancer_discharge_to_mort_180d,target,1037,81250,Carcinoma in situ of breast,Condition,SNOMED,249
+mimic_hf_to_readmit_30d,target,1047,321319,Cardiomyopathy,Condition,SNOMED,3074
+mimic_hf_to_readmit_30d,target,1047,4232495,Primary cardiomyopathy,Condition,SNOMED,2917
+mimic_hf_to_readmit_30d,target,1047,4163710,Dilated cardiomyopathy,Condition,SNOMED,895
+mimic_hf_to_readmit_30d,target,1047,319034,Hypertensive heart disease without congestive heart failure,Condition,SNOMED,878
+mimic_hf_to_readmit_30d,target,1047,40479589,Takotsubo cardiomyopathy,Condition,SNOMED,715
+mimic_hf_to_readmit_30d,target,1047,320746,Cardiomyopathy associated with another disorder,Condition,SNOMED,599
+mimic_hf_to_readmit_30d,target,1047,4124693,Hypertrophic cardiomyopathy,Condition,SNOMED,490
+mimic_hf_to_readmit_30d,target,1047,316428,Hypertrophic obstructive cardiomyopathy,Condition,SNOMED,368
+mimic_copd_to_mort_or_readmit_90d,target,1053,138056,Subcutaneous emphysema due to procedure,Condition,SNOMED,379
+mimic_copd_to_mort_or_readmit_90d,target,1053,255841,Chronic bronchitis,Condition,SNOMED,286
+mimic_copd_to_mort_or_readmit_90d,target,1053,138027,Traumatic subcutaneous emphysema,Condition,SNOMED,275
+mimic_icu_to_mech_vent_7d,outcome,1060,4177224,Non-invasive ventilation,Procedure,SNOMED,3030
+mimic_icu_to_vasopressor_7d,outcome,1062,40166468,racepinephrine 22.5 MG/ML Inhalation Solution [S-2],Drug,RxNorm,773
+mimic_icu_to_vasopressor_7d,outcome,1062,1300153,racepinephrine,Drug,RxNorm,223
+mimic_icu_to_aki_stage23_7d,outcome,1064,2212294,Creatinine; blood,Measurement,CPT4,1769
+mimic_icu_to_aki_stage23_7d,outcome,1064,3005770,Creatinine renal clearance in 24 hour Urine and Serum or Plasma,Measurement,LOINC,453
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3005131,Glucose mean value [Mass/volume] in Blood Estimated from glycated hemoglobin,Measurement,LOINC,89270
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3003994,Glucose-6-Phosphate dehydrogenase [Enzymatic activity/mass] in Red Blood Cells,Measurement,LOINC,2424
+mimic_admit_to_hypoglycemia_14d,outcome,1066,3037292,Glucose-6-Phosphate dehydrogenase [Presence] in Red Blood Cells,Measurement,LOINC,2234
+mimic_admit_to_aki_14d,outcome,1068,2212294,Creatinine; blood,Measurement,CPT4,1769
+mimic_admit_to_aki_14d,outcome,1068,3005770,Creatinine renal clearance in 24 hour Urine and Serum or Plasma,Measurement,LOINC,453

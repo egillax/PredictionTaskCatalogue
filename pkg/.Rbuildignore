@@ -1,0 +1,8 @@
+^extras$
+^README_PRODUCTION\.md$
+^PredictionTaskCatalogue_screening$
+^output$
+^.*\.Rproj$
+^\.Rproj\.user$
+^.*\.Rcheck$
+^.*\.tar\.gz$

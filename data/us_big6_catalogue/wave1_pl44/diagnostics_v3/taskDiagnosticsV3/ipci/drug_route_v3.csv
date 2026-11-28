@@ -1,0 +1,26 @@
+"task_id","role","cohort_id","concept_id","clinical_drug_form","n_persons","pct_of_sample"
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,36891542,"Levetiracetam Delayed Release Oral Tablet",1130,63.34
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40154894,"valproate Extended Release Oral Tablet",198,11.1
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40058137,"lamotrigine Disintegrating Oral Tablet",78,4.37
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40154890,"valproate Delayed Release Oral Tablet",69,3.87
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40021196,"carbamazepine Oral Tablet",39,2.19
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40075270,"phenytoin Oral Tablet",24,1.35
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40102099,"pregabalin Oral Capsule",22,1.23
+"big6_np_epilepsy_asm_to_dre_2y","outcome",254,40021191,"carbamazepine Extended Release Oral Tablet",21,1.18
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,36789318,"quetiapine Delayed Release Oral Tablet",708,35.58
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40101922,"olanzapine Oral Tablet",260,13.07
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40029129,"citalopram Oral Tablet",202,10.15
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40065515,"mirtazapine Oral Tablet",184,9.25
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40081943,"sertraline Oral Tablet",176,8.84
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40100730,"venlafaxine Extended Release Oral Capsule",168,8.44
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40066981,"nortriptyline Oral Tablet",131,6.58
+"big6_np_mdd_antidepressant_to_trd_1y","outcome",1009,40080296,"risperidone Oral Tablet",129,6.48
+"big6_np_mg_to_myasthenic_crisis_1y","target",1021,40075183,"pyridostigmine Oral Tablet",116,30.45
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,36879869,"adalimumab Injectable Solution",491,43.8
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,40038979,"etanercept Injectable Solution",490,43.71
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,46275866,"adalimumab Injection",103,9.19
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,44120497,"golimumab Injectable Solution",49,4.37
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,44094713,"certolizumab pegol Injectable Solution",44,3.93
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,36782930,"infliximab Intravenous Solution",27,2.41
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,40141500,"adalimumab Prefilled Syringe",-5,NA
+"big6_surg_ra_bdmard_to_serious_inf_1y","target",1066,37002663,"etanercept Injection",-5,NA
