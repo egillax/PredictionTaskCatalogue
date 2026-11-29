@@ -1,0 +1,63 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"CCAE","wave1",23,"Inpatient Hospitalization (1Pe, 0Era)",58882976,27293817
+"CCAE","wave1",25,"All cause mortality",0,0
+"CCAE","wave1",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",406609,196612
+"CCAE","wave1",75,"Ischemic stroke with inpatient admission",1109401,592461
+"CCAE","wave1",249,"Ischemic (Non-hemorrhagic) Stroke In Inpatient",494859,468808
+"CCAE","wave1",333,"Alcohol Use Disorder",3061380,2654905
+"CCAE","wave1",403,"Acute Respiratory Failure in inpatient or Emergency room",950946,950946
+"CCAE","wave1",405,"Atrial Fibrillation or Flutter",6031582,1541731
+"CCAE","wave1",571,"Schizophrenia",1356592,174200
+"CCAE","wave1",770,"Essential Hypertension",29144772,29144772
+"CCAE","wave1",789,"Glioblastoma multiforme (GBM)",0,0
+"CCAE","wave1",854,"Distant metastasis following colorectal cancer (medium)",0,0
+"CCAE","wave1",858,"Earliest event of Rheumatoid Arthritis",1223237,1223237
+"CCAE","wave1",865,"Major Non Cardiac Surgery, adults, inpt stay, no ED",2655260,2655260
+"CCAE","wave1",868,"Carotid Endarterectomy, adults, inpt stay, no ED",35229,35229
+"CCAE","wave1",875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED",130879,130879
+"CCAE","wave1",938,"Hospitalization with heart failure events",1871151,1027612
+"CCAE","wave1",965,"3-point MACE",1588093,1448913
+"CCAE","wave1",982,"Stroke (ischemic or hemorrhagic) in inpatient",788399,723819
+"CCAE","wave1",986,"Acute pancreatitis2",525402,411506
+"CCAE","wave1",990,"Bone Fracture",12919619,10554425
+"CCAE","wave1",999,"Lower extremity amputation",114322,85558
+"CCAE","wave1",1005,"Venous thromboembolism",2020566,1598791
+"CCAE","wave1",1007,"Earliest event of Epilepsy",1265598,1265598
+"CCAE","wave1",1009,"Earliest event of Treatment resistant depression (TRD)",1855100,1855100
+"CCAE","wave1",1031,"Earliest event of Coronary artery disease (CAD)",6975465,6975465
+"CCAE","wave1",1066,"New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis",94851,94851
+"CCAE","wave1",1074,"Serious Infection",6775415,5820225
+"CCAE","wave1",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",193584,182579
+"CCAE","wave1",1334,"Liver cirrhosis from alcohol",114583,114583
+"CCAE","wave1",1367,"[P] Stimulant Use Disorder",501750,466455
+"CCAE","wave1",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",368485,368485
+"CCAE","wave1",91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)",271126,182989
+"CCAE","wave1",91072,"[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72)",10285219,8393381
+"CCAE","wave1",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",796543,506569
+"CCAE","wave1",91123,"[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123)",313108,283130
+"CCAE","wave1",91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)",1511889,1511889
+"CCAE","wave1",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",443533,299804
+"CCAE","wave1",91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)",52684535,38726537
+"CCAE","wave1",91351,"[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350)",14425930,6672027
+"CCAE","wave1",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",1370031,904821
+"CCAE","wave1",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",1462381,1006512
+"CCAE","wave1",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",185414,185414
+"CCAE","wave1",91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)",350070,310150
+"CCAE","wave1",91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)",295164,295164
+"CCAE","wave1",91805,"[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805)",719719,550505
+"CCAE","wave1",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",73828,73828
+"CCAE","wave1",91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)",3281994,3281994
+"CCAE","wave1",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",352513,352513
+"CCAE","wave1",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",2664535,2526643
+"CCAE","wave1",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",10372545,10372545
+"CCAE","wave1",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",299624,258613
+"CCAE","wave1",92007,"[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM)",338395,338395
+"CCAE","wave1",92020,"[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009)",5386587,5386587
+"CCAE","wave1",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",52492,52492
+"CCAE","wave1",92026,"[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026)",124055,124055
+"CCAE","wave1",92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)",1002708,905339
+"CCAE","wave1",92262,"[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261)",569935,523692
+"CCAE","wave1",92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)",34580866,16475560
+"CCAE","wave1",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",388466,337874
+"CCAE","wave1",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",6338576,5269564
+"CCAE","wave1",92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)",715974,586768

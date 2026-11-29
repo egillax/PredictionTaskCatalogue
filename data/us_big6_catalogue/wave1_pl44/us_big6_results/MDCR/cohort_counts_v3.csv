@@ -1,0 +1,63 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"MDCR","wave1",23,"Inpatient Hospitalization (1Pe, 0Era)",26640001,5268014
+"MDCR","wave1",25,"All cause mortality",0,0
+"MDCR","wave1",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",282946,155762
+"MDCR","wave1",75,"Ischemic stroke with inpatient admission",1354056,665327
+"MDCR","wave1",249,"Ischemic (Non-hemorrhagic) Stroke In Inpatient",635880,563840
+"MDCR","wave1",333,"Alcohol Use Disorder",317022,251267
+"MDCR","wave1",403,"Acute Respiratory Failure in inpatient or Emergency room",858895,858895
+"MDCR","wave1",405,"Atrial Fibrillation or Flutter",11113669,1907729
+"MDCR","wave1",571,"Schizophrenia",268756,29496
+"MDCR","wave1",770,"Essential Hypertension",7479647,7479647
+"MDCR","wave1",789,"Glioblastoma multiforme (GBM)",0,0
+"MDCR","wave1",854,"Distant metastasis following colorectal cancer (medium)",0,0
+"MDCR","wave1",858,"Earliest event of Rheumatoid Arthritis",345163,345163
+"MDCR","wave1",865,"Major Non Cardiac Surgery, adults, inpt stay, no ED",1029719,1029719
+"MDCR","wave1",868,"Carotid Endarterectomy, adults, inpt stay, no ED",63320,63320
+"MDCR","wave1",875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED",86739,86739
+"MDCR","wave1",938,"Hospitalization with heart failure events",3775883,1516440
+"MDCR","wave1",965,"3-point MACE",1618759,1309492
+"MDCR","wave1",982,"Stroke (ischemic or hemorrhagic) in inpatient",897842,746789
+"MDCR","wave1",986,"Acute pancreatitis2",136573,117176
+"MDCR","wave1",990,"Bone Fracture",2843730,1890943
+"MDCR","wave1",999,"Lower extremity amputation",78489,58360
+"MDCR","wave1",1005,"Venous thromboembolism",985232,733345
+"MDCR","wave1",1007,"Earliest event of Epilepsy",210252,210252
+"MDCR","wave1",1009,"Earliest event of Treatment resistant depression (TRD)",147511,147511
+"MDCR","wave1",1031,"Earliest event of Coronary artery disease (CAD)",3998961,3998961
+"MDCR","wave1",1066,"New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis",14212,14212
+"MDCR","wave1",1074,"Serious Infection",3045959,2077672
+"MDCR","wave1",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",113822,100945
+"MDCR","wave1",1334,"Liver cirrhosis from alcohol",29320,29320
+"MDCR","wave1",1367,"[P] Stimulant Use Disorder",10895,9318
+"MDCR","wave1",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",14192,14192
+"MDCR","wave1",91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)",14723,9771
+"MDCR","wave1",91072,"[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72)",330852,234181
+"MDCR","wave1",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",1302304,647336
+"MDCR","wave1",91123,"[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123)",13715,12944
+"MDCR","wave1",91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)",245275,245275
+"MDCR","wave1",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",847091,513618
+"MDCR","wave1",91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)",4539841,3067818
+"MDCR","wave1",91351,"[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350)",3806136,1471709
+"MDCR","wave1",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",1841657,955284
+"MDCR","wave1",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",1350436,758310
+"MDCR","wave1",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",6738,6738
+"MDCR","wave1",91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)",114942,102681
+"MDCR","wave1",91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)",37125,37125
+"MDCR","wave1",91805,"[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805)",400419,291004
+"MDCR","wave1",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",56030,56030
+"MDCR","wave1",91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)",2331225,2331225
+"MDCR","wave1",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",284072,284072
+"MDCR","wave1",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",962239,784781
+"MDCR","wave1",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",3012325,3012325
+"MDCR","wave1",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",181506,147512
+"MDCR","wave1",92007,"[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM)",46218,46218
+"MDCR","wave1",92020,"[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009)",352152,352152
+"MDCR","wave1",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",22267,22267
+"MDCR","wave1",92026,"[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026)",5431,5431
+"MDCR","wave1",92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)",241048,198807
+"MDCR","wave1",92262,"[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261)",358094,307325
+"MDCR","wave1",92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)",8057709,2374893
+"MDCR","wave1",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",27903,24387
+"MDCR","wave1",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",243,242
+"MDCR","wave1",92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)",376931,296102

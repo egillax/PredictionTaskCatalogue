@@ -1,0 +1,8 @@
+"task_id","role","cohort_id","concept_id","concept_name","unit_concept_id","unit_name","n_rows","n_persons","mean_val"
+"big6_idrs_hiv_art_mace_5y","target",91036,4276586,"Finding of HIV status",0,"NO_UNIT",73,51,NA
+"big6_idrs_hiv_art_mace_5y","target",91036,37017465,"Human immunodeficiency virus antibody detected",0,"NO_UNIT",10,9,NA
+"big6_idrs_hiv_art_mace_5y","target",91036,600510,"Human immunodeficiency virus Centers for Disease Control and Prevention stage 1",0,"NO_UNIT",6,5,NA
+"big6_idrs_hiv_art_mace_5y","target",91036,600513,"Human immunodeficiency virus Centers for Disease Control and Prevention stage unknown",0,"NO_UNIT",-5,-5,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,45757528,"Influenza A virus present",0,"NO_UNIT",21,20,NA
+"big6_idrs_influenza_pneumonia_hosp_30d","target",91072,4262075,"Influenza B virus present",0,"NO_UNIT",16,16,NA
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,40484946,"High alcohol level in blood",0,"NO_UNIT",775,544,NA

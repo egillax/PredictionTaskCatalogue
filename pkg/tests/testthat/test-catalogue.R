@@ -1,20 +1,25 @@
-test_that("bundled waves (wave1, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
+test_that("bundled waves (wave1, wave1c, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
   waves <- listCatalogueWaves()
   expect_true(is.data.frame(waves))
-  expect_true(all(c("wave1", "wave1a", "wave1b") %in% waves$wave))
+  expect_true(all(c("wave1", "wave1c", "wave1a", "wave1b") %in% waves$wave))
 
   t1a <- getCatalogueTasks("wave1a")
   t1b <- getCatalogueTasks("wave1b")
+  t1c <- getCatalogueTasks("wave1c")
   t1  <- getCatalogueTasks("wave1")
   expect_equal(nrow(t1a), 17L)
   expect_equal(nrow(t1b), 27L)
+  expect_equal(nrow(t1c), 18L)
   expect_equal(nrow(t1),  44L)
   expect_length(intersect(t1a$taskId, t1b$taskId), 0L)
+  expect_true(all(t1c$taskId %in% t1$taskId))
   expect_true(all(c("taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd", "removePriorOutcome") %in% names(t1)))
 
   # Verified PhenotypeLibrary target cohorts with future look-ahead leakage must NEVER appear as targets in any wave
   lookaheadIds <- c(36L, 54L, 730L, 748L, 813L, 923L, 930L, 957L, 1021L, 1433L)
   expect_length(intersect(t1$targetId, lookaheadIds), 0L)
+  # Broken / AKI-contaminated cohorts must NOT appear in canonical wave1 or wave1c
+  expect_length(intersect(c(t1$targetId, t1$outcomeId), c(854L, 789L, 91923L)), 0L)
 
   cohorts <- getCatalogueCohorts("wave1")
   expect_equal(nrow(cohorts), 62L)
@@ -23,10 +28,10 @@ test_that("bundled waves (wave1, wave1a, wave1b) and pre-compiled cohorts load c
   expect_true(all(nzchar(cohorts$sql)))
 
   # Subsetting by onlyTasks loads only the matching task and its cohorts
-  subTasks <- getCatalogueTasks("wave1a", onlyTasks = "big6_surg_ra_to_ild_3y")
+  subTasks <- getCatalogueTasks("wave1c", onlyTasks = "big6_surg_ra_to_ild_3y")
   expect_equal(nrow(subTasks), 1L)
-  subCoh <- getCatalogueCohorts("wave1a", onlyTasks = "big6_surg_ra_to_ild_3y")
-  expect_equal(sort(subCoh$cohortId), c(858L, 1272L))
+  subCoh <- getCatalogueCohorts("wave1c", onlyTasks = "big6_surg_ra_to_ild_3y")
+  expect_equal(sort(subCoh$cohortId), c(1272L, 91858L))
 
   expect_error(getCatalogueTasks("nonexistent_wave"), "Unknown wave")
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
