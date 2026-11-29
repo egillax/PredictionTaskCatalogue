@@ -1,0 +1,299 @@
+"task_id","role","cohort_id","concept_id","concept_name","vocabulary_id","domain_id","n_persons","pct_of_sample"
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","target",93001,9201,"Inpatient Visit","Visit","Visit",182,5.49
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,312327,"Acute myocardial infarction","SNOMED","Condition",58,87.88
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,443454,"Cerebral infarction","SNOMED","Condition",8,12.12
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,444247,"Venous thrombosis","SNOMED","Condition",12015,53.79
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition",10624,47.57
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,321596,"Peripheral venous insufficiency","SNOMED","Condition",76,100
+"big6_cv_hf_discharge_to_mortality_1y","target",93058,9201,"Inpatient Visit","Visit","Visit",100,3.12
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,316139,"Heart failure","SNOMED","Condition",23041,92.16
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,442310,"Acute heart failure","SNOMED","Condition",1375,5.5
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,4215802,"Cardiac asthma","SNOMED","Condition",1375,5.5
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,4307356,"Cor pulmonale","SNOMED","Condition",722,2.89
+"big6_cv_hf_outpatient_to_hf_hosp_1y","outcome",938,9201,"Inpatient Visit","Visit","Visit",189,84.38
+"big6_cv_hf_outpatient_to_hf_hosp_1y","outcome",938,9203,"Emergency Room Visit","Visit","Visit",92,41.07
+"big6_cv_hf_outpatient_to_hf_hosp_1y","outcome",938,262,"Emergency Room and Inpatient Visit","Visit","Visit",-5,NA
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,316139,"Heart failure","SNOMED","Condition",22998,91.99
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,442310,"Acute heart failure","SNOMED","Condition",1419,5.68
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,4215802,"Cardiac asthma","SNOMED","Condition",1419,5.68
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,4307356,"Cor pulmonale","SNOMED","Condition",724,2.9
+"big6_cv_pe_acute_to_mortality_30d","target",93059,440417,"Pulmonary embolism","SNOMED","Condition",1401,99.29
+"big6_cv_pe_acute_to_mortality_30d","target",93059,254662,"Pulmonary infarction","SNOMED","Condition",568,40.26
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,135360,"Syncope","SNOMED","Condition",1158,100
+"big6_idrs_acei_angioedema_1y","target",93016,19080128,"lisinopril 10 MG Oral Tablet","RxNorm","Drug",4185,16.74
+"big6_idrs_acei_angioedema_1y","target",93016,40163271,"perindopril erbumine 4 MG Oral Tablet","RxNorm","Drug",4093,16.37
+"big6_idrs_acei_angioedema_1y","target",93016,1308251,"lisinopril 5 MG Oral Tablet","RxNorm","Drug",3267,13.07
+"big6_idrs_acei_angioedema_1y","target",93016,40165762,"enalapril maleate 10 MG Oral Tablet","RxNorm","Drug",3143,12.57
+"big6_idrs_acei_angioedema_1y","target",93016,40163267,"perindopril erbumine 2 MG Oral Tablet","RxNorm","Drug",3049,12.2
+"big6_idrs_acei_angioedema_1y","target",93016,40165789,"enalapril maleate 5 MG Oral Tablet","RxNorm","Drug",2629,10.52
+"big6_idrs_acei_angioedema_1y","target",93016,40165773,"enalapril maleate 20 MG Oral Tablet","RxNorm","Drug",827,3.31
+"big6_idrs_acei_angioedema_1y","target",93016,21041304,"Perindopril 5 MG Oral Tablet","RxNorm Extension","Drug",496,1.98
+"big6_idrs_acei_angioedema_1y","target",93016,19080129,"lisinopril 20 MG Oral Tablet","RxNorm","Drug",490,1.96
+"big6_idrs_acei_angioedema_1y","target",93016,40163275,"perindopril erbumine 8 MG Oral Tablet","RxNorm","Drug",466,1.86
+"big6_idrs_acei_angioedema_1y","outcome",93017,432791,"Angioedema","SNOMED","Condition",5,83.33
+"big6_idrs_acei_angioedema_1y","outcome",93017,139900,"Urticaria","SNOMED","Condition",-5,NA
+"big6_idrs_copd_severe_exac_1y","target",93040,255573,"Chronic obstructive pulmonary disease","SNOMED","Condition",20273,100
+"big6_idrs_copd_severe_exac_1y","outcome",93041,255573,"Chronic obstructive pulmonary disease","SNOMED","Condition",53,100
+"big6_idrs_delivery_smm_42d","target",92433,441641,"Delivery normal","SNOMED","Condition",21473,85.89
+"big6_idrs_delivery_smm_42d","target",92433,4015701,"Cesarean section","SNOMED","Procedure",2659,10.64
+"big6_idrs_delivery_smm_42d","target",92433,45757174,"Vacuum assisted vaginal delivery","SNOMED","Condition",495,1.98
+"big6_idrs_delivery_smm_42d","target",92433,443213,"Stillbirth","SNOMED","Condition",408,1.63
+"big6_idrs_delivery_smm_42d","target",92433,4272248,"Premature birth of newborn","SNOMED","Condition",46,0.18
+"big6_idrs_delivery_smm_42d","target",92433,435022,"Forceps delivery - delivered","SNOMED","Condition",9,0.04
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40162346,"diclofenac sodium 50 MG Delayed Release Oral Tablet","RxNorm","Drug",10700,42.8
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,19019273,"naproxen 500 MG Oral Tablet","RxNorm","Drug",3858,15.43
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,19019073,"ibuprofen 600 MG Oral Tablet","RxNorm","Drug",1414,5.66
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40162362,"diclofenac sodium 75 MG Extended Release Oral Tablet","RxNorm","Drug",1404,5.62
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,21142318,"Ibuprofen 600 MG Oral Granules","RxNorm Extension","Drug",1374,5.5
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,19019272,"naproxen 250 MG Oral Tablet","RxNorm","Drug",765,3.06
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40162307,"diclofenac potassium 50 MG Oral Tablet","RxNorm","Drug",688,2.75
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,43169882,"Diclofenac 50 MG / Misoprostol 0.2 MG Extended Release Oral Tablet","RxNorm Extension","Drug",610,2.44
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,1115067,"naproxen 500 MG Delayed Release Oral Tablet","RxNorm","Drug",595,2.38
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40162328,"diclofenac sodium 100 MG Rectal Suppository","RxNorm","Drug",558,2.23
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40162346,"diclofenac sodium 50 MG Delayed Release Oral Tablet","RxNorm","Drug",10700,42.8
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,19019273,"naproxen 500 MG Oral Tablet","RxNorm","Drug",3858,15.43
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,19019073,"ibuprofen 600 MG Oral Tablet","RxNorm","Drug",1414,5.66
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40162362,"diclofenac sodium 75 MG Extended Release Oral Tablet","RxNorm","Drug",1404,5.62
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,21142318,"Ibuprofen 600 MG Oral Granules","RxNorm Extension","Drug",1374,5.5
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,19019272,"naproxen 250 MG Oral Tablet","RxNorm","Drug",765,3.06
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40162307,"diclofenac potassium 50 MG Oral Tablet","RxNorm","Drug",688,2.75
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,43169882,"Diclofenac 50 MG / Misoprostol 0.2 MG Extended Release Oral Tablet","RxNorm Extension","Drug",610,2.44
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,1115067,"naproxen 500 MG Delayed Release Oral Tablet","RxNorm","Drug",595,2.38
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40162328,"diclofenac sodium 100 MG Rectal Suppository","RxNorm","Drug",558,2.23
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,4026112,"Rectal hemorrhage","SNOMED","Condition",8,50
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,26727,"Hematemesis","SNOMED","Condition",-5,NA
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,4027663,"Peptic ulcer","SNOMED","Condition",-5,NA
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,4198381,"Ulcer of duodenum","SNOMED","Condition",-5,NA
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,317009,"Asthma","SNOMED","Condition",7910,89.53
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,4191479,"Allergic asthma","SNOMED","Condition",973,11.01
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,4141978,"Intermittent asthma","SNOMED","Condition",30,0.34
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,764677,"Persistent asthma","SNOMED","Condition",10,0.11
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,1340255,"Exacerbation of asthma","OMOP Extension","Condition",-5,NA
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,133834,"Atopic dermatitis","SNOMED","Condition",10957,85.98
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,314754,"Wheezing","SNOMED","Condition",1792,14.06
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,42918919,"200 ACTUAT Albuterol 0.1 MG/ACTUAT Metered Dose Inhaler","RxNorm Extension","Drug",608,63.2
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,317009,"Asthma","SNOMED","Condition",279,29
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,2903635,"120 ACTUAT fluticasone 0.125 MG/ACTUAT Inhalation Solution","RxNorm Extension","Drug",46,4.78
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,41522732,"200 ACTUAT Beclomethasone 0.1 MG/ACTUAT Metered Dose Inhaler","RxNorm Extension","Drug",45,4.68
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,784952,"120 ACTUAT fluticasone 0.05 MG/ACTUAT Inhalation Solution [Flixotide]","RxNorm Extension","Drug",41,4.26
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,41522723,"200 ACTUAT Beclomethasone 0.1 MG/ACTUAT Metered Dose Inhaler [Qvar]","RxNorm Extension","Drug",41,4.26
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,2903633,"120 ACTUAT fluticasone 0.125 MG/ACTUAT Inhalation Solution [Flixotide]","RxNorm Extension","Drug",27,2.81
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,42919195,"120 ACTUAT fluticasone 0.05 MG/ACTUAT Metered Dose Inhaler","RxNorm Extension","Drug",27,2.81
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,42931130,"Albuterol 0.1 MG/ACTUAT Metered Dose Inhaler","RxNorm Extension","Drug",27,2.81
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,4191479,"Allergic asthma","SNOMED","Condition",24,2.49
+"big6_idrs_ppi_cdi_180d","target",93014,19019418,"omeprazole 20 MG Delayed Release Oral Capsule","RxNorm","Drug",7288,29.15
+"big6_idrs_ppi_cdi_180d","target",93014,19102189,"omeprazole 20 MG Delayed Release Oral Tablet","RxNorm","Drug",6021,24.08
+"big6_idrs_ppi_cdi_180d","target",93014,19080217,"pantoprazole 40 MG Delayed Release Oral Tablet","RxNorm","Drug",3797,15.19
+"big6_idrs_ppi_cdi_180d","target",93014,948079,"pantoprazole 20 MG Delayed Release Oral Tablet","RxNorm","Drug",2423,9.69
+"big6_idrs_ppi_cdi_180d","target",93014,19023551,"omeprazole 40 MG Delayed Release Oral Capsule","RxNorm","Drug",1748,6.99
+"big6_idrs_ppi_cdi_180d","target",93014,19102190,"omeprazole 40 MG Delayed Release Oral Tablet","RxNorm","Drug",1576,6.3
+"big6_idrs_ppi_cdi_180d","target",93014,904457,"esomeprazole 20 MG Delayed Release Oral Tablet","RxNorm","Drug",406,1.62
+"big6_idrs_ppi_cdi_180d","target",93014,36883811,"Omeprazole 20 MG Extended Release Oral Tablet","RxNorm Extension","Drug",384,1.54
+"big6_idrs_ppi_cdi_180d","target",93014,904458,"esomeprazole 40 MG Delayed Release Oral Tablet","RxNorm","Drug",356,1.42
+"big6_idrs_ppi_cdi_180d","target",93014,40986881,"Amoxicillin / Clarithromycin / pantoprazole Oral Tablet","RxNorm Extension","Drug",227,0.91
+"big6_idrs_sga_vte_1y","target",93015,36789238,"quetiapine 25 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",9375,37.5
+"big6_idrs_sga_vte_1y","target",93015,42970165,"quetiapine 12.5 MG Oral Tablet","RxNorm Extension","Drug",2440,9.76
+"big6_idrs_sga_vte_1y","target",93015,736021,"risperidone 0.5 MG Oral Tablet","RxNorm","Drug",2105,8.42
+"big6_idrs_sga_vte_1y","target",93015,19022782,"olanzapine 2.5 MG Oral Tablet","RxNorm","Drug",1641,6.56
+"big6_idrs_sga_vte_1y","target",93015,19079154,"olanzapine 5 MG Oral Tablet","RxNorm","Drug",1416,5.66
+"big6_idrs_sga_vte_1y","target",93015,19133729,"quetiapine 50 MG Extended Release Oral Tablet","RxNorm","Drug",1056,4.22
+"big6_idrs_sga_vte_1y","target",93015,36789232,"quetiapine 25 MG Delayed Release Oral Tablet [Seroquel]","RxNorm Extension","Drug",945,3.78
+"big6_idrs_sga_vte_1y","target",93015,19079462,"risperidone 1 MG Oral Tablet","RxNorm","Drug",906,3.62
+"big6_idrs_sga_vte_1y","target",93015,785821,"olanzapine 10 MG Oral Tablet","RxNorm","Drug",633,2.53
+"big6_idrs_sga_vte_1y","target",93015,1236102,"clozapine 6.25 MG Oral Tablet","RxNorm Extension","Drug",509,2.04
+"big6_idrs_sga_vte_1y","outcome",1005,440417,"Pulmonary embolism","SNOMED","Condition",69,37.91
+"big6_idrs_sga_vte_1y","outcome",1005,444247,"Venous thrombosis","SNOMED","Condition",49,26.92
+"big6_idrs_sga_vte_1y","outcome",1005,443537,"Deep venous thrombosis of lower extremity","SNOMED","Condition",47,25.82
+"big6_idrs_sga_vte_1y","outcome",1005,254662,"Pulmonary infarction","SNOMED","Condition",22,12.09
+"big6_idrs_sga_vte_1y","outcome",1005,4085025,"Superficial thrombophlebitis","SNOMED","Condition",20,10.99
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,201254,"Type 1 diabetes mellitus","SNOMED","Condition",606,100
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,201826,"Type 2 diabetes mellitus","SNOMED","Condition",24531,98.12
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,4174977,"Retinopathy due to diabetes mellitus","SNOMED","Condition",468,1.87
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,35626087,"Disorder of right macula due to diabetes mellitus","SNOMED","Condition",6,0.02
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,35626088,"Disorder of left macula due to diabetes mellitus","SNOMED","Condition",5,0.02
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,4311629,"Impaired glucose tolerance","SNOMED","Condition",25000,100
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,201826,"Type 2 diabetes mellitus","SNOMED","Condition",1912,99.58
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,4174977,"Retinopathy due to diabetes mellitus","SNOMED","Condition",8,0.42
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,35626087,"Disorder of right macula due to diabetes mellitus","SNOMED","Condition",-5,NA
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,441641,"Delivery normal","SNOMED","Condition",1928,80.94
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,4015701,"Cesarean section","SNOMED","Procedure",389,16.33
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,45757174,"Vacuum assisted vaginal delivery","SNOMED","Condition",50,2.1
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,443213,"Stillbirth","SNOMED","Condition",20,0.84
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,4272248,"Premature birth of newborn","SNOMED","Condition",-5,NA
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,435022,"Forceps delivery - delivered","SNOMED","Condition",-5,NA
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,201826,"Type 2 diabetes mellitus","SNOMED","Condition",45,100
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,443611,"Chronic kidney disease stage 5","SNOMED","Condition",63,100
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,4059290,"Steatosis of liver","SNOMED","Condition",9105,100
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,4064161,"Cirrhosis of liver","SNOMED","Condition",32,100
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,81893,"Ulcerative colitis","SNOMED","Condition",7242,71.85
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,201606,"Crohn's disease","SNOMED","Condition",6986,69.31
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,201606,"Crohn's disease","SNOMED","Condition",44,81.48
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,81893,"Ulcerative colitis","SNOMED","Condition",24,44.44
+"big6_np_adhd_youth_to_sud_3y","target",93053,438409,"Attention deficit hyperactivity disorder","SNOMED","Condition",17920,95.76
+"big6_np_adhd_youth_to_sud_3y","target",93053,4149353,"Attention deficit hyperactivity disorder, predominantly inattentive type","SNOMED","Condition",1014,5.42
+"big6_np_adhd_youth_to_sud_3y","target",93053,437261,"Hyperkinesis with developmental delay","SNOMED","Condition",-5,NA
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,440387,"Cannabis dependence","SNOMED","Condition",63,34.05
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,434327,"Cannabis abuse","SNOMED","Condition",35,18.92
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,433753,"Alcohol abuse","SNOMED","Condition",31,16.76
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,435243,"Alcohol dependence","SNOMED","Condition",28,15.14
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,4109691,"Persistent alcohol abuse","SNOMED","Condition",25,13.51
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,436389,"Cocaine dependence","SNOMED","Condition",22,11.89
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,443274,"Psychostimulant dependence","SNOMED","Condition",12,6.49
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,4218106,"Alcoholism","SNOMED","Condition",7,3.78
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,438120,"Opioid dependence","SNOMED","Condition",-5,NA
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,438130,"Opioid abuse","SNOMED","Condition",-5,NA
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,724855,"oxazepam 10 MG Oral Tablet","RxNorm","Drug",9301,37.2
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,836723,"temazepam 10 MG Oral Tablet","RxNorm","Drug",4052,16.21
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,836721,"temazepam 10 MG Oral Capsule","RxNorm","Drug",2765,11.06
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,723042,"diazepam 5 MG Oral Tablet","RxNorm","Drug",2760,11.04
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,19018909,"diazepam 2 MG Oral Tablet","RxNorm","Drug",1491,5.96
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,19004327,"temazepam 20 MG Oral Tablet","RxNorm","Drug",776,3.1
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,836722,"temazepam 20 MG Oral Capsule","RxNorm","Drug",636,2.54
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,19019113,"lorazepam 1 MG Oral Tablet","RxNorm","Drug",459,1.84
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,723020,"diazepam 10 MG Oral Tablet","RxNorm","Drug",449,1.8
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,19072933,"alprazolam 0.25 MG Oral Tablet","RxNorm","Drug",352,1.41
+"big6_np_first_seizure_to_epilepsy_2y","target",93023,377091,"Seizure","SNOMED","Condition",929,100
+"big6_np_first_seizure_to_epilepsy_2y","outcome",1007,380378,"Epilepsy","SNOMED","Condition",69,100
+"big6_np_oud_moud_to_overdose_1y","target",93044,40166362,"methadone hydrochloride 5 MG Oral Tablet","RxNorm","Drug",20,39.22
+"big6_np_oud_moud_to_overdose_1y","target",93044,36884772,"Methadone 20 MG Oral Tablet","RxNorm Extension","Drug",9,17.65
+"big6_np_oud_moud_to_overdose_1y","target",93044,40166320,"methadone hydrochloride 10 MG Oral Tablet","RxNorm","Drug",7,13.73
+"big6_np_oud_moud_to_overdose_1y","target",93044,1133231,"buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet","RxNorm","Drug",6,11.76
+"big6_np_oud_moud_to_overdose_1y","target",93044,1133262,"buprenorphine 8 MG / naloxone 2 MG Sublingual Tablet","RxNorm","Drug",-5,NA
+"big6_np_oud_moud_to_overdose_1y","target",93044,40166310,"methadone hydrochloride 1 MG/ML Oral Solution","RxNorm","Drug",-5,NA
+"big6_np_oud_moud_to_overdose_1y","target",93044,40225991,"buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet [Suboxone]","RxNorm","Drug",-5,NA
+"big6_np_oud_moud_to_overdose_1y","target",93044,40225995,"buprenorphine 8 MG / naloxone 2 MG Sublingual Tablet [Suboxone]","RxNorm","Drug",-5,NA
+"big6_np_oud_moud_to_overdose_1y","target",93044,43586284,"Buprenorphine 20 MG Transdermal System","RxNorm Extension","Drug",-5,NA
+"big6_np_oud_moud_to_overdose_1y","target",93044,44784878,"naltrexone hydrochloride 50 MG Oral Tablet","RxNorm","Drug",-5,NA
+"big6_np_pd_to_dementia_3y","target",93056,381270,"Parkinson's disease","SNOMED","Condition",1849,100
+"big6_np_pd_to_dementia_3y","outcome",864,4182210,"Dementia","SNOMED","Condition",61,67.78
+"big6_np_pd_to_dementia_3y","outcome",864,378419,"Alzheimer's disease","SNOMED","Condition",13,14.44
+"big6_np_pd_to_dementia_3y","outcome",864,379778,"Multi-infarct dementia","SNOMED","Condition",7,7.78
+"big6_np_pd_to_dementia_3y","outcome",864,4196433,"Senile dementia of the Lewy body type","SNOMED","Condition",7,7.78
+"big6_np_pd_to_dementia_3y","outcome",864,374888,"Dementia associated with another disease","SNOMED","Condition",-5,NA
+"big6_np_pd_to_dementia_3y","outcome",864,4043378,"Frontotemporal dementia","SNOMED","Condition",-5,NA
+"big6_np_pd_to_dementia_3y","outcome",864,43530666,"Dementia with behavioral disturbance","SNOMED","Condition",-5,NA
+"big6_np_pd_to_hip_fracture_2y","target",93056,381270,"Parkinson's disease","SNOMED","Condition",1964,100
+"big6_np_pd_to_hip_fracture_2y","outcome",990,433856,"Fracture of neck of femur","SNOMED","Condition",28,24.78
+"big6_np_pd_to_hip_fracture_2y","outcome",990,4174520,"Fracture of vertebral column","SNOMED","Condition",16,14.16
+"big6_np_pd_to_hip_fracture_2y","outcome",990,442560,"Fracture of femur","SNOMED","Condition",13,11.5
+"big6_np_pd_to_hip_fracture_2y","outcome",990,442619,"Fracture of humerus","SNOMED","Condition",10,8.85
+"big6_np_pd_to_hip_fracture_2y","outcome",990,4131595,"Fracture of radius","SNOMED","Condition",9,7.96
+"big6_np_pd_to_hip_fracture_2y","outcome",990,4300192,"Fracture of pelvis","SNOMED","Condition",7,6.19
+"big6_np_pd_to_hip_fracture_2y","outcome",990,75053,"Fracture of bone","SNOMED","Condition",5,4.42
+"big6_np_pd_to_hip_fracture_2y","outcome",990,4142905,"Fracture of rib","SNOMED","Condition",5,4.42
+"big6_np_pd_to_hip_fracture_2y","outcome",990,440543,"Fracture of tibia","SNOMED","Condition",-5,NA
+"big6_np_pd_to_hip_fracture_2y","outcome",990,4071876,"Fracture of hand","SNOMED","Condition",-5,NA
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,19077929,"haloperidol 1 MG Oral Tablet","RxNorm","Drug",58,10.36
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,785821,"olanzapine 10 MG Oral Tablet","RxNorm","Drug",57,10.18
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,19079154,"olanzapine 5 MG Oral Tablet","RxNorm","Drug",38,6.79
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,36789238,"quetiapine 25 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",34,6.07
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,19022782,"olanzapine 2.5 MG Oral Tablet","RxNorm","Drug",23,4.11
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,757690,"aripiprazole 10 MG Oral Tablet","RxNorm","Drug",21,3.75
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,963799,"Sensor aripiprazole 15 MG Oral Tablet","RxNorm","Drug",21,3.75
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,19077930,"haloperidol 5 MG Oral Tablet","RxNorm","Drug",21,3.75
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,19079462,"risperidone 1 MG Oral Tablet","RxNorm","Drug",21,3.75
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,736053,"risperidone 2 MG Oral Tablet","RxNorm","Drug",19,3.39
+"big6_np_schizophrenia_to_clozapine_trs_2y","outcome",93039,800881,"clozapine 100 MG Oral Tablet","RxNorm","Drug",8,72.73
+"big6_np_schizophrenia_to_clozapine_trs_2y","outcome",93039,800892,"clozapine 25 MG Oral Tablet","RxNorm","Drug",-5,NA
+"big6_np_schizophrenia_to_clozapine_trs_2y","outcome",93039,19075608,"clozapine 200 MG Oral Tablet","RxNorm","Drug",-5,NA
+"big6_np_tbi_to_pte_2y","target",93024,4136546,"Traumatic subdural hematoma","SNOMED","Condition",299,61.02
+"big6_np_tbi_to_pte_2y","target",93024,4094847,"Contusion of cerebrum","SNOMED","Condition",132,26.94
+"big6_np_tbi_to_pte_2y","target",93024,42872427,"Cerebral hemorrhage due to trauma","SNOMED","Condition",45,9.18
+"big6_np_tbi_to_pte_2y","target",93024,4136545,"Traumatic intracranial extradural hematoma","SNOMED","Condition",17,3.47
+"big6_np_tbi_to_pte_2y","outcome",1007,380378,"Epilepsy","SNOMED","Condition",12,100
+"big6_onc_aml_to_mortality_1y","target",93060,140352,"Acute myeloid leukemia, disease","SNOMED","Condition",545,100
+"big6_onc_breast_ai_to_fracture_3y","target",93025,19022830,"letrozole 2.5 MG Oral Tablet","RxNorm","Drug",2550,53.46
+"big6_onc_breast_ai_to_fracture_3y","target",93025,1348267,"anastrozole 1 MG Oral Tablet","RxNorm","Drug",1842,38.62
+"big6_onc_breast_ai_to_fracture_3y","target",93025,19077218,"exemestane 25 MG Oral Tablet","RxNorm","Drug",176,3.69
+"big6_onc_breast_ai_to_fracture_3y","target",93025,1315947,"letrozole 2.5 MG Oral Tablet [Femara]","RxNorm","Drug",83,1.74
+"big6_onc_breast_ai_to_fracture_3y","target",93025,1348266,"anastrozole 1 MG Oral Tablet [Arimidex]","RxNorm","Drug",81,1.7
+"big6_onc_breast_ai_to_fracture_3y","target",93025,1398400,"exemestane 25 MG Oral Tablet [Aromasin]","RxNorm","Drug",40,0.84
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,442560,"Fracture of femur","SNOMED","Condition",36,11.88
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,4131595,"Fracture of radius","SNOMED","Condition",35,11.55
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,433856,"Fracture of neck of femur","SNOMED","Condition",33,10.89
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,442619,"Fracture of humerus","SNOMED","Condition",30,9.9
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,4174520,"Fracture of vertebral column","SNOMED","Condition",26,8.58
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,75053,"Fracture of bone","SNOMED","Condition",24,7.92
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,4278672,"Fracture of forearm","SNOMED","Condition",21,6.93
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,436209,"Fracture of fibula","SNOMED","Condition",17,5.61
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,4142905,"Fracture of rib","SNOMED","Condition",17,5.61
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,4058637,"Fracture of phalanx of foot","SNOMED","Condition",14,4.62
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,1594431,"trastuzumab Injection","RxNorm","Drug",72,60.5
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36782439,"pertuzumab Intravenous Solution","RxNorm Extension","Drug",48,40.34
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,41359949,"5 ML trastuzumab 120 MG/ML Injectable Solution [Herceptin]","RxNorm Extension","Drug",16,13.45
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36786324,"trastuzumab 150 MG Intravenous Solution [Herceptin]","RxNorm Extension","Drug",11,9.24
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,40099452,"trastuzumab Injectable Solution","RxNorm","Drug",7,5.88
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36786335,"trastuzumab Intravenous Solution","RxNorm Extension","Drug",5,4.2
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36786326,"trastuzumab 150 MG Intravenous Solution","RxNorm Extension","Drug",-5,NA
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36779991,"14 ML pertuzumab 30 MG/ML Intravenous Solution","RxNorm Extension","Drug",-5,NA
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36786321,"trastuzumab 150 MG Intravenous Solution [HERZUMA]","RxNorm Extension","Drug",-5,NA
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,36779989,"14 ML pertuzumab 30 MG/ML Intravenous Solution [Perjeta]","RxNorm Extension","Drug",-5,NA
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,43174069,"capecitabine 500 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",1383,22.22
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,19007332,"methotrexate 2.5 MG Oral Tablet","RxNorm","Drug",689,11.07
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,43206818,"capecitabine 150 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",553,8.88
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,43174074,"capecitabine 500 MG Delayed Release Oral Tablet [Xeloda]","RxNorm Extension","Drug",391,6.28
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,1377163,"hydroxyurea 500 MG Oral Capsule","RxNorm","Drug",225,3.62
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,43174078,"capecitabine 150 MG Delayed Release Oral Tablet [Xeloda]","RxNorm Extension","Drug",165,2.65
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,36782109,"capecitabine 300 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",127,2.04
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,19007236,"cyclophosphamide 50 MG Oral Tablet [Endoxana]","RxNorm","Drug",104,1.67
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,43146651,"Melphalan 2 MG Delayed Release Oral Tablet [Alkeran]","RxNorm Extension","Drug",100,1.61
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,36787165,"rituximab Intravenous Solution","RxNorm Extension","Drug",97,1.56
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36788005,"pembrolizumab Intravenous Solution","RxNorm Extension","Drug",67,48.2
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36787945,"nivolumab Intravenous Solution","RxNorm Extension","Drug",14,10.07
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36810582,"durvalumab Injectable Solution","RxNorm Extension","Drug",11,7.91
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36780942,"4 ML nivolumab 10 MG/ML Intravenous Solution [Opdivo]","RxNorm Extension","Drug",8,5.76
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36814308,"durvalumab 50 MG/ML Injectable Solution","RxNorm Extension","Drug",8,5.76
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36780947,"4 ML pembrolizumab 25 MG/ML Intravenous Solution [Keytruda]","RxNorm Extension","Drug",7,5.04
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36788001,"pembrolizumab 50 MG Intravenous Solution [Keytruda]","RxNorm Extension","Drug",7,5.04
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36780026,"10 ML ipilimumab 5 MG/ML Intravenous Solution [Yervoy]","RxNorm Extension","Drug",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36780265,"10 ML nivolumab 10 MG/ML Intravenous Solution [Opdivo]","RxNorm Extension","Drug",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,36780949,"4 ML pembrolizumab 25 MG/ML Intravenous Solution","RxNorm Extension","Drug",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","outcome",93033,140673,"Hypothyroidism","SNOMED","Condition",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","outcome",93033,4142479,"Hyperthyroidism","SNOMED","Condition",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","outcome",93033,133444,"Thyroiditis","SNOMED","Condition",-5,NA
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,43146651,"Melphalan 2 MG Delayed Release Oral Tablet [Alkeran]","RxNorm Extension","Drug",70,19.72
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19137052,"thalidomide 100 MG Oral Tablet","RxNorm","Drug",51,14.37
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19122473,"lenalidomide 10 MG Oral Capsule","RxNorm","Drug",38,10.7
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19124417,"lenalidomide 25 MG Oral Capsule","RxNorm","Drug",32,9.01
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19026977,"lenalidomide 10 MG Oral Capsule [Revlimid]","RxNorm","Drug",31,8.73
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,21135364,"Thalidomide 50 MG Oral Tablet","RxNorm Extension","Drug",26,7.32
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19027014,"lenalidomide 25 MG Oral Capsule [Revlimid]","RxNorm","Drug",22,6.2
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,43190751,"Melphalan 2 MG Delayed Release Oral Tablet","RxNorm Extension","Drug",15,4.23
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19026980,"lenalidomide 15 MG Oral Capsule","RxNorm","Drug",14,3.94
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,19122475,"lenalidomide 5 MG Oral Capsule","RxNorm","Drug",11,3.1
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,255848,"Pneumonia","SNOMED","Condition",-5,NA
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,4211852,"Gastroenteritis presumed infectious","SNOMED","Condition",-5,NA
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,1366332,"goserelin 10.8 MG Drug Implant [Zoladex]","RxNorm","Drug",691,30.9
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,44123200,"Leuprolide 30 MG Injectable Suspension","RxNorm Extension","Drug",425,19.01
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,19080002,"goserelin 10.8 MG Drug Implant","RxNorm","Drug",312,13.95
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,36273053,"Leuprolide 45 MG Injectable Solution [Eligard]","RxNorm Extension","Drug",181,8.09
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,44123199,"Leuprolide 11.3 MG Injectable Suspension","RxNorm Extension","Drug",97,4.34
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,44096764,"Triptorelin 22.5 MG Injectable Suspension","RxNorm Extension","Drug",94,4.2
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,36274972,"Leuprolide 45 MG Injectable Solution","RxNorm Extension","Drug",75,3.35
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,40750549,"degarelix 120 MG Injectable Solution [Firmagon]","RxNorm Extension","Drug",59,2.64
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,36257744,"Leuprolide 22.5 MG Injectable Solution [Eligard]","RxNorm Extension","Drug",49,2.19
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,44083846,"Triptorelin 11.25 MG Injectable Suspension","RxNorm Extension","Drug",43,1.92
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,433856,"Fracture of neck of femur","SNOMED","Condition",24,20.69
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,442560,"Fracture of femur","SNOMED","Condition",15,12.93
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,442619,"Fracture of humerus","SNOMED","Condition",12,10.34
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,75053,"Fracture of bone","SNOMED","Condition",11,9.48
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,436209,"Fracture of fibula","SNOMED","Condition",11,9.48
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,4174520,"Fracture of vertebral column","SNOMED","Condition",10,8.62
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,4237458,"Fracture of clavicle","SNOMED","Condition",7,6.03
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,4142905,"Fracture of rib","SNOMED","Condition",5,4.31
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,4048393,"Fracture of foot","SNOMED","Condition",-5,NA
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,4071876,"Fracture of hand","SNOMED","Condition",-5,NA
+"big6_onc_prostate_adt_to_mace_3y","target",93030,1366332,"goserelin 10.8 MG Drug Implant [Zoladex]","RxNorm","Drug",688,30.99
+"big6_onc_prostate_adt_to_mace_3y","target",93030,44123200,"Leuprolide 30 MG Injectable Suspension","RxNorm Extension","Drug",423,19.05
+"big6_onc_prostate_adt_to_mace_3y","target",93030,19080002,"goserelin 10.8 MG Drug Implant","RxNorm","Drug",309,13.92
+"big6_onc_prostate_adt_to_mace_3y","target",93030,36273053,"Leuprolide 45 MG Injectable Solution [Eligard]","RxNorm Extension","Drug",180,8.11
+"big6_onc_prostate_adt_to_mace_3y","target",93030,44123199,"Leuprolide 11.3 MG Injectable Suspension","RxNorm Extension","Drug",96,4.32
+"big6_onc_prostate_adt_to_mace_3y","target",93030,44096764,"Triptorelin 22.5 MG Injectable Suspension","RxNorm Extension","Drug",93,4.19
+"big6_onc_prostate_adt_to_mace_3y","target",93030,36274972,"Leuprolide 45 MG Injectable Solution","RxNorm Extension","Drug",71,3.2
+"big6_onc_prostate_adt_to_mace_3y","target",93030,40750549,"degarelix 120 MG Injectable Solution [Firmagon]","RxNorm Extension","Drug",58,2.61
+"big6_onc_prostate_adt_to_mace_3y","target",93030,36257744,"Leuprolide 22.5 MG Injectable Solution [Eligard]","RxNorm Extension","Drug",49,2.21
+"big6_onc_prostate_adt_to_mace_3y","target",93030,44083846,"Triptorelin 11.25 MG Injectable Suspension","RxNorm Extension","Drug",43,1.94
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,443454,"Cerebral infarction","SNOMED","Condition",-5,NA
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,312327,"Acute myocardial infarction","SNOMED","Condition",-5,NA
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,379778,"Multi-infarct dementia","SNOMED","Condition",-5,NA
+"big6_onc_scd_to_acute_chest_syndrome_1y","target",768,22281,"Sickle cell-hemoglobin SS disease","SNOMED","Condition",342,100

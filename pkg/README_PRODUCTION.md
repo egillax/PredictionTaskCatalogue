@@ -42,6 +42,9 @@ Rscript pkg/extras/runCatalogueScreening.R
 # Screen specific databases
 Rscript pkg/extras/runCatalogueScreening.R CCAE MDCD MDCR
 
+# Screen Wave-2 (53 ONE_IN_PL tasks, 88 cohorts)
+Rscript pkg/extras/runCatalogueScreening.R --wave=wave2
+
 # Screen only the 18 Wave-1C polished tasks (~15-25 min/DB rerun)
 Rscript pkg/extras/runCatalogueScreening.R --wave=wave1c
 
@@ -76,5 +79,6 @@ Contents (all strictly aggregate-only, `minCellCount = 5` enforced + verified by
 |---|---:|---:|---|
 | **`wave1`** *(default)* | **44** | **62** | Canonical polished Big-Six Wave-1 battery incorporating all Wave-1C fixes (`0` look-ahead targets, pure CKD `#91924`, 14d stroke ERA `#92249`, Oncology `Measurement` metastasis `#91854`, `C71`/ICD9 brain cancer `#91789`, `RA >= 2016` `#91858`, 7–30d TAR blanking). |
 | **`wave1c`** | **18** | **30** | Fast rerun covering only the 18 tasks polished after the initial 6-DB screening run (`5` new cohorts + `11` TAR-blanking updates). |
+| **`wave2`** | **53** | **88** | `ONE_IN_PL` Big-Six expansion (`39` `6/6`, `7` `5/6` young/maternal, `3` `5/6` geriatric, `4` `3/6` death; `61` new Athena-verified causal cohorts, `0` look-ahead, systemic oral routes, proactive TAR blanking). |
 | `wave1a` | **17** | **26** | Historical baseline: verbatim PhenotypeLibrary `v3.37.0` clean core. |
 | `wave1b` | **27** | **44** | Historical baseline: initial repaired Wave-1B tasks. |

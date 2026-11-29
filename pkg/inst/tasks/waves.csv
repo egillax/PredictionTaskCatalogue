@@ -1,5 +1,6 @@
 "wave","title","description","nTasks","nCohorts","status"
-"wave1","Wave-1 Complete Polished Big-Six Battery (44 Tasks)","Canonical 44-task Big-Six Wave-1 battery incorporating all Wave-1C production screening fixes (pure CKD #91924, 14d stroke ERA #92249, Oncology Measurement metastasis #91854, C71 brain cancer #91789, RA>=2016 #91858, 7-30d TAR blanking).",44,62,"ready"
-"wave1c","Wave-1C Prod-Screening Polish Rerun (18 Polished Tasks)","Fast 18-task rerun covering only the 5 updated cohorts and 11 TAR-blanking updates identified by the 6-database US screening run (~15-25 min/DB).",18,30,"ready"
+"wave1","Wave-1 Complete Polished Big-Six Battery (44 Tasks)","Canonical 44-task Big-Six Wave-1 battery incorporating all Wave-1C fixes (0 look-ahead targets).",44,62,"ready"
+"wave1c","Wave-1C Prod-Screening Polish Rerun (18 Polished Tasks)","Fast 18-task rerun covering only the Wave-1C cohort and TAR-blanking updates.",18,30,"ready"
+"wave2","Wave-2 ONE_IN_PL Big-Six Battery (53 Causal Tasks)","53 ONE_IN_PL Big-Six tasks (39 6/6, 7 5/6 young/maternal, 3 5/6 geriatric, 4 3/6 death) with 61 new Athena-verified causal cohorts, 0 look-ahead, systemic oral drug routes, and proactive TAR blanking.",53,88,"ready"
 "wave1a","Wave-1A Verbatim PhenotypeLibrary Clean Core (17 Tasks)","Original 17 verbatim PhenotypeLibrary v3.37.0 tasks (historical baseline).",17,26,"ready"
 "wave1b","Wave-1B Initial Repaired Causal PhenotypeLibrary Tasks (27 Tasks)","Original 27 Wave-1B repaired tasks (historical baseline).",27,44,"ready"
