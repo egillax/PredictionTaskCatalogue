@@ -1,0 +1,31 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"MDCD","wave1c",23,"Inpatient Hospitalization (1Pe, 0Era)",28774016,11886646
+"MDCD","wave1c",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",234581,110640
+"MDCD","wave1c",333,"Alcohol Use Disorder",1831166,1370933
+"MDCD","wave1c",403,"Acute Respiratory Failure in inpatient or Emergency room",727122,727122
+"MDCD","wave1c",405,"Atrial Fibrillation or Flutter",1166010,327626
+"MDCD","wave1c",571,"Schizophrenia",9007241,356737
+"MDCD","wave1c",965,"3-point MACE",744703,612136
+"MDCD","wave1c",999,"Lower extremity amputation",65486,45788
+"MDCD","wave1c",1005,"Venous thromboembolism",542652,420076
+"MDCD","wave1c",1007,"Earliest event of Epilepsy",698509,698509
+"MDCD","wave1c",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",113033,105959
+"MDCD","wave1c",1334,"Liver cirrhosis from alcohol",89553,89553
+"MDCD","wave1c",1367,"[P] Stimulant Use Disorder",1152720,851736
+"MDCD","wave1c",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",129270,129270
+"MDCD","wave1c",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",450175,230172
+"MDCD","wave1c",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",427829,209641
+"MDCD","wave1c",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",1108491,567566
+"MDCD","wave1c",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",1104462,670185
+"MDCD","wave1c",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",102101,102101
+"MDCD","wave1c",91789,"[Wave1C] Primary Malignant Brain Neoplasm (C71 claims-universal, replaces EHR-only PL#789)",36025,36025
+"MDCD","wave1c",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",6790,6790
+"MDCD","wave1c",91854,"[Wave1C] Distant Organ Metastasis (OMOP Oncology Measurement 36769180, replaces PL#854)",175121,175121
+"MDCD","wave1c",91858,"[Wave1C] Incident Rheumatoid Arthritis ICD-10 era (>=2016, from PL#858)",96612,96612
+"MDCD","wave1c",91924,"[Wave1C] Pure Chronic Kidney Disease excl. AKI/ATN (causal, from #91923)",656704,656704
+"MDCD","wave1c",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",148199,148199
+"MDCD","wave1c",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",1773856,1773856
+"MDCD","wave1c",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",285150,214661
+"MDCD","wave1c",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",6181,6181
+"MDCD","wave1c",92249,"[Wave1C] Recurrent Ischemic Stroke Inpatient (14d ERA, fixes PL#249 365d collapse)",341742,214778
+"MDCD","wave1c",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",582746,427235

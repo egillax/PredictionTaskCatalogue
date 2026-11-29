@@ -1,0 +1,104 @@
+"task_id","visit_type","n_cases","pct_cases","pct_on_vstart"
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Outpatient Visit",2013,40.3,99.8
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Emergency Room and Inpatient Visit",1326,26.5,75.9
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Inpatient Visit",1196,23.9,66.1
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Pharmacy visit",459,9.2,100
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Non-hospital institution Visit",328,6.6,48.2
+"big6_cv_post_stroke_no_af_to_incident_af_2y","Emergency Room Visit",218,4.4,100
+"big6_idrs_hiv_art_mace_5y","Emergency Room and Inpatient Visit",1154,53.1,76.9
+"big6_idrs_hiv_art_mace_5y","Inpatient Visit",736,33.9,69.6
+"big6_idrs_hiv_art_mace_5y","Emergency Room Visit",282,13,100
+"big6_idrs_hiv_art_mace_5y","Outpatient Visit",248,11.4,96
+"big6_idrs_hiv_art_mace_5y","Ambulance Visit",117,5.4,100
+"big6_idrs_hiv_art_mace_5y","Non-hospital institution Visit",35,1.6,11.4
+"big6_idrs_sepsis_survivor_readmit_1y","Inpatient Visit",3174,63.5,100
+"big6_idrs_sepsis_survivor_readmit_1y","Emergency Room and Inpatient Visit",1826,36.5,100
+"big6_idrs_sepsis_survivor_readmit_1y","Non-hospital institution Visit",196,3.9,0
+"big6_idrs_sepsis_survivor_readmit_1y","Outpatient Visit",63,1.3,0
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Inpatient Visit",2534,50.7,58.6
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Outpatient Visit",1340,26.8,97.8
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Emergency Room and Inpatient Visit",1128,22.6,36
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Pharmacy visit",555,11.1,100
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Non-hospital institution Visit",91,1.8,18.7
+"big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y","Laboratory Visit",87,1.7,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Inpatient Visit",2214,44.3,63.3
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Emergency Room and Inpatient Visit",1758,35.2,74.7
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Emergency Room Visit",1028,20.6,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Outpatient Visit",934,18.7,95.1
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Ambulance Visit",182,3.6,100
+"big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y","Non-hospital institution Visit",147,2.9,11.6
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Inpatient Visit",1722,34.4,54.8
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Outpatient Visit",1543,30.9,99.2
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Emergency Room and Inpatient Visit",1391,27.8,59.7
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Pharmacy visit",374,7.5,100
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Non-hospital institution Visit",280,5.6,38.2
+"big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y","Laboratory Visit",168,3.4,100
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Emergency Room and Inpatient Visit",2513,50.3,88.3
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Inpatient Visit",2196,43.9,77.3
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Emergency Room Visit",291,5.8,100
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Outpatient Visit",264,5.3,95.5
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Non-hospital institution Visit",103,2.1,3.9
+"big6_mrgi_11_ckd_to_hospitalized_aki_1y","Ambulance Visit",93,1.9,100
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Emergency Room and Inpatient Visit",2568,51.4,79.6
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Inpatient Visit",1966,39.3,72.4
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Emergency Room Visit",466,9.3,100
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Outpatient Visit",441,8.8,93.4
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Ambulance Visit",178,3.6,100
+"big6_mrgi_12_ckd_to_ascvd_mace_3y","Non-hospital institution Visit",62,1.2,8.1
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Outpatient Visit",2143,42.9,99.3
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Inpatient Visit",1913,38.3,73.9
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Emergency Room and Inpatient Visit",734,14.7,71.3
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Pharmacy visit",557,11.1,100
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Laboratory Visit",267,5.3,100
+"big6_np_aud_to_alcoholic_cirrhosis_3y","Non-hospital institution Visit",134,2.7,74.6
+"big6_np_bipolar_lithium_to_ckd_3y","Outpatient Visit",986,62,99.7
+"big6_np_bipolar_lithium_to_ckd_3y","Pharmacy visit",380,23.9,100
+"big6_np_bipolar_lithium_to_ckd_3y","Inpatient Visit",211,13.3,61.1
+"big6_np_bipolar_lithium_to_ckd_3y","Emergency Room and Inpatient Visit",203,12.8,74.4
+"big6_np_bipolar_lithium_to_ckd_3y","Laboratory Visit",193,12.1,100
+"big6_np_bipolar_lithium_to_ckd_3y","Non-hospital institution Visit",89,5.6,76.4
+"big6_np_ich_to_late_seizure_2y","Outpatient Visit",1736,34.7,99.1
+"big6_np_ich_to_late_seizure_2y","Inpatient Visit",1684,33.7,44
+"big6_np_ich_to_late_seizure_2y","Emergency Room and Inpatient Visit",1119,22.4,60.2
+"big6_np_ich_to_late_seizure_2y","Pharmacy visit",440,8.8,100
+"big6_np_ich_to_late_seizure_2y","Non-hospital institution Visit",378,7.6,48.9
+"big6_np_ich_to_late_seizure_2y","Home Visit",184,3.7,100
+"big6_np_ischemic_stroke_to_recurrent_stroke_1y","Inpatient Visit",2867,57.3,57.9
+"big6_np_ischemic_stroke_to_recurrent_stroke_1y","Emergency Room and Inpatient Visit",2133,42.7,66.8
+"big6_np_ischemic_stroke_to_recurrent_stroke_1y","Non-hospital institution Visit",128,2.6,0
+"big6_np_ischemic_stroke_to_recurrent_stroke_1y","Outpatient Visit",18,0.4,0
+"big6_np_mg_to_myasthenic_crisis_1y","Emergency Room and Inpatient Visit",1017,67.6,83.8
+"big6_np_mg_to_myasthenic_crisis_1y","Inpatient Visit",444,29.5,73
+"big6_np_mg_to_myasthenic_crisis_1y","Emergency Room Visit",43,2.9,100
+"big6_np_mg_to_myasthenic_crisis_1y","Outpatient Visit",42,2.8,85.7
+"big6_np_mg_to_myasthenic_crisis_1y","Non-hospital institution Visit",23,1.5,4.3
+"big6_np_mg_to_myasthenic_crisis_1y","Ambulance Visit",17,1.1,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Inpatient Visit",3642,72.8,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Emergency Room and Inpatient Visit",1358,27.2,100
+"big6_np_schizophrenia_to_relapse_hosp_1y","Outpatient Visit",123,2.5,0
+"big6_np_schizophrenia_to_relapse_hosp_1y","Non-hospital institution Visit",70,1.4,0
+"big6_np_schizophrenia_to_relapse_hosp_1y","Emergency Room Visit",-5,NA,NA
+"big6_np_stimulant_ud_to_overdose_1y","Inpatient Visit",2139,43.3,78.9
+"big6_np_stimulant_ud_to_overdose_1y","Emergency Room and Inpatient Visit",1605,32.5,86.6
+"big6_np_stimulant_ud_to_overdose_1y","Outpatient Visit",1209,24.5,92.1
+"big6_np_stimulant_ud_to_overdose_1y","Emergency Room Visit",1191,24.1,100
+"big6_np_stimulant_ud_to_overdose_1y","Ambulance Visit",626,12.7,100
+"big6_np_stimulant_ud_to_overdose_1y","Pharmacy visit",100,2,100
+"big6_onc_crc_resection_to_distant_met_3y","Outpatient Visit",3010,60.2,99.7
+"big6_onc_crc_resection_to_distant_met_3y","Inpatient Visit",1216,24.3,78
+"big6_onc_crc_resection_to_distant_met_3y","Emergency Room and Inpatient Visit",563,11.3,82.9
+"big6_onc_crc_resection_to_distant_met_3y","Pharmacy visit",410,8.2,100
+"big6_onc_crc_resection_to_distant_met_3y","Laboratory Visit",207,4.1,100
+"big6_onc_crc_resection_to_distant_met_3y","Home Visit",120,2.4,100
+"big6_onc_glioma_to_vte_1y","Inpatient Visit",2349,47,52.8
+"big6_onc_glioma_to_vte_1y","Outpatient Visit",1277,25.5,98.4
+"big6_onc_glioma_to_vte_1y","Emergency Room and Inpatient Visit",1159,23.2,68
+"big6_onc_glioma_to_vte_1y","Pharmacy visit",490,9.8,100
+"big6_onc_glioma_to_vte_1y","Non-hospital institution Visit",239,4.8,34.3
+"big6_onc_glioma_to_vte_1y","Emergency Room Visit",183,3.7,100
+"big6_surg_ra_to_ild_3y","Outpatient Visit",2978,59.6,99.9
+"big6_surg_ra_to_ild_3y","Emergency Room and Inpatient Visit",1325,26.5,56.4
+"big6_surg_ra_to_ild_3y","Pharmacy visit",815,16.3,100
+"big6_surg_ra_to_ild_3y","Inpatient Visit",504,10.1,42.9
+"big6_surg_ra_to_ild_3y","Emergency Room Visit",318,6.4,100
+"big6_surg_ra_to_ild_3y","Laboratory Visit",263,5.3,100

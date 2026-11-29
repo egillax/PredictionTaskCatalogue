@@ -1,0 +1,11 @@
+"task_id","role","cohort_id","concept_id","concept_name","unit_concept_id","unit_name","n_rows","n_persons","mean_val"
+"big6_idrs_hiv_art_mace_5y","target",91036,4276586,"Finding of HIV status",0,"NO_UNIT",15,15,NA
+"big6_np_aud_to_alcoholic_cirrhosis_3y","target",333,40484946,"High alcohol level in blood",0,"NO_UNIT",70,62,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,36770544,"Metastasis to liver",0,"NO_UNIT",2130,1818,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,36769180,"Metastasis",0,"NO_UNIT",1004,880,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,36770283,"Metastasis to lung",0,"NO_UNIT",816,668,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,35226253,"Metastasis to peritoneum",0,"NO_UNIT",747,594,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,35226284,"Metastasis to retroperitoneum",0,"NO_UNIT",743,591,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,35226180,"Metastasis to intrahepatic bile ducts",0,"NO_UNIT",667,563,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,35225543,"Metastasis to large intestine",0,"NO_UNIT",578,521,NA
+"big6_onc_crc_resection_to_distant_met_3y","outcome",91854,36769301,"Metastasis to bone",0,"NO_UNIT",256,216,NA

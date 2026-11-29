@@ -1,0 +1,31 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"HEALTHVERITY","wave1c",23,"Inpatient Hospitalization (1Pe, 0Era)",198383766,57226027
+"HEALTHVERITY","wave1c",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",5976889,969640
+"HEALTHVERITY","wave1c",333,"Alcohol Use Disorder",16378684,11878003
+"HEALTHVERITY","wave1c",403,"Acute Respiratory Failure in inpatient or Emergency room",6952127,6952127
+"HEALTHVERITY","wave1c",405,"Atrial Fibrillation or Flutter",48347947,7925920
+"HEALTHVERITY","wave1c",571,"Schizophrenia",44098294,1990118
+"HEALTHVERITY","wave1c",965,"3-point MACE",9542563,7746620
+"HEALTHVERITY","wave1c",999,"Lower extremity amputation",678816,474973
+"HEALTHVERITY","wave1c",1005,"Venous thromboembolism",7165723,5212608
+"HEALTHVERITY","wave1c",1007,"Earliest event of Epilepsy",4681243,4681243
+"HEALTHVERITY","wave1c",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",1749864,1525693
+"HEALTHVERITY","wave1c",1334,"Liver cirrhosis from alcohol",756984,756984
+"HEALTHVERITY","wave1c",1367,"[P] Stimulant Use Disorder",6280634,4739970
+"HEALTHVERITY","wave1c",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",1135162,1135162
+"HEALTHVERITY","wave1c",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",7952411,3298131
+"HEALTHVERITY","wave1c",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",7787670,4029508
+"HEALTHVERITY","wave1c",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",17092270,7365297
+"HEALTHVERITY","wave1c",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",13685187,6735010
+"HEALTHVERITY","wave1c",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",457915,457915
+"HEALTHVERITY","wave1c",91789,"[Wave1C] Primary Malignant Brain Neoplasm (C71 claims-universal, replaces EHR-only PL#789)",317658,317658
+"HEALTHVERITY","wave1c",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",208830,208830
+"HEALTHVERITY","wave1c",91854,"[Wave1C] Distant Organ Metastasis (OMOP Oncology Measurement 36769180, replaces PL#854)",2322143,2322143
+"HEALTHVERITY","wave1c",91858,"[Wave1C] Incident Rheumatoid Arthritis ICD-10 era (>=2016, from PL#858)",2498417,2498417
+"HEALTHVERITY","wave1c",91924,"[Wave1C] Pure Chronic Kidney Disease excl. AKI/ATN (causal, from #91923)",12370859,12370859
+"HEALTHVERITY","wave1c",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",1648844,1648844
+"HEALTHVERITY","wave1c",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",21611329,21611329
+"HEALTHVERITY","wave1c",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",2615327,1959597
+"HEALTHVERITY","wave1c",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",122898,122898
+"HEALTHVERITY","wave1c",92249,"[Wave1C] Recurrent Ischemic Stroke Inpatient (14d ERA, fixes PL#249 365d collapse)",4698181,3094560
+"HEALTHVERITY","wave1c",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",2633358,1845578
