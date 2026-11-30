@@ -4,5 +4,6 @@
 "wave1","Claims & Hospital EHR — Wave 1 (44 Verified Tasks)","44 multi-domain longitudinal prediction tasks validated across 6 US administrative claims and hospital EHR databases (zero target look-ahead, zero site/year confounding flags).",44,62,"ready"
 "wave2","Claims & Hospital EHR — Wave 2 (53 Causal Tasks)","53 multi-domain expansion tasks screened across 6 US claims and hospital EHR databases (45/53 passing 100% of eligible databases on Pass 1, 270/295 eligible cells PASS_V3, 0 cohort failures).",53,88,"ready"
 "wave1c","Claims & Hospital EHR — Wave 1 Focused Subset (18 Tasks)","18-task subset of Wave 1 covering updated cohort definitions and refined time-at-risk start windows.",18,30,"ready"
+"wave2c","Claims & Hospital EHR — Wave 2 Polish Rerun (8 Tasks)","Fast 8-task rerun covering 4 refined cohorts (pure primary ITP #93062, oral benzodiazepines #93063, major AKA/BKA amputation #93064, ICD-10 true SCD #93065) and 4 TAR-start updates (~10-15 min/DB).",8,16,"ready"
 "wave1a","Wave 1 Verbatim PhenotypeLibrary Subset (17 Tasks)","Historical baseline subset of 17 unmodified OHDSI PhenotypeLibrary v3.37.0 tasks.",17,26,"ready"
 "wave1b","Wave 1 Repaired Causal Subset (27 Tasks)","Historical baseline subset of 27 causally repaired PhenotypeLibrary tasks.",27,44,"ready"

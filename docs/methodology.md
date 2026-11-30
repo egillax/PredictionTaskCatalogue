@@ -56,4 +56,4 @@ Every cohort explicitly records its exact provenance so researchers know whether
 - **General Practice Cohorts (`#94xxx`):** Primary-care Circe JSONs and outpatient laboratory cohorts without inpatient-only visit restrictions.
 - **Hospital & ICU Cohorts (`#95xxx`):** Acute-care admission, discharge, ED, ICU, and KDIGO/lab cohorts with multi-dialect OHDSI SQL sidecars for exact timestamp alignment.
 
-All **`226 / 226`** bundled cohort SQL templates are verified across **all 8 OHDSI SQL dialects**: `spark` (Databricks), `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`.
+All **`230 / 230`** bundled cohort SQL templates are verified across **all 8 OHDSI SQL dialects**: `spark` (Databricks), `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`.

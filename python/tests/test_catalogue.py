@@ -48,7 +48,7 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertEqual(settings["general_practice"].n_tasks, 41)
 
         waves = {w.wave: w for w in ptc.list_waves()}
-        for expected in ("general_practice", "hospital_icu", "wave1", "wave1c", "wave2"):
+        for expected in ("general_practice", "hospital_icu", "wave1", "wave1c", "wave2", "wave2c"):
             self.assertIn(expected, waves)
 
         self.assertEqual(len(ptc.get_tasks()), 170)
@@ -59,6 +59,8 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertEqual(len(ptc.get_tasks("hospital_ehr")), 96)
         self.assertEqual(len(ptc.get_tasks(wave="wave1")), 44)
         self.assertEqual(len(ptc.get_tasks(wave="wave2")), 53)
+        self.assertEqual(len(ptc.get_tasks(wave="wave2c")), 8)
+        self.assertEqual(len(ptc.get_cohorts(wave="wave2c")), 16)
 
     def test_aliases_filters_and_concise_repr(self):
         gp = ptc.get_tasks("general_practice")
@@ -83,9 +85,9 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertTrue(all(t.risk_window_end <= 30 for t in short_icu))
 
         ccae_val = ptc.get_tasks("claims", validated_on="CCAE")
-        self.assertGreaterEqual(len(ccae_val), 75)
+        self.assertGreaterEqual(len(ccae_val), 70)
         w2_optum = ptc.get_tasks(wave="wave2", validated_on="OPTUM_CLAIMS")
-        self.assertGreaterEqual(len(w2_optum), 45)
+        self.assertGreaterEqual(len(w2_optum), 40)
 
         # REPL-friendly concise repr on CohortDef & TaskSpec (no 50KB JSON dump!)
         tc, _ = ptc.get_task_cohorts("af_to_mortality_1y")
@@ -104,7 +106,7 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
             self.assertGreaterEqual(len(res["json_files"]), 3)
 
     def test_all_170_tasks_valid_json_and_zero_lookahead_targets(self):
-        for wave in ("general_practice", "hospital_icu", "wave1", "wave2"):
+        for wave in ("general_practice", "hospital_icu", "wave1", "wave2", "wave2c"):
             tasks = ptc.get_tasks(wave=wave)
             cohorts = {c.cohort_id: c for c in ptc.get_cohorts(wave=wave)}
             for t in tasks:

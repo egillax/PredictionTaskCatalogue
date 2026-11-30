@@ -1,6 +1,6 @@
 # PredictionTaskCatalogue
 
-A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`226` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
+A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`230` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
 
 <div class="grid cards" markdown>
 
@@ -100,5 +100,5 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
 1. **Zero Target Look-Ahead:** Every target cohort across all 170 tasks is programmatically tested in CI to ensure inclusion rules never peek past index Day 0.
 2. **Empirically Audited on Real OMOP Data:** Tasks are screened through our 7-module aggregate-only [`TaskDiagnosticsV3`](methodology.md) pipeline (index-code purity, orphan concepts, temporal corroboration, visit context, site+year confounding, 3-way censoring, and drug route / lab unit checks).
-3. **Single Source of Truth Across Python & R:** One pre-compiled set of `226` OHDSI Circe JSONs and 8-dialect-verified SQL templates (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`) powers both packages — requiring neither `PhenotypeLibrary` nor `CirceR` at runtime.
+3. **Single Source of Truth Across Python & R:** One pre-compiled set of `230` OHDSI Circe JSONs and 8-dialect-verified SQL templates (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`) powers both packages — requiring neither `PhenotypeLibrary` nor `CirceR` at runtime.
 4. **Transparent Cohort Provenance:** Every cohort explicitly declares whether it is an unmodified **Stock OHDSI PhenotypeLibrary** definition (preserving its original ID) or a **GP/claims-adapted** or **lab/SQL** cohort.

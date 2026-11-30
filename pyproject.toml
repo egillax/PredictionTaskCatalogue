@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prediction-task-catalogue"
-version = "0.7.0"
+version = "0.8.0"
 description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue across General Practice, Hospital/ICU, Claims, and Hospital EHR with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
 readme = "README.md"
 requires-python = ">=3.9"

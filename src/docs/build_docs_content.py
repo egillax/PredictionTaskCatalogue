@@ -149,14 +149,14 @@ def main() -> None:
         for r in load_csv("data/us_big6_catalogue/wave2_one_in_pl/us_big6_results/wave2_big6_master_matrix.csv")
     }
     w2_notes = {
-        "big6_onc_itp_to_severe_bleeding_1y": "M1 purity refinement queued (restrict broad thrombocytopenia to primary ITP)",
-        "big6_np_bzd_new_user_to_injurious_fall_180d": "M7 route refinement queued (restrict to oral benzodiazepines; exclude IV midazolam sedation)",
-        "big6_cv_clti_revasc_to_major_amputation_1y": "Major-only amputation + TAR 15..365d refinement queued",
-        "big6_onc_scd_to_acute_chest_syndrome_1y": "True SCD target + ICD-10 (>=2016) cohort refinement queued",
-        "big6_cv_ami_discharge_to_recurrent_mi_stroke_3y": "TAR 30..1095d refinement queued (early carry-over billing)",
-        "big6_np_schizophrenia_to_clozapine_trs_2y": "TAR 30..730d refinement queued (same-week cross-titration)",
-        "big6_onc_hematochezia_to_crc_1y": "Early diagnostic colonoscopy workup peak (Days 15–30)",
-        "big6_np_tbi_to_pte_2y": "5/6 PASS_V3 (OPTUM_CLAIMS ER 5.22; TAR 30..730d optional)",
+        "big6_onc_itp_to_severe_bleeding_1y": "Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) — pending 6-DB confirmation",
+        "big6_np_bzd_new_user_to_injurious_fall_180d": "Refined to oral benzodiazepines (#93063, excl. IV midazolam) — pending 6-DB confirmation",
+        "big6_cv_clti_revasc_to_major_amputation_1y": "Refined to major AKA/BKA amputation (#93064) + TAR 15..365d — pending 6-DB confirmation",
+        "big6_onc_scd_to_acute_chest_syndrome_1y": "Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) — pending 6-DB confirmation",
+        "big6_cv_ami_discharge_to_recurrent_mi_stroke_3y": "TAR updated to 30..1095d — pending 6-DB confirmation",
+        "big6_np_schizophrenia_to_clozapine_trs_2y": "TAR updated to 30..730d — pending 6-DB confirmation",
+        "big6_onc_hematochezia_to_crc_1y": "TAR updated to 30..365d — pending 6-DB confirmation",
+        "big6_np_tbi_to_pte_2y": "TAR updated to 30..730d — pending 6-DB confirmation",
         "big6_idrs_acei_angioedema_1y": "4/6 PASS_V3 (clinically expected week-1 acute ACEi angioedema)",
         "big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y": "5/6 PASS_V3 (HEALTHVERITY syAUC 0.703, +0.003 over 0.70)",
     }
