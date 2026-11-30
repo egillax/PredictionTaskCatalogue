@@ -4,6 +4,7 @@ site_description: >-
   General Practice, Hospital/ICU, US Claims, and Hospital EHR — Python-first API
   with companion R package and pre-compiled OHDSI cohorts.
 site_url: https://egillax.github.io/PredictionTaskCatalogue/
+dev_addr: 127.0.0.1:8001
 repo_url: https://github.com/egillax/PredictionTaskCatalogue
 repo_name: egillax/PredictionTaskCatalogue
 
