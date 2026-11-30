@@ -52,6 +52,21 @@ Within **General Practice (`#1`–`#35`)** and **Hospital & ICU (`#1`–`#38`)**
 - **Tier 3 (Specialized / Lab-Driven):** Grade A tasks requiring specific laboratory measurements, multi-dialect OHDSI SQL sidecars (such as relative eGFR decline), or narrower specialty subpopulations.
 - **Tier 4 (Grade-B Real-World Benchmarks):** Internally validated or established real-world OHDSI/primary-care prediction benchmarks (`#32`–`#35` in General Practice).
 
+### Paper Alignment & Documented Deviations { #paper-deviations }
+
+Prospective registries and randomized clinical trials frequently apply eligibility criteria that either cannot be operationalized reliably in routine OMOP EHR/claims data (for example, *subjective investigator-judged risk factors* or *envisaged prospective follow-up*) or would break cross-database portability (such as fixed historical recruitment windows or 10-year horizons with severe EHR loss to follow-up).
+
+Rather than silently diverging from a cited paper — or overstating what a cohort SQL actually filters — every one of the **73 curated tasks with a `primary_pmid`** (`35` General Practice + `38` Hospital & ICU) carries three audited fields in the task CSVs, Python `TaskSpec`, R data frames, and [Task Explorer](explorer.md):
+
+- **`paper_alignment`:** Whether the OMOP definition is `"aligned"` or `"adapted"` relative to the cited study.
+- **`paper_population`:** Factual summary of the cited paper's actual study population, inclusion/exclusion rules, care setting, outcome, and horizon (verified directly from PubMed / PMC Methods).
+- **`paper_deviations`:** Explicit semicolon-separated list of every material deviation between the cited paper and the bundled OMOP cohort, **each paired with its epidemiological or OMOP rationale**.
+
+!!! example "Worked example: `af_to_mortality_1y` vs. GARFIELD-AF (PMID 29273652)"
+    - **GARFIELD-AF paper:** Prospective registry (`2010–2015`, `n = 39,898`) of adults `>= 18` newly diagnosed with **non-valvular AF** within 6 weeks and `>= 1` investigator-judged (non-prespecified) stroke risk factor, excluding mechanical valves/severe valve disease and reversible AF; 1-year all-cause mortality.
+    - **Bundled OMOP cohort (`#96405 → #25`):** Adults `>= 18` with newly recorded AF or atrial flutter (`Stock PL #405 + Age >= 18`, 365-day prior observation); 1-year all-cause mortality (`#25`).
+    - **Documented deviations & reasons:** Includes valvular AF, atrial flutter, and reversible AF (reuses interoperable OHDSI AF phenotyping where echocardiographic valve severity and reversible-cause adjudication are not reliably coded in routine GP EHRs); omits investigator-judged risk factors and envisaged follow-up (unavailable in retrospective EHRs); replaces the 2010–2015 registry recruitment window and 6-week enrollment delay with Day-0 first-recorded adult AF after 365d washout (enables database-agnostic causal prediction with zero look-ahead).
+
 ---
 
 ## 3. Empirical Screening (`TaskDiagnosticsV3`) { #diagnostics }

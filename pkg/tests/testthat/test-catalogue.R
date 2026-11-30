@@ -219,3 +219,72 @@ test_that("end-to-end runCatalogueScreening works on synthetic DuckDB and enforc
   expect_equal(cc$cohort_subjects[cc$cohort_id == 571], 17)
   expect_equal(cc$cohort_subjects[cc$cohort_id == 23], -5)
 })
+
+test_that("all 24 custom SQL target cohorts execute cleanly on DuckDB and enforce adult age", {
+  skip_if_not_installed("duckdb")
+  skip_if_not_installed("DBI")
+
+  con <- DBI::dbConnect(duckdb::duckdb(), ":memory:")
+  on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
+  DBI::dbExecute(con, "
+    CREATE SCHEMA cdm; CREATE SCHEMA res;
+    CREATE TABLE res.cohort (cohort_definition_id BIGINT, subject_id BIGINT, cohort_start_date DATE, cohort_end_date DATE);
+    CREATE TABLE cdm.person (person_id BIGINT, year_of_birth INTEGER);
+    INSERT INTO cdm.person VALUES (1, 1960), (2, 2015);
+    CREATE TABLE cdm.visit_occurrence (visit_occurrence_id BIGINT, person_id BIGINT, visit_concept_id BIGINT, visit_start_date DATE, visit_end_date DATE);
+    INSERT INTO cdm.visit_occurrence VALUES (101, 1, 9201, DATE '2024-01-01', DATE '2024-01-05'), (102, 2, 9201, DATE '2024-01-01', DATE '2024-01-05');
+    CREATE TABLE cdm.visit_detail (visit_detail_id BIGINT, visit_occurrence_id BIGINT, person_id BIGINT, visit_detail_concept_id BIGINT, visit_detail_start_date DATE, visit_detail_end_date DATE);
+    INSERT INTO cdm.visit_detail VALUES (201, 101, 1, 32037, DATE '2024-01-02', DATE '2024-01-04'), (202, 102, 2, 32037, DATE '2024-01-02', DATE '2024-01-04');
+    CREATE TABLE cdm.death (person_id BIGINT, death_date DATE);
+    CREATE TABLE cdm.condition_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, condition_concept_id BIGINT, condition_start_date DATE);
+    CREATE TABLE cdm.drug_exposure (person_id BIGINT, visit_occurrence_id BIGINT, drug_concept_id BIGINT, drug_exposure_start_date DATE);
+    CREATE TABLE cdm.procedure_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, procedure_concept_id BIGINT, procedure_date DATE);
+    CREATE TABLE cdm.measurement (person_id BIGINT, measurement_concept_id BIGINT, measurement_date DATE, value_as_number DOUBLE);
+    CREATE TABLE cdm.concept (concept_id BIGINT, concept_name VARCHAR, vocabulary_id VARCHAR);
+    CREATE TABLE cdm.concept_ancestor (ancestor_concept_id BIGINT, descendant_concept_id BIGINT);
+    INSERT INTO cdm.measurement VALUES (1, 3016723, DATE '2024-01-01', 1.0), (1, 3016723, DATE '2024-01-02', 2.0), (2, 3016723, DATE '2024-01-01', 1.0), (2, 3016723, DATE '2024-01-02', 2.0);
+    INSERT INTO cdm.drug_exposure VALUES (1, 101, 1707687, DATE '2024-01-02'), (2, 102, 1707687, DATE '2024-01-02'), (1, 101, 21600713, DATE '2024-01-02'), (2, 102, 21600713, DATE '2024-01-02'), (1, 101, 21600962, DATE '2024-01-02'), (2, 102, 21600962, DATE '2024-01-02');
+    INSERT INTO cdm.procedure_occurrence VALUES (1, 101, 999999, DATE '2024-01-02'), (2, 102, 999999, DATE '2024-01-02');
+    INSERT INTO cdm.concept VALUES (999999, 'Resection of colon, open approach', 'ICD10PCS');
+  ")
+  for (cid_c in c(4329847, 4064161, 132797, 255848, 316139, 192671, 376713, 443392, 313217, 433856, 255573)) {
+    DBI::dbExecute(con, sprintf("INSERT INTO cdm.condition_occurrence VALUES (1, 101, %d, DATE '2024-01-01'), (2, 102, %d, DATE '2024-01-01');", cid_c, cid_c))
+    DBI::dbExecute(con, sprintf("INSERT INTO cdm.concept_ancestor VALUES (%d, %d);", cid_c, cid_c))
+  }
+  for (dc in c(1707687, 21600713, 21600962)) {
+    DBI::dbExecute(con, sprintf("INSERT INTO cdm.concept_ancestor VALUES (%d, %d);", dc, dc))
+  }
+
+  customIds <- c(95001L, 95003L, 95007L, 95008L, 95010L, 95011L, 95013L, 95014L,
+                 95015L, 95016L, 95017L, 95019L, 95020L, 95021L, 95022L, 95023L,
+                 95025L, 95026L, 95029L, 95032L, 95036L, 95038L, 95041L, 96512L)
+  cohs <- getCatalogueCohorts(setting = "hospital_icu")
+  for (cid in customIds) {
+    raw <- cohs$sql[cohs$cohortId == cid]
+    expect_length(raw, 1L)
+    rendered <- suppressWarnings(SqlRender::render(
+      raw,
+      cdm_database_schema = "cdm",
+      vocabulary_database_schema = "cdm",
+      target_database_schema = "res",
+      target_cohort_table = "cohort",
+      target_cohort_id = cid
+    ))
+    translated <- SqlRender::translate(rendered, targetDialect = "duckdb")
+    for (stmt in SqlRender::splitSql(translated)) {
+      if (nzchar(trimws(stmt))) DBI::dbExecute(con, stmt)
+    }
+    got <- DBI::dbGetQuery(con, sprintf("SELECT DISTINCT subject_id FROM res.cohort WHERE cohort_definition_id = %d", cid))$subject_id
+    expect_equal(as.integer(got), 1L, info = paste("Custom SQL age check failed for cohort", cid))
+  }
+})
+
+test_that("all 73 curated GP and Hospital/ICU tasks document paper alignment and deviations", {
+  for (w in c("general_practice", "hospital_icu")) {
+    tasks <- getCatalogueTasks(wave = w)
+    expect_true(all(c("paperAlignment", "paperPopulation", "paperDeviations") %in% names(tasks)))
+    expect_true(all(tasks$paperAlignment %in% c("aligned", "adapted")))
+    expect_true(all(nchar(tasks$paperPopulation) >= 20L))
+    expect_true(all(nchar(tasks$paperDeviations) >= 20L))
+  }
+})

@@ -270,6 +270,9 @@ def main() -> None:
                 "min_age": t.min_age,
                 "max_age": t.max_age,
                 "sex": t.sex,
+                "paper_alignment": t.paper_alignment,
+                "paper_population": sanitize(t.paper_population),
+                "paper_deviations": sanitize(t.paper_deviations),
                 "validation_summary": val_summary,
             }
         )

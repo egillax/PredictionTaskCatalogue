@@ -117,6 +117,22 @@ injectAgeCirce <- function(expr, minAge = NULL, maxAge = NULL, mode = "auto") {
       if (is.null(expr$AdditionalCriteria$DemographicCriteriaList)) {
         expr$AdditionalCriteria$DemographicCriteriaList <- list()
       }
+      # Never append Age directly to a Type == "ANY" AdditionalCriteria (that would turn AND into OR!).
+      if (identical(expr$AdditionalCriteria$Type, "ANY")) {
+        nCrit <- length(expr$AdditionalCriteria$CriteriaList %||% list())
+        nGrp  <- length(expr$AdditionalCriteria$Groups %||% list())
+        if (nCrit + nGrp <= 1L) {
+          expr$AdditionalCriteria$Type <- "ALL"
+        } else {
+          origGroup <- expr$AdditionalCriteria
+          expr$AdditionalCriteria <- list(
+            Type = "ALL",
+            CriteriaList = list(),
+            DemographicCriteriaList = list(),
+            Groups = list(origGroup)
+          )
+        }
+      }
       # Avoid duplicate Age entry if re-run idempotently
       hasAge <- any(vapply(expr$AdditionalCriteria$DemographicCriteriaList, function(d) !is.null(d$Age), logical(1)))
       if (!hasAge) {
@@ -144,66 +160,71 @@ injectAgeCirce <- function(expr, minAge = NULL, maxAge = NULL, mode = "auto") {
 
 # Inject Age check directly into custom Hospital/ICU SQL templates (#95xxx, #96512)
 # Uses portable OHDSI T-SQL (YEAR(dt) - _per.year_of_birth >= minAge) translated by SqlRender across all 8 dialects.
+# Splits strictly on "INSERT INTO " so DELETE FROM ... WHERE and leading WITH CTEs are NEVER touched.
 injectAgeCustomSql <- function(sqlText, minAge = 18L) {
   if (grepl("_per\\.year_of_birth", sqlText)) return(sqlText)
-  # Check which table alias holds person_id & start date in these clean #95xxx templates
-  has_v  <- grepl("FROM @cdm_database_schema\\.visit_occurrence v\\b", sqlText)
-  has_vd <- grepl("FROM @cdm_database_schema\\.visit_detail vd\\b", sqlText)
-  has_vd_bare <- grepl("FROM @cdm_database_schema\\.visit_detail\\s*\\n", sqlText)
+  m <- regexpr("INSERT INTO ", sqlText, fixed = TRUE)
+  if (m[1] < 1L) stop("Could not find INSERT INTO in custom SQL template")
+  prefix <- substr(sqlText, 1L, m[1] - 1L)
+  body   <- substr(sqlText, m[1], nchar(sqlText))
 
-  if (has_v) {
-    # Determine date column for age calculation on visit_occurrence v
-    dtExpr <- if (grepl("v\\.visit_end_date AS cohort_start_date", sqlText)) {
+  if (grepl("FROM @cdm_database_schema\\.visit_occurrence v\\b", body)) {
+    dtExpr <- if (grepl("v\\.visit_end_date AS cohort_start_date", body)) {
       "v.visit_end_date"
+    } else if (grepl("MIN\\(p\\.procedure_date\\) AS cohort_start_date", body)) {
+      "p.procedure_date"
+    } else if (grepl("MIN\\(d\\.drug_exposure_start_date\\) AS cohort_start_date", body)) {
+      "d.drug_exposure_start_date"
+    } else if (grepl("MIN\\(a\\.ev_dt\\) AS cohort_start_date", body)) {
+      "a.ev_dt"
     } else {
       "v.visit_start_date"
     }
-    sqlText <- sub(
-      "FROM @cdm_database_schema\\.visit_occurrence v",
+    body <- sub(
+      "FROM @cdm_database_schema\\.visit_occurrence v\\b",
       "FROM @cdm_database_schema.visit_occurrence v\nJOIN @cdm_database_schema.person _per ON _per.person_id = v.person_id",
-      sqlText
+      body
     )
-    sqlText <- sub(
+    body <- sub(
       "WHERE ",
-      sprintf("WHERE YEAR(%s) - _per.year_of_birth >= %d\n  AND ", dtExpr, as.integer(minAge)),
-      sqlText
+      sprintf("WHERE YEAR(%s) - _per.year_of_birth >= %d AND ", dtExpr, as.integer(minAge)),
+      body, fixed = TRUE
     )
-  } else if (has_vd) {
-    dtExpr <- if (grepl("vd\\.visit_detail_end_date AS cohort_start_date", sqlText)) {
+  } else if (grepl("FROM @cdm_database_schema\\.visit_detail vd\\b", body)) {
+    dtExpr <- if (grepl("vd\\.visit_detail_end_date AS cohort_start_date", body)) {
       "vd.visit_detail_end_date"
     } else {
       "vd.visit_detail_start_date"
     }
-    sqlText <- sub(
-      "FROM @cdm_database_schema\\.visit_detail vd",
+    body <- sub(
+      "FROM @cdm_database_schema\\.visit_detail vd\\b",
       "FROM @cdm_database_schema.visit_detail vd\nJOIN @cdm_database_schema.person _per ON _per.person_id = vd.person_id",
-      sqlText
+      body
     )
-    sqlText <- sub(
+    body <- sub(
       "WHERE ",
-      sprintf("WHERE YEAR(%s) - _per.year_of_birth >= %d\n  AND ", dtExpr, as.integer(minAge)),
-      sqlText
+      sprintf("WHERE YEAR(%s) - _per.year_of_birth >= %d AND ", dtExpr, as.integer(minAge)),
+      body, fixed = TRUE
     )
-  } else if (has_vd_bare) {
-    sqlText <- sub(
-      "SELECT @target_cohort_id AS cohort_definition_id, person_id AS subject_id,",
-      "SELECT @target_cohort_id AS cohort_definition_id, vd.person_id AS subject_id,",
-      sqlText
+  } else if (grepl("FROM @cdm_database_schema\\.visit_detail\\s*\\n", body)) {
+    body <- gsub("\\bperson_id AS subject_id", "vd.person_id AS subject_id", body)
+    body <- gsub("\\bvisit_detail_start_date\\b", "vd.visit_detail_start_date", body)
+    body <- gsub("\\bvisit_detail_end_date\\b", "vd.visit_detail_end_date", body)
+    body <- gsub("\\bvisit_detail_concept_id\\b", "vd.visit_detail_concept_id", body)
+    body <- sub(
+      "FROM @cdm_database_schema\\.visit_detail\\s*\\n",
+      "FROM @cdm_database_schema.visit_detail vd\nJOIN @cdm_database_schema.person _per ON _per.person_id = vd.person_id\n",
+      body
     )
-    sqlText <- sub(
-      "FROM @cdm_database_schema\\.visit_detail",
-      "FROM @cdm_database_schema.visit_detail vd\nJOIN @cdm_database_schema.person _per ON _per.person_id = vd.person_id",
-      sqlText
-    )
-    sqlText <- sub(
+    body <- sub(
       "WHERE ",
-      sprintf("WHERE YEAR(vd.visit_detail_start_date) - _per.year_of_birth >= %d\n  AND ", as.integer(minAge)),
-      sqlText
+      sprintf("WHERE YEAR(vd.visit_detail_start_date) - _per.year_of_birth >= %d AND ", as.integer(minAge)),
+      body, fixed = TRUE
     )
   } else {
     stop("Unrecognized custom SQL structure:\n", substr(sqlText, 1, 400))
   }
-  sqlText
+  paste0(prefix, body)
 }
 
 # Zero-lookahead verifier

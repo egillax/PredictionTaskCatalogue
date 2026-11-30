@@ -122,6 +122,18 @@
       const sexTxt = t.sex ? `, ${esc(t.sex)}` : "";
       const demoHtml = ` &middot; Eligibility: <code>${ageTxt}${sexTxt}</code>`;
       const snips = snippetsFor(t);
+      const devItems = (t.paper_deviations || "")
+        .split(/\s*;\s*/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const paperBoxHtml =
+        t.paper_population || devItems.length
+          ? `<div style="margin:0.75rem 0;padding:0.7rem 0.9rem;border-left:3px solid var(--md-primary-fg-color);background:var(--md-code-bg-color);border-radius:4px;">
+              <strong>Cited Paper &amp; Documented OMOP Deviations${t.paper_alignment ? ` (<code>${esc(t.paper_alignment)}</code>)` : ""}:</strong>
+              ${t.paper_population ? `<div style="margin-top:0.35rem;"><small><strong>Paper study population:</strong> ${esc(t.paper_population)}</small></div>` : ""}
+              ${devItems.length ? `<ul style="margin:0.4rem 0 0 1.1rem;padding:0;font-size:0.84em;">${devItems.map((d) => `<li style="margin:0.2rem 0;">${esc(d)}</li>`).join("")}</ul>` : ""}
+            </div>`
+          : "";
 
       detail.innerHTML = `
         <div class="ptc-detail-head">
@@ -150,6 +162,7 @@
           </small>
         </p>
         ${t.named_score ? `<p><strong>Clinical Precedent:</strong> ${esc(t.named_score)}</p>` : ""}
+        ${paperBoxHtml}
         ${t.validation_summary ? `<p><strong>Empirical Validation:</strong> ${esc(t.validation_summary)}</p>` : ""}
         <div class="ptc-code-tabs" role="tablist" aria-label="Quickstart language">
           <button type="button" class="ptc-tab ${activeLang === "python" ? "active" : ""}" data-lang="python">Python</button>
@@ -276,7 +289,8 @@
           const hay = [
             t.task_id, t.domain, t.target_desc, t.outcome_desc, t.named_score,
             t.primary_pmid, t.target_id, t.outcome_id, t.target_provenance,
-            t.outcome_provenance, t.validated_databases.join(" "),
+            t.outcome_provenance, t.paper_population || "", t.paper_deviations || "",
+            t.validated_databases.join(" "),
           ].join(" ").toLowerCase();
           if (!hay.includes(q)) return false;
         }

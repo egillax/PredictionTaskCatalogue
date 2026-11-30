@@ -135,6 +135,9 @@ class TaskSpec:
         min_age: Minimum age in years enforced inside the target cohort (`None` if unrestricted).
         max_age: Maximum age in years enforced inside the target cohort (`None` if unrestricted).
         sex: Sex restriction enforced inside the target cohort (`"female"`, `"male"`, or `""`).
+        paper_alignment: Alignment tier relative to `primary_pmid` (`"aligned"`, `"adapted"`, or `""`).
+        paper_population: Concise summary of the cited paper's study population, setting, outcome, and horizon.
+        paper_deviations: Documented deviations between the cited paper and the OMOP cohort definition, each paired with its rationale.
         extra: Additional wave-specific aggregate metadata columns.
     """
 
@@ -163,6 +166,9 @@ class TaskSpec:
     min_age: int | None = None
     max_age: int | None = None
     sex: str = ""
+    paper_alignment: str = ""
+    paper_population: str = ""
+    paper_deviations: str = ""
     extra: dict[str, str] = field(default_factory=dict, repr=False)
 
     @property
@@ -387,6 +393,9 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
         "minAge",
         "maxAge",
         "sex",
+        "paperAlignment",
+        "paperPopulation",
+        "paperDeviations",
     }
     extra = {k: v for k, v in row.items() if k not in known}
     return TaskSpec(
@@ -415,6 +424,9 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
         min_age=_parse_opt_int(row.get("minAge")),
         max_age=_parse_opt_int(row.get("maxAge")),
         sex=(row.get("sex") or "").strip().lower(),
+        paper_alignment=(row.get("paperAlignment") or "").strip(),
+        paper_population=(row.get("paperPopulation") or "").strip(),
+        paper_deviations=(row.get("paperDeviations") or "").strip(),
         extra=extra,
     )
 

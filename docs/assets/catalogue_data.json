@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "n_tasks": 170,
   "tasks": [
     {
@@ -31,6 +31,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "GARFIELD-AF registry (Mar 2010-Jul 2015; n=39,898, 35 countries): adults >=18y with non-valvular AF diagnosed <=6 weeks prior and >=1 investigator-judged stroke risk factor, excluding reversible AF; 1-year all-cause mortality (plus stroke/SE and major bleeding).",
+      "paper_deviations": "Includes valvular AF, atrial flutter, and transient/reversible AF rather than restricting to non-valvular AF excluding mechanical valves, severe valve disease, and reversible causes (routine GP EHR coding lacks reliable echocardiographic valve severity and reversible-cause adjudication, and stock OHDSI AF phenotyping combines AF and flutter); Omits >=1 investigator-judged stroke risk factor requirement and exclusion of patients without envisaged follow-up (non-prespecified investigator judgment and prospective follow-up intent are unavailable in retrospective EHRs); Indexes on first recorded AF/flutter code with 365-day prior observation across all database years rather than prospective enrolment within 6 weeks of diagnosis during Mar 2010-Jul 2015 across 35-country multi-setting sites (standard retrospective OMOP indexing maximizes cross-database portability); Ascertains mortality via CDM death table over days 1-365 with observation-period censoring rather than 4-monthly prospective registry follow-up interviews and hospital records (standard OMOP mortality capture).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=50,963, events=3,424 (6.72%), Site+Yr AUC=0.565"
     },
     {
@@ -55,13 +58,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adults aged >= 18 (predominantly older adults) with newly recorded dementia",
+      "target_desc": "Adults aged >= 18 years with a first recorded dementia diagnosis or observation (365-day prior observation)",
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "Deardorff Dementia Mortality Model (2022) / Haaksma Survival Time Tool (2020) / ADEPT",
       "primary_pmid": "36156062",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Community-dwelling US older adults (>=65y, excluding nursing home residents) with probable dementia in HRS (1998-2016, n=4,267, mean 82.2y) and NHATS (2011-2019, n=2,404), indexed at first qualifying survey wave; 1-, 5-, and 10-year all-cause mortality.",
+      "paper_deviations": "Lowers minimum age from >=65 years to >=18 years (reuses stock OHDSI PhenotypeLibrary dementia cohort #864 across all adults, though clinical dementia in primary care remains predominantly older adults); Does not exclude nursing home or institutional residents at baseline (residential care status is not reliably structured across heterogeneous OMOP primary-care databases); Identifies dementia via recorded EHR diagnosis or observation codes including history of dementia, senility, and amnestic disorder rather than standardized survey cognitive-testing algorithms for probable dementia in US longitudinal surveys HRS (1998-2016) and NHATS (2011-2019) (EHR phenotyping replaces survey cognitive batteries and ADL/IADL interviews); Evaluates fixed 1-year binary mortality risk (days 1-365) rather than multi-horizon Cox survival across 1, 5, and 10 years (standardized catalogue short-term mortality horizon).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=27,311, events=2,483 (9.09%), Site+Yr AUC=0.572"
     },
     {
@@ -86,13 +92,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #405",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
-      "target_desc": "General adult population in routine care with no prior atrial fibrillation",
+      "target_desc": "Adults aged 18-100 years with recorded male or female sex observed on annual January 1 index dates (2012-2022) with >=365 days prior observation and no prior atrial fibrillation or flutter",
       "outcome_desc": "6-month incident atrial fibrillation or flutter",
       "named_score": "UCHealth OMOP CDM Incident AF Prediction Study",
       "primary_pmid": "31951272",
       "min_age": 18,
       "max_age": 100,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "All-age EHR cohort of 2,252,219 patients (mean 42.9y, SD 22.3y; 54.4% women) in the 3-hospital UCHealth Colorado system (2011-2018, OMOP-harmonized), excluding prevalent AF; incident AF (ICD-9 427.31 / ICD-10 I48.91) across rolling 6-month encounter intervals.",
+      "paper_deviations": "Restricts age to 18-100 years with recorded male or female sex rather than including all ages (pediatric AF has distinct congenital etiology and adult-only risk stratification matches primary-care screening and anticoagulation goals); Uses fixed annual January 1 index dates (2012-2022) within continuous observation periods (>=365d prior observation) in primary care rather than rolling 6-month encounter-based intervals in a 3-hospital Colorado health system from 2011-2018 (calendar-date observation-period indexing avoids encounter-frequency bias and standardizes baseline lookback across primary-care databases); Broadens outcome from ICD-9 427.31 / ICD-10 I48.91 (AF only) to SNOMED atrial fibrillation and atrial flutter descendants over days 1-180 (uses stock OHDSI AF/flutter phenotype #405 for vocabulary-agnostic OMOP portability).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,726,268, events=3,762 (0.22%), Site+Yr AUC=0.630"
     },
     {
@@ -117,13 +126,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "General primary-care adults aged >=40 years without prior atherosclerotic cardiovascular disease",
-      "outcome_desc": "Major adverse cardiovascular event (acute MI, ischemic or hemorrhagic stroke, or cardiovascular/all-cause vascular death \u2014 GP-compatible non-visit-restricted MACE)",
+      "target_desc": "Adults aged >= 40 years indexed at 365 days after observation period start with no prior acute myocardial infarction or acute stroke",
+      "outcome_desc": "Major adverse cardiovascular event (acute myocardial infarction, acute stroke, or all-cause mortality) within 5 years",
       "named_score": "SCORE2 (ESC European CVD algorithm) / QRISK3",
       "primary_pmid": "34120177",
       "min_age": 40,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Apparently healthy European adults aged 40-69y without prior CVD or diabetes across 45 derivation cohorts (n=677,684) and 25 external validation cohorts (n=1,133,181); sex-specific competing-risk 10-year first fatal or non-fatal CVD (CV death, non-fatal MI, non-fatal stroke).",
+      "paper_deviations": "Broadens age from 40-69 years to >=40 years uncapped (includes older adults >=70 covered separately by SCORE2-OP so a single unified primary-care benchmark cohort can be evaluated); Omits baseline exclusions for diabetes mellitus and non-MI/non-stroke prior ASCVD such as angina, chronic CAD, PAD, TIA, and revascularization, excluding only prior outcome events (acute MI or acute stroke via removePriorOutcome = TRUE) (reusing a generic age-indexed observation-period base cohort avoids heterogeneous multi-disease exclusion phenotypes); Shortens prediction horizon from 10 years to 5 years (days 1-1825) in a combined-sex cohort (5-year window preserves complete follow-up in routine primary-care EHRs); Replaces cause-specific cardiovascular mortality with all-cause mortality (Death domain) in the composite MACE outcome (cause-of-death coding is absent or incomplete in most primary-care OMOP databases); Indexes strictly at observation_period_start_date + 365 days in routine EHR data rather than prospective enrolment across 45 European cohorts with regional recalibration (standardized OMOP PLP design).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,211,426, events=84,479 (6.97%), Site+Yr AUC=0.624"
     },
     {
@@ -155,6 +167,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Individual-patient-data meta-analysis (MAGGIC) of 39,372 patients with chronic heart failure (HFrEF and HFpEF) from 24 observational cohorts and 6 RCTs (median follow-up 2.5y; 40.2% died); 1-year and 3-year all-cause mortality.",
+      "paper_deviations": "Restricts to adult (>=18y) incident/first-recorded heart failure with >=365 days prior observation rather than predominantly prevalent chronic HF (including disease duration >=18 months) pooled across 24 cohorts and 6 RCTs (incident-diagnosis indexing avoids left-truncation/immortal-time bias and standardizes EHR baseline lookback); Evaluates routine primary-care EHR patients without echocardiographic LVEF or NYHA functional class availability rather than specialist cardiology cohorts and clinical trials (LVEF and NYHA class are rarely populated as structured fields in primary-care OMOP data); Predicts 1-year all-cause mortality only (days 1-365) rather than both 1-year and 3-year horizons (standardized short-term mortality window minimizes right-censoring); Identifies HF using a flat 121-concept OMOP condition list without descendant expansion or trial adjudication (imported study phenotype for automated EHR execution).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=44,918, events=7,764 (17.28%), Site+Yr AUC=0.583"
     },
     {
@@ -179,13 +194,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Older adults aged >= 65 years attending a routine primary care GP visit",
+      "target_desc": "Older adults aged >= 65 years indexed at 365 days after observation period start",
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "QMortality (Hippisley-Cox & Coupland 2017) / Electronic Frailty Index (eFI, Clegg et al. 2016)",
       "primary_pmid": "28931509",
       "min_age": 65,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective open cohort of English primary-care patients aged 65-100y across 1,436 QResearch GP practices (2012-2016; 1.47M derivation, 0.50M validation), excluding missing NHS number or Townsend score; sex-specific 1-year all-cause mortality (GP + ONS).",
+      "paper_deviations": "Removes the upper age cap of 100 years (Age >= 65 uncapped) and omits exclusions for missing NHS number or postcode-linked Townsend deprivation score (UK-specific linkage identifiers and deprivation indices do not exist across international OMOP databases); Indexes strictly at observation_period_start_date + 365 days for patients already aged >=65 at that date across all database years rather than QMortality's open-cohort entry on the latest of 65th birthday, registration+1y, EMIS installation+1y, or 1 Jan 2012 (fixed observation-period offset excludes patients turning 65 mid-observation and generalizes beyond 2012-2016 UK calendar bounds); Evaluates a single combined-sex cohort with CDM death-table ascertainment rather than sex-specific QMortality equations linked to UK ONS mortality records (standardized OMOP PLP framework).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=411,701, events=12,133 (2.95%), Site+Yr AUC=0.603"
     },
     {
@@ -210,13 +228,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults aged >= 50 years at a routine primary care GP visit",
-      "outcome_desc": "Major osteoporotic fracture (composite of hip, clinical vertebral, distal radius/wrist, or proximal humerus fracture) within 5 years",
+      "target_desc": "Adults aged >= 50 years indexed at 365 days after observation period start with no prior major osteoporotic fracture",
+      "outcome_desc": "Major osteoporotic fracture (composite of femur/hip, vertebral column, radius/forearm, or humerus fracture) within 5 years",
       "named_score": "QFracture (Hippisley-Cox & Coupland 2012) / FRAX",
       "primary_pmid": "22619194",
       "min_age": 50,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective open cohort of UK primary-care patients aged 30-100y across 627 QResearch practices (3.14M derivation, 1.58M validation; from 1993), retaining prior fracture as a predictor; sex-specific 10-year (1-10y) major osteoporotic or hip fracture (GP + death records).",
+      "paper_deviations": "Narrows minimum age from 30-100 years to >=50 years uncapped and indexes strictly at observation_period_start_date + 365 days rather than an open cohort entering on 30th birthday/registration+1y/study start (focuses on older/postmenopausal adults >=50 where fracture risk and preventive treatment concentrate, using standard OMOP observation-period indexing); Excludes patients with prior major osteoporotic fracture via removePriorOutcome = TRUE whereas QFracture-2012 includes prior fragility fracture patients and models prior fracture as a core risk factor (standardized incident-outcome PLP setting avoids treating recurrent fractures as first events); Shortens primary prediction horizon from 10 years to 5 years (days 1-1825) in a combined-sex cohort (5-year window preserves non-censored follow-up in routine primary-care EHRs); Broadens anatomical fracture codes to whole-bone SNOMED parents (femur, vertebral column, radius, forearm, humerus) without linked cause-of-death fracture ascertainment rather than strictly hip, clinical vertebral, distal radius, and proximal humerus (primary-care coding often lacks sub-bone anatomical specificity and cause-of-death linkage is typically unavailable); Omits UK temporary-resident and Townsend deprivation exclusions (unavailable across international OMOP databases).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=879,991, events=29,375 (3.34%), Site+Yr AUC=0.626"
     },
     {
@@ -241,13 +262,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults aged >=18 with newly recorded peripheral artery disease / intermittent claudication (365-day prior observation)",
-      "outcome_desc": "Major adverse cardiovascular event or all-cause mortality within 3 years (GP-coded MI, stroke, or death)",
+      "target_desc": "Adults aged >= 18 years with newly recorded peripheral vascular disease or intermittent claudication and no prior acute myocardial infarction or acute stroke (365-day prior observation)",
+      "outcome_desc": "Major adverse cardiovascular event (acute myocardial infarction, acute stroke, or all-cause mortality) within 3 years",
       "named_score": "SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE",
       "primary_pmid": "35165703",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "UCC-SMART Dutch tertiary vascular cohort (1996-2019; n=8,355, aged 40-80y) with established ASCVD (CAD, CeVD, PAD, or AAA), excluding terminal illness/non-atherosclerotic disease, externally validated in 7 cohorts (n=369,044); 10-year recurrent ASCVD (MI, stroke, CV death).",
+      "paper_deviations": "Restricts target cohort to newly recorded peripheral vascular disease or intermittent claudication rather than all four established ASCVD territories (CAD, CeVD, PAD, AAA) and omits terminal-illness and non-atherosclerotic vascular exclusions (isolates primary-care PAD prognosis using GP-coded PVD/claudication without angiographic or ankle-brachial index confirmation); Broadens age from 40-80 years to >=18 years uncapped (standard adult OMOP eligibility); Excludes patients with prior acute MI or acute stroke via removePriorOutcome = TRUE, whereas SMART2 explicitly includes patients with prior MI/stroke/polyvascular disease to predict recurrent ASCVD (standardized PLP incident-outcome setting removes prior outcome events); Shortens prediction horizon from 10 years to 3 years (days 1-1095) and substitutes all-cause mortality for cause-specific cardiovascular mortality without Fine-Gray competing-risk modeling (3-year horizon preserves follow-up in primary care and cause-specific mortality is rarely populated in GP OMOP databases); Indexes on first GP-recorded PAD/PVD diagnosis (with 365-day prior observation) rather than tertiary vascular-clinic referral (reflects routine primary-care presentation, akin to SMART2's CPRD external validation).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=30,363, events=4,549 (14.98%), Site+Yr AUC=0.589"
     },
     {
@@ -272,13 +296,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adults aged >=18 (or >=35) with recorded COPD (365-day prior observation)",
+      "target_desc": "Adults aged >= 18 years with newly recorded COPD (365-day prior observation)",
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "BARC index (primary care 1y COPD mortality) / ADO index",
       "primary_pmid": "30947728",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "UK primary-care COPD patients (>=35y) in HES-IMD-ONS linked CPRD: derivation/test cohort (n=54,990, from 2010, indexed at first annual COPD review >=12m post-eligibility) and external cohort without annual review (n=4,931, from 2004); 1-year all-cause mortality.",
+      "paper_deviations": "Lowers minimum age from >=35 years (per Bloom/Quint validated CPRD COPD algorithm) to >=18 years (imported adult study cohort 94005 applies generic adult >=18 threshold); Indexes on first recorded COPD diagnosis (incident COPD with 365-day prior observation) rather than prevalent COPD patients indexed at their first annual COPD review >=12 months post-eligibility (derivation, 2010-2015) or 12 months post-eligibility without review (external, 2004-2015) (incident-diagnosis indexing avoids relying on UK QOF annual COPD review codes absent in non-UK EHRs); Uses a flat 46-concept OMOP COPD list without HES/IMD/ONS linkage requirements rather than CPRD Read-code phenotyping restricted to HES-IMD-ONS linked practices (ensures international OMOP portability without UK registry linkage).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=54,687, events=2,739 (5.01%), Site+Yr AUC=0.581"
     },
     {
@@ -303,13 +330,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #991",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Women aged >= 40 years at a routine primary care GP visit with no prior breast cancer",
-      "outcome_desc": "Incident primary malignant neoplasm of breast within 5 years",
+      "target_desc": "Women aged >= 40 years indexed at 365 days after observation period start (prior breast cancer recorded during the initial 365-day observation window is not excluded by prior-outcome removal)",
+      "outcome_desc": "Incident malignant neoplasm of breast within 5 years",
       "named_score": "Gail / BCSC / BOADICEA / IBIS (Tyrer-Cuzick) Dutch External Validation & QCancer",
       "primary_pmid": "43052333",
       "min_age": 40,
       "max_age": null,
       "sex": "female",
+      "paper_alignment": "adapted",
+      "paper_population": "Dutch PRISMA screening cohort (2014-2019; n=38,767): women aged 50-75y in biennial mammography screening without prior breast cancer, with questionnaire and breast density data, linked to Netherlands Cancer Registry; 5-year invasive breast cancer (plus DCIS for IBIS).",
+      "paper_deviations": "Broadens age from 50-75 years (Dutch biennial mammography screening invitation band) to >=40 years uncapped and includes unscreened primary-care women as well as high-risk women normally under hospital surveillance (general EHR populations lack screening-consent and genetic-surveillance exclusions, and age >=40 reflects broader clinical risk-assessment guidelines); Indexes at observation_period_start_date + 365 days across all database years rather than screening mammography attendance (2014-2019) with questionnaire and Volpara breast density measurements (standardized retrospective OMOP indexing without imaging-density linkage); Ascertains breast cancer from EHR condition codes (Malignant tumor of breast + descendants, without distinguishing invasive cancer vs DCIS or excluding secondary/metastatic breast malignancy) rather than pathology-confirmed Netherlands Cancer Registry linkage (histology/stage registry linkage is unavailable in routine GP OMOP databases); Inherits Stock PhenotypeLibrary #991 outcome requirement of 365-day prior observation on the first breast cancer event, which prevents removePriorOutcome = TRUE from filtering women whose first breast cancer occurred during days 0-364 of observation (legacy outcome-definition washout interaction).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=641,985, events=7,763 (1.21%), Site+Yr AUC=0.638"
     },
     {
@@ -341,6 +371,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "WATCH-DM derived in 8,756 high-CV-risk T2DM outpatients free of HF (<10% missing data) in the ACCORD RCT (40-79y with CVD or 55-79y with CV risk factors, HbA1c >=7.5%) and validated in ALLHAT T2DM participants; 5-year incident HF hospitalization.",
+      "paper_deviations": "Broadens population from high-CV-risk ACCORD clinical-trial patients with established T2DM (aged 40-79y with CVD or 55-79y with CV risk factors, baseline HbA1c >=7.5%, <10% missingness) to all primary-care adults aged >=18 years with newly recorded T2DM (routine primary-care T2DM cohorts include younger, lower-risk, and newly diagnosed patients without trial HbA1c or CV-risk entry gates); Indexes on first recorded T2DM diagnosis with 365-day prior observation rather than trial randomization among prevalent T2DM patients (incident-diagnosis indexing standardizes disease-duration baseline in retrospective EHRs); Broadens outcome from adjudicated inpatient heart failure hospitalization to any recorded heart failure diagnosis (SNOMED 316139 + descendants) across outpatient and inpatient settings over 5 years (GP databases primarily capture outpatient diagnoses and frequently lack inpatient hospitalization flags or adjudicated trial endpoints).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,003, events=5,101 (4.51%), Site+Yr AUC=0.630"
     },
     {
@@ -372,6 +405,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "ACCORD RCT cohort of 9,240 high-CV-risk adults with T2DM (62% male, mean 62.6y; 40-79y with CVD or 55-79y with CV risk factors, HbA1c >=7.5%) free of baseline AF (median follow-up 4.9y); 5-year incident AF ascertained by scheduled follow-up ECGs.",
+      "paper_deviations": "Broadens population from high-CV-risk ACCORD clinical-trial participants with established T2DM (aged 40-79y with CVD or 55-79y with CV risk factors, baseline HbA1c >=7.5%) to all primary-care adults aged >=18 years with newly recorded T2DM (routine GP diabetes cohorts capture broader, younger, lower-risk populations without trial selection thresholds); Indexes on first recorded T2DM diagnosis with 365-day prior observation rather than trial randomization among prevalent T2DM patients (incident-diagnosis indexing standardizes baseline timing in retrospective EHRs); Ascertains 5-year incident AF via routine clinical diagnosis codes (SNOMED 313217 + descendants) rather than protocol-scheduled trial ECGs (opportunistic EHR coding captures clinically detected AF rather than systematic ECG-screened subclinical AF).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=111,958, events=4,733 (4.23%), Site+Yr AUC=0.635"
     },
     {
@@ -396,13 +432,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with recorded COPD (365-day prior observation)",
-      "outcome_desc": "Moderate-to-severe acute COPD exacerbation within 180 days (oral corticosteroid and/or respiratory antibiotic burst with COPD/LRTI code, or COPD exacerbation code/admission)",
+      "target_desc": "Adults aged >= 18 years with newly recorded COPD (365-day prior observation)",
+      "outcome_desc": "Oral systemic glucocorticoid prescription or dispensing (proxy for acute COPD exacerbation; no concurrent respiratory diagnosis, antibiotic, or admission criteria) during days 14-180",
       "named_score": "ACCEPT / ACCEPT 3.0-UK / Bertens Dutch Primary Care COPD Exacerbation Model",
       "primary_pmid": "32178776",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "ACCEPT pooled 3 COPD RCTs (MACRO, STATCOPE, OPTIMAL; n=2,380, mean 64.7y, 58% men; adults >=40y with spirometry-confirmed COPD and prior exacerbation history), validated in ECLIPSE; 1-year moderate (OCS/antibiotics) and severe (inpatient) exacerbation rate.",
+      "paper_deviations": "Broadens target from spirometry-confirmed trial COPD patients (typically >=40y with smoking history and mandatory prior exacerbation history across MACRO/STATCOPE/OPTIMAL) to all primary-care adults aged >=18 years at their first recorded COPD diagnosis without requiring prior exacerbations or spirometry (spirometry values and trial-enrichment exacerbation histories are not universally recorded at first GP COPD diagnosis); Shortens horizon from 1-year exacerbation count/rate and severity modeling to binary occurrence over days 14-180 (6-month risk window with a 14-day blackout period to avoid capturing treatment of an index-date exacerbation); Reduces outcome from moderate-to-severe COPD exacerbations (systemic corticosteroids and/or respiratory antibiotics, or inpatient/ED hospitalization) to oral systemic glucocorticoid prescription/dispensing alone (cohort 94016, without respiratory antibiotics, concurrent COPD/LRTI diagnosis codes, or inpatient exacerbation admissions) (oral steroid bursts provide a high-availability GP proxy where hospital admissions and antibiotic indications are inconsistently coded, though this introduces non-COPD steroid misclassification and misses antibiotic-only or inpatient-only exacerbations).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=54,688, events=10,071 (18.41%), Site+Yr AUC=0.609"
     },
     {
@@ -427,13 +466,16 @@
       "outcome_provenance": "Erasmus MC Primary-Care Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "General primary-care adults aged >=18 without prior COPD",
-      "outcome_desc": "Incident GP-recorded COPD diagnosis",
+      "target_desc": "Adults aged >= 18 years indexed at 365 days after observation period start without prior COPD",
+      "outcome_desc": "Incident COPD diagnosis within 3 years",
       "named_score": "Kotz GP-recorded COPD Risk Prediction Model",
       "primary_pmid": "24841327",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Open cohort across 239 Scottish GP practices (1998-2008; 480,903 derivation, 247,755 validation) of adults aged 35-74y free of prior COPD and with recorded smoking status; sex-specific 10-year first GP-recorded COPD diagnosis.",
+      "paper_deviations": "Broadens age from 35-74 years to >=18 years uncapped (reuses general adult observation-period base cohort 94003 across catalogue tasks rather than COPD-specific age bounds); Omits the exclusion of patients with missing smoking status (smoking status has substantial missingness in routine OMOP primary-care EHRs, so complete-case exclusion would induce selection bias and reduce portability); Shortens prediction horizon from 10 years to 3 years (days 1-1095) in a combined-sex cohort (3-year horizon preserves complete follow-up in shorter EHR observation windows); Indexes strictly at observation_period_start_date + 365 days across all database years rather than Scottish open-cohort entry on 35th birthday/registration/1 Apr 1998, and maps Read COPD codes to a flat 46-concept OMOP COPD list without descendant expansion (standardized OMOP implementation).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=2,004,911, events=20,342 (1.01%), Site+Yr AUC=0.658"
     },
     {
@@ -458,13 +500,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults aged >=50 in Dutch primary care",
-      "outcome_desc": "Incident colorectal cancer (colon, rectosigmoid, or rectal malignancy)",
+      "target_desc": "Adults aged >= 50 years indexed at 365 days after observation period start with no prior colorectal malignancy",
+      "outcome_desc": "Incident colorectal malignancy (colon, rectosigmoid, rectal, appendiceal, or anal malignant neoplasm codes) within 5 years",
       "named_score": "QCancer-Colorectal (Hippisley-Cox & Coupland 2012 BJGP; UK Biobank 2022 BMJ)",
       "primary_pmid": "22520670",
       "min_age": 50,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "UK QResearch primary-care cohort (375 derivation, 189 validation practices) of adults aged 30-84y free of prior colorectal cancer and without rectal bleeding, abdominal pain, appetite loss, or weight loss in the prior 12 months; sex-specific 2-year incident colorectal cancer.",
+      "paper_deviations": "Changes age range from 30-84 years to >=50 years uncapped (targets screening-eligible older adults >=50 where colorectal cancer incidence concentrates, reusing uncapped base cohort 94022); Omits the 12-month baseline exclusion for red-flag gastrointestinal symptoms (rectal bleeding, abdominal pain, appetite loss, weight loss) (symptom recording varies widely across international primary-care EHRs, making symptom-based exclusions non-portable); Extends prediction horizon from 2 years (QCancer-Colorectal urgent suspected-cancer referral horizon) to 5 years (days 1-1825) in a combined-sex cohort (5-year horizon aligns with population screening risk stratification and increases event counts); Indexes strictly at observation_period_start_date + 365 days rather than QResearch open-cohort entry, and broadens outcome codeset 94024 to include 76 appendiceal, 39 anal/anal-canal, and secondary/metastatic colorectal malignancy concepts alongside colon, rectosigmoid, and rectal malignancies (reuses an expanded OMOP oncology CRC concept set).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=884,832, events=8,911 (1.01%), Site+Yr AUC=0.641"
     },
     {
@@ -489,13 +534,16 @@
       "outcome_provenance": "Erasmus MC Primary-Care Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "General primary-care adults aged >=18 without prior type 2 diabetes",
-      "outcome_desc": "Incident type 2 diabetes mellitus diagnosis",
+      "target_desc": "Adults aged >= 18 years indexed at 365 days after observation period start without prior type 2 diabetes",
+      "outcome_desc": "Incident type 2 diabetes mellitus diagnosis within 1 year",
       "named_score": "QDiabetes-2018 (and FINDRISC)",
       "primary_pmid": "29158232",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective open cohort of English primary-care patients aged 25-84y across 1,457 QResearch practices (2005-2016; 8.19M derivation, 2.63M validation), excluding missing Townsend score, T1DM, T2DM, FBG >=7.0 mmol/L, or HbA1c >=48 mmol/mol; sex-specific 10-year incident T2DM.",
+      "paper_deviations": "Broadens age from 25-84 years to >=18 years uncapped (reuses general adult base cohort 94003 across catalogue tasks); Omits baseline exclusions for pre-existing type 1 diabetes, undiagnosed baseline hyperglycemia (fasting glucose >=7.0 mmol/L or HbA1c >=48 mmol/mol), and missing Townsend deprivation score, excluding only prior recorded T2DM via removePriorOutcome = TRUE (generic observation-period cohort preserves portability when baseline labs are unmeasured or unit-heterogeneous and UK deprivation scores are absent); Shortens prediction horizon from 10 years to 1 year (days 1-365) in a combined-sex cohort (evaluates short-term 1-year incident T2DM detection without requiring decade-long EHR follow-up); Indexes strictly at observation_period_start_date + 365 days across all database years rather than QResearch open-cohort entry (2005-2016), and defines T2DM via a flat 18-concept OMOP list rather than UK Read C10% codes excluding insulin-treated patients aged <35y (standardized OMOP implementation).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,967,495, events=14,257 (0.72%), Site+Yr AUC=0.664"
     },
     {
@@ -520,13 +568,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1030",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Men aged >= 50 years at a routine primary care GP visit with no prior prostate cancer",
-      "outcome_desc": "Incident primary malignant neoplasm of prostate within 5 years",
+      "target_desc": "Men aged >= 50 years indexed at 365 days after observation period start with no prior prostate cancer",
+      "outcome_desc": "Incident malignant neoplasm of prostate within 5 years",
       "named_score": "QResearch Asymptomatic Prostate Cancer Risk Algorithm (Hippisley-Cox & Coupland 2021) / QCancer",
       "primary_pmid": "33875417",
       "min_age": 50,
       "max_age": null,
       "sex": "male",
+      "paper_alignment": "adapted",
+      "paper_population": "Open cohort of asymptomatic men aged 25-84y with >=1 PSA test in QResearch (1998-2018; 844,455 derivation, 292,084 validation) and CPRD (1998-2015; 316,583 validation), excluding prior prostate cancer and LUTS within 28d pre-PSA; 10-year incident prostate cancer.",
+      "paper_deviations": "Removes the mandatory baseline PSA test requirement and 28-day pre-PSA exclusion for lower urinary tract symptoms (urinary retention, frequency, nocturia, erectile dysfunction, haematuria, haematospermia), converting a PSA-tested asymptomatic cohort into a general unscreened male population cohort (PSA lab availability and structured urinary-symptom coding vary widely across primary-care OMOP databases, and population indexing supports pre-PSA risk stratification); Changes age range from 25-84 years to >=50 years uncapped and indexes at observation_period_start_date + 365 days across all database years rather than PSA-test open-cohort entry (1998-2018) (focuses on screening-eligible men >=50 using standardized OMOP indexing); Shortens prediction horizon from 10 years to 5 years (days 1-1825) (preserves non-censored follow-up in routine primary-care EHRs); Ascertains prostate cancer solely via EHR condition codes (SNOMED 4163261 + descendants, without excluding secondary neoplasms) rather than GP records linked to HES, cancer registry, and cause-of-death mortality records (cancer-registry and cause-of-death linkage are unavailable in most GP OMOP databases).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=419,498, events=7,803 (1.86%), Site+Yr AUC=0.646"
     },
     {
@@ -558,6 +609,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "HOMAGE subject-level meta-analysis of 3 elderly cohorts (Health ABC >=70y, PREDICTOR >65y, PROSPER >70y; n=10,236, mean 74.5y; median follow-up 3.5y) validated in hypertensive ASCOT trial (n=19,257, 40-80y), free of baseline HF; incident HF hospitalization / clinical HF.",
+      "paper_deviations": "Restricts target cohort to primary-care adults aged >=18 years with newly recorded hypertension (SNOMED 316866 + descendants, first occurrence with 365-day prior observation), whereas HOMAGE derived its risk model in elderly cohorts (>65-70y, mean 74.5y) not restricted to hypertension and externally validated it in high-risk prevalent hypertensive trial patients aged 40-80 years (ASCOT) (targets the primary-care incident hypertension clinical decision point across all adult ages rather than older trial/cohort volunteers); Evaluates a fixed 3-year binary horizon (days 1-1095) across all available database years rather than median 3.5-year Cox survival follow-up (calculator spanning short-term ~3-5y risk) across 1997-2010 US/European cohorts and trials (fixed 3-year TAR matches routine GP follow-up duration and approximates HOMAGE's 3.5-year median follow-up); Broadens outcome from inpatient heart failure hospitalization (derivation) or adjudicated clinical/echocardiographic HF (ASCOT) to any recorded heart failure diagnosis (SNOMED 316139 + descendants) across outpatient and inpatient settings (primary-care OMOP databases primarily capture GP-recorded HF diagnoses without uniform inpatient or echocardiographic adjudication).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=275,773, events=6,072 (2.20%), Site+Yr AUC=0.621"
     },
     {
@@ -583,12 +637,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Adults with Type 2 Diabetes Mellitus and no prior stroke",
-      "outcome_desc": "5-year incident stroke (ischemic or hemorrhagic)",
+      "outcome_desc": "5-year incident stroke (cerebrovascular accident or cerebral infarction diagnosis, excluding multi-infarct dementia)",
       "named_score": "CHIME / UKPDS-OM2 / RECODe OMOP CDM Adaptation",
       "primary_pmid": "38987773",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Taiwanese T2DM patients at two tertiary hospitals (NCKUH n=11,740, mean age 63.3y; NTUH n=20,313, mean age 64.8y; 2012-2019) with >=2 T2DM diagnoses in 1y, baseline HbA1c, and annual visits; stroke, MI, and HF tracked over ~4.3-4.5y mean follow-up.",
+      "paper_deviations": "Care setting and calendar window: Taiwanese tertiary hospital EHRs (2012-2019) vs portable all-setting/primary-care OMOP CDM without calendar bounds (supports multi-database GP benchmarking); T2DM ascertainment: paper required >=2 T2DM diagnoses within 1y indexed at first diagnosis vs single first T2DM diagnosis at age >=18 with 365d prior observation (eliminates post-index look-ahead bias); Baseline HbA1c and continuous-visit conditioning: paper required pre-index HbA1c and annual post-index visits vs no mandatory baseline HbA1c or post-index visit requirement (avoids immortal-time/selection bias and retains GP patients without pre-diagnosis HbA1c); Prior stroke exclusion: harness enforces removePriorOutcome=TRUE for incident stroke vs hospital cohorts modeling prior CVD as a predictor (focuses task on primary stroke prevention); Follow-up horizon: fixed 5-year binary window (days 1-1825) vs variable ~4.3-4.5y mean follow-up (standardizes binary prediction TAR).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,647, events=3,943 (3.47%), Site+Yr AUC=0.621"
     },
     {
@@ -613,13 +670,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adults aged >=18 with newly recorded community-acquired pneumonia episode in primary care (365-day prior observation, 30-day pneumonia washout)",
+      "target_desc": "Adults aged >=18 with a first-ever recorded pneumonia diagnosis across any care setting (365-day prior observation)",
       "outcome_desc": "All-cause mortality within 30 days",
       "named_score": "CRB-65 / CURB-65 Severity Score",
       "primary_pmid": "12728155",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "1,068 adults (mean age 64y, 51.5% male) emergently hospitalized with primary CAP across UK, NZ, and Netherlands hospitals (excluding recent hospitalization, malignancy, HIV/immunocompromise, TB, bronchiectasis, terminal illness); 30-day all-cause mortality (9%).",
+      "paper_deviations": "Care setting: emergency hospital CAP admissions across UK/NZ/Netherlands vs all-setting/primary-care OMOP pneumonia diagnoses without inpatient restriction (targets GP/ambulatory CRB-65 triage where inpatient visit linkage may be absent); Pneumonia specificity and clinical exclusions: paper confirmed primary CAP and excluded hospitalization within 14d, malignancy, HIV/immunocompromise, active TB, bronchiectasis, bronchial obstruction, and terminal illness vs broad SNOMED Pneumonia (255848 + descendants) without clinical exclusions (standardizes OMOP capture across GP databases with incomplete oncology or hospital-discharge coding); Index timing and prior observation: restricted to each patient's first-ever pneumonia diagnosis with 365d prior observation (washoutDays=365) vs prospective admission episodes (ensures baseline predictor lookback and avoids duplicate-subject leakage); Risk window start: TAR begins on day 1 (days 1-30) vs presentation day 0-30 (prevents same-day death-coding reverse causality).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=101,124, events=1,879 (1.86%), Site+Yr AUC=0.603"
     },
     {
@@ -644,13 +704,16 @@
       "outcome_provenance": "Erasmus MC Primary-Care Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "General primary-care adults aged >=18 without prior hip fracture",
-      "outcome_desc": "Incident hip fracture diagnosis",
+      "target_desc": "Adults aged >=18 entering observation with >=365 days of prior observation and no prior hip fracture",
+      "outcome_desc": "Incident hip fracture diagnosis within 3 years",
       "named_score": "QFracture-2012 (and FRAX)",
       "primary_pmid": "22619194",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective open cohort of 3.14M derivation and 1.58M validation patients aged 30-100y registered >=1y at 627 UK QResearch general practices (1993-2011) with valid Townsend score; 10-year incident hip fracture (GP records or linked ONS mortality) in sex-specific models.",
+      "paper_deviations": "Age bounds: QFracture-2012 restricted to adults aged 30-100y vs adults aged >=18 without upper age limit (matches standardized adult observation-entry cohort across the GP battery); Sex stratification: paper derived separate female and male Cox models vs single pooled-sex binary prediction task (aligns with unified PLP benchmark pipeline); Setting and administrative exclusions: UK QResearch practices (1993-2011) excluding missing Townsend deprivation scores vs portable OMOP observation_period entry (+365d shift) across any setting without deprivation filter (area-level deprivation indices are non-standard in OMOP CDM); Outcome ascertainment: paper linked GP records to ONS cause-of-death records vs OMOP condition diagnoses alone without mortality-cause linkage (cause-of-death tables are sparsely populated in routine OMOP databases); Prediction horizon: 3-year horizon (days 1-1095) vs 10-year horizon in QFracture-2012 (shortened to limit right-censoring and retain sample size in EHR databases).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=2,029,388, events=3,805 (0.19%), Site+Yr AUC=0.661"
     },
     {
@@ -675,13 +738,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults aged >=18 with recorded asthma (excluding comorbid COPD if using narrow cohort; 365-day prior observation)",
-      "outcome_desc": "Severe asthma exacerbation within 1 year (short course of systemic/oral corticosteroids for asthma or asthma-related ED/hospitalization)",
+      "target_desc": "Adults aged >=18 with a first recorded asthma diagnosis across any care setting (365-day prior observation; comorbid COPD not excluded)",
+      "outcome_desc": "Any oral systemic glucocorticoid exposure between days 14 and 365 post-index (proxy for severe asthma exacerbation; no duration limit, asthma-indication link, parenteral steroids, or ED/hospitalization criteria)",
       "named_score": "Loymans Primary Care Severe Asthma Exacerbation Model",
       "primary_pmid": "27044486",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "611 Dutch primary-care adults aged 18-50y in the ACCURATE RCT (NTR 1756) with mild-to-moderate asthma and >3 months of prior-year ICS therapy; 12-month ATS/ERS severe exacerbation (systemic steroids >=3d or asthma ED/hospitalization; 13.1%).",
+      "paper_deviations": "Age bounds and asthma treatment entry: ACCURATE enrolled adults aged 18-50y with >3 months of prior-year ICS therapy vs all adults aged >=18 at first recorded asthma diagnosis without upper age cap or ICS requirement (broadens eligibility to routine EHR asthma cohorts without requiring pre-index controller dispensing); Trial setting and baseline testing: Dutch primary-care RCT collecting ACQ, spirometry, and FeNO vs observational all-setting OMOP cohort without lung-function or questionnaire requirements (structured ACQ/FeNO/spirometry are rarely complete in routine CDMs); Outcome definition: ATS/ERS severe exacerbation (systemic corticosteroids >=3d, temporary dose increase, or asthma-related ED/hospital admission) vs any oral systemic glucocorticoid exposure without duration threshold, asthma-indication link, parenteral steroids, or ED/hospitalization criteria (uses oral glucocorticoids as a portable GP EHR proxy where hospital linkage and prescription indications are often missing); Blanking window: TAR begins on day 14 (days 14-365) vs 12 months from baseline (14-day blanking prevents capturing acute steroids prescribed at the index asthma encounter).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=71,396, events=9,166 (12.84%), Site+Yr AUC=0.637"
     },
     {
@@ -713,6 +779,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "229,460 derivation (SCID, CPRD, UKB, ERFC) and 217,036 validation (SNDR, SIDIAP, EUBIROD) European adults aged 40-69y with T2DM and no prior CVD; 10-year composite fatal or non-fatal CVD (non-fatal MI, non-fatal stroke, CVD death) in sex-specific competing-risk models.",
+      "paper_deviations": "Age bounds: SCORE2-Diabetes restricted to adults aged 40-69y vs adults aged >=18 without upper age cap (matches standardized adult T2DM target cohort); Index timing, prior CVD exclusions, and lab completeness: paper used prevalent T2DM cohorts on calendar anchor dates excluding all prior CVD (MI, stroke, etc.) and requiring baseline HbA1c/eGFR vs incident first-recorded T2DM diagnosis excluding only prior MI (removePriorOutcome=TRUE) without mandatory baseline labs (supports incident primary-care T2DM stratification without dropping patients missing same-day labs); Sex stratification and competing risks: paper derived sex-specific competing-risk models vs pooled-sex binary prediction task (standardized PLP benchmark design); Outcome scope: composite fatal/non-fatal CVD (MI, stroke, CVD mortality) vs single-component non-visit-restricted MI diagnosis without cause-of-death linkage (isolates MI as an independent GP-compatible outcome); Horizon: 3-year window (days 1-1095) vs 10-year horizon in SCORE2-Diabetes (shorter horizon mitigates right-censoring in routine EHR databases).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,542, events=2,144 (1.91%), Site+Yr AUC=0.612"
     },
     {
@@ -737,13 +806,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #417",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "New users of oral anticoagulants (VKA or DOAC: ATC B01AA / B01AF / B01AE) in primary care",
-      "outcome_desc": "Acute gastrointestinal bleeding (PhenotypeLibrary #417)",
+      "target_desc": "Adults aged >=18 initiating a first recorded oral anticoagulant (vitamin K antagonist, direct factor Xa inhibitor, or dabigatran) across any care setting (365-day prior observation and no prior gastrointestinal bleeding)",
+      "outcome_desc": "Incident gastrointestinal hemorrhage (upper or lower GI bleeding diagnosis or hemostatic GI procedure across any care setting) within 3 years",
       "named_score": "QBleed (Hippisley-Cox & Coupland 2014 BMJ) / HAS-BLED / ORBIT",
       "primary_pmid": "25069704",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Open cohort of 4.38M derivation and 1.36M validation UK QResearch primary-care patients aged 21-99y (2008-2013), with and without anticoagulants (excluding missing Townsend score and prior-180d OAC use; prior bleeds retained); 5-year upper GI bleed on linked HES/ONS records.",
+      "paper_deviations": "Target population and age bounds: QBleed modeled all primary-care patients aged 21-99y with or without anticoagulants (excluding missing Townsend score and prior-180d OAC) vs restricted solely to first-ever OAC new users aged >=18 across any care setting without deprivation exclusion (targets the actionable OAC-initiation decision and omits non-standard OMOP deprivation scores); Prior bleeding exclusion: QBleed retained patients with prior bleeds (23-27% of OAC initiators) as a predictor vs harness removePriorOutcome=TRUE excluding all prior GI bleeding (focuses benchmark on incident GI bleeding); Outcome scope and linkage: QBleed restricted to upper GI bleeding on linked UK hospital (HES) and mortality (ONS) records vs any upper or lower GI hemorrhage diagnosis (including hematochezia and anal bleeding) or hemostatic GI procedure across any care setting without mortality linkage (maintains sensitivity in non-linked primary-care OMOP CDMs); Horizon and sex stratification: 3-year window (days 1-1095) in a pooled-sex cohort vs 5-year horizon in sex-specific QBleed models (reduces EHR right-censoring and standardizes pooled modeling).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=62,991, events=2,266 (3.60%), Site+Yr AUC=0.597"
     },
     {
@@ -768,13 +840,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults aged >=18 with recorded type 2 diabetes mellitus and no prior diabetic retinopathy (365-day prior observation)",
-      "outcome_desc": "Incident diabetic retinopathy diagnosis within 5 years",
+      "target_desc": "Adults aged >=18 with a first recorded type 2 diabetes mellitus diagnosis and no prior diabetic eye disorder (365-day prior observation)",
+      "outcome_desc": "Incident diabetic eye disorder (diabetic retinopathy, diabetic cataract, or other disorder of eye due to diabetes mellitus) within 5 years",
       "named_score": "Aspelund Retinopathy Risk Model (externally validated in Dutch Hoorn DCS) / Guo 21-Cohort DR Score / RECODe",
       "primary_pmid": "24763851",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "3,319 T2DM patients in the Dutch primary-care Diabetes Care System West-Friesland cohort with gradable baseline two-field fundus photos (free of baseline sight-threatening retinopathy); sight-threatening retinopathy (EURODIAB grades 3-5; 2.3%) over mean 53-month follow-up.",
+      "paper_deviations": "Cohort entry and screening-program selection: paper studied prevalent T2DM patients in a Dutch structured retinal screening registry with gradable baseline fundus photos (allowing mild/background NPDR at baseline) vs adults aged >=18 at first recorded T2DM diagnosis in OMOP CDM without fundus-photo requirements and excluding any prior diabetic eye disorder (portable to routine EHRs lacking ophthalmic grading registries); Outcome specificity: paper predicted sight-threatening retinopathy (EURODIAB grades 3-5 on fundus photography) vs any coded SNOMED Disorder of eye due to diabetes mellitus (443767 + descendants, including non-sight-threatening retinopathy, diabetic cataract, and diabetic glaucoma) (routine GP diagnosis codes rarely distinguish sight-threatening from mild retinopathy and frequently record broader diabetic eye codes); Prediction horizon: fixed 5-year binary risk window (days 1-1825) vs personalized screening intervals (6 months to 5 years) validated over a mean 53-month follow-up (standardizes binary TAR).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,695, events=3,499 (3.10%), Site+Yr AUC=0.679"
     },
     {
@@ -799,13 +874,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with Type 2 diabetes mellitus in Dutch primary care",
+      "target_desc": "Adults aged >=18 with a first recorded type 2 diabetes mellitus diagnosis across any care setting and no prior diabetic neuropathy (365-day prior observation)",
       "outcome_desc": "Incident diabetic neuropathy (SNOMED 4044391 Neuropathy due to diabetes mellitus + descendants)",
       "named_score": "RECODe Risk Equations for Complications of Type 2 Diabetes (Basu et al. 2017/2018)",
       "primary_pmid": "28803840",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "RECODe derived in the ACCORD RCT (n=9,635; 2001-2009) enrolling T2DM adults aged 40-79y with CVD or high CVD risk (HbA1c >=7.5%) and validated for microvascular endpoints in DPPOS (n=1,018); 10-year diabetic peripheral neuropathy defined by MNSI exam score >2.0.",
+      "paper_deviations": "Trial selection, age bounds, and risk enrichment: ACCORD enrolled high-CVD-risk T2DM trial participants aged 40-79y with HbA1c >=7.5% (2001-2009) vs unselected observational adults aged >=18 at first recorded T2DM diagnosis without upper age cap, CVD-risk enrichment, or HbA1c cutoff (broadens generalizability to routine primary-care T2DM populations); Outcome ascertainment: ACCORD/DPPOS ascertained peripheral neuropathy via protocolized physical exam (Michigan Neuropathy Screening Instrument score >2.0, vibration/reflex/monofilament loss) vs EHR diagnosis codes for SNOMED Neuropathy due to diabetes mellitus (4044391 + descendants) (standardized MNSI exam scores are unavailable in routine OMOP CDMs); Prediction horizon: 5-year binary window (days 1-1825) vs 10-year Cox horizon in RECODe (shortened to limit right-censoring in routine EHR databases).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=116,349, events=1,947 (1.67%), Site+Yr AUC=0.688"
     },
     {
@@ -830,13 +908,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #710",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "General adult primary-care population with routine blood tests and no prior cirrhosis or advanced liver disease",
-      "outcome_desc": "5-year incident liver cirrhosis or advanced liver fibrosis",
+      "target_desc": "Adults aged >=18 at first recorded blood creatinine measurement (moles/volume) across any care setting, with >=365 days of prior observation and no prior liver cirrhosis diagnosis",
+      "outcome_desc": "Incident liver cirrhosis diagnosis (cirrhosis of liver, alcoholic cirrhosis, or ascites due to alcoholic cirrhosis; no non-cirrhotic fibrosis codes) between days 30 and 1825 post-index",
       "named_score": "Fibro-Predict",
       "primary_pmid": "40887472",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "2,255,580 retrospective rolling-origin observations (2005-2020) of Israeli Clalit EHR members aged 40-75y with prior-year CBC (Hb, PLT, WBC) and no prior cirrhosis/liver exclusions (plus 90,136 prospective screening cohort); 5-year incident cirrhosis (0.5%).",
+      "paper_deviations": "Age bounds: Fibro-Predict restricted to adults aged 40-75y vs adults aged >=18 without upper age limit (harmonizes with adult GP battery eligibility); Index anchor and lab requirement: paper used three rolling 5-year calendar anchor dates (allowing repeat observations per person) requiring valid CBC panels (hemoglobin, platelets, WBC) within the prior year vs single-entry per person indexed at first recorded blood creatinine measurement (moles/volume) with 365d prior observation (uses a single ubiquitous primary-care blood test anchor without duplicate subjects); Baseline exclusions: paper excluded prior cirrhosis plus broader pre-existing liver/monitoring diagnoses vs excluding only prior liver cirrhosis diagnosis (cohort 710 via removePriorOutcome=TRUE) (relies on standardized outcome phenotype for prior-disease washout); Blanking window and outcome modality: TAR begins on day 30 (days 30-1825) on cirrhosis diagnosis codes alone vs 5-year follow-up from calendar index T0 in retrospective EHRs and transient elastography for advanced fibrosis in the prospective trial (30-day blanking prevents workup-induced diagnostic leakage; elastography is unavailable in routine OMOP CDMs).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,060,743, events=1,368 (0.13%), Site+Yr AUC=0.652"
     },
     {
@@ -861,13 +942,16 @@
       "outcome_provenance": "Custom Outpatient Lab-Rule Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with type 2 diabetes initiating first-line metformin monotherapy (with baseline HbA1c available and no prior second-line antidiabetic or insulin)",
-      "outcome_desc": "Glycemic deterioration or metformin failure within 1 year: follow-up HbA1c >= 64 mmol/mol (8.0%) after >=90d or initiation of second-line antidiabetic / insulin therapy",
+      "target_desc": "Adults aged >=18 with a type 2 diabetes diagnosis on or before first recorded metformin exposure (365-day prior observation; baseline HbA1c not required and prior or concomitant second-line antidiabetics/insulin not excluded)",
+      "outcome_desc": "Follow-up HbA1c >= 64 mmol/mol (>= 8.0%) or any recorded exposure to selected second-line antidiabetic agents (GLP-1 RA, SGLT2i, TZD, DPP-4i, glimepiride, glipizide) or insulin during days 91-365 post-index",
       "named_score": "Bielinski et al. (2023) EHR Metformin Failure Model",
       "primary_pmid": "36617249",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "22,047 metformin monotherapy initiators (mean age 57y, 48% female) at 3 US health systems with >=1 abnormal glycemic screening test (pregnancy/prevalent users excluded); 18-month failure (43%): no HbA1c <7.0% (>45d) or dual therapy.",
+      "paper_deviations": "Cohort entry and exclusions: Bielinski et al. (2023) required >=1 abnormal diabetes screening test (HbA1c >=5.7% or elevated glucose) and excluded pregnancy-related labs and non-monotherapy/prevalent starts vs requiring a T2DM diagnosis on or before first metformin exposure at age >=18 without requiring baseline HbA1c, excluding pregnancy, or excluding prior/concomitant second-line antidiabetics (simplifies OMOP cohort construction where screening glucoses are sparse, but permits non-monotherapy initiators); Glycemic failure cutoff: paper defined failure as not achieving HbA1c <7.0% (>45d post-index) vs recording HbA1c >=64 mmol/mol (8.0%) during days 91-365 (higher positive-event threshold avoids misclassifying unmeasured patients as failures and targets overt glycemic deterioration); Treatment-intensification scope: paper captured initiation of any second antidiabetic class vs any exposure (new or continuing) to 19 listed drugs/insulins (notably omitting several sulfonylureas such as gliclazide and glyburide); Follow-up horizon and blanking: 1-year window with 90-day blanking (days 91-365) vs 18-month follow-up (>45d for HbA1c) in the paper (standardizes 1-year GP horizon and allows 3 months for metformin HbA1c response).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=32,541, events=6,522 (20.04%), Site+Yr AUC=0.603"
     },
     {
@@ -892,13 +976,16 @@
       "outcome_provenance": "Custom Outpatient Lab-Rule Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with lab-defined CKD Stage 3 (first eGFR 30-59.9 mL/min/1.73m2 across 5 IPCI LOINCs)",
-      "outcome_desc": "Lab-defined hyperkalemia (serum potassium LOINC 3005456 >= 5.5 mmol/L)",
+      "target_desc": "Adults aged >=18 at first recorded eGFR 30-59.99 mL/min/1.73m2 (single measurement across 5 standard eGFR LOINC concepts; 365-day prior observation and no prior hyperkalemia >=5.5 mmol/L)",
+      "outcome_desc": "Lab-defined incident hyperkalemia (blood potassium 5.5-12.0 mmol/L) within 3 years",
       "named_score": "SCREAM Hyperkalemia Susceptibility Score (Bandak et al. 2017 JAHA)",
       "primary_pmid": "28724651",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "69,426 Stockholm adults >=18y (SCREAM, 2007-2010; validated in Geisinger n=19,524) initiating ACE-I/ARB across all eGFRs with prior-year creatinine and potassium (1y deaths excluded); 1-year ambulatory/first-inpatient K+ >5.5 mmol/L (1.7%).",
+      "paper_deviations": "Target population and drug-initiation trigger: Bandak et al. (2017) studied new ACE-I/ARB initiators across all baseline eGFR levels requiring pre-index creatinine and potassium vs adults aged >=18 at first single eGFR 30-59.99 measurement regardless of ACE-I/ARB exposure or baseline potassium (reframes hyperkalemia prediction around the high-risk CKD Stage 3 GP subgroup identified in SCREAM without conditioning on RAS-blocker initiation); Death and prior-hyperkalemia exclusions: SCREAM excluded patients who died within 1y post-index and kept prior hyperkalemia (using baseline K+ as predictor) vs retaining post-index deaths and excluding prior K+ 5.5-12 mmol/L via removePriorOutcome=TRUE (eliminates future-outcome conditioning bias and targets incident hyperkalemia); Potassium cutoff and care setting: SCREAM used strictly >5.5 mmol/L on ambulatory or first-inpatient labs vs inclusive 5.5-12.0 mmol/L on blood potassium across any care setting (standardizes OMOP Measurement bounds); Horizon: 3-year window (days 1-1095) vs 1-year horizon in SCREAM (extended to ensure adequate hyperkalemia event counts in non-ACE-I/ARB-restricted CKD Stage 3 cohorts).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=130,963, events=2,445 (1.87%), Site+Yr AUC=0.633"
     },
     {
@@ -923,13 +1010,16 @@
       "outcome_provenance": "Custom Outpatient Lab-Rule Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with type 2 diabetes and baseline eGFR >= 60 mL/min/1.73m2 (no prior sustained eGFR < 60 or KRT)",
-      "outcome_desc": "Lab-defined incident CKD (sustained eGFR < 60 mL/min/1.73m2 on >=2 outpatient measurements >=90 days apart)",
+      "target_desc": "Adults aged >=18 with a type 2 diabetes diagnosis on or before an index eGFR 60-200 mL/min/1.73m2, >=365 days of prior observation, and no prior eGFR < 60 mL/min/1.73m2 (KRT not explicitly excluded)",
+      "outcome_desc": "Lab-defined incident CKD within 5 years: two eGFR measurements < 60 mL/min/1.73m2 (1-59.99) at least 90 days apart across any care setting (indexed on the confirming measurement; intervening values >=60 not excluded)",
       "named_score": "CKD-PC Incident CKD Risk Equations (Nelson et al. 2019)",
       "primary_pmid": "31703124",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "CKD-PC meta-analysis of 34 multinational cohorts (1970-2017; diabetes stratum n=781,627 adults >=18y, mean 62y, 13% women) with baseline eGFR >60 mL/min/1.73m2; 5-year incident eGFR <60 (40% unconfirmed; 67.7% of events confirmed).",
+      "paper_deviations": "Diabetes subtype and cohort composition: Nelson et al. (2019) pooled 34 research/EHR cohorts (1970-2017; heavily male VA representation) with any diabetes (T1DM or T2DM) vs OMOP adults aged >=18 specifically with a T2DM diagnosis on or before index eGFR >=60 (targets primary-care T2DM risk stratification); Baseline kidney exclusions: paper required baseline eGFR >60 and cohort-level exclusion of prevalent CKD/KRT vs baseline eGFR 60-200 with zero prior eGFR 1-59.99 and no explicit KRT exclusion codes (prevents transient prior low-eGFR inclusion while omitting dialysis/transplant procedure checks); Outcome confirmation and event timing: paper's primary endpoint was first incident eGFR <60 (confirmed eGFR <60 was a sensitivity analysis) vs requiring >=2 eGFR measurements <60 (1-59.99) spaced >=90 days apart across any care setting and indexed on the confirming measurement within days 1-1825 (reduces acute kidney injury false positives in routine EHRs at the cost of shifting the event date later by >=90 days).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=59,223, events=3,389 (5.72%), Site+Yr AUC=0.693"
     },
     {
@@ -954,13 +1044,16 @@
       "outcome_provenance": "Custom Multi-Dialect OHDSI SQL (relative eGFR decline / ESRD)",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with lab-defined CKD Stage 3 (baseline eGFR 30-59 mL/min/1.73m2, no prior eGFR < 15 or KRT)",
-      "outcome_desc": "CKD progression composite: >=40% eGFR decline from baseline, sustained eGFR < 15 mL/min/1.73m2, or kidney replacement therapy (dialysis/transplant)",
+      "target_desc": "Adults aged >=18 at first recorded eGFR 30-59.99 mL/min/1.73m2 (single measurement; 365-day prior observation and no prior ESRD or CKD Stage 5 diagnosis; prior eGFR < 15 and dialysis/transplant procedures not explicitly excluded)",
+      "outcome_desc": "3-year CKD progression composite: single follow-up daily-averaged >=40% eGFR decline from baseline, single daily-averaged eGFR < 15 mL/min/1.73m2, or recorded ESRD / CKD Stage 5 diagnosis (no dialysis/transplant procedure codes)",
       "named_score": "CKD-PC Adverse Kidney Outcomes Equation (Grams et al. 2022) / KFRE (Tangri et al. 2016)",
       "primary_pmid": "35856507",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "CKD-PC meta-analysis of 43 global cohorts (N=1,621,817 adults without baseline kidney failure), stratified into 4 models by diabetes and eGFR (>=60 vs <60 mL/min/1.73m2); 2-to-3-year sustained >=40% eGFR decline or kidney failure (dialysis/transplant).",
+      "paper_deviations": "Target stratification and eGFR range: Grams et al. (2022) built 4 separate competing-risk models stratified by diabetes status and eGFR (>=60 vs <60, including Stage 4 eGFR 15-29) excluding baseline KRT vs a single pooled-diabetes cohort restricted to first eGFR 30-59.99 (Stage 3 only) excluding only prior ESRD/CKD5 diagnosis codes (targets GP-managed Stage 3 CKD where Stage 4 is typically under nephrology care and treats diabetes as a covariate); Outcome confirmation and kidney failure ascertainment: paper evaluated sustained/confirmed >=40% eGFR decline or KRT (dialysis/transplantation) vs single follow-up daily-averaged >=40% eGFR decline, single daily-averaged eGFR <15, or ESRD/CKD Stage 5 condition codes without dialysis/transplant procedure codes (simplifies SQL portability in primary-care CDMs with sparse repeat confirmatory labs and procedure-coded KRT); Horizon and competing risks: fixed 3-year binary prediction (days 1-1095) without competing-risk mortality adjustment vs 2- and 3-year competing-risk equations in Grams et al. (matches standard PLP binary evaluation).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=133,209, events=3,673 (2.76%), Site+Yr AUC=0.601"
     },
     {
@@ -985,13 +1078,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1009",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adults with newly recorded depression initiating a first-line antidepressant (SSRI/SNRI/TCA, no prior mania, bipolar disorder, psychosis, or dementia)",
-      "outcome_desc": "Treatment-resistant depression (TRD) proxy within 1 year: >=3 distinct antidepressants or augmentation with an antipsychotic (OHDSI PhenotypeLibrary #1009 definition)",
+      "target_desc": "Adults aged >=18 with a first recorded major depressive disorder diagnosis and no prior bipolar disorder, schizophrenia, schizoaffective disorder, psychosis, dementia, or prior TRD (365-day prior observation; antidepressant initiation not required)",
+      "outcome_desc": "Treatment-resistant depression proxy within 1 year: >=3 distinct first-line antidepressants within 365 days, atypical antipsychotic augmentation alongside an antidepressant, or esketamine after >=2 prior antidepressants (with recent depressive disorder diagnosis and no prior mania, psychosis, or dementia)",
       "named_score": "OHDSI Real-World TRD Prediction (Cepeda et al. 2018; Liberman et al. 2020)",
       "primary_pmid": "32715964",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "35,246 US adults aged >=18 (mean age 56.4y) in DRG claims+EHR data (2014-2015) with >=2 MDD claims initiating an antidepressant (6m washout, >=1 adequate course, 30m continuous eligibility; bipolar/psychosis/dementia excluded); 24-month TRD (20.1%, mean 402d).",
+      "paper_deviations": "Target entry and missing antidepressant initiation requirement: Liberman et al. (2020) required >=2 MDD claims plus incident antidepressant initiation (6-month washout) with >=1 adequate dose/duration course and 30-month US claims+EHR enrollment vs single first-recorded MDD diagnosis (96020) with NO antidepressant initiation requirement and 365d prior observation (reuses stock OHDSI MDD phenotype, broadening target from treated MDD to all newly diagnosed MDD regardless of pharmacotherapy); Psychiatric exclusions: paper additionally excluded Tourette syndrome and dissociative/conversion disorders vs excluding bipolar, schizoaffective, schizophrenia, psychosis, and dementia in target (and mania in outcome) (follows stock OHDSI phenotype exclusion lists); TRD outcome definition: paper counted >=60-day discontinuation, lithium/stimulant augmentation, and somatic therapies (TMS/ECT/VNS) after adequate-dose courses vs DrugEra proxy (>=3 distinct first-line antidepressants within 365d, atypical antipsychotic augmentation alongside an antidepressant, or esketamine after >=2 prior antidepressants, without dose-adequacy or TMS/ECT/lithium criteria) (adapts TRD to OMOP drug tables where dose adequacy and neuromodulation procedures are inconsistently captured); Prediction horizon: 1-year window (days 1-365) vs 24-month window in Liberman et al. where mean time to TRD was 402 days (shortened to 1 year to match short-term GP tasks, substantially reducing observable TRD incidence).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=48,403, events=1,928 (3.98%), Site+Yr AUC=0.623"
     },
     {
@@ -1016,13 +1112,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #990",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adults initiating systemic corticosteroid prescriptions or injections",
+      "target_desc": "Adults aged >=18 initiating a first recorded oral systemic glucocorticoid (oral/buccal formulations only; no injectables) with >=365 days of prior observation and no prior bone fracture",
       "outcome_desc": "3-year incident bone fracture (any site)",
       "named_score": "FeederNet OMOP CDM Federated Steroid Safety Study",
       "primary_pmid": "37190741",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "Adults aged >=20y prescribed oral or injected steroids (2001-2019) at two South Korean tertiary hospitals on OMOP CDM (KHMC and AUH) with hospital visits within 365d before and 90d after index; dose-dependent bone fracture, osteonecrosis, and osteoporosis outcomes.",
+      "paper_deviations": "Steroid route of administration: Korean FeederNet study included both oral and injected systemic steroids vs cohort 94038 restricted strictly to oral (plus one buccal) systemic glucocorticoid formulations (ATC H02AB oral clinical drug forms; excludes injectables to focus on oral GP glucocorticoid prescriptions); Age bound and care setting: paper enrolled adults aged >=20y at two South Korean tertiary university hospitals (2001-2019) vs portable all-setting OMOP adults aged >=18 without calendar limits (standardizes adult minimum age across the benchmark); Post-index visit conditioning and prior-fracture exclusion: paper excluded patients lacking a hospital visit within 90d post-index vs standard 365d prior observation without post-index visit conditioning and explicit exclusion of prior bone fracture via removePriorOutcome=TRUE (prevents post-baseline selection bias and isolates incident fractures); Outcome scope and horizon: fixed 3-year binary window (days 1-1095) focusing on bone fracture (diagnoses or ORIF procedures) vs variable-window multi-outcome evaluation (fracture, osteonecrosis, osteoporosis) in FeederNet (standardizes fixed-horizon binary prediction).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=120,176, events=4,697 (3.91%), Site+Yr AUC=0.603"
     },
     {
@@ -1047,13 +1146,16 @@
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #410",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": true,
-      "target_desc": "Adult women (aged >= 18 years) presenting with an acute uncomplicated urinary tract infection in primary care",
-      "outcome_desc": "Recurrent acute urinary tract infection (new UTI episode >=28 days after index) within 180 days",
+      "target_desc": "Adult women (aged >=18) at first recorded urinary tract infection diagnosis across any care setting (broad UTI codes including cystitis, pyelonephritis, and pregnancy-associated UTI; 365-day prior observation)",
+      "outcome_desc": "Subsequent urinary tract infection diagnosis recorded between days 29 and 180 post-index (same broad UTI concept set across any care setting)",
       "named_score": "LUTIRE Recurrence Nomogram (Cai et al. 2014; Gonzales Favoreto et al. 2020) & UK CPRD rUTI Benchmark (Vazquez-Montes et al. 2026)",
       "primary_pmid": "24725240",
       "min_age": 18,
       "max_age": null,
       "sex": "female",
+      "paper_alignment": "adapted",
+      "paper_population": "768 derivation (Florence, 2005-2009) and 373 validation (Trento, 2010-2012) women aged >=18y at Italian hospital urology clinics with symptomatic uncomplicated UTI (microbiological isolation; complicated/pregnancy UTIs excluded); 12-month symptomatic UTI recurrence (33.9%).",
+      "paper_deviations": "Care setting, uncomplicated UTI restriction, and microbiology: Cai et al. (2014) enrolled Italian hospital urology-clinic women with microbiologically confirmed symptomatic uncomplicated UTI (excluding pregnancy and complicated/structural urological disease) vs all-setting OMOP women aged >=18 at first recorded UTI diagnosis (94037), which explicitly includes pregnancy-associated UTI and chronic obstructive pyelonephritis and requires no urine culture (adapts to primary-care EHRs where culture results and anatomical exclusions are inconsistently coded); Outcome definition and blanking: LUTIRE predicted clinically and microbiologically confirmed symptomatic recurrence vs any subsequent broad UTI diagnosis (cohort 410, collapsed with 1-day EraPad) on days 29-180 without verifying index-episode resolution (28-day blanking separates follow-up coding of the index episode from new visits); Horizon: 180-day (6-month) risk window (days 29-180) vs 12-month recurrence horizon in LUTIRE (aligns with standard clinical 6-month rUTI criteria and shorter GP follow-up).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=222,996, events=28,679 (12.86%), Site+Yr AUC=0.681"
     },
     {
@@ -1078,13 +1180,16 @@
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with newly recorded acute herpes zoster (shingles) in primary care",
-      "outcome_desc": "Postherpetic neuralgia (PHN) within 180 days (PHN diagnosis code or new neuropathic pain agent initiated/persisting 90-180 days post-zoster)",
+      "target_desc": "Adults aged >=18 with a first recorded herpes zoster diagnosis across any care setting (365-day prior observation and no prior postherpetic neuralgia diagnosis)",
+      "outcome_desc": "Incident postherpetic neuralgia diagnosis (diagnosis codes only; no neuropathic pain medication criteria) recorded between days 1 and 180 post-index",
       "named_score": "PHN Risk Nomogram (Yan et al. 2026) / PPSS (Lin et al. 2026) / UK CPRD PHN Study (Forbes et al. 2016)",
       "primary_pmid": "42502490",
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "adapted",
+      "paper_population": "516 hospitalized acute herpes zoster patients (primary discharge diagnosis, Guizhou Medical University, 2018-2021) plus 200 external tertiary dermatology patients (Qiannan Prefecture), excluding loss to 3-month follow-up and pregnancy; clinical PHN at >=3 months (28.7%).",
+      "paper_deviations": "Care setting and baseline severity: Yan et al. (2026) enrolled Chinese hospitalized/tertiary-dermatology patients with a primary hospital discharge diagnosis of acute HZ (28.7% PHN rate) vs all-setting/primary-care OMOP adults aged >=18 at first recorded herpes zoster diagnosis without hospitalization requirement (targets lower-acuity ambulatory/GP shingles patients); Follow-up and clinical exclusions: paper excluded patients lost to 3-month follow-up, pregnant/lactating women, and incomplete records vs standard OMOP 365d prior observation and prior-PHN removal (removePriorOutcome=TRUE) without post-index follow-up conditioning or pregnancy exclusions (avoids post-baseline selection bias and maintains portable OMOP criteria); Outcome definition and timing: paper ascertained PHN clinically as persistent neuropathic pain >=3 months (>=90 days) after rash onset vs coded SNOMED Postherpetic neuralgia (4071164 + descendants) recorded anywhere between days 1 and 180 post-index without patient-reported pain scales or a 90-day minimum latency (structured pain scores are absent from OMOP CDMs, and EHR PHN codes may be logged before or after day 90).",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=58,457, events=1,227 (2.10%), Site+Yr AUC=0.656"
     },
     {
@@ -1109,13 +1214,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) discharged directly from the Emergency Department (not admitted to hospital on index ED visit)",
-      "outcome_desc": "Unplanned ED revisit or inpatient hospital admission within 30 days of ED discharge",
+      "target_desc": "Adult patients (>=18y) with a standalone Emergency Department visit (excluding combined ED-to-inpatient admissions; indexed on ED visit start date)",
+      "outcome_desc": "Any Emergency Department revisit or inpatient hospital admission (planned or unplanned) within 1-30 days of index ED visit start",
       "named_score": "Maine HIE 30-day ED Revisit Model (Hao 2014) / Multi-ED Return Visit Admission ML (Zhang 2024)",
       "primary_pmid": "25393305",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Statewide Maine HIE cohort of 293,461 retrospective (2012) and 193,886 prospective (2013) unplanned ED visits across all ages with 1-year prior EMR history, excluding 2012-2013 deaths and visits lacking primary diagnoses; outcome was 30-day unplanned ED revisit.",
+      "paper_deviations": "Age restricted to adults >=18y vs all ages including pediatric patients in Hao 2014 (standard adult hospital/ED benchmark scope); Outcome broadened to any ED visit or inpatient hospital admission (visit_concept_id 9203, 262, 9201) without unplanned-only filtering vs unplanned ED revisit alone (captures direct high-acuity inpatient admissions and OMOP Visit concepts do not separate planned vs unplanned visits); No exclusion of patients who died during the study window or lacked primary/mental-health/substance-abuse diagnoses and no 1-year prior EMR lookback (washoutDays=0) (avoids immortal-time bias from excluding future deaths and retains acute ED patients without prior EHR history); Index anchored at ED visit start date (visit_start_date) rather than ED discharge date and single-site OMOP EHR vs statewide multi-facility HIE (standard Circe VisitOccurrence entry indexes on visit_start_date and single-site CDMs cannot observe external-hospital revisits)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=220,416, events=18,852 (8.55%), Yr AUC=0.522"
     },
     {
@@ -1140,13 +1248,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized for at least 24 hours (alive and still admitted at 24h landmark)",
+      "target_desc": "Adult patients (>=18y) admitted to hospital for an inpatient or ED-to-inpatient stay (indexed on admission date, without a 24-hour minimum stay filter)",
       "outcome_desc": "Prolonged hospital length of stay (>7 days from index admission)",
       "named_score": "Rajkomar 2018 EHR Benchmark / OMOP LoS>=7d (Lee 2024) / Harutyunyan MIMIC & EHRSHOT",
       "primary_pmid": "31304302",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "216,221 adult patients (>=18y) hospitalized for at least 24 hours at two US academic medical centers (UCSF 2012-2016 and UChicago Medicine 2009-2016); primary prolonged-LOS outcome was hospitalization >=7 days predicted at 24 hours after admission.",
+      "paper_deviations": "No >=24-hour minimum hospitalization filter, no alive-at-24h requirement, and index anchored at admission day 0 (visit_start_date) rather than a 24-hour post-admission landmark (OMOP visit_occurrence stores calendar dates rather than hourly landmarks and #95004 is a shared admission-day cohort); Outcome threshold set to strictly >7 days (DATEDIFF > 7, i.e., >=8 days) vs >=7 days in Rajkomar 2018 (integer day-difference cutoff in #95031 SQL); Structured OMOP CDM cohort without free-text clinical notes vs two-center FHIR records including unstructured notes (OMOP benchmark standardizes structured CDM tables without site-specific NLP)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,749, events=37,576 (20.34%), Yr AUC=0.519"
     },
     {
@@ -1171,13 +1282,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) discharged alive from an acute inpatient hospitalization (excluding acute-care transfers)",
-      "outcome_desc": "All-cause unplanned hospital readmission within 30 days of discharge",
+      "target_desc": "Adult patients (>=18y) discharged alive from an inpatient or ED-to-inpatient hospitalization",
+      "outcome_desc": "All-cause hospital readmission (planned or unplanned) within 1-30 days of discharge",
       "named_score": "OHDSI OMOP 30-day Readmission (Ryu 2021) / HOSPITAL Score (Donz\u00e9 2016) / LACE Index (van Walraven 2010)",
       "primary_pmid": "34583416",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Retrospective OMOP-CDM cohort of inpatient hospitalizations across all ages (including <18y and >=65y subgroups) at two South Korean tertiary university hospitals; outcome was all-cause unplanned hospital readmission within 30 days of discharge.",
+      "paper_deviations": "Target restricted to adults >=18y vs all-age cohort including pediatric patients (<18y) in Ryu 2021 (adult hospital discharge benchmark scope); Outcome #95002 captures all-cause hospital readmissions (planned and unplanned) vs unplanned readmissions only in Ryu 2021 (OMOP visit_concept_id 9201/262 does not reliably separate planned/elective from unplanned readmissions across sites); Zero pre-admission washout (washoutDays=0) and single-center/generic OMOP cohort vs two-hospital Korean OMOP derivation/external-validation cohort (retains admissions without prior EHR history)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=179,217, events=21,108 (11.78%), Yr AUC=0.514"
     },
     {
@@ -1202,13 +1316,16 @@
       "outcome_provenance": "Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Hospitalized adults initiated on systemic nephrotoxic drugs (vancomycin, acyclovir, NSAIDs) without baseline AKI or ESRD",
-      "outcome_desc": "30-day incident Acute Kidney Injury (AKI)",
+      "target_desc": "Hospitalized adults (>=18y) initiated on vancomycin or piperacillin (including piperacillin-tazobactam) during an inpatient stay (indexed on first in-visit exposure; without baseline AKI or ESRD exclusions)",
+      "outcome_desc": "Laboratory-defined KDIGO Stage 1+ Acute Kidney Injury (serum/blood creatinine rise >=0.3 mg/dL within 2 days or >=1.5x within 7 days) within 1-30 days",
       "named_score": "Multicenter OMOP DRN Nephrotoxic Drug AKI Study (IMV-LSTM)",
       "primary_pmid": "39039992",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "6-hospital Korean OMOP cohort (1994-2021; 8,643 AKI, 31,012 controls) of adults >=18y hospitalized >48h on acetaminophen, vancomycin, naproxen, celecoxib, or acyclovir with >=30d history and >=2 normal baseline SCr (<=1.2 mg/dL); 60-day KDIGO Stage 2 AKI (>=2x SCr).",
+      "paper_deviations": "Exposed drug set changed from 5 drugs (acetaminophen, vancomycin, naproxen, celecoxib, acyclovir) to vancomycin or piperacillin (RxNorm 1707687, 1746114) only (focuses on common inpatient nephrotoxic antibiotic exposure); No >48h minimum hospital stay, no >=30d prior visit history (washoutDays=0), no >=2 pre-index SCr tests, and no exclusion of elevated baseline SCr (>1.2 mg/dL) or prior AKI/ESRD (retains real-world acute hospitalizations lacking prior outpatient lab history); AKI outcome lowered from KDIGO Stage 2 (>=2x baseline SCr) to KDIGO Stage 1+ (>=0.3 mg/dL rise in 2d or >=1.5x rise in 7d, without urine output) (standard sensitive KDIGO creatinine definition in OMOP SQL); Follow-up shortened from 60 days to 30 days (TAR=[1,30]) and full un-matched cohort vs propensity-score-matched case-control sets (captures acute 30-day nephrotoxicity while preserving true baseline incidence and calibration)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=60,947, events=22,727 (37.29%), Yr AUC=0.522"
     },
     {
@@ -1233,13 +1350,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) admitted initially to non-ICU general hospital wards (excluding direct ED/OR-to-ICU admissions)",
-      "outcome_desc": "Unplanned transfer to an intensive care unit (ICU) within 7 days of ward admission",
+      "target_desc": "Adult patients (>=18y) admitted to hospital without an ICU stay starting on or before admission day 0",
+      "outcome_desc": "Any ICU admission or transfer (planned or unplanned) within 1-7 days of hospital admission",
       "named_score": "eCART (Churpek 2014) / NEWS (Smith 2013)",
       "primary_pmid": "25089847",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "269,999 adult admissions to general medical-surgical wards across 5 US hospitals (University of Chicago and NorthShore); discrete-time survival model updated in 8-hour blocks predicted composite cardiac arrest, ICU transfer, or ward death within 24 hours.",
+      "paper_deviations": "Outcome narrowed from 3-component composite (cardiac arrest, ICU transfer, or ward death) to any ICU admission (visit_detail 32037) alone without excluding planned/elective transfers or restricting to the index stay (OMOP visit_detail lacks reliable cardiac-arrest timestamps and unplanned-transfer flags); Static single-index prediction at admission day 0 over a 7-day horizon (TAR=[1,7]) vs dynamic 8-hour discrete-time intervals predicting 24-hour deterioration throughout the ward stay (standard single-index OMOP PLP risk window); Target includes all inpatient stays without a day-0 ICU visit_detail (including non-medical/surgical services and excluding rapid same-day ward-to-ICU transfers due to day-level <= visit_start_date filtering) vs general medical-surgical ward patients specifically (OMOP lacks consistent ward-specialty granularity and sub-day transfer timestamps)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=164,256, events=17,223 (10.48%), Yr AUC=0.526"
     },
     {
@@ -1264,13 +1384,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) discharged alive from a non-psychiatric acute inpatient hospitalization",
-      "outcome_desc": "1-year all-cause mortality post-discharge (via linked Massachusetts state death records)",
+      "target_desc": "Adult patients (>=18y) discharged alive from an inpatient or ED-to-inpatient hospitalization",
+      "outcome_desc": "All-cause mortality within 1-365 days post-discharge",
       "named_score": "HOMR (Hospital-patient One-year Mortality Risk, van Walraven 2014/2015)",
       "primary_pmid": "26054605",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "External validation of HOMR across adult non-psychiatric hospital admissions in Ontario (>=18y, 2003-2010, n=2,862,996), Alberta (>=18y, 2011-2012, n=210,595), and Boston (>=20y, 2010-2012, n=66,683); outcome was all-cause mortality within 1 year after hospital admission.",
+      "paper_deviations": "Index event shifted from hospital admission to alive hospital discharge (visit_end_date with death_date > visit_end_date), excluding in-hospital deaths (targets post-discharge 1-year survival and palliative/care-transition planning); Psychiatric admissions are not excluded in #95025 vs non-psychiatric admissions only in HOMR (OMOP visit_concept_id 9201/262 does not reliably separate psychiatric from medical/surgical inpatient admissions); Uniform >=18y adult target with washoutDays=0 and OMOP death table vs >=20y in Boston cohort, 1-year prior utilization data, and universal population death registries (portable hospital-CDM benchmark without requiring prior outpatient enrollment)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=179,217, events=15,774 (8.80%), Yr AUC=0.531"
     },
     {
@@ -1296,12 +1419,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Adult patients (>=18y) admitted to an intensive care unit (ICU)",
-      "outcome_desc": "30-day all-cause mortality (in-ICU, post-ICU hospital, or post-discharge via linked state death records)",
+      "outcome_desc": "All-cause mortality within 0-30 days of ICU admission",
       "named_score": "SAPS-II (Le Gall 1993) / OASIS (Johnson 2013) / Harutyunyan MIMIC Benchmark",
       "primary_pmid": "8254858",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "13,152 consecutive adult (>=18y) admissions (1991-1992) to 137 medical/surgical ICUs across 12 European and North American countries, excluding burn, coronary care, and cardiac surgery patients; outcome was vital status at hospital discharge using first-24h physiology.",
+      "paper_deviations": "No exclusion of burn, coronary care unit (CCU), or cardiac surgery ICU admissions (#96512 includes all visit_detail_concept_id = 32037 stays) vs SAPS II excluding all three groups (OMOP visit_detail 32037 pools all adult ICU care units without subspecialty exclusions); Outcome changed from variable-duration in-hospital mortality (vital status at hospital discharge) to fixed-horizon 30-day all-cause mortality (TAR=[0,30], capturing in-hospital and post-discharge deaths) (eliminates discharge-practice confounding and standardizes fixed-horizon OMOP evaluation); Index anchored at ICU admission day 0 (visit_detail_start_date) without a 24-hour worst-physiology aggregation window vs SAPS II first-24h scoring (standard admission-time OMOP prediction index)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=64,951, events=9,260 (14.26%), Yr AUC=0.523"
     },
     {
@@ -1326,13 +1452,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "All adult emergency department presentations in MIMIC-IV (ED discharged 9203 or ED+Inpatient 262)",
-      "outcome_desc": "All-cause 30-day mortality (direct cdm.death including MA state registry deaths)",
+      "target_desc": "Adult patients (>=18y) presenting to the Emergency Department (whether discharged directly or admitted to inpatient care)",
+      "outcome_desc": "All-cause mortality within 0-30 days of Emergency Department presentation",
       "named_score": "SERP-30d (Score for Emergency Risk Prediction; Xie/Liu 2021 JAMA Netw Open; ext val 2024)",
       "primary_pmid": "34448870",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "323,509 adult (>=21y) citizen emergency department visits subsequently admitted to hospital ('emergency admissions') at Singapore General Hospital (2009-2016); primary outcomes were 2-, 7-, and 30-day all-cause mortality via Singapore's national death registry.",
+      "paper_deviations": "Target expanded to all adult ED presentations (both discharged ED visits 9203 and ED-to-inpatient admissions 262) vs only ED visits subsequently admitted to hospital in Xie 2021 (avoids conditioning an ED triage-time cohort on downstream admission decisions); Lower minimum age bound (>=18y vs >=21y in Singapore) and no exclusion of noncitizens (standard adult threshold; citizenship status is absent from OMOP CDM); Single-center/generic OMOP cohort using OMOP death table vs Singapore General Hospital cohort linked to Singapore's national death registry (portable OMOP CDM implementation)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=311,982, events=7,066 (2.27%), Yr AUC=0.524"
     },
     {
@@ -1357,13 +1486,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) admitted to hospital for an acute inpatient stay",
-      "outcome_desc": "30-day all-cause mortality (in-hospital or post-discharge via linked state death records)",
+      "target_desc": "Adult patients (>=18y) admitted to hospital for an inpatient or ED-to-inpatient stay",
+      "outcome_desc": "All-cause mortality within 0-30 days of hospital admission",
       "named_score": "LAPS/COPS 30-day Hospital Mortality Model (Escobar 2008) / Rajkomar 2018 / Harutyunyan MIMIC / CHoRUS-MIMIC-IV",
       "primary_pmid": "18388836",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "259,699 patients hospitalized across 17 Kaiser Permanente Northern California hospitals (Jan 2002-Jun 2005) with 12 months of prior inpatient/outpatient records (for COPS) and 24-hour pre-admission labs (for LAPS); outcomes were inpatient (3.50%) and 30-day (4.06%) mortality.",
+      "paper_deviations": "Explicit adult age restriction (>=18y in #95004) and zero pre-admission observation requirement (washoutDays=0) vs 12-month prior integrated inpatient/outpatient lookback for COPS in Escobar 2008 (hospital EHR CDMs often lack continuous 12-month prior outpatient enrollment); Evaluates fixed-horizon 30-day all-cause mortality (TAR=[0,30]) only rather than both inpatient and 30-day mortality, and runs on generic/single-center OMOP CDM vs 17 integrated Kaiser Permanente hospitals (2002-2005) (standardizes fixed-horizon OMOP mortality benchmarking without discharge-timing bias)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,743, events=7,784 (4.21%), Yr AUC=0.530"
     },
     {
@@ -1389,12 +1521,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Adults discharged alive from an Intensive Care Unit stay (visit_detail 32037)",
-      "outcome_desc": "Unplanned ICU readmission within 7 days (new visit_detail 32037 start)",
+      "outcome_desc": "Any ICU readmission (planned or unplanned) within 1-7 days of ICU discharge",
       "named_score": "SWIFT Score (Stability and Workload Index for Transfer; Gajic 2008 Crit Care Med)",
       "primary_pmid": "18431260",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective cohort of consecutive adult patients requiring >24h ICU care discharged from medical (derivation n=1,131; North American validation) and European mixed medical-surgical ICUs; outcome was unplanned ICU readmission or unexpected in-hospital death after ICU dismissal.",
+      "paper_deviations": "No >24-hour minimum ICU stay filter (#95032 includes all alive ICU discharges regardless of duration) vs Gajic 2008 requiring >24h ICU care (day-level OMOP visit_detail dates cannot cleanly enforce an exact 24-hour cutoff); Outcome narrowed from composite of unplanned ICU readmission or unexpected in-hospital death to any ICU readmission (#95012, planned or unplanned) without unexpected-death component or unplanned-only filter (OMOP visit_detail 32037 cannot distinguish planned vs unplanned returns or unexpected vs expected/palliative ward deaths); Fixed 7-day post-ICU-discharge horizon (TAR=[1,7], capturing both same-stay ICU transfers and new hospitalizations with ICU admission within 7 days) vs variable same-hospitalization follow-up in Gajic 2008 (standardizes fixed-horizon OMOP evaluation); Pools all adult ICU types (medical, surgical, cardiac, trauma) vs medical and mixed medical-surgical ICUs only (OMOP visit_detail 32037 aggregates all ICU specialties)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=60,934, events=5,179 (8.50%), Yr AUC=0.520"
     },
     {
@@ -1419,13 +1554,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult ICU patients (>=18y) not receiving continuous vasopressor infusions at ICU admission (or first 6h landmark)",
-      "outcome_desc": "Initiation of intravenous vasopressor infusion (norepinephrine, epinephrine, vasopressin, phenylephrine, or dopamine) within 7 days",
+      "target_desc": "Adult patients (>=18y) admitted to an intensive care unit (ICU) with no vasopressor drug exposure on or prior to ICU admission day (enforced via prior-outcome exclusion)",
+      "outcome_desc": "First vasopressor drug exposure (norepinephrine, epinephrine, vasopressin, phenylephrine, or dopamine; any route) within 1-7 days of ICU admission",
       "named_score": "ICU Septic Shock / Vasopressor ML (Zhou 2026 Int J Med Inform ext val) / SSAM (Wu 2017)",
       "primary_pmid": "41175845",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "11,383 adult (>=18y) ICU patients with sepsis from MIMIC-IV (training) and eICU-CRD (external validation); outcome was progression to Sepsis-3 septic shock (2,259 training and 1,212 validation events, defined by vasopressor need plus serum lactate >2 mmol/L).",
+      "paper_deviations": "Target broadened from septic ICU patients only to all adult ICU admissions (#96512, regardless of sepsis status) (generalizes hemodynamic-deterioration prediction across all ICU etiologies); Outcome simplified from Sepsis-3 septic shock (vasopressor infusion for MAP >=65 mmHg plus serum lactate >2 mmol/L despite fluid resuscitation) to any vasopressor drug exposure (#95034: norepinephrine, epinephrine, phenylephrine, vasopressin, or dopamine, without lactate threshold or IV-infusion route filter) over days 1-7 (portable OMOP RxNorm drug_exposure outcome without requiring synchronized lactate and fluid-bolus timestamps); Task-level removePriorOutcome=TRUE excludes any prior-history or day-0 vasopressor exposure at calendar-day granularity rather than excluding only baseline septic shock at ICU onset (standard OHDSI PLP prior-outcome washout)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=42,435, events=5,789 (13.64%), Yr AUC=0.525"
     },
     {
@@ -1456,7 +1594,10 @@
       "primary_pmid": "28235886",
       "min_age": 40,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "2,417 unique patients aged >=35y across 6 UK hospitals (2008-2014) surviving hospitalization for primary AECOPD with spirometric airflow obstruction and >=10 pack-years smoking, excluding non-COPD illness limiting survival <1y; outcome was 90-day readmission or death.",
+      "paper_deviations": "Minimum age raised from >=35y to >=40y (standard GOLD/OMOP adult COPD age threshold); Target accepts any in-visit coded COPD or emphysematous bronchitis diagnosis (255573, 258780 in any diagnosis position) without requiring primary AECOPD admission, spirometric confirmation, >=10 pack-year smoking history, or exclusion of non-COPD terminal illness (<1y prognosis) (structured OMOP hospital CDMs lack consistent spirometry FEV1/FVC, pack-year quantification, primary-exacerbation coding reliability, and clinician-estimated life expectancy); Outcome #95030 captures all-cause hospital readmission (planned or unplanned) or death within 1-90 days across any OMOP EHR vs prospective/retrospective UK multicenter cohorts (standardized OMOP visit_occurrence + death composite)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=19,063, events=5,956 (31.24%), Yr AUC=0.534"
     },
     {
@@ -1482,12 +1623,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Adults with malignant neoplastic disease (SNOMED 443392) discharged alive from an inpatient stay",
-      "outcome_desc": "All-cause 180-day mortality (direct cdm.death including MA state registry deaths)",
+      "outcome_desc": "All-cause mortality within 1-180 days post-discharge",
       "named_score": "Manz Cancer 180-Day Mortality ML Model (Manz et al. 2020 JAMA Oncol)",
       "primary_pmid": "32970131",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective cohort of 24,582 adults (>=18y) with outpatient medical or gynecologic oncology/hematology-oncology clinic encounters across 18 US academic practices (Mar-Apr 2019), excluding benign hematology, palliative-only, and rehab visits; outcome was 180-day mortality.",
+      "paper_deviations": "Care setting shifted from outpatient oncology clinic encounters to alive inpatient hospital discharges with a coded malignant neoplasm (#95021, SNOMED 443392 + descendants) (Hospital & ICU battery targets inpatient EHR cohorts where outpatient oncology clinic encounters are absent, resulting in substantially higher baseline acuity and 180-day mortality); Diagnosis-based inclusion (any in-visit malignant neoplasm code) without excluding palliative-care-only admissions vs clinic-specialty inclusion excluding benign hematology/palliative/rehab-only visits (hospital OMOP CDMs lack outpatient oncology clinic service-line filters); Index anchored at hospital discharge date (visit_end_date, TAR=[1,180]) vs 4-8 days prior to scheduled outpatient visit (inpatient discharge planning landmark for goals-of-care interventions)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=28,442, events=5,794 (20.37%), Yr AUC=0.539"
     },
     {
@@ -1512,13 +1656,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with atrial fibrillation or atrial flutter",
-      "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
+      "target_desc": "Adult patients (>=18y) with atrial fibrillation or atrial flutter discharged alive from an inpatient hospitalization",
+      "outcome_desc": "All-cause mortality within 1-365 days post-discharge",
       "named_score": "GARFIELD-AF Integrated Risk Tool (Fox 2017/2022) / ABC-death Risk Score (Hijazi 2018)",
       "primary_pmid": "29273652",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "39,898 GARFIELD-AF outpatients/inpatients (35 countries, Mar 2010-Jul 2015), adults >=18y with newly diagnosed (<=6w) non-valvular AF (no mechanical/severe valve disease) and >=1 stroke risk factor, excluding transient reversible AF; 1-year all-cause mortality.",
+      "paper_deviations": "Care setting adapted from mixed outpatient/inpatient prospective registry across 35 countries (Mar 2010-Jul 2015) to hospitalized inpatients discharged alive (#95022, indexed on visit_end_date, excluding in-hospital deaths) (Hospital & ICU battery targets acute inpatient hospital discharge cohorts); Includes both prevalent/chronic and newly diagnosed AF plus atrial flutter (SNOMED 313217, 314665) rather than newly diagnosed AF within 6 weeks only (washoutDays=0 prevents verifying <=6-week incident onset in hospital EHRs and atrial flutter shares clinical risk management); No exclusion of mechanical valves or severe valve disease (valvular AF), no exclusion of transient reversible AF, and no requirement for >=1 investigator-judged stroke risk factor (standardized OMOP inpatient diagnosis cohort without valve-severity grading, reversibility adjudication, or investigator-judged stroke-risk eligibility)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=31,059, events=5,986 (19.27%), Yr AUC=0.541"
     },
     {
@@ -1543,13 +1690,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with heart failure (discharged alive or from index HF admission)",
-      "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
+      "target_desc": "Adult patients (>=18y) with heart failure discharged alive from an inpatient hospitalization",
+      "outcome_desc": "All-cause mortality within 1-365 days post-discharge",
       "named_score": "MAGGIC Heart Failure Risk Score (Pocock 2013; Khanam 2018) / GWTG-HF (Peterson 2010)",
       "primary_pmid": "23095984",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Individual-patient meta-analysis of 39,372 adults (>=18y) with reduced or preserved EF heart failure from 30 studies (including 6 clinical trials) across both outpatient and inpatient settings (median follow-up 2.5y); risk score predicts 1-year and 3-year all-cause mortality.",
+      "paper_deviations": "Care setting restricted from mixed outpatient/inpatient cohorts and clinical trials (30 studies) to hospitalized patients surviving to hospital discharge (#95010, indexed on visit_end_date, excluding in-hospital deaths) (Hospital & ICU battery targets acute post-discharge inpatient cohorts with higher baseline risk than ambulatory HF); Diagnosis-based inclusion (any in-visit SNOMED 316139 heart failure code) without requiring adjudicated clinical HF, LVEF measurement, or NYHA functional class (structured OMOP CDM diagnosis phenotype; LVEF and NYHA are largely unstructured in routine EHRs); Evaluates 1-year post-discharge mortality only (TAR=[1,365]) rather than both 1-year and 3-year horizons (hospital EHR mortality linkages typically provide reliable 1-year rather than 3-year vital-status capture)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=29,750, events=6,411 (21.55%), Yr AUC=0.546"
     },
     {
@@ -1574,13 +1724,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult ICU patients (>=18y) not receiving invasive mechanical ventilation at ICU admission (and not intubated prior to landmark)",
-      "outcome_desc": "Initiation of invasive mechanical ventilation / endotracheal intubation within 7 days",
+      "target_desc": "Adult patients (>=18y) admitted to an intensive care unit (ICU) with no invasive mechanical ventilation or intubation procedure on or prior to ICU admission day (enforced via prior-outcome exclusion)",
+      "outcome_desc": "First invasive mechanical ventilation or intubation procedure within 1-7 days of ICU admission",
       "named_score": "MIMIC-IV/eICU ICU Intubation ML (Liu 2024) / VentNet Deep Learning (Shashikumar 2021) / ROX Index (Roca 2019)",
       "primary_pmid": "39511328",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "11,988 adult (>=18y) MIMIC-IV and eICU-CRD patients on first ICU stay/initial hospitalization without prior invasive ventilation, excluding ICU LOS <24h, intubation <24h, extubation <24h after IMV, and missing blood gas; outcome was intubation within 24-96h of ICU admission.",
+      "paper_deviations": "Outcome horizon widened from 24-96 hours (days 1-4) to days 1-7 (TAR=[1,7]) and indexed on ICU admission day 0 rather than a 24-hour ICU landmark (standardized 7-day calendar-day OMOP risk window); No exclusion of ICU stays <24h, patients extubated within 24h of first IMV, or patients lacking blood gas measurements (avoids look-ahead bias from conditioning on future LOS/extubation duration and avoids lab-availability selection bias); Excludes patients with any historical or day-0 ventilation/intubation procedure via removePriorOutcome=TRUE rather than only pre-ICU/first-24h ventilation of the current stay, and #96512 SQL does not restrict to first ICU stay of initial hospitalization (standard OHDSI PLP prior-outcome washout and cohort-table design); Outcome #95033 combines intubation and invasive mechanical ventilation procedure codes (SNOMED/ICD9Proc/ICD10PCS) rather than timestamped endotracheal intubation events alone (standard OMOP procedure_occurrence vocabulary mapping)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=41,446, events=3,982 (9.61%), Yr AUC=0.528"
     },
     {
@@ -1611,7 +1764,10 @@
       "primary_pmid": "27784047",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "56,477 Medicare FFS beneficiaries (>=65y) in GWTG-HF (2005-2010) discharged alive after HF hospitalization, excluding acute-care transfers, hospice, AMA, Medicare Advantage, and missing discharge status; outcome was 30-day all-cause readmission.",
+      "paper_deviations": "Age expanded from Medicare beneficiaries >=65y to all adults >=18y without Medicare Fee-for-Service enrollment restrictions (generalizes across all-payer adult hospital EHR populations); No exclusion of acute-care transfers, hospice discharges, or discharges against medical advice (AMA), and includes any in-visit HF diagnosis (316139 + descendants) vs registry-adjudicated primary HF admissions (OMOP discharge disposition coding is inconsistent across sites and EHR tasks use standardized diagnosis codes rather than registry abstraction); Single-center/OMOP EHR readmission capture (misses out-of-system readmissions) vs national Medicare claims tracking readmissions across all US hospitals (inherent difference between institutional hospital CDMs and payer claims)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=29,750, events=5,001 (16.81%), Yr AUC=0.538"
     },
     {
@@ -1642,7 +1798,10 @@
       "primary_pmid": "26903335",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "148,907 primary adult (>=18y) ED/ward/ICU encounters with suspected infection (culture + antibiotics) at 12 UPMC hospitals (2010-2012) plus 706,399 confirmatory encounters (165 hospitals); primary outcome was in-hospital mortality (secondary: death or ICU LOS >=3d).",
+      "paper_deviations": "Target narrowed to coded inpatient sepsis or septic shock diagnoses (SNOMED 132797, 196236 + descendants) during inpatient/ED-to-inpatient visits rather than broader suspected infection (paired culture + antibiotic timestamps across ED, ward, and ICU, including non-admitted ED visits) (OMOP CDMs often lack microbiology culture order timestamps; explicit sepsis coding selects a higher-acuity subset); Index anchored at hospital admission date (visit_start_date) using any sepsis code assigned during the stay rather than suspected-infection onset timestamp (standard OMOP visit-level indexing; hospital-onset sepsis is indexed back to admission); Outcome changed from in-hospital mortality (and secondary death or ICU LOS >=3d) to fixed-horizon 30-day all-cause mortality (TAR=[0,30], capturing in-hospital and post-discharge deaths) (standard fixed-horizon OMOP mortality endpoint avoiding discharge-practice confounding)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=18,448, events=4,219 (22.87%), Yr AUC=0.543"
     },
     {
@@ -1667,13 +1826,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with acute pneumonia",
-      "outcome_desc": "30-day all-cause mortality (in-hospital or post-discharge via linked state death records)",
+      "target_desc": "Adult patients (>=18y) hospitalized with pneumonia (excluding ventilator-associated pneumonia)",
+      "outcome_desc": "All-cause mortality within 0-30 days of hospital admission",
       "named_score": "CURB-65 (Lim 2003) / Pneumonia Severity Index (PSI, Fine 1997)",
       "primary_pmid": "12728155",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "1,068 adults admitted as emergencies with radiographically confirmed community-acquired pneumonia across 3 prospective cohorts (UK, NZ, Netherlands), excluding HAP, severe immunosuppression, bronchial obstruction, and terminal illness; 30-day mortality.",
+      "paper_deviations": "Target broadened from radiographically confirmed primary community-acquired pneumonia (CAP) to any in-visit coded pneumonia (SNOMED 255848 + descendants, excluding only exact concept 259992 VAP) in any diagnosis position without chest-radiograph verification (OMOP structured EHR tables lack automated radiology infiltrate confirmation and cannot reliably distinguish primary CAP from secondary or non-VAP hospital-acquired pneumonia); No exclusion of immunocompromised patients, post-obstructive pneumonia, expected terminal illness, or non-VAP hospital-acquired pneumonia (prospective clinical chart exclusions are not reliably encoded in structured OMOP tables); Retrospective single-center/OMOP EHR cohort vs 3 prospective international cohorts (portable OMOP CDM adaptation; 30-day all-cause mortality horizon TAR=[0,30] matches Lim 2003)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=23,030, events=3,407 (14.79%), Yr AUC=0.538"
     },
     {
@@ -1698,13 +1860,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with pneumonia (SNOMED 255848 excluding VAP 259992) discharged alive from inpatient stay",
+      "target_desc": "Adults (>=18y) discharged alive from an inpatient or ER-to-inpatient stay with any pneumonia diagnosis (SNOMED 255848 descendants; row-level filter omits exact VAP concept 259992)",
       "outcome_desc": "All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262)",
       "named_score": "CMS Pneumonia 30-Day Readmission Risk Model (Lindenauer et al. 2011 J Hosp Med)",
       "primary_pmid": "21387551",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "US Medicare fee-for-service beneficiaries aged >=65y discharged alive from 4,675 acute-care hospitals (2005-2006; n=226,545) with a principal discharge diagnosis of pneumonia, predicting 30-day all-cause readmission.",
+      "paper_deviations": "Age expanded from Medicare beneficiaries aged >=65y to all adults >=18y (broad hospital/ICU benchmark eligibility); Any pneumonia diagnosis position via SNOMED 255848 descendants (with row-level exclusion of VAP 259992) rather than principal ICD-9-CM discharge diagnosis (OMOP condition_occurrence lacks portable principal-diagnosis separation across EHRs); Omits CMS exclusions for transfers to acute-care hospitals, discharges against medical advice, repeat pneumonia admissions within 30d as index stays, and 12-month prior FFS enrollment (single-center inpatient OMOP lacks continuous insurance history and standardized disposition flags); Captures only within-system inpatient/ER-to-inpatient readmissions (9201, 262) without excluding planned readmissions rather than nationwide Medicare claims across 4,675 hospitals (no cross-hospital claims linkage or CMS planned-readmission flag in OMOP).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,391, events=3,644 (17.87%), Yr AUC=0.543"
     },
     {
@@ -1729,13 +1894,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with acute myocardial infarction or acute coronary syndrome (STEMI, NSTEMI, or unstable angina)",
-      "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
+      "target_desc": "Adults (>=18y) discharged alive from an inpatient or ER-to-inpatient stay with any myocardial infarction diagnosis (SNOMED 4329847, 312327, 4270024, 444406 descendants; does not include unstable angina or exclude old MI in SQL)",
+      "outcome_desc": "All-cause 1-year post-discharge mortality (days 1-365 after hospital discharge via OMOP death table)",
       "named_score": "GRACE 2.0 Risk Score (Fox 2014) / GRACE (Fox 2006)",
       "primary_pmid": "24561498",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "32,037 patients with STEMI, NSTEMI, or unstable angina across 94 hospitals in 14 countries (GRACE registry; validated in FAST-MI 2005), predicting 1-year and 3-year all-cause mortality (and death/MI) from admission, plus a hospital-survivor model.",
+      "paper_deviations": "Index shifted from hospital admission (GRACE 2.0 primary model, where 53% of 1-year deaths occurred in-hospital) to hospital discharge alive (visit_end_date, excluding in-hospital deaths, aligning only with GRACE 2.0's secondary hospital-survivor model) because cohort #95001 is shared with the 30-day ACS readmission task; Diagnosis scope restricted to myocardial infarction ancestors (SNOMED 4329847, 312327, 4270024, 444406 + descendants) omitting unstable angina and failing to exclude old MI (314666) in authoritative SQL rather than clinically adjudicated STEMI/NSTEMI/unstable angina; TAR [1, 365] tracks 1-year mortality post-discharge rather than 1 year from initial presentation; Single-center EHR inpatient/ER-to-inpatient stays without GRACE clinical symptom-onset adjudication vs multinational 94-hospital prospective registry.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,159, events=3,405 (16.89%), Yr AUC=0.542"
     },
     {
@@ -1761,12 +1929,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Adults discharged alive after a sepsis hospitalization",
-      "outcome_desc": "30-day unplanned all-cause hospital readmission",
+      "outcome_desc": "All-cause 30-day inpatient or ER-to-inpatient hospital readmission (planned and unplanned combined; visit_concept_id 9201, 262)",
       "named_score": "All of Us 35-Hospital OMOP Sepsis Readmission Study",
       "primary_pmid": "35511233",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Adult (>=18y) All of Us Research Program participants across 35 US hospitals (8,935 septic index encounters) presenting via ED with Sepsis-3 criteria (cultures, >=3d antimicrobials, SOFA rise >=2) and LOS >=48h, predicting 30-day unplanned all-cause readmission.",
+      "paper_deviations": "Sepsis identified via SNOMED diagnosis codes (132797 Sepsis, 196236 Septic shock + descendants, any position) rather than clinical Sepsis-3 criteria (blood cultures + >=3 days nonprophylactic antimicrobials + >=2-point SOFA increase within 24h) for cross-CDM portability without hourly SOFA scoring; Omits the paper's ED-presentation and >=48-hour inpatient length-of-stay filters (all discharged-alive inpatient/ER-to-inpatient sepsis stays qualify); Outcome (#95002) counts all-cause inpatient/ER-to-inpatient readmissions (planned and unplanned combined) rather than strictly unplanned readmissions (OMOP visit_occurrence lacks standardized planned-readmission flags); Single-center EHR without All of Us survey-based social determinants of health linkage or 35-hospital cross-facility readmission capture.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=14,663, events=2,936 (20.02%), Yr AUC=0.545"
     },
     {
@@ -1791,13 +1962,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults with acute coronary syndrome / acute MI discharged alive from inpatient stay",
+      "target_desc": "Adults (>=18y) discharged alive from an inpatient or ER-to-inpatient stay with any myocardial infarction diagnosis (SNOMED 4329847, 312327, 4270024, 444406 descendants; does not include unstable angina or exclude old MI in SQL)",
       "outcome_desc": "All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262)",
       "named_score": "CMS AMI 30-Day Readmission Risk Model (Krumholz et al. 2011 Circ Cardiovasc Qual Outcomes)",
       "primary_pmid": "21406673",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "US Medicare beneficiaries aged >=65y discharged alive from 3,890 acute-care hospitals (2006) with principal AMI diagnosis (ICD-9 410.xx excl. 410.x2; excl. same-day stays), predicting 30-day all-cause readmission (excl. elective PCI/CABG).",
+      "paper_deviations": "Age expanded from Medicare beneficiaries aged >=65y to all adults >=18y (general hospital benchmark population); Diagnosis identified by any-position MI SNOMED concepts (4329847, 312327, 4270024, 444406 + descendants, without excluding old MI 314666 in SQL) rather than principal discharge ICD-9-CM 410.xx excluding 410.x2 subsequent episode of care (OMOP condition_occurrence lacks consistent principal-diagnosis separation and SQL omitted old-MI exclusion); Omits CMS exclusions for same-day admission/discharge, inter-hospital transfer chaining, 12-month prior FFS enrollment, and excluding repeat AMI admissions within 30d as new index stays (single-center EHR lacks national claims linkage); Outcome (#95002) includes all within-system inpatient/ER-to-inpatient readmissions without excluding planned elective PCI/CABG revascularizations (OMOP visit_occurrence lacks planned-revascularization exclusion logic).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,159, events=3,042 (15.09%), Yr AUC=0.547"
     },
     {
@@ -1822,13 +1996,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with acute ischemic stroke",
-      "outcome_desc": "90-day all-cause mortality (in-hospital and post-discharge via linked state death records)",
+      "target_desc": "Adult patients (>=18y) with an acute ischemic stroke diagnosis during an overlapping inpatient, ER-to-inpatient, or standalone emergency room visit",
+      "outcome_desc": "All-cause 90-day mortality (days 0-90 from index via OMOP death table)",
       "named_score": "iScore (Saposnik 2011) / ASTRAL (Ntaios 2012)",
       "primary_pmid": "21300951",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "12,262 community-based adults presenting to multiple Ontario, Canada hospitals (2003-2008; RCSN derivation/internal validation + 3,720 OSA external validation) with acute ischemic stroke, predicting 30-day and 1-year all-cause mortality from presentation.",
+      "paper_deviations": "Outcome horizon changed from 30-day and 1-year mortality in Saposnik 2011 (iScore) to 90-day mortality (TAR [0, 90]) to align with standard 90-day acute stroke prognostic endpoints; Includes standalone emergency room visits (9203) alongside inpatient and ER-to-inpatient hospitalizations vs admitted ischemic stroke cohorts in Ontario registries (captures acute presenting strokes in hospital/ED CDMs); Identified via administrative SNOMED ischemic stroke codes in any diagnosis position without clinical stroke-severity or neuroimaging adjudication across any OMOP hospital EHR vs multicenter clinically adjudicated Canadian stroke registries (2003-2008)",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=9,134, events=1,818 (19.90%), Yr AUC=0.544"
     },
     {
@@ -1853,13 +2030,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults undergoing major non-obstetric inpatient surgery (ICD10PCS/ICD9Proc open/laparoscopic procedures, excluding biopsies/PCI/obstetrics)",
-      "outcome_desc": "All-cause 30-day postoperative mortality (direct cdm.death)",
+      "target_desc": "Adults (>=18y) undergoing major inpatient surgical procedures (first qualifying ICD10PCS/ICD9Proc procedure per inpatient or ER-to-inpatient stay matching open-approach or major resection/bypass/replacement/arthroplasty/craniotomy/organ-removal keywords, excluding diagnostic/biopsy/dilation/percutaneous/natural-orifice and cesarean/obstetric-keyword procedures; includes cardiac and neurosurgical operations)",
+      "outcome_desc": "All-cause postoperative mortality on days 1-30 after first qualifying surgery (excluding day-0 intraoperative/same-day deaths; via OMOP death table)",
       "named_score": "SORT (Surgical Outcome Risk Tool; Protopapa et al. 2014 Br J Surg)",
       "primary_pmid": "25388883",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "16,788 patients aged >=16y across 326 UK/Crown-Dependency hospitals (NCEPOD Knowing the Risk, March 2010) undergoing non-cardiac, non-neurosurgical, non-obstetric, non-transplant inpatient surgery (excl. day-case), predicting 30-day postoperative mortality.",
+      "paper_deviations": "Age threshold raised from >=16y in Protopapa 2014 (SORT) to >=18y (adult inpatient benchmark); Surgical scope includes cardiac (%bypass%, %replacement%), neurosurgical (%craniotomy%), and transplant procedures explicitly excluded by SORT, and identifies major operations via ICD10PCS/ICD9Proc concept-name keywords rather than anaesthetist-adjudicated operating-theatre surgery of all severities (minor to complex major); TAR [1, 30] with removePriorOutcome=TRUE excludes day-0 (intraoperative/same-day postoperative) deaths, whereas SORT included deaths from day of surgery through day 30; Indexes on first qualifying procedure date per stay in a single-center US EHR vs most complex procedure during a 7-day prospective UK multicenter snapshot (2010).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=42,464, events=1,266 (2.98%), Yr AUC=0.534"
     },
     {
@@ -1884,13 +2064,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults hospitalized with acute gastrointestinal hemorrhage (SNOMED 192671 + descendants)",
+      "target_desc": "Adults (>=18y) hospitalized (inpatient or ER-to-inpatient stay) with any gastrointestinal hemorrhage or melena diagnosis (SNOMED 192671, 4103703 + descendants; upper, lower, and unspecified GI bleeding)",
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death)",
       "named_score": "AIMS65 / Glasgow-Blatchford Score (Abougergi 2016 J Clin Gastroenterol; Blatchford 2000 Lancet)",
       "primary_pmid": "26302496",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "298 adult (>=18y) patients presenting to 3 US hospitals (2 tertiary, 1 community teaching) with acute upper gastrointestinal hemorrhage (UGIH; ED and inpatient-onset, variceal and non-variceal), predicting inpatient mortality (primary) and 30-day mortality (secondary).",
+      "paper_deviations": "Broadened from strictly upper gastrointestinal hemorrhage (UGIH) in Abougergi 2016 to all gastrointestinal hemorrhage (upper, lower, and unspecified) plus melena (SNOMED 192671, 4103703 + descendants) because inpatient OMOP/ICD coding frequently records unspecified GI hemorrhage without anatomic site; Restricted to admitted inpatient/ER-to-inpatient stays (9201, 262) indexed on visit_start_date with any-position diagnosis codes (omitting non-admitted ED UGIH cases and indexing inpatient-onset bleeds at admission rather than bleed onset) vs prospective clinical enrollment of acute UGIH episodes across 3 hospitals; Primary outcome here is 30-day mortality (TAR [0, 30]), which was a secondary outcome in Abougergi 2016 (where inpatient mortality was primary).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=13,002, events=1,545 (11.88%), Yr AUC=0.550"
     },
     {
@@ -1915,13 +2098,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults hospitalized with hip or proximal femur fracture (SNOMED 433856/4230399/442560 + descendants)",
-      "outcome_desc": "All-cause 1-year mortality (direct cdm.death including MA state registry deaths)",
+      "target_desc": "Adults (>=18y) hospitalized (inpatient or ER-to-inpatient stay) with hip or any femur fracture diagnosis (SNOMED 433856, 4230399, 442560 + descendants; includes shaft/distal femur and both operative and non-operative stays)",
+      "outcome_desc": "All-cause 1-year mortality (days 0-365 from admission via OMOP death table)",
       "named_score": "Nottingham Hip Fracture Score (NHFS; Maxwell et al. 2008 Br J Anaesth)",
       "primary_pmid": "18723517",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "4,967 patients undergoing hip fracture surgery at Queen's Medical Centre, Nottingham, UK over 7 years (operative cohort; age scored across <=65, 66-85, >=86y), predicting 30-day postoperative mortality (Nottingham Hip Fracture Score).",
+      "paper_deviations": "Outcome horizon extended from 30-day postoperative mortality in Maxwell 2008 (NHFS) to 1-year all-cause mortality from hospital admission (TAR [0, 365]) to capture longer-term post-fracture mortality and increase event counts; Target includes all hospitalized hip and femur fractures\u2014both operatively and non-operatively managed\u2014plus femoral shaft and distal femur fractures (via SNOMED 442560 Fracture of femur + descendants) indexed at admission, whereas Maxwell 2008 restricted to patients undergoing hip fracture surgery indexed preoperatively; Single-center US EHR adult cohort (minAge=18) vs single-center UK surgical hip-fracture registry.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=6,404, events=1,344 (20.99%), Yr AUC=0.547"
     },
     {
@@ -1946,13 +2132,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adults hospitalized with spontaneous / non-traumatic intracerebral hemorrhage (SNOMED 376713 + descendants)",
+      "target_desc": "Adults (>=18y) hospitalized (inpatient or ER-to-inpatient stay) with any cerebral hemorrhage diagnosis (SNOMED 376713 + descendants; does not exclude traumatic cerebral hemorrhage)",
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death)",
       "named_score": "The ICH Score (Hemphill et al. 2001 Stroke; prospective validation 2009 Neurology)",
       "primary_pmid": "11283388",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Consecutive adult patients (n=152) presenting to UCSF (1997-1998) with acute spontaneous (non-traumatic) intracerebral hemorrhage (excluding traumatic ICH and SAH), predicting 30-day all-cause mortality from presentation (The ICH Score).",
+      "paper_deviations": "Target (#95016) includes all descendants of SNOMED 376713 (Cerebral hemorrhage) without excluding traumatic cerebral hemorrhage (e.g., cerebral hemorrhage due to trauma) or secondary structural lesions, whereas Hemphill 2001 restricted strictly to acute spontaneous non-traumatic ICH; Captures inpatient/ER-to-inpatient stays (9201, 262) with any-position cerebral hemorrhage diagnosis (omitting ED-only deaths without admission and lacking CT confirmation of acute primary ICH) in a modern single-center EHR vs clinically/radiologically adjudicated UCSF presentations (1997-1998).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=7,267, events=1,511 (20.79%), Yr AUC=0.555"
     },
     {
@@ -1983,7 +2172,10 @@
       "primary_pmid": "26690389",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Prospective 14-center North American cohort (NACSELD; n=1,353 enrolled, 1,177 discharged eligible, 1,013 with 3-month follow-up) of adults with cirrhosis hospitalized non-electively (excl. HIV, post-transplant, elective stays), predicting 3-month readmission.",
+      "paper_deviations": "Outcome horizon shortened from 3-month (90-day) readmission in Bajaj 2016 (NACSELD) to 30-day readmission (TAR [1, 30]) to standardize with 30-day hospital readmission benchmarks; Target (#95003) includes both elective and non-elective cirrhosis admissions and omits NACSELD exclusions for HIV, prior liver transplantation, and unconfirmed biopsy/radiologic cirrhosis (OMOP diagnosis codes lack elective-admission and prospective adjudication flags); Captures only within-system inpatient/ER-to-inpatient readmissions (9201, 262) in a single-center EHR rather than multi-system 3-month readmission tracking via systematic phone calls and interviews across 14 centers.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=6,760, events=1,467 (21.70%), Yr AUC=0.569"
     },
     {
@@ -2008,13 +2200,16 @@
       "outcome_provenance": "Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Hospitalized adult patients (>=18y) with atrial fibrillation receiving or discharged on oral anticoagulation (warfarin or DOAC)",
-      "outcome_desc": "Hospital-returning major gastrointestinal bleeding within 1 year (PhenotypeLibrary #888 / #77)",
+      "target_desc": "Adults (>=18y) discharged alive from an inpatient or ER-to-inpatient stay during which they received oral anticoagulation (vitamin K antagonist, direct factor Xa inhibitor, or dabigatran; any indication, no AF filter)",
+      "outcome_desc": "Subsequent inpatient or ER-to-inpatient stay with gastrointestinal hemorrhage or melena (SNOMED 192671, 4103703 + descendants) on days 14-365 after discharge (excluding patients with prior or day 0-13 GI bleeding)",
       "named_score": "Qazi Hospitalized AF OAC Bleeding Model / HAS-BLED (Pisters 2010; Lip 2011)",
       "primary_pmid": "33657116",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "36,381 new OAC users (warfarin/DOAC; aged 70-86y; 1y OAC-free washout) discharged alive after AF hospitalization in Quebec RAMQ/Med-Echo (2011-2017; excl. ESRD/dialysis, valve replacement, VTE/arthroplasty), predicting 1-year hospitalized major bleeding (and GIB/NGIB/ICH).",
+      "paper_deviations": "Removes the atrial fibrillation requirement completely (target #95023 includes any discharged-alive inpatient receiving an oral anticoagulant regardless of indication, including VTE or mechanical valve) and omits exclusions for ESRD/dialysis, kidney transplant, recent arthroplasty, VTE, and cardiac valve replacement (implemented as a broad anticoagulated inpatient cohort); Prevalent in-hospital OAC users indexed at hospital discharge (visit_end_date) with 0-day washout and age >=18y rather than older (70-86y) new outpatient OAC initiators with 1-year continuous drug coverage and OAC washout indexed at first post-discharge filled prescription; Outcome restricted to GI hemorrhage/melena during a subsequent inpatient/ER-to-inpatient stay (#95024) on days 14-365 post-discharge (TAR [14, 365], with removePriorOutcome=TRUE also removing all prior and day 0-13 GI bleeds) rather than days 0-365 composite major bleeding (plus GIB/NGIB/ICH subtypes) with validated major-bleed criteria and death/insurance censoring.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=30,257, events=741 (2.45%), Yr AUC=0.581"
     },
     {
@@ -2039,13 +2234,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Hospitalized adult patients (>=18y) with normal/non-critical initial serum potassium (<5.5 mmol/L) at admission (all inpatients or CKD/HF high-risk subset)",
-      "outcome_desc": "Laboratory-confirmed hyperkalemia (serum potassium >=5.5 mmol/L) within 30 days",
+      "target_desc": "Hospitalized adult patients (>=18y; all inpatient or ER-to-inpatient visits) without any prior or admission day-0 hyperkalemia (potassium 5.5-12.0 mmol/L; no baseline potassium lab required)",
+      "outcome_desc": "Laboratory-confirmed hyperkalemia (serum/blood potassium 5.5-12.0 mmol/L, no unit or inpatient-visit filter) on days 1-30 after admission",
       "named_score": "SCREAM Hyperkalemia Susceptibility Score (Bandak 2017) / CKD Hyperkalemia Model (Sharma 2020) / Inpatient DDI Hyperkalemia (Eschmann 2017)",
       "primary_pmid": "28724651",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "69,426 predominantly ambulatory new users of ACE-I or ARB therapy (2007-2010; validated in 19,524 Geisinger US patients) in Stockholm (SCREAM) with baseline Cr and K within 1 year (excl. 1-year deaths), predicting 1-year hyperkalemia (K >5.0 and >5.5 mmol/L).",
+      "paper_deviations": "Care setting and exposure changed from predominantly outpatient new ACE-I/ARB initiators with documented baseline creatinine and potassium (SCREAM Sweden 2007-2010) to all adult inpatient/ER-to-inpatient admissions (#95004) regardless of RAS-blocker use or baseline lab availability (general inpatient EHR benchmark); Outcome horizon shortened from 1 year to 30 days (TAR [1, 30]) without excluding patients who die during follow-up (Bandak 2017 excluded 926 patients who died within 1 year); Prior-outcome removal (removePriorOutcome=TRUE) excludes anyone with prior or admission day-0 K 5.5-12.0 mmol/L (whereas Bandak 2017 retained patients with elevated baseline K as a predictor), and outcome #95040 uses inclusive threshold 5.5-12.0 without unit filtering vs strictly >5.5 mmol/L.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=174,295, events=10,671 (6.12%), Yr AUC=0.526"
     },
     {
@@ -2070,13 +2268,16 @@
       "outcome_provenance": "Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Hospitalized adult patients (>=18y) without baseline ESKD/chronic dialysis or admission serum creatinine >=3.0 mg/dL",
-      "outcome_desc": "Hospital-acquired acute kidney injury within 14 days (KDIGO Cr rise >=0.3 mg/dL in 48h or >=1.5x baseline, or PhenotypeLibrary #362)",
+      "target_desc": "Hospitalized adult patients (>=18y; all inpatient or ER-to-inpatient visits) without any prior or admission day-0 lab-defined KDIGO AKI event (no baseline ESKD, dialysis, or admission creatinine >=3.0 mg/dL exclusion in cohort SQL)",
+      "outcome_desc": "Laboratory-defined KDIGO Stage >=1 acute kidney injury (serum/blood creatinine rise >=0.3 mg/dL within 1-2 calendar days or >=1.5x within 1-7 calendar days; any setting, no unit filter) on days 1-14 after admission",
       "named_score": "Churpek/Koyner Multicenter Inpatient AKI GBM (2018/2020) / Toma\u0161ev DeepMind AKI (2019) / OMOP DRN AKI (Heo 2024)",
       "primary_pmid": "32780123",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "495,971 adult (>=18y) hospital admissions with serum creatinine across 3 US health systems (UC, LUMC, NUS; 2006-2017), excluding initial SCr >=3.0 mg/dL, prior CKD stage >=4, and KRT within 48h, predicting KDIGO stage >=2 AKI within rolling 48-hour windows.",
+      "paper_deviations": "Target (#95004) omits all of Churpek/Koyner 2020's renal eligibility filters\u2014does not require an admission SCr measurement and does not exclude initial SCr >=3.0 mg/dL, prior CKD stage >=4, ESKD, or KRT within 48h (reuses generic adult inpatient cohort #95004); Outcome broadened from KDIGO Stage >=2 AKI (SCr doubling) to any-stage KDIGO Stage >=1 AKI (rise >=0.3 mg/dL in 1-2 calendar days or >=1.5x in 1-7 calendar days, #95018) to evaluate all-stage AKI incidence; Prediction framing changed from rolling 48-hour real-time prediction throughout hospitalization to a fixed admission-anchored 14-day horizon (TAR [1, 14]) with removePriorOutcome=TRUE excluding patients with any historical prior lab-AKI event; Single-center EHR vs 3-health-system multicenter validation (2006-2017).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,147, events=29,670 (16.11%), Yr AUC=0.519"
     },
     {
@@ -2101,13 +2302,16 @@
       "outcome_provenance": "Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) undergoing major inpatient non-cardiac or gastrointestinal surgery (without baseline ESKD/dialysis)",
-      "outcome_desc": "Postoperative acute kidney injury within 30 days (KDIGO Cr rise >=0.3 mg/dL or >=1.5x preoperative baseline, or PhenotypeLibrary #362)",
+      "target_desc": "Adults (>=18y) undergoing major inpatient surgical procedures (first qualifying ICD10PCS/ICD9Proc procedure per stay across surgical specialties including cardiac, neurosurgical, orthopedic, and GI; no baseline ESKD/dialysis exclusion; excludes prior or day-0 lab-AKI via prior-outcome removal)",
+      "outcome_desc": "Laboratory-defined KDIGO Stage >=1 acute kidney injury (serum/blood creatinine rise >=0.3 mg/dL within 1-2 calendar days or >=1.5x within 1-7 calendar days; any setting, no unit filter) on days 1-30 after first qualifying surgery",
       "named_score": "OAKS Prognostic Model (STARSurg/EuroSurg 2022)",
       "primary_pmid": "35179188",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Adults (>=18y) undergoing major GI/colorectal/abdominal surgery validating OAKS in IMAGINE (elective colorectal, n=5,106, 2018) and Tayside (major abdominal, n=719, 2011-2015; excl. prior transplant/dialysis/missing Cr), predicting 7-day postoperative KDIGO AKI.",
+      "paper_deviations": "Surgical scope broadened from major gastrointestinal/colorectal/abdominal surgery (STARSurg/EuroSurg 2022 OAKS validation) to all major inpatient surgeries across specialties\u2014including cardiac (%bypass%, %replacement%), neurosurgical (%craniotomy%), orthopedic, thoracic, urologic, and gynecologic\u2014via shared keyword-based cohort #95017; Omits OAKS renal exclusions for prior kidney transplant, preoperative dialysis/RRT, baseline ESKD, and missing preoperative baseline creatinine (no renal exclusion in #95017 SQL); Outcome horizon extended from 7-day postoperative AKI (anchored to lowest preoperative SCr and including unplanned KRT) to 30-day lab-only KDIGO AKI (TAR [1, 30], rolling 1-2d/1-7d creatinine lookback #95018 without unplanned KRT, and removePriorOutcome=TRUE excluding anyone with any historical prior lab-AKI); Single-center US EHR vs international multicenter IMAGINE and regional UK Tayside cohorts.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=40,011, events=9,794 (24.48%), Yr AUC=0.526"
     },
     {
@@ -2133,12 +2337,15 @@
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
       "target_desc": "Hospitalized adults developing lab-defined KDIGO Acute Kidney Injury (first KDIGO Cr rise day per inpatient stay)",
-      "outcome_desc": "All-cause 90-day mortality (direct cdm.death)",
+      "outcome_desc": "All-cause mortality on days 1-90 after first lab-defined KDIGO AKI day (excluding day-0 deaths; via OMOP death table)",
       "named_score": "KDIGO AKI / MAKE Prognostic ML Models (Ding 2026 Front Med; James 2017 JAMA)",
       "primary_pmid": "43065402",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "1,574 critically ill adult (>=18y) ICU patients with acute pancreatitis across MIMIC-IV (2008-2022), eICU-CRD, and AHSWMU (first ICU stay >=24h; excl. ESKD, transplant, prior RRT), predicting MAKE30 (death, new RRT, or SCr >=200% baseline) at discharge or 30d.",
+      "paper_deviations": "Target population completely broadened from critically ill ICU patients with acute pancreatitis (Ding 2026: first ICU stay >=24h, excluding ESKD/transplant/prior RRT) to all hospitalized patients developing lab-defined KDIGO Stage >=1 AKI of any etiology across ward or ICU stays (#95041, indexed on first inpatient KDIGO creatinine-rise day, without ESKD/prior-RRT/ICU-LOS exclusions); Outcome changed from MAKE30 composite (death, new RRT, or persistent renal dysfunction >=200% baseline SCr) at hospital discharge or 30 days (whichever first) to 90-day all-cause mortality (TAR [1, 90] via OMOP death, excluding day-0 deaths on the AKI onset day due to riskWindowStart=1 + removePriorOutcome=TRUE); Uses observed rolling 1-7 day prior creatinine rather than 12-month median / Z\u00e1vada-equation imputed baseline SCr, and single-database task vs 3-cohort multicenter study.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=48,642, events=8,886 (18.27%), Yr AUC=0.528"
     },
     {
@@ -2163,13 +2370,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Hospitalized adult patients (>=18y) with diabetes mellitus or receiving inpatient insulin therapy (without hypoglycemia on admission day 0)",
-      "outcome_desc": "Laboratory or point-of-care confirmed inpatient hypoglycemia (blood glucose <70 mg/dL [<=3.9 mmol/L]) within 14 days",
+      "target_desc": "Hospitalized adult patients (>=18y; inpatient or ER-to-inpatient stay) receiving inpatient insulin therapy (indexed on first insulin exposure date per stay; excluding patients with any prior or index-day hypoglycemia)",
+      "outcome_desc": "Laboratory or point-of-care confirmed hypoglycemia (blood/serum/capillary glucose 10-69.99 mg/dL; no unit or inpatient-visit filter) on days 1-14 after first inpatient insulin exposure",
       "named_score": "Johns Hopkins Inpatient Iatrogenic Hypoglycemia ML (Mathioudakis 2021) / HyDHo Score (Di Salvo 2024) / EHRSHOT",
       "primary_pmid": "33416883",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "54,978 adult (>=18y) admissions across 5 Johns Hopkins hospitals (2014-2018) with >=4 BG checks and >=1 U subcutaneous insulin (excl. LOS <24h, IV insulin, pumps, missing weight), predicting iatrogenic hypoglycemia (<=70 mg/dL) in rolling 24h windows.",
+      "paper_deviations": "Target (#95036) includes all inpatient insulin exposures (including IV insulin and insulin pumps) without requiring >=4 BG measurements, LOS >=24h, or recorded weight, indexed on first inpatient insulin date per stay rather than rolling BG timestamps; Prediction framing changed from rolling 24-hour prediction after each BG measurement to a fixed 14-day horizon after first inpatient insulin exposure (TAR [1, 14]), with removePriorOutcome=TRUE excluding patients with any prior or index-day hypoglycemia (whereas Mathioudakis 2021 retained prior hypoglycemia as a top predictor); Outcome (#95037) captures any glucose 10-69.99 (strictly <70 mg/dL, omitting =70 mg/dL and dropping mmol/L values <10, with no inpatient restriction or pharmacologic insulin/secretagogue timing window) rather than iatrogenic hypoglycemia <=70 mg/dL within active insulin/sulfonylurea/meglitinide duration; Single-center EHR vs 5-hospital Johns Hopkins cohort (2014-2018).",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=66,085, events=6,319 (9.56%), Yr AUC=0.523"
     },
     {
@@ -2194,13 +2404,16 @@
       "outcome_provenance": "Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult ICU patients (>=18y) without baseline ESKD/chronic dialysis or KDIGO Stage 2-3 AKI already present at ICU admission",
-      "outcome_desc": "KDIGO Stage 2-3 acute kidney injury (>=2.0x baseline serum creatinine, Cr >=4.0 mg/dL, or acute RRT initiation) within 7 days",
+      "target_desc": "Adult ICU admissions (>=18y; OMOP visit_detail intensive care 32037; no baseline ESKD/dialysis or admission-AKI exclusion)",
+      "outcome_desc": "Laboratory-defined KDIGO Stage 2-3 creatinine doubling (serum/blood creatinine >=2.0x prior 1-7 calendar-day minimum; no unit filter) on days 1-7 after ICU admission (does not include Cr >=4.0 mg/dL or acute RRT criteria)",
       "named_score": "Malhotra ICU AKI Risk Score (2017) / Zappal\u00e0 Persistent ICU AKI Stage 3 ML (2024)",
       "primary_pmid": "28402551",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Multicenter prospective cohort of adult (>=18y) ICU patients (573 dev, 144 test, 1,300 external validation; excl. CKD stage 5/ESRD, chronic hemodialysis, and AKI present at ICU screening within 48h) with daily SCr, predicting 7-day any-stage KDIGO AKI.",
+      "paper_deviations": "Target (#96512) includes all ICU stays (visit_detail_concept_id=32037) with removePriorOutcome=FALSE, omitting Malhotra 2017's exclusions for baseline ESKD/CKD stage 5, chronic hemodialysis, and AKI already present at ICU admission/screening, and indexing at ICU admission day 0 rather than within-48h screening; Outcome (#95035) narrowed from any-stage KDIGO AKI (Stage 1-3: >=0.3 mg/dL in 48h or >=1.5x in 7d) to strictly KDIGO Stage 2-3 creatinine doubling (max_cr >= 2.0 * min_cr across 1-7 prior calendar days) to target severe ICU AKI; Retrospective single-center EHR ICU stays without mandatory daily creatinine surveillance vs multicenter prospective ICU cohorts.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=64,954, events=5,870 (9.04%), Yr AUC=0.530"
     },
     {
@@ -2225,13 +2438,16 @@
       "outcome_provenance": "Hospital/ICU Pure Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "ICU admissions without prior dialysis or ESRD (visit_detail 32037 excluding baseline ESRD/RRT)",
-      "outcome_desc": "Acute renal replacement therapy initiation within 14 days (CRRT 37018292, hemodialysis 4120120, dialysis catheter/procedure)",
+      "target_desc": "Adult ICU admissions (>=18y; OMOP visit_detail intensive care 32037) without prior/admission ESRD or CKD stage 5 (SNOMED 193782, 443611 descendants) and without prior or day-0 dialysis/RRT procedures",
+      "outcome_desc": "Acute renal replacement therapy or dialysis catheter/procedure initiation (exact SNOMED concepts without descendants: CRRT 37018292, hemodialysis 4120120, dialysis procedure 4032243, or dialysis catheter/cannula insertion 4267880/4289454) on days 1-14 after ICU admission",
       "named_score": "ICU RRT Early Warning ML System (Mamandipoor 2026 Anesth Analg; Koyner 2018 Crit Care Med)",
       "primary_pmid": "43063976",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Adult (>=18y) ICU admissions in MIMIC-III, MIMIC-IV, and eICU (plus 2020-2022 COVID-19 and 8 held-out eICU hospitals; excl. ESRD/chronic dialysis, transplant, very short stays), predicting RRT need after first 12h in ICU and dynamically within next 24h.",
+      "paper_deviations": "Prediction framing simplified from Mamandipoor 2026's 12-hour post-ICU-admission screening model and real-time 24-hour dynamic rolling prediction (using hourly time-series inputs) to a fixed ICU-admission-day-0 anchored 14-day horizon (TAR [1, 14], excluding day-0 RRT via removePriorOutcome=TRUE) for standard OMOP PLP compatibility; Target (#95038) omits Mamandipoor 2026's minimum ICU length-of-stay (4h/12h) and kidney-transplant exclusions (while retaining ESRD/CKD stage 5 exclusion via SNOMED 193782/443611 and prior/day-0 RRT removal via removePriorOutcome=TRUE); Outcome (#95039) uses 5 exact SNOMED procedure concepts without descendants (including dialysis catheter insertion) vs ICU flowsheet/procedure RRT initiation across MIMIC-III, MIMIC-IV, and eICU.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=61,955, events=1,265 (2.04%), Yr AUC=0.530"
     },
     {
@@ -2256,13 +2472,16 @@
       "outcome_provenance": "Direct OMOP Death Table OHDSI SQL + Circe Reference JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
-      "target_desc": "Adult patients (>=18y) hospitalized with liver cirrhosis or advanced chronic liver disease",
-      "outcome_desc": "90-day all-cause mortality (in-hospital and post-discharge via linked state death records)",
+      "target_desc": "Adult patients (>=18y) hospitalized (inpatient or ER-to-inpatient stay) with any liver cirrhosis diagnosis (SNOMED 4064161, 196463, 46269816 + descendants)",
+      "outcome_desc": "All-cause 90-day mortality (days 0-90 from admission via OMOP death table)",
       "named_score": "MELD Score (Kamath 2001) / CLIF-C ACLF Score (Jalan 2014)",
       "primary_pmid": "11172350",
       "min_age": 18,
       "max_age": null,
-      "sex": "",
+      "sex": "na",
+      "paper_alignment": "adapted",
+      "paper_population": "Four independent cirrhosis cohorts validating MELD (Kamath 2001): Mayo Clinic patients hospitalized for hepatic decompensation, ambulatory noncholestatic cirrhosis, PBC, and 1980s historical cirrhosis (with baseline bilirubin, Cr, INR), predicting 3-month mortality.",
+      "paper_deviations": "Target (#95020) includes all inpatient/ER-to-inpatient stays with any coded liver cirrhosis diagnosis (both compensated and decompensated, any primary reason for admission, without requiring baseline bilirubin/creatinine/INR laboratories) rather than patients admitted specifically for hepatic decompensation with complete MELD labs (or ambulatory/PBC/1980s cohorts in Kamath 2001); Single-center adult EHR cohort (minAge=18, 0-day washout, no liver-transplant censoring) vs Mayo Clinic specialty hepatology cohorts.",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=7,580, events=1,608 (21.21%), Yr AUC=0.543"
     },
     {
@@ -2297,6 +2516,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=16,146, median rate=0.70%, median Site+Yr AUC=0.622"
     },
     {
@@ -2331,6 +2553,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=231,344, median rate=8.71%, median Site+Yr AUC=0.569"
     },
     {
@@ -2365,6 +2590,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=2,290, median rate=0.44%, median Site+Yr AUC=0.556"
     },
     {
@@ -2401,6 +2629,9 @@
       "min_age": 12,
       "max_age": 55,
       "sex": "female",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=32,947, median rate=0.23%, median Site+Yr AUC=0.556"
     },
     {
@@ -2438,6 +2669,9 @@
       "min_age": 0,
       "max_age": 5,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=132,772, median rate=21.24%, median Site+Yr AUC=0.545"
     },
     {
@@ -2475,6 +2709,9 @@
       "min_age": 15,
       "max_age": 64,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=146,438, median rate=2.49%, median Site+Yr AUC=0.578"
     },
     {
@@ -2512,6 +2749,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,009,925, median rate=11.63%, median Site+Yr AUC=0.570"
     },
     {
@@ -2549,6 +2789,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,720,152, median rate=7.01%, median Site+Yr AUC=0.576"
     },
     {
@@ -2586,6 +2829,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=747,097, median rate=1.28%, median Site+Yr AUC=0.582"
     },
     {
@@ -2623,6 +2869,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=293,188, median rate=7.98%, median Site+Yr AUC=0.550"
     },
     {
@@ -2660,6 +2909,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=184,525, median rate=12.11%, median Site+Yr AUC=0.531"
     },
     {
@@ -2697,6 +2949,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=693,808, median rate=12.26%, median Site+Yr AUC=0.572"
     },
     {
@@ -2734,6 +2989,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=26,077, median rate=3.83%, median Site+Yr AUC=0.602"
     },
     {
@@ -2770,6 +3028,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=4,110,240, median rate=44.97%, median Site+Yr AUC=0.545"
     },
     {
@@ -2807,6 +3068,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,864,060, median rate=5.24%, median Site+Yr AUC=0.528"
     },
     {
@@ -2844,6 +3108,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=74,235, median rate=0.26%, median Site+Yr AUC=0.583"
     },
     {
@@ -2881,6 +3148,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=127,436, median rate=0.43%, median Site+Yr AUC=0.568"
     },
     {
@@ -2918,6 +3188,9 @@
       "min_age": 40,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=918,689, median rate=1.33%, median Site+Yr AUC=0.594"
     },
     {
@@ -2955,6 +3228,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=20,669, median rate=2.92%, median Site+Yr AUC=0.591"
     },
     {
@@ -2992,6 +3268,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=30,104, median rate=6.21%, median Site+Yr AUC=0.552"
     },
     {
@@ -3028,6 +3307,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=45,753, median rate=1.42%, median Site+Yr AUC=0.555"
     },
     {
@@ -3065,6 +3347,9 @@
       "min_age": 50,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,609,190, median rate=14.71%, median Site+Yr AUC=0.547"
     },
     {
@@ -3102,6 +3387,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=354,089, median rate=19.74%, median Site+Yr AUC=0.555"
     },
     {
@@ -3139,6 +3427,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=90,711, median rate=6.89%, median Site+Yr AUC=0.546"
     },
     {
@@ -3176,6 +3467,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=640,848, median rate=11.57%, median Site+Yr AUC=0.537"
     },
     {
@@ -3213,6 +3507,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=6,558, median rate=3.53%, median Site+Yr AUC=0.569"
     },
     {
@@ -3250,6 +3547,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=8,879, median rate=4.09%, median Site+Yr AUC=0.563"
     },
     {
@@ -3286,6 +3586,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=57,690, median rate=14.07%, median Site+Yr AUC=0.543"
     },
     {
@@ -3323,6 +3626,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,187, median rate=7.64%, median Site+Yr AUC=0.539"
     },
     {
@@ -3360,6 +3666,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=17,407, median rate=2.78%, median Site+Yr AUC=0.597"
     },
     {
@@ -3399,6 +3708,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,272,489, median rate=6.62%, median Site+Yr AUC=0.542"
     },
     {
@@ -3436,6 +3748,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=104,648, median rate=0.07%, median Site+Yr AUC=0.570"
     },
     {
@@ -3473,6 +3788,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=7,583,835, median rate=18.93%, median Site+Yr AUC=0.525"
     },
     {
@@ -3510,6 +3828,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=495,515, median rate=32.05%, median Site+Yr AUC=0.535"
     },
     {
@@ -3547,6 +3868,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=298,346, median rate=2.86%, median Site+Yr AUC=0.587"
     },
     {
@@ -3584,6 +3908,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,312,345, median rate=7.57%, median Site+Yr AUC=0.551"
     },
     {
@@ -3621,6 +3948,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,119,390, median rate=7.39%, median Site+Yr AUC=0.575"
     },
     {
@@ -3658,6 +3988,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=97,324, median rate=0.32%, median Site+Yr AUC=0.589"
     },
     {
@@ -3695,6 +4028,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=160,843, median rate=1.23%, median Site+Yr AUC=0.578"
     },
     {
@@ -3732,6 +4068,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=94,830, median rate=1.60%, median Site+Yr AUC=0.543"
     },
     {
@@ -3769,6 +4108,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=355,157, median rate=12.37%, median Site+Yr AUC=0.538"
     },
     {
@@ -3806,6 +4148,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=25,266, median rate=7.39%, median Site+Yr AUC=0.582"
     },
     {
@@ -3840,6 +4185,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=3,828, median rate=1.76%, median Site+Yr AUC=0.558"
     },
     {
@@ -3877,6 +4225,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,579, median rate=1.45%, median Site+Yr AUC=0.548"
     },
     {
@@ -3913,6 +4264,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=879,311, median rate=7.35%, median Site+Yr AUC=0.582"
     },
     {
@@ -3947,6 +4301,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=63,688, median rate=2.38%, median Site+Yr AUC=0.611"
     },
     {
@@ -3983,6 +4340,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=25,955, median rate=12.00%, median Site+Yr AUC=0.604"
     },
     {
@@ -4019,6 +4379,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=142,293, median rate=3.27%, median Site+Yr AUC=0.559"
     },
     {
@@ -4055,6 +4418,9 @@
       "min_age": 65,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=353,633, median rate=24.49%, median Site+Yr AUC=0.600"
     },
     {
@@ -4091,6 +4457,9 @@
       "min_age": 65,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=124,951, median rate=18.42%, median Site+Yr AUC=0.584"
     },
     {
@@ -4127,6 +4496,9 @@
       "min_age": 65,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=127,231, median rate=13.95%, median Site+Yr AUC=0.542"
     },
     {
@@ -4163,6 +4535,9 @@
       "min_age": 18,
       "max_age": 50,
       "sex": "female",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=64,169, median rate=4.78%, median Site+Yr AUC=0.576"
     },
     {
@@ -4199,6 +4574,9 @@
       "min_age": 12,
       "max_age": 55,
       "sex": "female",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=581,627, median rate=4.04%, median Site+Yr AUC=0.582"
     },
     {
@@ -4229,6 +4607,9 @@
       "min_age": null,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) \u2014 pending 6-DB confirmation"
     },
     {
@@ -4266,6 +4647,9 @@
       "min_age": null,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=11,322, median rate=18.48%, median Site+Yr AUC=0.547"
     },
     {
@@ -4302,6 +4686,9 @@
       "min_age": 5,
       "max_age": 17,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=458,378, median rate=4.33%, median Site+Yr AUC=0.589"
     },
     {
@@ -4340,6 +4727,9 @@
       "min_age": 0,
       "max_age": 3,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=504,022, median rate=18.85%, median Site+Yr AUC=0.582"
     },
     {
@@ -4376,6 +4766,9 @@
       "min_age": 12,
       "max_age": 35,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=268,605, median rate=3.45%, median Site+Yr AUC=0.585"
     },
     {
@@ -4413,6 +4806,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,995, median rate=8.30%, median Site+Yr AUC=0.568"
     },
     {
@@ -4443,6 +4839,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4480,6 +4879,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=174,933, median rate=23.73%, median Site+Yr AUC=0.535"
     },
     {
@@ -4517,6 +4919,9 @@
       "min_age": 40,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=250,548, median rate=4.46%, median Site+Yr AUC=0.568"
     },
     {
@@ -4547,6 +4952,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) + TAR 15..365d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4584,6 +4992,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=215,109, median rate=4.68%, median Site+Yr AUC=0.550"
     },
     {
@@ -4621,6 +5032,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,293,480, median rate=15.13%, median Site+Yr AUC=0.557"
     },
     {
@@ -4658,6 +5072,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=671,571, median rate=5.28%, median Site+Yr AUC=0.578"
     },
     {
@@ -4695,6 +5112,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=56,593, median rate=0.66%, median Site+Yr AUC=0.530"
     },
     {
@@ -4732,6 +5152,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=235,430, median rate=2.08%, median Site+Yr AUC=0.598"
     },
     {
@@ -4769,6 +5192,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=202,155, median rate=6.42%, median Site+Yr AUC=0.541"
     },
     {
@@ -4804,6 +5230,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=64,157, median rate=0.27%, median Site+Yr AUC=0.570 \u00b7 Note: 4/6 PASS_V3 (clinically expected week-1 acute ACEi angioedema)"
     },
     {
@@ -4841,6 +5270,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=351,326, median rate=0.49%, median Site+Yr AUC=0.585"
     },
     {
@@ -4878,6 +5310,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=253,316, median rate=0.34%, median Site+Yr AUC=0.538"
     },
     {
@@ -4915,6 +5350,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=84,945, median rate=0.19%, median Site+Yr AUC=0.568"
     },
     {
@@ -4952,6 +5390,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=170,510, median rate=1.38%, median Site+Yr AUC=0.551"
     },
     {
@@ -4989,6 +5430,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=27,628, median rate=1.10%, median Site+Yr AUC=0.606"
     },
     {
@@ -5025,6 +5469,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=442,435, median rate=1.35%, median Site+Yr AUC=0.569 \u00b7 Note: 5/6 PASS_V3 (HEALTHVERITY syAUC 0.703, +0.003 over 0.70)"
     },
     {
@@ -5064,6 +5511,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,305,647, median rate=10.68%, median Site+Yr AUC=0.613"
     },
     {
@@ -5100,6 +5550,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=8,382, median rate=0.81%, median Site+Yr AUC=0.545"
     },
     {
@@ -5137,6 +5590,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=587,488, median rate=14.89%, median Site+Yr AUC=0.563"
     },
     {
@@ -5167,6 +5623,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
@@ -5204,6 +5663,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "female",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=123,351, median rate=11.12%, median Site+Yr AUC=0.559"
     },
     {
@@ -5241,6 +5703,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "female",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,776, median rate=3.92%, median Site+Yr AUC=0.563"
     },
     {
@@ -5278,6 +5743,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=18,570, median rate=18.63%, median Site+Yr AUC=0.552"
     },
     {
@@ -5308,6 +5776,9 @@
       "min_age": 40,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d \u2014 pending 6-DB confirmation"
     },
     {
@@ -5345,6 +5816,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=64,474, median rate=12.86%, median Site+Yr AUC=0.544"
     },
     {
@@ -5375,6 +5849,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) \u2014 pending 6-DB confirmation"
     },
     {
@@ -5412,6 +5889,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=36,716, median rate=28.99%, median Site+Yr AUC=0.549"
     },
     {
@@ -5449,6 +5929,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "male",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=63,601, median rate=10.87%, median Site+Yr AUC=0.574"
     },
     {
@@ -5486,6 +5969,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "male",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,054, median rate=6.65%, median Site+Yr AUC=0.578"
     },
     {
@@ -5523,6 +6009,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=28,919, median rate=0.95%, median Site+Yr AUC=0.659"
     },
     {
@@ -5553,6 +6042,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
@@ -5590,6 +6082,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=207,638, median rate=9.65%, median Site+Yr AUC=0.556"
     },
     {
@@ -5627,6 +6122,9 @@
       "min_age": 40,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,301,772, median rate=11.49%, median Site+Yr AUC=0.556"
     },
     {
@@ -5664,6 +6162,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=761,059, median rate=4.39%, median Site+Yr AUC=0.603"
     },
     {
@@ -5694,6 +6195,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam) \u2014 pending 6-DB confirmation"
     },
     {
@@ -5730,6 +6234,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=59,478, median rate=3.63%, median Site+Yr AUC=0.574"
     },
     {
@@ -5767,6 +6274,9 @@
       "min_age": 18,
       "max_age": null,
       "sex": "",
+      "paper_alignment": "",
+      "paper_population": "",
+      "paper_deviations": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=14,472, median rate=0.42%, median Site+Yr AUC=0.678"
     }
   ]

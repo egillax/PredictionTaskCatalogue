@@ -147,9 +147,38 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
                         t_coh.sql.lower(),
                         f"Missing year_of_birth check in SQL for {wave}/{t.task_id} (#{t.target_id})",
                     )
+                    # Guard against v0.9.0 DELETE-clause injection bug
+                    first_stmt = t_coh.sql.split(";")[0].lower()
+                    if "delete from" in first_stmt:
+                        self.assertNotIn(
+                            "year_of_birth",
+                            first_stmt,
+                            f"Invalid year_of_birth inside DELETE statement for #{t.target_id}",
+                        )
+                    # Guard against Circe AdditionalCriteria.Type == 'ANY' OR-bug with Age
+                    ac = t_coh.json.get("AdditionalCriteria")
+                    if isinstance(ac, dict) and ac.get("Type") == "ANY":
+                        demos = ac.get("DemographicCriteriaList") or []
+                        has_ac_age = any(isinstance(d, dict) and "Age" in d for d in demos)
+                        n_other = len(ac.get("CriteriaList") or []) + len(ac.get("Groups") or [])
+                        self.assertFalse(
+                            has_ac_age and n_other > 0,
+                            f"AdditionalCriteria.Type=='ANY' turns Age into OR in #{t.target_id}",
+                        )
                 # Only all-ages sickle cell tasks may omit min_age/max_age
                 if t.min_age is None and t.max_age is None:
                     self.assertIn("scd", t.task_id)
+                # Every task with a cited primary_pmid must document paper population & deviations
+                if t.primary_pmid:
+                    self.assertIn(t.paper_alignment, {"aligned", "adapted"})
+                    self.assertTrue(
+                        len(t.paper_population) >= 20,
+                        f"Missing paper_population for {t.task_id}",
+                    )
+                    self.assertTrue(
+                        len(t.paper_deviations) >= 20,
+                        f"Missing paper_deviations for {t.task_id}",
+                    )
 
     def test_consistent_errors_and_close_match_hints(self):
         with self.assertRaises(KeyError) as cm1:
