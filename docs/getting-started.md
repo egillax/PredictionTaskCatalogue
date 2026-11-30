@@ -83,7 +83,7 @@
 === "CLI"
 
     ```bash
-    ptc-catalogue tasks --setting general_practice --top 5
+    ptc tasks --setting general_practice --top 5
     ```
 
     Expected output:

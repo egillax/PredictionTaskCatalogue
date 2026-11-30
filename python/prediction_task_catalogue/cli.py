@@ -1,4 +1,4 @@
-"""Command-line interface for PredictionTaskCatalogue (`ptc-catalogue`)."""
+"""Command-line interface for PredictionTaskCatalogue (`ptc`)."""
 
 from __future__ import annotations
 
@@ -19,9 +19,9 @@ from .catalogue import (
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    """Entry point for the `ptc-catalogue` command-line interface."""
+    """Entry point for the `ptc` command-line interface."""
     parser = argparse.ArgumentParser(
-        prog="ptc-catalogue",
+        prog="ptc",
         description="Browse and export OMOP CDM prediction tasks and OHDSI cohort JSON/SQL files.",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")

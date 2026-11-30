@@ -74,10 +74,10 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 === "CLI"
 
     ```bash
-    ptc-catalogue settings
-    ptc-catalogue tasks --setting general_practice --top 5
-    ptc-catalogue show af_to_mortality_1y
-    ptc-catalogue export --tasks af_to_mortality_1y --out ./my_cohorts
+    ptc settings
+    ptc tasks --setting general_practice --top 5
+    ptc show af_to_mortality_1y
+    ptc export --tasks af_to_mortality_1y --out ./my_cohorts
     ```
 
 === "R (Companion API)"

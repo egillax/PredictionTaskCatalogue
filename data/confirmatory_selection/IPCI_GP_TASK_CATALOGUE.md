@@ -32,7 +32,7 @@ target_sql  = target_cohort.sql    # parameterized OHDSI SQL
 # 3. Or export JSON + SQL files + CSV manifests to a local directory in one line
 ptc.export_cohorts("./gp_task1", setting="general_practice", only_tasks=["af_to_mortality_1y"])
 ```
-*CLI included:* `ptc-catalogue settings` · `ptc-catalogue tasks --setting general_practice --top 10` · `ptc-catalogue show af_to_mortality_1y` · `ptc-catalogue export --setting general_practice --tasks af_to_mortality_1y --out ./out`
+*CLI included:* `ptc settings` · `ptc tasks --setting general_practice --top 10` · `ptc show af_to_mortality_1y` · `ptc export --setting general_practice --tasks af_to_mortality_1y --out ./out`
 
 ### R API (companion `CohortGenerator` / `PatientLevelPrediction`-ready API)
 ```r

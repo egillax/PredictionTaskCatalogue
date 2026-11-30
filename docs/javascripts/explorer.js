@@ -90,8 +90,8 @@
           `target, outcome = ptc.get_task_cohorts("${t.task_id}")\n` +
           `ptc.export_cohorts("./${t.task_id}", only_tasks=["${t.task_id}"])`,
         cli:
-          `ptc-catalogue show ${t.task_id}\n` +
-          `ptc-catalogue export --tasks ${t.task_id} --out ./${t.task_id}`,
+          `ptc show ${t.task_id}\n` +
+          `ptc export --tasks ${t.task_id} --out ./${t.task_id}`,
         r:
           `library(PredictionTaskCatalogue)\n\n` +
           `task    <- getCatalogueTasks(wave = "${t.wave}", onlyTasks = "${t.task_id}")\n` +

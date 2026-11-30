@@ -25,13 +25,16 @@ Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-da
 
 ## Start Here: Top 5 Flagship Hospital & ICU Tasks
 
-| Rank | Task ID | Cohorts (`T → O`) | TAR (d) | MIMIC Events | Yr AUC | Clinical Focus |
+| Rank | Task ID | Cohorts (`T → O`) | TAR (d) | MIMIC Events | Yr AUC | Reference Paper / Score |
 |:---:|---|---|---:|---:|---:|---|
-| **#1** | [`mimic_ed_to_revisit_or_admit_30d`](../explorer.md?task=mimic_ed_to_revisit_or_admit_30d) | `95027 → 95028` | `1..30` | 18,852 | 0.522 | Maine HIE 30-day ED Revisit Model (Hao 2014) / Multi-ED Return Visit Admission ML (Zhang 2024) |
-| **#2** | [`mimic_admit_to_prolonged_los_7d`](../explorer.md?task=mimic_admit_to_prolonged_los_7d) | `95004 → 95031` | `0..7` | 37,576 | 0.519 | Rajkomar 2018 EHR Benchmark / OMOP LoS>=7d (Lee 2024) / Harutyunyan MIMIC & EHRSHOT |
-| **#3** | [`mimic_discharge_to_readmit_30d`](../explorer.md?task=mimic_discharge_to_readmit_30d) | `95025 → 95002` | `1..30` | 21,108 | 0.514 | OHDSI OMOP 30-day Readmission (Ryu 2021) / HOSPITAL Score (Donzé 2016) / LACE Index (van Walraven 2010) |
-| **#4** | [`mimic_nephrotoxin_to_aki_30d`](../explorer.md?task=mimic_nephrotoxin_to_aki_30d) | `95019 → 95018` | `1..30` | 22,727 | 0.522 | Multicenter OMOP DRN Nephrotoxic Drug AKI Study (IMV-LSTM) |
-| **#5** | [`mimic_admit_to_icu_transfer_7d`](../explorer.md?task=mimic_admit_to_icu_transfer_7d) | `95011 → 95012` | `1..7` | 17,223 | 0.526 | eCART (Churpek 2014) / NEWS (Smith 2013) |
+| **#1** | [`mimic_ed_to_revisit_or_admit_30d`](../explorer.md?task=mimic_ed_to_revisit_or_admit_30d) | `95027 → 95028` | `1..30` | 18,852 | 0.522 | [PMID 25393305](https://pubmed.ncbi.nlm.nih.gov/25393305/) — Maine HIE 30-day ED Revisit Model (Hao 2014) / Multi-ED Return Visit Admission ML (Zhang 2024) |
+| **#2** | [`mimic_admit_to_prolonged_los_7d`](../explorer.md?task=mimic_admit_to_prolonged_los_7d) | `95004 → 95031` | `0..7` | 37,576 | 0.519 | [PMID 31304302](https://pubmed.ncbi.nlm.nih.gov/31304302/) — Rajkomar 2018 EHR Benchmark / OMOP LoS>=7d (Lee 2024) / Harutyunyan MIMIC & EHRSHOT |
+| **#3** | [`mimic_discharge_to_readmit_30d`](../explorer.md?task=mimic_discharge_to_readmit_30d) | `95025 → 95002` | `1..30` | 21,108 | 0.514 | [PMID 34583416](https://pubmed.ncbi.nlm.nih.gov/34583416/) — OHDSI OMOP 30-day Readmission (Ryu 2021) / HOSPITAL Score (Donzé 2016) / LACE Index (van Walraven 2010) |
+| **#4** | [`mimic_nephrotoxin_to_aki_30d`](../explorer.md?task=mimic_nephrotoxin_to_aki_30d) | `95019 → 95018` | `1..30` | 22,727 | 0.522 | [PMID 39039992](https://pubmed.ncbi.nlm.nih.gov/39039992/) — Multicenter OMOP DRN Nephrotoxic Drug AKI Study (IMV-LSTM) |
+| **#5** | [`mimic_admit_to_icu_transfer_7d`](../explorer.md?task=mimic_admit_to_icu_transfer_7d) | `95011 → 95012` | `1..7` | 17,223 | 0.526 | [PMID 25089847](https://pubmed.ncbi.nlm.nih.gov/25089847/) — eCART (Churpek 2014) / NEWS (Smith 2013) |
+
+!!! info "Why do we report Calendar-Year AUC (`Yr AUC`)?"
+    Because MIMIC-IV comes from a single health system with shifted anchor years, we fit a 5-fold CV baseline using **only anchor year** (`Yr AUC`) to confirm that coding-era or database-drift artifacts do not trivially predict outcomes (all 38 tasks sit cleanly at `0.51–0.55`, near random chance `0.50`). See [Methodology & QA](../methodology.md).
 
 ---
 

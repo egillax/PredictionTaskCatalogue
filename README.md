@@ -49,10 +49,10 @@ ptc.export_cohorts("./my_cohorts", only_tasks=["af_to_mortality_1y"])
 CLI:
 
 ```bash
-ptc-catalogue settings
-ptc-catalogue tasks --setting general_practice --top 10
-ptc-catalogue show af_to_mortality_1y
-ptc-catalogue export --tasks af_to_mortality_1y --out ./my_cohorts
+ptc settings
+ptc tasks --setting general_practice --top 10
+ptc show af_to_mortality_1y
+ptc export --tasks af_to_mortality_1y --out ./my_cohorts
 ```
 
 Companion R API:

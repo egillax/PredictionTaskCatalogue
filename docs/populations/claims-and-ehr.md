@@ -37,6 +37,9 @@ Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic
 | [`big6_onc_glioma_to_vte_1y`](../explorer.md?task=big6_onc_glioma_to_vte_1y) | `oncology_hematology` | `1..365` | **6/6** | 38,187 | 7.64 | 0.539 |
 | [`big6_np_bipolar_lithium_to_ckd_3y`](../explorer.md?task=big6_np_bipolar_lithium_to_ckd_3y) | `neuro_psych` | `1..1095` | **6/6** | 17,407 | 2.78 | 0.597 |
 
+!!! info "Why do we report Site + Year AUC (`syAUC`)?"
+    In multi-site claims and EHR databases, a trivial baseline using **only care-site ID and index year** (`syAUC`) catches coding-era shifts (such as ICD-9 → ICD-10 transitions) or site-specific capture artifacts before model training. Every Wave 1 task achieves `0 / 6` confounding flags (`syAUC < 0.70`). See [Methodology & QA](../methodology.md).
+
 ---
 
 ## Wave 1: 6-Database Validated Tasks (`44 / 44` Ready)

@@ -1,17 +1,17 @@
-# CLI Reference (`ptc-catalogue`)
+# CLI Reference (`ptc`)
 
-Installing `prediction-task-catalogue` registers the `ptc-catalogue` console command (also runnable via `python -m prediction_task_catalogue`).
+Installing `prediction-task-catalogue` registers the `ptc` command-line interface (also runnable via `python -m prediction_task_catalogue`).
 
 ```bash
-ptc-catalogue --version
-ptc-catalogue --help
+ptc --version
+ptc --help
 ```
 
 ---
 
 ## Subcommands
 
-### `ptc-catalogue settings`
+### `ptc settings`
 List all canonical care settings, primary/total task counts, cohort counts, and accepted aliases.
 
 | Option | Description |
@@ -19,7 +19,7 @@ List all canonical care settings, primary/total task counts, cohort counts, and 
 | `--json` | Emit machine-readable JSON array |
 
 ```bash
-ptc-catalogue settings
+ptc settings
 ```
 
 ```text
@@ -31,7 +31,7 @@ hospital_ehr       |  96 primary ( 96 total) | 132 cohorts | aliases: ehr, idn_e
 
 ---
 
-### `ptc-catalogue waves`
+### `ptc waves`
 List all versioned catalogue waves.
 
 | Option | Description |
@@ -40,7 +40,7 @@ List all versioned catalogue waves.
 
 ---
 
-### `ptc-catalogue tasks`
+### `ptc tasks`
 Browse and filter tasks by care setting, wave, domain, precedent grade, horizon, or validated database.
 
 | Option | Description |
@@ -57,21 +57,21 @@ Browse and filter tasks by care setting, wave, domain, precedent grade, horizon,
 | `--json` | Emit machine-readable JSON array |
 
 ```bash
-ptc-catalogue tasks --setting general_practice --domain cardiovascular --grade A --top 5
+ptc tasks --setting general_practice --domain cardiovascular --grade A --top 5
 ```
 
 ---
 
-### `ptc-catalogue show <task_id>`
+### `ptc show <task_id>`
 Print full JSON metadata plus target and outcome cohort IDs, names, and provenance for a single task.
 
 ```bash
-ptc-catalogue show af_to_mortality_1y
+ptc show af_to_mortality_1y
 ```
 
 ---
 
-### `ptc-catalogue export`
+### `ptc export`
 Write Circe JSONs (`json/<id>.json`), OHDSI SQL templates (`sql/<id>.sql`), `CohortsToCreate.csv`, and `tasks_<label>.csv` to a destination directory.
 
 | Option | Description |
@@ -83,7 +83,7 @@ Write Circe JSONs (`json/<id>.json`), OHDSI SQL templates (`sql/<id>.sql`), `Coh
 
 ```bash
 # Export two tasks from different care settings in a single command
-ptc-catalogue export --tasks af_to_mortality_1y mimic_admit_to_mort_30d --out ./exported
+ptc export --tasks af_to_mortality_1y mimic_admit_to_mort_30d --out ./exported
 ```
 
 Invalid task IDs, settings, or waves print a concise `error: ...` message with close-match suggestions to `stderr` and exit with status code `2`.

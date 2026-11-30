@@ -28,13 +28,16 @@ Tasks are ranked **`#1` to `#35`** by plug-and-play quality so you can start dir
 
 ## Start Here: Top 5 Flagship GP Tasks
 
-| Rank | Task ID | Cohorts (`T → O`) | TAR (d) | IPCI Events | Site+Yr AUC | Why Start Here |
+| Rank | Task ID | Cohorts (`T → O`) | TAR (d) | IPCI Events | Site+Yr AUC | Paper / Why Start Here |
 |:---:|---|---|---:|---:|---:|---|
-| **#1** | [`af_to_mortality_1y`](../explorer.md?task=af_to_mortality_1y) | `405 → 25` | `1..365` | 3,424 | 0.569 | **100% Stock PhenotypeLibrary** (`#405 → #25`), GARFIELD-AF (Grade A), lowest confounding (`0.569`). |
-| **#2** | [`dementia_to_mortality_1y`](../explorer.md?task=dementia_to_mortality_1y) | `864 → 25` | `1..365` | 2,483 | 0.572 | **100% Stock PhenotypeLibrary** (`#864 → #25`), Deardorff model (Grade A), ultra-clean `Early Ratio = 0.26`. |
-| **#3** | [`adults_to_incident_af_6m`](../explorer.md?task=adults_to_incident_af_6m) | `1071 → 405` | `1..180` | 3,764 | 0.634 | **100% Stock PhenotypeLibrary** (`#1071 → #405`), UCHealth OMOP AF benchmark (Grade A), 6-month screening. |
-| **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 84,479 | 0.624 | SCORE2 landmark CVD prevention benchmark (Grade A), highest power (`84,479` events, `0.7%` zero sites). |
-| **#5** | [`hf_to_mortality_1y`](../explorer.md?task=hf_to_mortality_1y) | `94002 → 25` | `1..365` | 7,764 | 0.583 | MAGGIC Heart Failure Score (Grade A), `7,764` events (`17.3%`), broadest practice coverage (`0.3%` zero sites). |
+| **#1** | [`af_to_mortality_1y`](../explorer.md?task=af_to_mortality_1y) | `405 → 25` | `1..365` | 3,424 | 0.569 | **100% Stock PL** (`#405 → #25`), [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/), lowest confounding (`0.569`). |
+| **#2** | [`dementia_to_mortality_1y`](../explorer.md?task=dementia_to_mortality_1y) | `864 → 25` | `1..365` | 2,483 | 0.572 | **100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean `ER = 0.26`. |
+| **#3** | [`adults_to_incident_af_6m`](../explorer.md?task=adults_to_incident_af_6m) | `1071 → 405` | `1..180` | 3,764 | 0.634 | **100% Stock PL** (`#1071 → #405`), [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/), 6-month screening. |
+| **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 84,479 | 0.624 | [SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) CVD benchmark, highest power (`84,479` events, `0.7%` zero sites). |
+| **#5** | [`hf_to_mortality_1y`](../explorer.md?task=hf_to_mortality_1y) | `94002 → 25` | `1..365` | 7,764 | 0.583 | [MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/), `7,764` events (`17.3%`), broadest coverage (`0.3%` zero sites). |
+
+!!! info "Why do we check Site + Year AUC (`syAUC`) and Early Ratio (`ER`)?"
+    In multi-practice EHR databases, a model can look deceptively accurate simply by learning **which GP practice** recorded a patient or **which calendar year** they entered (e.g., when coding guidelines change or only a subset of practices record a diagnosis). To rule that out, we fit a trivial 5-fold CV baseline using **only care-site ID and index year** (`Site+Yr AUC`). A low score (`< 0.70`, ideally `0.50–0.65`) confirms that practice and calendar-time confounding cannot trivially predict the outcome — forcing clinical models to learn real patient risk. Similarly, **Early Ratio (`< 5.0`)** checks that outcomes are not spiked in Days 1–7 from same-week diagnostic workup. See [Methodology & QA](../methodology.md) for all 7 diagnostic checks.
 
 ---
 

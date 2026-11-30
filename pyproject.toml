@@ -54,7 +54,7 @@ docs = [
 ]
 
 [project.scripts]
-ptc-catalogue = "prediction_task_catalogue.cli:main"
+ptc = "prediction_task_catalogue.cli:main"
 
 [tool.setuptools]
 package-dir = { "" = "python" }
