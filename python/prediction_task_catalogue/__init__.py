@@ -1,12 +1,15 @@
-"""PredictionTaskCatalogue Python API.
+"""PredictionTaskCatalogue — Python-first OMOP CDM clinical prediction task catalogue.
 
-Pure-stdlib Python interface to the bundled OMOP CDM clinical prediction task
-waves (`ipci`, `wave1`, `wave2`, `wave1c`) and pre-compiled OHDSI Circe JSON +
-multi-dialect SQL cohorts.
+Provides zero-dependency access to 170 curated, zero-lookahead clinical
+prediction tasks across **General Practice** (35 tasks, IPCI version S),
+**Hospital & ICU** (38 tasks, MIMIC-IV v3.1), and **US Claims & Hospital EHR**
+(97 tasks across Waves 1–2), together with 226 pre-compiled OHDSI Circe JSONs
+and multi-dialect SQL definitions.
 """
 
 from .catalogue import (
     CohortDef,
+    SettingInfo,
     TaskSpec,
     WaveInfo,
     data_dir,
@@ -17,18 +20,21 @@ from .catalogue import (
     get_task_cohorts,
     get_tasks,
     get_tasks_df,
+    list_settings,
     list_waves,
     render_sql,
 )
 
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 __all__ = [
     "__version__",
+    "SettingInfo",
     "WaveInfo",
     "TaskSpec",
     "CohortDef",
     "data_dir",
+    "list_settings",
     "list_waves",
     "get_tasks",
     "get_tasks_df",

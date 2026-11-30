@@ -17,12 +17,13 @@ pkg/output/
 *.Rcheck/
 *.tar.gz
 
-# Python
+# Python & Docs build artifacts
 __pycache__/
 *.pyc
 .venv/
 build/
 dist/
+site/
 *.egg-info/
 python/*.egg-info/
 

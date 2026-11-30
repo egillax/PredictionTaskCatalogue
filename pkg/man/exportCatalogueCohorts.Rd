@@ -6,23 +6,26 @@
 \usage{
 exportCatalogueCohorts(
   outDir,
-  wave = "ipci",
+  wave = NULL,
   onlyTasks = NULL,
   cohortIds = NULL,
-  overwrite = TRUE
+  overwrite = TRUE,
+  setting = NULL
 )
 }
 \arguments{
 \item{outDir}{Destination directory (created if it does not exist).}
 
-\item{wave}{Character scalar naming a wave returned by \code{\link[=listCatalogueWaves]{listCatalogueWaves()}}
-(default \code{"ipci"}).}
+\item{wave}{Optional wave name from \code{\link[=listCatalogueWaves]{listCatalogueWaves()}} (defaults to
+\code{"general_practice"} when both \code{wave} and \code{setting} are \code{NULL}).}
 
 \item{onlyTasks}{Optional character vector of \code{taskId} values to export.}
 
 \item{cohortIds}{Optional integer vector of cohort IDs to export directly.}
 
 \item{overwrite}{Logical; overwrite existing files in \code{outDir} (default \code{TRUE}).}
+
+\item{setting}{Optional care setting from \code{\link[=listCatalogueSettings]{listCatalogueSettings()}}.}
 }
 \value{
 Invisibly returns a list with \code{outDir}, \code{tasksFile}, \code{cohortsFile},
@@ -30,8 +33,6 @@ Invisibly returns a list with \code{outDir}, \code{tasksFile}, \code{cohortsFile
 }
 \description{
 Writes the pre-compiled OHDSI Circe JSON and parameterized SQL files for a
-catalogue wave (or a subset of \code{onlyTasks} / \code{cohortIds}) into \code{outDir}
-alongside \code{CohortsToCreate.csv} and \code{tasks.csv}. Useful when importing
-cohorts into ATLAS, \code{PatientLevelPrediction}, Python pipelines, or custom
-benchmark runners.
+care setting or catalogue wave (or a subset of \code{onlyTasks} / \code{cohortIds})
+into \code{outDir} alongside \code{CohortsToCreate.csv} and \verb{tasks_<label>.csv}.
 }

@@ -1,52 +1,52 @@
 # IPCI (Dutch General Practice) Prediction Task Catalogue
 
-A curated, ready-to-run catalogue of **35 primary-care clinical prediction tasks** validated live on **IPCI version S** (Dutch General Practice OMOP CDM), packaged with pre-compiled OHDSI Circe JSONs and multi-dialect SQL in both **R** (`PredictionTaskCatalogue`) and **Python** (`prediction_task_catalogue`, `v0.5.0`).
+A curated, ready-to-run catalogue of **35 primary-care clinical prediction tasks** validated live on **IPCI version S** (Dutch General Practice OMOP CDM), packaged with pre-compiled OHDSI Circe JSONs and multi-dialect SQL in both **Python** (`prediction_task_catalogue`, `v0.6.0`, zero external dependencies) and **R** (`PredictionTaskCatalogue`).
 
-- **Primary Recommended Slate (`wave = "ipci"`):** **35 tasks** — **`35 / 35 PASS_V3`** on IPCI version S (`31` Grade A, `4` Grade B; `1,228`–`84,479` events per task; **0 look-ahead targets**), ranked **#1 to #35** so you can start at the top.
+- **Primary Recommended Slate (`setting = "general_practice"`, aliases `"primary_care"`, `"gp"`, `"ipci"`):** **35 tasks** — **`35 / 35 PASS_V3`** on IPCI version S (`31` Grade A, `4` Grade B; `1,228`–`84,479` events per task; **0 look-ahead targets**), ranked **#1 to #35** so you can start at the top.
 - **Single source of truth for cohorts:** All `52` unique cohort JSONs & pre-compiled OHDSI SQL scripts (`12` unmodified stock OHDSI PhenotypeLibrary cohorts + `40` GP-adapted / Erasmus MC OHDSI / lab-rule cohorts) are bundled directly inside the package — **no PhenotypeLibrary or CirceR installation required at runtime**.
 - **Secondary / Backup (`5` Grade-A tasks) & Hold / Excluded (`9` tasks):** Documented in Sections 6–7 for transparency.
 - **Companion spreadsheet (CSV):** `data/confirmatory_selection/ipci_gp_tasks_only.csv`
 
 ---
 
-## 1. Quickstart: Grab Any Task in R or Python
+## 1. Quickstart: Grab Any Task in Python or R
 
-### Python API (`pip install .` — zero external dependencies)
+### Python API (`pip install .` — primary API, zero external dependencies)
 ```bash
-# Install from repo root (or `pip install git+https://github.com/egillax/PredictionTaskCatalogue.git`)
-pip install .
+# Install from GitHub or repo root
+pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
 ```
 ```python
 import prediction_task_catalogue as ptc
 
-# 1. List available waves and browse the 35 IPCI GP tasks (already ordered #1 -> #35)
-ptc.list_waves()
-tasks = ptc.get_tasks("ipci")
+# 1. List available care settings and browse the 35 General Practice tasks (ranked #1 -> #35)
+ptc.list_settings()
+tasks = ptc.get_tasks("general_practice")
 top_task = tasks[0]  # #1: af_to_mortality_1y (100% stock PL #405 -> #25)
 
 # 2. Pull the Circe JSON (dict or str) and pre-compiled OHDSI SQL directly
-target_cohort, outcome_cohort = ptc.get_task_cohorts("af_to_mortality_1y", wave="ipci")
+target_cohort, outcome_cohort = ptc.get_task_cohorts("af_to_mortality_1y")
 target_json = target_cohort.json   # parsed Python dict ready for Circe / ATLAS / prognos
 target_sql  = target_cohort.sql    # parameterized OHDSI SQL
 
 # 3. Or export JSON + SQL files + CSV manifests to a local directory in one line
-ptc.export_cohorts("./ipci_task1", wave="ipci", only_tasks=["af_to_mortality_1y"])
+ptc.export_cohorts("./gp_task1", setting="general_practice", only_tasks=["af_to_mortality_1y"])
 ```
-*CLI included:* `ptc-catalogue tasks --wave ipci --top 10` · `ptc-catalogue show af_to_mortality_1y` · `ptc-catalogue export --wave ipci --tasks af_to_mortality_1y --out ./out`
+*CLI included:* `ptc-catalogue settings` · `ptc-catalogue tasks --setting general_practice --top 10` · `ptc-catalogue show af_to_mortality_1y` · `ptc-catalogue export --setting general_practice --tasks af_to_mortality_1y --out ./out`
 
-### R API (`CohortGenerator` / `PatientLevelPrediction`-ready)
+### R API (companion `CohortGenerator` / `PatientLevelPrediction`-ready API)
 ```r
 # Install from repo root
 install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
 
 library(PredictionTaskCatalogue)
-listCatalogueWaves()
-tasks   <- getCatalogueTasks(wave = "ipci")                                # ranked #1 -> #35
-cohorts <- getCatalogueCohorts(wave = "ipci", onlyTasks = "af_to_mortality_1y")
+listCatalogueSettings()
+tasks   <- getCatalogueTasks(setting = "general_practice")                 # ranked #1 -> #35
+cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 # `cohorts` is directly CohortGenerator::generateCohortSet()-compatible (cohortId, cohortName, json, sql)
 
 # Or dump the raw .json / .sql files to disk
-exportCatalogueCohorts("./ipci_task1", wave = "ipci", onlyTasks = "af_to_mortality_1y")
+exportCatalogueCohorts("./gp_task1", setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 ```
 
 ---

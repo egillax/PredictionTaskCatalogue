@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prediction-task-catalogue"
-version = "0.5.0"
-description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue (IPCI GP + US Big-Six waves) with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
+version = "0.6.0"
+description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue across General Practice, Hospital/ICU, US Claims, and EHR with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Apache-2.0" }
@@ -16,6 +16,11 @@ dependencies = []
 
 [project.optional-dependencies]
 pandas = ["pandas>=1.5"]
+docs = [
+  "mkdocs>=1.6",
+  "mkdocs-material>=9.5",
+  "mkdocstrings[python]>=0.26",
+]
 
 [project.scripts]
 ptc-catalogue = "prediction_task_catalogue.cli:main"

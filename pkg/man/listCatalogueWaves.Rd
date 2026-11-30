@@ -2,7 +2,7 @@
 % Please edit documentation in R/Catalogue.R
 \name{listCatalogueWaves}
 \alias{listCatalogueWaves}
-\title{List Available Catalogue Screening Waves}
+\title{List Available Catalogue Waves}
 \usage{
 listCatalogueWaves()
 }

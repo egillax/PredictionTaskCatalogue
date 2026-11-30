@@ -2,19 +2,26 @@
 % Please edit documentation in R/Catalogue.R
 \name{getCatalogueCohorts}
 \alias{getCatalogueCohorts}
-\title{Load Pre-Compiled Cohort Definitions for a Catalogue Wave}
+\title{Load Pre-Compiled Cohort Definitions for a Care Setting or Catalogue Wave}
 \usage{
-getCatalogueCohorts(wave = "wave1", cohortIds = NULL, onlyTasks = NULL)
+getCatalogueCohorts(
+  wave = NULL,
+  cohortIds = NULL,
+  onlyTasks = NULL,
+  setting = NULL
+)
 }
 \arguments{
-\item{wave}{Character scalar naming a wave returned by \code{\link[=listCatalogueWaves]{listCatalogueWaves()}}
-(default \code{"wave1"}).}
+\item{wave}{Optional wave name from \code{\link[=listCatalogueWaves]{listCatalogueWaves()}} (default \code{"wave1"}
+when both \code{wave} and \code{setting} are \code{NULL}).}
 
 \item{cohortIds}{Optional integer vector of cohort IDs to load; if \code{NULL},
-loads all target and outcome cohorts referenced by \code{wave}.}
+loads all target and outcome cohorts referenced by \code{wave} / \code{setting}.}
 
 \item{onlyTasks}{Optional character vector of \code{taskId} values; when supplied
 and \code{cohortIds} is \code{NULL}, loads only cohorts required by those tasks.}
+
+\item{setting}{Optional clinical care setting from \code{\link[=listCatalogueSettings]{listCatalogueSettings()}}.}
 }
 \value{
 A \code{data.frame} with columns \code{cohortId}, \code{cohortName}, \code{json}, \code{sql}.

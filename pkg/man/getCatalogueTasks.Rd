@@ -2,21 +2,39 @@
 % Please edit documentation in R/Catalogue.R
 \name{getCatalogueTasks}
 \alias{getCatalogueTasks}
-\title{Load Prediction Tasks for a Catalogue Wave}
+\title{Load Prediction Tasks by Care Setting or Catalogue Wave}
 \usage{
-getCatalogueTasks(wave = "wave1", onlyTasks = NULL)
+getCatalogueTasks(
+  wave = NULL,
+  onlyTasks = NULL,
+  setting = NULL,
+  domain = NULL,
+  grade = NULL
+)
 }
 \arguments{
-\item{wave}{Character scalar naming a wave returned by \code{\link[=listCatalogueWaves]{listCatalogueWaves()}}
-(default \code{"wave1"}, all 44 audited Wave-1A + Wave-1B tasks).}
+\item{wave}{Optional wave name (or alias) from \code{\link[=listCatalogueWaves]{listCatalogueWaves()}}.
+Defaults to \code{"wave1"} when both \code{wave} and \code{setting} are \code{NULL}.}
 
 \item{onlyTasks}{Optional character vector of \code{taskId} values to subset to.}
+
+\item{setting}{Optional clinical care setting from \code{\link[=listCatalogueSettings]{listCatalogueSettings()}}
+(e.g., \code{"general_practice"}, \code{"hospital_icu"}, \code{"claims"}, \code{"hospital_ehr"}).
+When provided and \code{wave} is \code{NULL}, returns all canonical tasks applicable
+to that care setting.}
+
+\item{domain}{Optional clinical domain filter (case-insensitive exact match).}
+
+\item{grade}{Optional literature precedent grade filter (e.g., \code{"A"}, \code{"B"}).}
 }
 \value{
 A \code{data.frame} of task definitions ready for \code{\link[=runCatalogueScreening]{runCatalogueScreening()}}
 and \code{\link[=runTaskDiagnosticsV3]{runTaskDiagnosticsV3()}}.
 }
 \description{
-Loads the task specification table for a bundled screening wave (for example
-\code{"wave1a"}, the 17 strictly causal verbatim PhenotypeLibrary tasks).
+Loads the task specification table for a clinical care setting
+(\code{"general_practice"}, \code{"hospital_icu"}, \code{"claims"}, \code{"hospital_ehr"}) or a
+bundled wave (\code{"general_practice"}, \code{"hospital_icu"}, \code{"wave1"}, \code{"wave2"},
+\code{"wave1c"}). Legacy aliases such as \code{"ipci"}, \code{"gp"}, \code{"primary_care"}, and
+\code{"icu"} are accepted transparently.
 }

@@ -1,44 +1,64 @@
-test_that("bundled waves (wave1, wave1c, wave2, ipci, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
+test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load cleanly with zero look-ahead targets", {
+  settings <- listCatalogueSettings()
+  expect_true(is.data.frame(settings))
+  expect_true(all(c("general_practice", "hospital_icu", "claims", "hospital_ehr") %in% settings$setting))
+
   waves <- listCatalogueWaves()
   expect_true(is.data.frame(waves))
-  expect_true(all(c("wave1", "wave1c", "wave2", "ipci", "wave1a", "wave1b") %in% waves$wave))
+  expect_true(all(c("general_practice", "hospital_icu", "wave1", "wave1c", "wave2", "wave1a", "wave1b") %in% waves$wave))
 
   t1a  <- getCatalogueTasks("wave1a")
   t1b  <- getCatalogueTasks("wave1b")
   t1c  <- getCatalogueTasks("wave1c")
   t1   <- getCatalogueTasks("wave1")
   t2   <- getCatalogueTasks("wave2")
-  tip  <- getCatalogueTasks("ipci")
-  expect_equal(nrow(t1a), 17L)
-  expect_equal(nrow(t1b), 27L)
-  expect_equal(nrow(t1c), 18L)
-  expect_equal(nrow(t1),  44L)
-  expect_equal(nrow(t2),  53L)
-  expect_equal(nrow(tip), 35L)
+  tgp  <- getCatalogueTasks("general_practice")
+  thos <- getCatalogueTasks("hospital_icu")
+  expect_equal(nrow(t1a),  17L)
+  expect_equal(nrow(t1b),  27L)
+  expect_equal(nrow(t1c),  18L)
+  expect_equal(nrow(t1),   44L)
+  expect_equal(nrow(t2),   53L)
+  expect_equal(nrow(tgp),  35L)
+  expect_equal(nrow(thos), 38L)
+
+  # Backwards-compatible aliases ("ipci", "gp", "primary_care", "icu", "mimic") and setting filtering
+  expect_equal(getCatalogueTasks("ipci")$taskId, tgp$taskId)
+  expect_equal(getCatalogueTasks("gp")$taskId, tgp$taskId)
+  expect_equal(getCatalogueTasks("icu")$taskId, thos$taskId)
+  expect_equal(nrow(getCatalogueTasks(setting = "claims")), 97L)
+  expect_gte(nrow(getCatalogueTasks(setting = "general_practice")), 35L)
+  expect_equal(nrow(getCatalogueTasks(setting = "hospital_icu")), 38L)
+  expect_true(all(getCatalogueTasks("general_practice", domain = "cardiovascular")$domain == "cardiovascular"))
+  expect_true(all(getCatalogueTasks("general_practice", grade = "A")$precedentGrade == "A"))
+
   expect_length(intersect(t1a$taskId, t1b$taskId), 0L)
   expect_length(intersect(t1$taskId, t2$taskId), 0L)
   expect_true(all(t1c$taskId %in% t1$taskId))
   expect_true(all(c("taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd", "removePriorOutcome") %in% names(t1)))
-  expect_true(all(c("recommendedRank", "qualityTier", "targetProvenance", "outcomeProvenance") %in% names(tip)))
-  expect_equal(tip$recommendedRank, seq_len(nrow(tip)))
+  expect_equal(tgp$recommendedRank,  seq_len(nrow(tgp)))
+  expect_equal(thos$recommendedRank, seq_len(nrow(thos)))
 
   # Verified PhenotypeLibrary target cohorts with future look-ahead leakage must NEVER appear as targets in any wave
   lookaheadIds <- c(36L, 54L, 134L, 290L, 730L, 739L, 748L, 813L, 923L, 930L, 957L, 1021L, 1433L)
-  expect_length(intersect(c(t1$targetId, t2$targetId, tip$targetId), lookaheadIds), 0L)
-  # Broken / AKI-contaminated cohorts must NOT appear in canonical wave1, wave1c, wave2, or ipci
-  expect_length(intersect(c(t1$targetId, t1$outcomeId, t2$targetId, t2$outcomeId, tip$targetId, tip$outcomeId), c(854L, 789L, 91923L)), 0L)
+  expect_length(intersect(c(t1$targetId, t2$targetId, tgp$targetId, thos$targetId), lookaheadIds), 0L)
+  # Broken / AKI-contaminated cohorts must NOT appear in canonical waves
+  expect_length(intersect(c(t1$targetId, t1$outcomeId, t2$targetId, t2$outcomeId, tgp$targetId, tgp$outcomeId), c(854L, 789L, 91923L)), 0L)
 
-  c1  <- getCatalogueCohorts("wave1")
-  c2  <- getCatalogueCohorts("wave2")
-  cip <- getCatalogueCohorts("ipci")
-  expect_equal(nrow(c1),  62L)
-  expect_equal(nrow(c2),  88L)
-  expect_gte(nrow(cip),   45L)
+  c1   <- getCatalogueCohorts("wave1")
+  c2   <- getCatalogueCohorts("wave2")
+  cgp  <- getCatalogueCohorts("general_practice")
+  chos <- getCatalogueCohorts("hospital_icu")
+  expect_equal(nrow(c1),   62L)
+  expect_equal(nrow(c2),   88L)
+  expect_equal(nrow(cgp),  52L)
+  expect_equal(nrow(chos), 41L)
   expect_true(all(c(t1$targetId, t1$outcomeId) %in% c1$cohortId))
   expect_true(all(c(t2$targetId, t2$outcomeId) %in% c2$cohortId))
-  expect_true(all(c(tip$targetId, tip$outcomeId) %in% cip$cohortId))
-  expect_true(all(nzchar(c1$json)) && all(nzchar(c2$json)) && all(nzchar(cip$json)))
-  expect_true(all(nzchar(c1$sql))  && all(nzchar(c2$sql))  && all(nzchar(cip$sql)))
+  expect_true(all(c(tgp$targetId, tgp$outcomeId) %in% cgp$cohortId))
+  expect_true(all(c(thos$targetId, thos$outcomeId) %in% chos$cohortId))
+  expect_true(all(nzchar(c1$json)) && all(nzchar(c2$json)) && all(nzchar(cgp$json)) && all(nzchar(chos$json)))
+  expect_true(all(nzchar(c1$sql))  && all(nzchar(c2$sql))  && all(nzchar(cgp$sql))  && all(nzchar(chos$sql)))
 
   # Subsetting by onlyTasks loads only the matching task and its cohorts
   subTasks <- getCatalogueTasks("wave1c", onlyTasks = "big6_surg_ra_to_ild_3y")
@@ -49,7 +69,7 @@ test_that("bundled waves (wave1, wave1c, wave2, ipci, wave1a, wave1b) and pre-co
   # exportCatalogueCohorts exports JSON/SQL + manifests cleanly
   expDir <- tempfile("ptc_export_")
   on.exit(unlink(expDir, recursive = TRUE), add = TRUE)
-  resExp <- exportCatalogueCohorts(expDir, wave = "ipci", onlyTasks = "af_to_mortality_1y")
+  resExp <- exportCatalogueCohorts(expDir, setting = "general_practice", onlyTasks = "af_to_mortality_1y")
   expect_true(file.exists(resExp$tasksFile))
   expect_true(file.exists(resExp$cohortsFile))
   expect_equal(length(resExp$jsonFiles), 2L)
@@ -57,17 +77,19 @@ test_that("bundled waves (wave1, wave1c, wave2, ipci, wave1a, wave1b) and pre-co
   expect_true(all(file.exists(resExp$sqlFiles)))
 
   expect_error(getCatalogueTasks("nonexistent_wave"), "Unknown wave")
+  expect_error(getCatalogueTasks(setting = "nonexistent_setting"), "Unknown care setting")
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
 })
 
-test_that("all wave1 + wave2 + ipci pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+test_that("all 226 wave1 + wave2 + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
   cids <- sort(unique(c(
     getCatalogueCohorts("wave1")$cohortId,
     getCatalogueCohorts("wave2")$cohortId,
-    getCatalogueCohorts("ipci")$cohortId
+    getCatalogueCohorts("general_practice")$cohortId,
+    getCatalogueCohorts("hospital_icu")$cohortId
   )))
   cohorts <- getCatalogueCohorts(cohortIds = cids)
-  expect_gte(nrow(cohorts), 170L)
+  expect_gte(nrow(cohorts), 220L)
   dialects <- c("spark", "postgresql", "redshift", "snowflake", "bigquery", "sql server", "oracle", "duckdb")
   for (d in dialects) {
     for (i in seq_len(nrow(cohorts))) {
