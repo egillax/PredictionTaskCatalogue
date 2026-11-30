@@ -1,5 +1,6 @@
 
-DELETE FROM @target_database_schema.@target_cohort_table WHERE cohort_definition_id = @target_cohort_id;
+DELETE FROM @target_database_schema.@target_cohort_table WHERE YEAR(v.visit_start_date) - _per.year_of_birth >= 18
+  AND cohort_definition_id = @target_cohort_id;
 WITH daily_cr AS (
   SELECT person_id, measurement_date AS dt, MIN(value_as_number) AS min_cr, MAX(value_as_number) AS max_cr
   FROM @cdm_database_schema.measurement
@@ -18,6 +19,7 @@ INSERT INTO @target_database_schema.@target_cohort_table (cohort_definition_id, 
 SELECT @target_cohort_id AS cohort_definition_id, v.person_id AS subject_id,
        MIN(a.ev_dt) AS cohort_start_date, MIN(a.ev_dt) AS cohort_end_date
 FROM @cdm_database_schema.visit_occurrence v
+JOIN @cdm_database_schema.person _per ON _per.person_id = v.person_id
 JOIN aki_hits a ON a.subject_id = v.person_id AND a.ev_dt BETWEEN v.visit_start_date AND v.visit_end_date
 WHERE v.visit_concept_id IN (9201, 262)
 GROUP BY v.person_id, v.visit_occurrence_id;

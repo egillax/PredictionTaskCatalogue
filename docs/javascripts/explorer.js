@@ -111,6 +111,16 @@
         ? ` &middot; <strong>Rank #${t.recommended_rank}</strong> (${esc(t.quality_tier)})`
         : "";
       const gradeHtml = t.precedent_grade ? ` &middot; Grade <strong>${esc(t.precedent_grade)}</strong>` : "";
+      const ageTxt =
+        t.min_age != null && t.max_age != null
+          ? `Age ${t.min_age}&ndash;${t.max_age}`
+          : t.min_age != null
+            ? `Age &ge; ${t.min_age}`
+            : t.max_age != null
+              ? `Age &le; ${t.max_age}`
+              : "All ages";
+      const sexTxt = t.sex ? `, ${esc(t.sex)}` : "";
+      const demoHtml = ` &middot; Eligibility: <code>${ageTxt}${sexTxt}</code>`;
       const snips = snippetsFor(t);
 
       detail.innerHTML = `
@@ -123,7 +133,7 @@
         <p>
           ${t.settings.map((s) => `<span class="${pillClass(s)}">${esc(settingLabel(s))}</span>`).join("")}
           &middot; Wave: <code>${esc(t.wave)}</code>
-          &middot; TAR: <code>${t.risk_window_start}..${t.risk_window_end}d</code>${gradeHtml}${rankHtml}${pmidHtml}
+          &middot; TAR: <code>${t.risk_window_start}..${t.risk_window_end}d</code>${demoHtml}${gradeHtml}${rankHtml}${pmidHtml}
         </p>
         <p>
           <strong>Target (<code>#${t.target_id}</code>):</strong> ${esc(t.target_desc)}<br/>

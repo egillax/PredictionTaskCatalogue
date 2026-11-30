@@ -82,6 +82,12 @@ def human_provenance(cid: int, raw_prov: str, coh_reg: dict[int, dict[str, str]]
     """Return (clean_label, is_stock_pl) for any cohort ID."""
     reg = coh_reg.get(cid, {})
     src = reg.get("source", "")
+    cname = reg.get("cohortName", "")
+    if src == "PhenotypeLibrary_v3.37.0_AgeFiltered":
+        m = re.search(r"Stock PL #(\d+),\s*([^)]+)\)", cname)
+        if m:
+            return f"Stock OHDSI PhenotypeLibrary #{m.group(1)} (+ {m.group(2)})", True
+        return f"Stock OHDSI PhenotypeLibrary (+ Age rule) #{cid}", True
     if src.startswith("PhenotypeLibrary") or raw_prov.startswith("Stock PhenotypeLibrary"):
         return f"Stock OHDSI PhenotypeLibrary #{cid}", True
     if "SAS" in raw_prov or "SAS" in src:
@@ -109,6 +115,9 @@ def human_provenance(cid: int, raw_prov: str, coh_reg: dict[int, dict[str, str]]
 
 def short_prov(label: str, is_stock: bool, cid: int) -> str:
     if is_stock:
+        m = re.search(r"PhenotypeLibrary #(\d+)\s*\(\+\s*([^)]+)\)", label)
+        if m:
+            return f"Stock PL #{m.group(1)} (+{m.group(2)})"
         return f"Stock PL #{cid}"
     if "Erasmus MC" in label:
         return "Primary-Care JSON"
@@ -258,6 +267,9 @@ def main() -> None:
                 "outcome_desc": sanitize(t.outcome_desc),
                 "named_score": sanitize(t.named_score),
                 "primary_pmid": t.primary_pmid,
+                "min_age": t.min_age,
+                "max_age": t.max_age,
+                "sex": t.sex,
                 "validation_summary": val_summary,
             }
         )
@@ -272,14 +284,15 @@ def main() -> None:
     # 2. docs/populations/general-practice.md (dynamic counts + Explorer deep links)
     gp_tasks = ptc.get_tasks("general_practice")
     gp_cohorts = ptc.get_cohorts("general_practice")
-    gp_stock_n = sum(1 for c in gp_cohorts if c.source.startswith("PhenotypeLibrary"))
+    gp_stock_exact_n = sum(1 for c in gp_cohorts if c.source.startswith("PhenotypeLibrary") and "AgeFiltered" not in c.source)
+    gp_stock_age_n = sum(1 for c in gp_cohorts if c.source == "PhenotypeLibrary_v3.37.0_AgeFiltered")
     gp_all_n = len(ptc.get_tasks("general_practice", include_cross_setting=True))
     gp_extra_n = gp_all_n - len(gp_tasks)
 
     gp_lines = [
         f"# General Practice / Primary Care ({len(gp_tasks)} Tasks)",
         "",
-        f"Curated longitudinal primary-care prediction battery validated **`{len(gp_tasks)} / {len(gp_tasks)}` [`PASS_V3`](../methodology.md#verdict)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead** and **`{len(gp_cohorts)}` pre-compiled OHDSI cohorts** (`{gp_stock_n}` unmodified Stock OHDSI PhenotypeLibrary (PL) cohorts + `{len(gp_cohorts) - gp_stock_n}` primary-care / lab-rule cohorts).",
+        f"Curated longitudinal primary-care prediction battery validated **`{len(gp_tasks)} / {len(gp_tasks)}` [`PASS_V3`](../methodology.md#verdict)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead**, self-contained age/sex eligibility in every target cohort, and **`{len(gp_cohorts)}` pre-compiled OHDSI cohorts** (`{gp_stock_exact_n}` unmodified Stock OHDSI PhenotypeLibrary (PL) cohorts, `{gp_stock_age_n}` age-filtered Stock PL target wrappers `#96xxx`, and `{len(gp_cohorts) - gp_stock_exact_n - gp_stock_age_n}` primary-care / lab-rule cohorts).",
         "",
         f"Tasks are ranked **`#1` to `#{len(gp_tasks)}`** by plug-and-play quality so you can start directly at `#1`. Click any task ID to open its full definition and copyable code in the [Task Explorer](../explorer.md).",
         "",
@@ -311,9 +324,9 @@ def main() -> None:
         "|:---:|---|---|---:|---:|---:|---|",
     ]
     why_gp = {
-        "af_to_mortality_1y": "**100% Stock PL** (`#405 → #25`), [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/), lowest confounding (`0.569`).",
+        "af_to_mortality_1y": "**Stock PL `#405` (+ Age `>= 18`) → Stock PL `#25`**, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/), lowest confounding (`0.565`).",
         "dementia_to_mortality_1y": "**100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean Early Ratio `0.26`.",
-        "adults_to_incident_af_6m": "**100% Stock PL** (`#1071 → #405`), [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/), 6-month screening.",
+        "adults_to_incident_af_6m": "**Stock PL `#1071` (+ Age `18–100`) → Stock PL `#405`**, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/), 6-month screening.",
         "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) CVD benchmark, highest power (`84,479` events, `0.7%` zero sites).",
         "hf_to_mortality_1y": "[MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/), `7,764` events (`17.3%`), broadest coverage (`0.3%` zero sites).",
     }

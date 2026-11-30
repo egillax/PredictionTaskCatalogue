@@ -89,9 +89,9 @@
     Expected output (`T`/`O` = Target/Outcome cohort IDs; `TAR` = Time-at-Risk window in days):
 
     ```text
-      1. af_to_mortality_1y                           | T=  405 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
+      1. af_to_mortality_1y                           | T=96405 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
       2. dementia_to_mortality_1y                     | T=  864 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
-      3. adults_to_incident_af_6m                     | T= 1071 -> O=  405 | TAR=1..180d [Tier 1: Flagship Start-Here]
+      3. adults_to_incident_af_6m                     | T=96071 -> O=  405 | TAR=1..180d [Tier 1: Flagship Start-Here]
       4. adults40_to_ascvd_mace_5y                    | T=94029 -> O=94028 | TAR=1..1825d [Tier 1: Flagship Start-Here]
       5. hf_to_mortality_1y                           | T=94002 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
     ```
@@ -121,8 +121,8 @@
     # 1. Inspect target & outcome cohorts in memory (concise REPL repr!)
     target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
     print(target)
-    # CohortDef(cohort_id=405, cohort_name='Atrial Fibrillation or Flutter',
-    #           source='PhenotypeLibrary_v3.37.0', waves=('wave1a', 'wave1b', 'wave2', 'general_practice'))
+    # CohortDef(cohort_id=96405, cohort_name='Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)',
+    #           source='PhenotypeLibrary_v3.37.0_AgeFiltered', waves=('general_practice', 'wave1'))
 
     # Access parsed Circe JSON dict or OHDSI T-SQL template
     circe_dict = target.json

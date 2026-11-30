@@ -1,6 +1,6 @@
 # PredictionTaskCatalogue
 
-A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`) — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`230` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
+A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`) — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`250` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
 
 - **170 unique causal prediction tasks** (`0` target look-ahead criteria, verified programmatically)
 - **General Practice (`35` primary tasks):** `35/35` validated on IPCI version S, ranked `#1` to `#35`
@@ -35,7 +35,7 @@ ptc.list_settings()
 
 # Fetch General Practice tasks (already ranked #1 -> #35 by plug-and-play quality)
 gp_tasks = ptc.get_tasks("general_practice")
-top = gp_tasks[0]  # #1: af_to_mortality_1y (100% Stock PhenotypeLibrary #405 -> #25)
+top = gp_tasks[0]  # #1: af_to_mortality_1y (Stock PL #405 + Age >= 18 -> #25)
 
 # Pull parsed Circe JSON (dict) and parameterized OHDSI SQL directly
 target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")

@@ -132,6 +132,9 @@ class TaskSpec:
         cohort_mode: Execution mode (`"Pure Circe JSON"` or `"Circe JSON + OHDSI SQL"`).
         named_score: Reference clinical risk score or landmark study name.
         primary_pmid: Primary PubMed identifier (PMID).
+        min_age: Minimum age in years enforced inside the target cohort (`None` if unrestricted).
+        max_age: Maximum age in years enforced inside the target cohort (`None` if unrestricted).
+        sex: Sex restriction enforced inside the target cohort (`"female"`, `"male"`, or `""`).
         extra: Additional wave-specific aggregate metadata columns.
     """
 
@@ -157,6 +160,9 @@ class TaskSpec:
     cohort_mode: str = ""
     named_score: str = ""
     primary_pmid: str = ""
+    min_age: int | None = None
+    max_age: int | None = None
+    sex: str = ""
     extra: dict[str, str] = field(default_factory=dict, repr=False)
 
     @property
@@ -378,6 +384,9 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
         "primaryPmid",
         "settings",
         "validatedDatabases",
+        "minAge",
+        "maxAge",
+        "sex",
     }
     extra = {k: v for k, v in row.items() if k not in known}
     return TaskSpec(
@@ -403,6 +412,9 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
         cohort_mode=row.get("cohortMode") or "Pure Circe JSON",
         named_score=row.get("namedScore", ""),
         primary_pmid=row.get("primaryPmid", ""),
+        min_age=_parse_opt_int(row.get("minAge")),
+        max_age=_parse_opt_int(row.get("maxAge")),
+        sex=(row.get("sex") or "").strip().lower(),
         extra=extra,
     )
 

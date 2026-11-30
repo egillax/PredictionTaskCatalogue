@@ -109,19 +109,47 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
             self.assertGreaterEqual(len(res["json_files"]), 3)
 
     def test_all_170_tasks_valid_json_and_zero_lookahead_targets(self):
+        def _find_ages(obj):
+            out = []
+            if isinstance(obj, dict):
+                if isinstance(obj.get("Age"), dict):
+                    out.append(obj["Age"])
+                for v in obj.values():
+                    out.extend(_find_ages(v))
+            elif isinstance(obj, list):
+                for v in obj:
+                    out.extend(_find_ages(v))
+            return out
+
         for wave in ("general_practice", "hospital_icu", "wave1", "wave2", "wave2c"):
             tasks = ptc.get_tasks(wave=wave)
             cohorts = {c.cohort_id: c for c in ptc.get_cohorts(wave=wave)}
             for t in tasks:
                 self.assertIn(t.target_id, cohorts)
                 self.assertIn(t.outcome_id, cohorts)
-                la = _find_lookahead(cohorts[t.target_id].json)
+                t_coh = cohorts[t.target_id]
+                la = _find_lookahead(t_coh.json)
                 self.assertEqual(
                     la,
                     [],
                     f"Target look-ahead found in {wave}/{t.task_id} (#{t.target_id}): {la}",
                 )
                 self.assertIsInstance(cohorts[t.outcome_id].json, dict)
+                # Every task with min_age or max_age must enforce it in BOTH target JSON & SQL!
+                if t.min_age is not None or t.max_age is not None:
+                    ages = _find_ages(t_coh.json)
+                    self.assertTrue(
+                        len(ages) >= 1,
+                        f"Missing Age rule in JSON for {wave}/{t.task_id} (#{t.target_id})",
+                    )
+                    self.assertIn(
+                        "year_of_birth",
+                        t_coh.sql.lower(),
+                        f"Missing year_of_birth check in SQL for {wave}/{t.task_id} (#{t.target_id})",
+                    )
+                # Only all-ages sickle cell tasks may omit min_age/max_age
+                if t.min_age is None and t.max_age is None:
+                    self.assertIn("scd", t.task_id)
 
     def test_consistent_errors_and_close_match_hints(self):
         with self.assertRaises(KeyError) as cm1:

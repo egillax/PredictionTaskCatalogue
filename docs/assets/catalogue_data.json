@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "n_tasks": 170,
   "tasks": [
     {
@@ -14,13 +14,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 365,
-      "target_id": 405,
+      "target_id": 96405,
       "outcome_id": 25,
       "recommended_rank": 1,
       "quality_tier": "Tier 1: Flagship Start-Here",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #405",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #405 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -28,7 +28,10 @@
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "GARFIELD-AF Integrated Risk Tool (and ABC-death score)",
       "primary_pmid": "29273652",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=50,997, events=3,424 (6.71%), Site+Yr AUC=0.569"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=50,963, events=3,424 (6.72%), Site+Yr AUC=0.565"
     },
     {
       "task_id": "dementia_to_mortality_1y",
@@ -56,6 +59,9 @@
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "Deardorff Dementia Mortality Model (2022) / Haaksma Survival Time Tool (2020) / ADEPT",
       "primary_pmid": "36156062",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=27,311, events=2,483 (9.09%), Site+Yr AUC=0.572"
     },
     {
@@ -70,13 +76,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 180,
-      "target_id": 1071,
+      "target_id": 96071,
       "outcome_id": 405,
       "recommended_rank": 3,
       "quality_tier": "Tier 1: Flagship Start-Here",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1071",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1071 (+ Age 18-100)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #405",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -84,7 +90,10 @@
       "outcome_desc": "6-month incident atrial fibrillation or flutter",
       "named_score": "UCHealth OMOP CDM Incident AF Prediction Study",
       "primary_pmid": "31951272",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=2,081,577, events=3,764 (0.18%), Site+Yr AUC=0.634"
+      "min_age": 18,
+      "max_age": 100,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,726,268, events=3,762 (0.22%), Site+Yr AUC=0.630"
     },
     {
       "task_id": "adults40_to_ascvd_mace_5y",
@@ -112,6 +121,9 @@
       "outcome_desc": "Major adverse cardiovascular event (acute MI, ischemic or hemorrhagic stroke, or cardiovascular/all-cause vascular death \u2014 GP-compatible non-visit-restricted MACE)",
       "named_score": "SCORE2 (ESC European CVD algorithm) / QRISK3",
       "primary_pmid": "34120177",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,211,426, events=84,479 (6.97%), Site+Yr AUC=0.624"
     },
     {
@@ -140,6 +152,9 @@
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "MAGGIC Heart Failure Risk Score / Seattle Heart Failure Model",
       "primary_pmid": "23095984",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=44,918, events=7,764 (17.28%), Site+Yr AUC=0.583"
     },
     {
@@ -168,6 +183,9 @@
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "QMortality (Hippisley-Cox & Coupland 2017) / Electronic Frailty Index (eFI, Clegg et al. 2016)",
       "primary_pmid": "28931509",
+      "min_age": 65,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=411,701, events=12,133 (2.95%), Site+Yr AUC=0.603"
     },
     {
@@ -196,6 +214,9 @@
       "outcome_desc": "Major osteoporotic fracture (composite of hip, clinical vertebral, distal radius/wrist, or proximal humerus fracture) within 5 years",
       "named_score": "QFracture (Hippisley-Cox & Coupland 2012) / FRAX",
       "primary_pmid": "22619194",
+      "min_age": 50,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=879,991, events=29,375 (3.34%), Site+Yr AUC=0.626"
     },
     {
@@ -224,7 +245,10 @@
       "outcome_desc": "Major adverse cardiovascular event or all-cause mortality within 3 years (GP-coded MI, stroke, or death)",
       "named_score": "SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE",
       "primary_pmid": "35165703",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=30,467, events=4,549 (14.93%), Site+Yr AUC=0.587"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=30,363, events=4,549 (14.98%), Site+Yr AUC=0.589"
     },
     {
       "task_id": "copd_to_mortality_1y",
@@ -252,6 +276,9 @@
       "outcome_desc": "All-cause mortality within 1 year",
       "named_score": "BARC index (primary care 1y COPD mortality) / ADO index",
       "primary_pmid": "30947728",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=54,687, events=2,739 (5.01%), Site+Yr AUC=0.581"
     },
     {
@@ -280,6 +307,9 @@
       "outcome_desc": "Incident primary malignant neoplasm of breast within 5 years",
       "named_score": "Gail / BCSC / BOADICEA / IBIS (Tyrer-Cuzick) Dutch External Validation & QCancer",
       "primary_pmid": "43052333",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "female",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=641,985, events=7,763 (1.21%), Site+Yr AUC=0.638"
     },
     {
@@ -308,7 +338,10 @@
       "outcome_desc": "Incident heart failure diagnosis",
       "named_score": "WATCH-DM risk score (and TRS-HFDM)",
       "primary_pmid": "31519694",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,149, events=5,101 (4.51%), Site+Yr AUC=0.632"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,003, events=5,101 (4.51%), Site+Yr AUC=0.630"
     },
     {
       "task_id": "incident_t2dm_to_af_5y",
@@ -336,7 +369,10 @@
       "outcome_desc": "Incident atrial fibrillation diagnosis",
       "named_score": "ACCORD Diabetes 5-year AF Risk Score (and HARMS2-AF / CHARGE-AF in broader community)",
       "primary_pmid": "32291091",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,106, events=4,733 (4.22%), Site+Yr AUC=0.633"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=111,958, events=4,733 (4.23%), Site+Yr AUC=0.635"
     },
     {
       "task_id": "copd_to_acute_exacerbation_180d",
@@ -364,6 +400,9 @@
       "outcome_desc": "Moderate-to-severe acute COPD exacerbation within 180 days (oral corticosteroid and/or respiratory antibiotic burst with COPD/LRTI code, or COPD exacerbation code/admission)",
       "named_score": "ACCEPT / ACCEPT 3.0-UK / Bertens Dutch Primary Care COPD Exacerbation Model",
       "primary_pmid": "32178776",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=54,688, events=10,071 (18.41%), Site+Yr AUC=0.609"
     },
     {
@@ -392,6 +431,9 @@
       "outcome_desc": "Incident GP-recorded COPD diagnosis",
       "named_score": "Kotz GP-recorded COPD Risk Prediction Model",
       "primary_pmid": "24841327",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=2,004,911, events=20,342 (1.01%), Site+Yr AUC=0.658"
     },
     {
@@ -420,6 +462,9 @@
       "outcome_desc": "Incident colorectal cancer (colon, rectosigmoid, or rectal malignancy)",
       "named_score": "QCancer-Colorectal (Hippisley-Cox & Coupland 2012 BJGP; UK Biobank 2022 BMJ)",
       "primary_pmid": "22520670",
+      "min_age": 50,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=884,832, events=8,911 (1.01%), Site+Yr AUC=0.641"
     },
     {
@@ -448,6 +493,9 @@
       "outcome_desc": "Incident type 2 diabetes mellitus diagnosis",
       "named_score": "QDiabetes-2018 (and FINDRISC)",
       "primary_pmid": "29158232",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,967,495, events=14,257 (0.72%), Site+Yr AUC=0.664"
     },
     {
@@ -476,6 +524,9 @@
       "outcome_desc": "Incident primary malignant neoplasm of prostate within 5 years",
       "named_score": "QResearch Asymptomatic Prostate Cancer Risk Algorithm (Hippisley-Cox & Coupland 2021) / QCancer",
       "primary_pmid": "33875417",
+      "min_age": 50,
+      "max_age": null,
+      "sex": "male",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=419,498, events=7,803 (1.86%), Site+Yr AUC=0.646"
     },
     {
@@ -504,7 +555,10 @@
       "outcome_desc": "Incident heart failure diagnosis",
       "named_score": "HOMAGE HF risk model (externally validated in hypertensive ASCOT) / ANBP2 hypertensive HF model / PCP-HF",
       "primary_pmid": "28465299",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=276,109, events=6,072 (2.20%), Site+Yr AUC=0.622"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=275,773, events=6,072 (2.20%), Site+Yr AUC=0.621"
     },
     {
       "task_id": "t2dm_to_stroke_5y",
@@ -532,6 +586,9 @@
       "outcome_desc": "5-year incident stroke (ischemic or hemorrhagic)",
       "named_score": "CHIME / UKPDS-OM2 / RECODe OMOP CDM Adaptation",
       "primary_pmid": "38987773",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,647, events=3,943 (3.47%), Site+Yr AUC=0.621"
     },
     {
@@ -560,7 +617,10 @@
       "outcome_desc": "All-cause mortality within 30 days",
       "named_score": "CRB-65 / CURB-65 Severity Score",
       "primary_pmid": "12728155",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=118,716, events=1,880 (1.58%), Site+Yr AUC=0.618"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=101,124, events=1,879 (1.86%), Site+Yr AUC=0.603"
     },
     {
       "task_id": "adults_to_hip_fracture_3y",
@@ -588,6 +648,9 @@
       "outcome_desc": "Incident hip fracture diagnosis",
       "named_score": "QFracture-2012 (and FRAX)",
       "primary_pmid": "22619194",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=2,029,388, events=3,805 (0.19%), Site+Yr AUC=0.661"
     },
     {
@@ -616,7 +679,10 @@
       "outcome_desc": "Severe asthma exacerbation within 1 year (short course of systemic/oral corticosteroids for asthma or asthma-related ED/hospitalization)",
       "named_score": "Loymans Primary Care Severe Asthma Exacerbation Model",
       "primary_pmid": "27044486",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=48,208, events=4,944 (10.26%), Site+Yr AUC=0.630"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=71,396, events=9,166 (12.84%), Site+Yr AUC=0.637"
     },
     {
       "task_id": "incident_t2dm_to_mi_3y",
@@ -644,6 +710,9 @@
       "outcome_desc": "Incident acute myocardial infarction (GP-compatible non-visit-restricted MI)",
       "named_score": "SCORE2-Diabetes / RECODe / UKPDS Risk Engine",
       "primary_pmid": "37247330",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,542, events=2,144 (1.91%), Site+Yr AUC=0.612"
     },
     {
@@ -672,7 +741,10 @@
       "outcome_desc": "Acute gastrointestinal bleeding (PhenotypeLibrary #417)",
       "named_score": "QBleed (Hippisley-Cox & Coupland 2014 BMJ) / HAS-BLED / ORBIT",
       "primary_pmid": "25069704",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=63,148, events=2,269 (3.59%), Site+Yr AUC=0.598"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=62,991, events=2,266 (3.60%), Site+Yr AUC=0.597"
     },
     {
       "task_id": "t2dm_to_diabetic_retinopathy_5y",
@@ -700,6 +772,9 @@
       "outcome_desc": "Incident diabetic retinopathy diagnosis within 5 years",
       "named_score": "Aspelund Retinopathy Risk Model (externally validated in Dutch Hoorn DCS) / Guo 21-Cohort DR Score / RECODe",
       "primary_pmid": "24763851",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,695, events=3,499 (3.10%), Site+Yr AUC=0.679"
     },
     {
@@ -728,6 +803,9 @@
       "outcome_desc": "Incident diabetic neuropathy (SNOMED 4044391 Neuropathy due to diabetes mellitus + descendants)",
       "named_score": "RECODe Risk Equations for Complications of Type 2 Diabetes (Basu et al. 2017/2018)",
       "primary_pmid": "28803840",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=116,349, events=1,947 (1.67%), Site+Yr AUC=0.688"
     },
     {
@@ -756,6 +834,9 @@
       "outcome_desc": "5-year incident liver cirrhosis or advanced liver fibrosis",
       "named_score": "Fibro-Predict",
       "primary_pmid": "40887472",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,060,743, events=1,368 (0.13%), Site+Yr AUC=0.652"
     },
     {
@@ -784,7 +865,10 @@
       "outcome_desc": "Glycemic deterioration or metformin failure within 1 year: follow-up HbA1c >= 64 mmol/mol (8.0%) after >=90d or initiation of second-line antidiabetic / insulin therapy",
       "named_score": "Bielinski et al. (2023) EHR Metformin Failure Model",
       "primary_pmid": "36617249",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=35,885, events=5,862 (16.34%), Site+Yr AUC=0.624"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=32,541, events=6,522 (20.04%), Site+Yr AUC=0.603"
     },
     {
       "task_id": "lab_ckd3_to_hyperkalemia_lab_3y",
@@ -812,7 +896,10 @@
       "outcome_desc": "Lab-defined hyperkalemia (serum potassium LOINC 3005456 >= 5.5 mmol/L)",
       "named_score": "SCREAM Hyperkalemia Susceptibility Score (Bandak et al. 2017 JAHA)",
       "primary_pmid": "28724651",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=131,002, events=2,445 (1.87%), Site+Yr AUC=0.630"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=130,963, events=2,445 (1.87%), Site+Yr AUC=0.633"
     },
     {
       "task_id": "t2dm_egfr60_to_lab_ckd_5y",
@@ -840,7 +927,10 @@
       "outcome_desc": "Lab-defined incident CKD (sustained eGFR < 60 mL/min/1.73m2 on >=2 outpatient measurements >=90 days apart)",
       "named_score": "CKD-PC Incident CKD Risk Equations (Nelson et al. 2019)",
       "primary_pmid": "31703124",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=78,589, events=4,696 (5.97%), Site+Yr AUC=0.688"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=59,223, events=3,389 (5.72%), Site+Yr AUC=0.693"
     },
     {
       "task_id": "lab_ckd3_to_ckd_progression_3y",
@@ -868,7 +958,10 @@
       "outcome_desc": "CKD progression composite: >=40% eGFR decline from baseline, sustained eGFR < 15 mL/min/1.73m2, or kidney replacement therapy (dialysis/transplant)",
       "named_score": "CKD-PC Adverse Kidney Outcomes Equation (Grams et al. 2022) / KFRE (Tangri et al. 2016)",
       "primary_pmid": "35856507",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=108,782, events=2,667 (2.45%), Site+Yr AUC=0.604"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=133,209, events=3,673 (2.76%), Site+Yr AUC=0.601"
     },
     {
       "task_id": "depression_antidepressant_to_trd_1y",
@@ -882,13 +975,13 @@
       "domain": "neuro_psych",
       "risk_window_start": 1,
       "risk_window_end": 365,
-      "target_id": 1020,
+      "target_id": 96020,
       "outcome_id": 1009,
       "recommended_rank": 32,
       "quality_tier": "Tier 4: Grade-B Real-World GP",
       "precedent_grade": "B",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1020",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1020 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1009",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -896,7 +989,10 @@
       "outcome_desc": "Treatment-resistant depression (TRD) proxy within 1 year: >=3 distinct antidepressants or augmentation with an antipsychotic (OHDSI PhenotypeLibrary #1009 definition)",
       "named_score": "OHDSI Real-World TRD Prediction (Cepeda et al. 2018; Liberman et al. 2020)",
       "primary_pmid": "32715964",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=51,413, events=1,990 (3.87%), Site+Yr AUC=0.620"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=48,403, events=1,928 (3.98%), Site+Yr AUC=0.623"
     },
     {
       "task_id": "systemic_steroids_to_bone_fracture_3y",
@@ -924,7 +1020,10 @@
       "outcome_desc": "3-year incident bone fracture (any site)",
       "named_score": "FeederNet OMOP CDM Federated Steroid Safety Study",
       "primary_pmid": "37190741",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=128,094, events=5,056 (3.95%), Site+Yr AUC=0.607"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=120,176, events=4,697 (3.91%), Site+Yr AUC=0.603"
     },
     {
       "task_id": "women_uti_to_recurrent_uti_180d",
@@ -952,7 +1051,10 @@
       "outcome_desc": "Recurrent acute urinary tract infection (new UTI episode >=28 days after index) within 180 days",
       "named_score": "LUTIRE Recurrence Nomogram (Cai et al. 2014; Gonzales Favoreto et al. 2020) & UK CPRD rUTI Benchmark (Vazquez-Montes et al. 2026)",
       "primary_pmid": "24725240",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=249,208, events=30,836 (12.37%), Site+Yr AUC=0.684"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "female",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=222,996, events=28,679 (12.86%), Site+Yr AUC=0.681"
     },
     {
       "task_id": "herpes_zoster_to_phn_180d",
@@ -980,7 +1082,10 @@
       "outcome_desc": "Postherpetic neuralgia (PHN) within 180 days (PHN diagnosis code or new neuropathic pain agent initiated/persisting 90-180 days post-zoster)",
       "named_score": "PHN Risk Nomogram (Yan et al. 2026) / PPSS (Lin et al. 2026) / UK CPRD PHN Study (Forbes et al. 2016)",
       "primary_pmid": "42502490",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=64,757, events=1,228 (1.90%), Site+Yr AUC=0.661"
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=58,457, events=1,227 (2.10%), Site+Yr AUC=0.656"
     },
     {
       "task_id": "mimic_ed_to_revisit_or_admit_30d",
@@ -1008,6 +1113,9 @@
       "outcome_desc": "Unplanned ED revisit or inpatient hospital admission within 30 days of ED discharge",
       "named_score": "Maine HIE 30-day ED Revisit Model (Hao 2014) / Multi-ED Return Visit Admission ML (Zhang 2024)",
       "primary_pmid": "25393305",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=220,416, events=18,852 (8.55%), Yr AUC=0.522"
     },
     {
@@ -1036,6 +1144,9 @@
       "outcome_desc": "Prolonged hospital length of stay (>7 days from index admission)",
       "named_score": "Rajkomar 2018 EHR Benchmark / OMOP LoS>=7d (Lee 2024) / Harutyunyan MIMIC & EHRSHOT",
       "primary_pmid": "31304302",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,749, events=37,576 (20.34%), Yr AUC=0.519"
     },
     {
@@ -1064,6 +1175,9 @@
       "outcome_desc": "All-cause unplanned hospital readmission within 30 days of discharge",
       "named_score": "OHDSI OMOP 30-day Readmission (Ryu 2021) / HOSPITAL Score (Donz\u00e9 2016) / LACE Index (van Walraven 2010)",
       "primary_pmid": "34583416",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=179,217, events=21,108 (11.78%), Yr AUC=0.514"
     },
     {
@@ -1092,6 +1206,9 @@
       "outcome_desc": "30-day incident Acute Kidney Injury (AKI)",
       "named_score": "Multicenter OMOP DRN Nephrotoxic Drug AKI Study (IMV-LSTM)",
       "primary_pmid": "39039992",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=60,947, events=22,727 (37.29%), Yr AUC=0.522"
     },
     {
@@ -1120,6 +1237,9 @@
       "outcome_desc": "Unplanned transfer to an intensive care unit (ICU) within 7 days of ward admission",
       "named_score": "eCART (Churpek 2014) / NEWS (Smith 2013)",
       "primary_pmid": "25089847",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=164,256, events=17,223 (10.48%), Yr AUC=0.526"
     },
     {
@@ -1148,6 +1268,9 @@
       "outcome_desc": "1-year all-cause mortality post-discharge (via linked Massachusetts state death records)",
       "named_score": "HOMR (Hospital-patient One-year Mortality Risk, van Walraven 2014/2015)",
       "primary_pmid": "26054605",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=179,217, events=15,774 (8.80%), Yr AUC=0.531"
     },
     {
@@ -1162,7 +1285,7 @@
       "domain": "hospital_icu",
       "risk_window_start": 0,
       "risk_window_end": 30,
-      "target_id": 95012,
+      "target_id": 96512,
       "outcome_id": 95005,
       "recommended_rank": 7,
       "quality_tier": "Tier 1: Flagship Hospital/ICU",
@@ -1176,6 +1299,9 @@
       "outcome_desc": "30-day all-cause mortality (in-ICU, post-ICU hospital, or post-discharge via linked state death records)",
       "named_score": "SAPS-II (Le Gall 1993) / OASIS (Johnson 2013) / Harutyunyan MIMIC Benchmark",
       "primary_pmid": "8254858",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=64,951, events=9,260 (14.26%), Yr AUC=0.523"
     },
     {
@@ -1204,6 +1330,9 @@
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death including MA state registry deaths)",
       "named_score": "SERP-30d (Score for Emergency Risk Prediction; Xie/Liu 2021 JAMA Netw Open; ext val 2024)",
       "primary_pmid": "34448870",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=311,982, events=7,066 (2.27%), Yr AUC=0.524"
     },
     {
@@ -1232,6 +1361,9 @@
       "outcome_desc": "30-day all-cause mortality (in-hospital or post-discharge via linked state death records)",
       "named_score": "LAPS/COPS 30-day Hospital Mortality Model (Escobar 2008) / Rajkomar 2018 / Harutyunyan MIMIC / CHoRUS-MIMIC-IV",
       "primary_pmid": "18388836",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,743, events=7,784 (4.21%), Yr AUC=0.530"
     },
     {
@@ -1260,6 +1392,9 @@
       "outcome_desc": "Unplanned ICU readmission within 7 days (new visit_detail 32037 start)",
       "named_score": "SWIFT Score (Stability and Workload Index for Transfer; Gajic 2008 Crit Care Med)",
       "primary_pmid": "18431260",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=60,934, events=5,179 (8.50%), Yr AUC=0.520"
     },
     {
@@ -1274,7 +1409,7 @@
       "domain": "hospital_icu",
       "risk_window_start": 1,
       "risk_window_end": 7,
-      "target_id": 95012,
+      "target_id": 96512,
       "outcome_id": 95034,
       "recommended_rank": 11,
       "quality_tier": "Tier 1: Flagship Hospital/ICU",
@@ -1288,6 +1423,9 @@
       "outcome_desc": "Initiation of intravenous vasopressor infusion (norepinephrine, epinephrine, vasopressin, phenylephrine, or dopamine) within 7 days",
       "named_score": "ICU Septic Shock / Vasopressor ML (Zhou 2026 Int J Med Inform ext val) / SSAM (Wu 2017)",
       "primary_pmid": "41175845",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=42,435, events=5,789 (13.64%), Yr AUC=0.525"
     },
     {
@@ -1316,6 +1454,9 @@
       "outcome_desc": "Composite of all-cause hospital readmission or all-cause mortality within 90 days of discharge",
       "named_score": "PEARL Score (Echevarria 2017) / DECAF Score (Steer 2012)",
       "primary_pmid": "28235886",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=19,063, events=5,956 (31.24%), Yr AUC=0.534"
     },
     {
@@ -1344,6 +1485,9 @@
       "outcome_desc": "All-cause 180-day mortality (direct cdm.death including MA state registry deaths)",
       "named_score": "Manz Cancer 180-Day Mortality ML Model (Manz et al. 2020 JAMA Oncol)",
       "primary_pmid": "32970131",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=28,442, events=5,794 (20.37%), Yr AUC=0.539"
     },
     {
@@ -1372,6 +1516,9 @@
       "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
       "named_score": "GARFIELD-AF Integrated Risk Tool (Fox 2017/2022) / ABC-death Risk Score (Hijazi 2018)",
       "primary_pmid": "29273652",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=31,059, events=5,986 (19.27%), Yr AUC=0.541"
     },
     {
@@ -1400,6 +1547,9 @@
       "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
       "named_score": "MAGGIC Heart Failure Risk Score (Pocock 2013; Khanam 2018) / GWTG-HF (Peterson 2010)",
       "primary_pmid": "23095984",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=29,750, events=6,411 (21.55%), Yr AUC=0.546"
     },
     {
@@ -1414,7 +1564,7 @@
       "domain": "hospital_icu",
       "risk_window_start": 1,
       "risk_window_end": 7,
-      "target_id": 95012,
+      "target_id": 96512,
       "outcome_id": 95033,
       "recommended_rank": 16,
       "quality_tier": "Tier 1: Flagship Hospital/ICU",
@@ -1428,6 +1578,9 @@
       "outcome_desc": "Initiation of invasive mechanical ventilation / endotracheal intubation within 7 days",
       "named_score": "MIMIC-IV/eICU ICU Intubation ML (Liu 2024) / VentNet Deep Learning (Shashikumar 2021) / ROX Index (Roca 2019)",
       "primary_pmid": "39511328",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=41,446, events=3,982 (9.61%), Yr AUC=0.528"
     },
     {
@@ -1456,6 +1609,9 @@
       "outcome_desc": "30-day all-cause hospital readmission",
       "named_score": "GWTG-HF 30-Day Readmission ML Benchmark (Frizzell 2017) / CMS-Krumholz HF Readmission Model (Keenan 2008)",
       "primary_pmid": "27784047",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=29,750, events=5,001 (16.81%), Yr AUC=0.538"
     },
     {
@@ -1484,6 +1640,9 @@
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death)",
       "named_score": "Sepsis-3 SOFA / qSOFA Prognostic Criteria (Seymour et al. 2016 JAMA)",
       "primary_pmid": "26903335",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=18,448, events=4,219 (22.87%), Yr AUC=0.543"
     },
     {
@@ -1512,6 +1671,9 @@
       "outcome_desc": "30-day all-cause mortality (in-hospital or post-discharge via linked state death records)",
       "named_score": "CURB-65 (Lim 2003) / Pneumonia Severity Index (PSI, Fine 1997)",
       "primary_pmid": "12728155",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=23,030, events=3,407 (14.79%), Yr AUC=0.538"
     },
     {
@@ -1540,6 +1702,9 @@
       "outcome_desc": "All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262)",
       "named_score": "CMS Pneumonia 30-Day Readmission Risk Model (Lindenauer et al. 2011 J Hosp Med)",
       "primary_pmid": "21387551",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,391, events=3,644 (17.87%), Yr AUC=0.543"
     },
     {
@@ -1568,6 +1733,9 @@
       "outcome_desc": "1-year all-cause mortality (via linked Massachusetts state death records)",
       "named_score": "GRACE 2.0 Risk Score (Fox 2014) / GRACE (Fox 2006)",
       "primary_pmid": "24561498",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,159, events=3,405 (16.89%), Yr AUC=0.542"
     },
     {
@@ -1596,6 +1764,9 @@
       "outcome_desc": "30-day unplanned all-cause hospital readmission",
       "named_score": "All of Us 35-Hospital OMOP Sepsis Readmission Study",
       "primary_pmid": "35511233",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=14,663, events=2,936 (20.02%), Yr AUC=0.545"
     },
     {
@@ -1624,6 +1795,9 @@
       "outcome_desc": "All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262)",
       "named_score": "CMS AMI 30-Day Readmission Risk Model (Krumholz et al. 2011 Circ Cardiovasc Qual Outcomes)",
       "primary_pmid": "21406673",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=20,159, events=3,042 (15.09%), Yr AUC=0.547"
     },
     {
@@ -1652,6 +1826,9 @@
       "outcome_desc": "90-day all-cause mortality (in-hospital and post-discharge via linked state death records)",
       "named_score": "iScore (Saposnik 2011) / ASTRAL (Ntaios 2012)",
       "primary_pmid": "21300951",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=9,134, events=1,818 (19.90%), Yr AUC=0.544"
     },
     {
@@ -1680,6 +1857,9 @@
       "outcome_desc": "All-cause 30-day postoperative mortality (direct cdm.death)",
       "named_score": "SORT (Surgical Outcome Risk Tool; Protopapa et al. 2014 Br J Surg)",
       "primary_pmid": "25388883",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=42,464, events=1,266 (2.98%), Yr AUC=0.534"
     },
     {
@@ -1708,6 +1888,9 @@
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death)",
       "named_score": "AIMS65 / Glasgow-Blatchford Score (Abougergi 2016 J Clin Gastroenterol; Blatchford 2000 Lancet)",
       "primary_pmid": "26302496",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=13,002, events=1,545 (11.88%), Yr AUC=0.550"
     },
     {
@@ -1736,6 +1919,9 @@
       "outcome_desc": "All-cause 1-year mortality (direct cdm.death including MA state registry deaths)",
       "named_score": "Nottingham Hip Fracture Score (NHFS; Maxwell et al. 2008 Br J Anaesth)",
       "primary_pmid": "18723517",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=6,404, events=1,344 (20.99%), Yr AUC=0.547"
     },
     {
@@ -1764,6 +1950,9 @@
       "outcome_desc": "All-cause 30-day mortality (direct cdm.death)",
       "named_score": "The ICH Score (Hemphill et al. 2001 Stroke; prospective validation 2009 Neurology)",
       "primary_pmid": "11283388",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=7,267, events=1,511 (20.79%), Yr AUC=0.555"
     },
     {
@@ -1792,6 +1981,9 @@
       "outcome_desc": "All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262)",
       "named_score": "NACSELD Cirrhosis Readmission Model (Bajaj et al. 2016 Hepatology; Global Validation 2026)",
       "primary_pmid": "26690389",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=6,760, events=1,467 (21.70%), Yr AUC=0.569"
     },
     {
@@ -1820,6 +2012,9 @@
       "outcome_desc": "Hospital-returning major gastrointestinal bleeding within 1 year (PhenotypeLibrary #888 / #77)",
       "named_score": "Qazi Hospitalized AF OAC Bleeding Model / HAS-BLED (Pisters 2010; Lip 2011)",
       "primary_pmid": "33657116",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=30,257, events=741 (2.45%), Yr AUC=0.581"
     },
     {
@@ -1848,6 +2043,9 @@
       "outcome_desc": "Laboratory-confirmed hyperkalemia (serum potassium >=5.5 mmol/L) within 30 days",
       "named_score": "SCREAM Hyperkalemia Susceptibility Score (Bandak 2017) / CKD Hyperkalemia Model (Sharma 2020) / Inpatient DDI Hyperkalemia (Eschmann 2017)",
       "primary_pmid": "28724651",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=174,295, events=10,671 (6.12%), Yr AUC=0.526"
     },
     {
@@ -1876,6 +2074,9 @@
       "outcome_desc": "Hospital-acquired acute kidney injury within 14 days (KDIGO Cr rise >=0.3 mg/dL in 48h or >=1.5x baseline, or PhenotypeLibrary #362)",
       "named_score": "Churpek/Koyner Multicenter Inpatient AKI GBM (2018/2020) / Toma\u0161ev DeepMind AKI (2019) / OMOP DRN AKI (Heo 2024)",
       "primary_pmid": "32780123",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=184,147, events=29,670 (16.11%), Yr AUC=0.519"
     },
     {
@@ -1904,6 +2105,9 @@
       "outcome_desc": "Postoperative acute kidney injury within 30 days (KDIGO Cr rise >=0.3 mg/dL or >=1.5x preoperative baseline, or PhenotypeLibrary #362)",
       "named_score": "OAKS Prognostic Model (STARSurg/EuroSurg 2022)",
       "primary_pmid": "35179188",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=40,011, events=9,794 (24.48%), Yr AUC=0.526"
     },
     {
@@ -1932,6 +2136,9 @@
       "outcome_desc": "All-cause 90-day mortality (direct cdm.death)",
       "named_score": "KDIGO AKI / MAKE Prognostic ML Models (Ding 2026 Front Med; James 2017 JAMA)",
       "primary_pmid": "43065402",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=48,642, events=8,886 (18.27%), Yr AUC=0.528"
     },
     {
@@ -1960,6 +2167,9 @@
       "outcome_desc": "Laboratory or point-of-care confirmed inpatient hypoglycemia (blood glucose <70 mg/dL [<=3.9 mmol/L]) within 14 days",
       "named_score": "Johns Hopkins Inpatient Iatrogenic Hypoglycemia ML (Mathioudakis 2021) / HyDHo Score (Di Salvo 2024) / EHRSHOT",
       "primary_pmid": "33416883",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=66,085, events=6,319 (9.56%), Yr AUC=0.523"
     },
     {
@@ -1974,7 +2184,7 @@
       "domain": "renal_lab",
       "risk_window_start": 1,
       "risk_window_end": 7,
-      "target_id": 95012,
+      "target_id": 96512,
       "outcome_id": 95035,
       "recommended_rank": 36,
       "quality_tier": "Tier 3: Lab & Organ-Failure ICU",
@@ -1988,6 +2198,9 @@
       "outcome_desc": "KDIGO Stage 2-3 acute kidney injury (>=2.0x baseline serum creatinine, Cr >=4.0 mg/dL, or acute RRT initiation) within 7 days",
       "named_score": "Malhotra ICU AKI Risk Score (2017) / Zappal\u00e0 Persistent ICU AKI Stage 3 ML (2024)",
       "primary_pmid": "28402551",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=64,954, events=5,870 (9.04%), Yr AUC=0.530"
     },
     {
@@ -2016,6 +2229,9 @@
       "outcome_desc": "Acute renal replacement therapy initiation within 14 days (CRRT 37018292, hemodialysis 4120120, dialysis catheter/procedure)",
       "named_score": "ICU RRT Early Warning ML System (Mamandipoor 2026 Anesth Analg; Koyner 2018 Crit Care Med)",
       "primary_pmid": "43063976",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=61,955, events=1,265 (2.04%), Yr AUC=0.530"
     },
     {
@@ -2044,6 +2260,9 @@
       "outcome_desc": "90-day all-cause mortality (in-hospital and post-discharge via linked state death records)",
       "named_score": "MELD Score (Kamath 2001) / CLIF-C ACLF Score (Jalan 2014)",
       "primary_pmid": "11172350",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "MIMIC-IV v3.1: PASS_V3 \u00b7 pop=7,580, events=1,608 (21.21%), Yr AUC=0.543"
     },
     {
@@ -2061,13 +2280,13 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 0,
       "risk_window_end": 30,
-      "target_id": 986,
+      "target_id": 96986,
       "outcome_id": 25,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #986",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #986 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #25",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2075,6 +2294,9 @@
       "outcome_desc": "All-cause mortality within 30 days of hospital admission for acute pancreatitis.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=16,146, median rate=0.70%, median Site+Yr AUC=0.622"
     },
     {
@@ -2092,7 +2314,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 1,
       "risk_window_end": 365,
-      "target_id": 91930,
+      "target_id": 96930,
       "outcome_id": 25,
       "recommended_rank": null,
       "quality_tier": "",
@@ -2106,6 +2328,9 @@
       "outcome_desc": "All-cause mortality within 1 year of initiating chronic hemodialysis.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=231,344, median rate=8.71%, median Site+Yr AUC=0.569"
     },
     {
@@ -2137,6 +2362,9 @@
       "outcome_desc": "All-cause operative mortality (in-hospital or post-discharge death) within 30 days of the index cardiac surgery date.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=2,290, median rate=0.44%, median Site+Yr AUC=0.556"
     },
     {
@@ -2170,6 +2398,9 @@
       "outcome_desc": "Early postpartum venous thromboembolism (deep vein thrombosis, pulmonary embolism, or cerebral venous sinus thrombosis) within 42 days (6 weeks) following delivery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 12,
+      "max_age": 55,
+      "sex": "female",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=32,947, median rate=0.23%, median Site+Yr AUC=0.556"
     },
     {
@@ -2190,7 +2421,7 @@
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 7,
       "risk_window_end": 730,
-      "target_id": 91054,
+      "target_id": 96054,
       "outcome_id": 91054,
       "recommended_rank": null,
       "quality_tier": "",
@@ -2204,6 +2435,9 @@
       "outcome_desc": "2-year recurrent febrile seizure (subsequent febrile seizure encounter >=7 days post-index, days 7 to 730).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 0,
+      "max_age": 5,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=132,772, median rate=21.24%, median Site+Yr AUC=0.545"
     },
     {
@@ -2224,13 +2458,13 @@
       "domain": "neuro_psych",
       "risk_window_start": 15,
       "risk_window_end": 365,
-      "target_id": 1367,
+      "target_id": 96367,
       "outcome_id": 92330,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1367",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1367 (+ Age 15-64)",
       "outcome_provenance": "Causal Athena-Verified OHDSI Circe JSON",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": false,
@@ -2238,6 +2472,9 @@
       "outcome_desc": "Non-fatal cocaine- or psychostimulant-involved overdose requiring emergency department or inpatient hospital treatment (ICD-10 T40.5 or T43.6x; PL #1330 restricted to stimulant poisoning + ED/IP) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 15,
+      "max_age": 64,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=146,438, median rate=2.49%, median Site+Yr AUC=0.578"
     },
     {
@@ -2258,13 +2495,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 405,
+      "target_id": 96405,
       "outcome_id": 938,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #405",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #405 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #938",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2272,6 +2509,9 @@
       "outcome_desc": "Incident heart failure hospitalization (inpatient or ED-to-inpatient admission with heart failure diagnosis) between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,009,925, median rate=11.63%, median Site+Yr AUC=0.570"
     },
     {
@@ -2292,13 +2532,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 1031,
+      "target_id": 96031,
       "outcome_id": 938,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1031",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1031 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #938",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2306,6 +2546,9 @@
       "outcome_desc": "Incident heart failure hospitalization (inpatient or ED-to-inpatient admission with primary/qualifying heart failure diagnosis) between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,720,152, median rate=7.01%, median Site+Yr AUC=0.576"
     },
     {
@@ -2326,13 +2569,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 770,
+      "target_id": 96770,
       "outcome_id": 75,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #770",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #770 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #75",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2340,6 +2583,9 @@
       "outcome_desc": "Incident acute ischemic stroke hospitalization between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=747,097, median rate=1.28%, median Site+Yr AUC=0.582"
     },
     {
@@ -2374,6 +2620,9 @@
       "outcome_desc": "Incident atrial fibrillation or atrial flutter diagnosis (inpatient, ED, or outpatient) within 2 years after stroke hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=293,188, median rate=7.98%, median Site+Yr AUC=0.550"
     },
     {
@@ -2408,6 +2657,9 @@
       "outcome_desc": "Recurrent acute pancreatitis requiring an ED visit or inpatient hospital admission occurring between 30 days and 2 years post-discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=184,525, median rate=12.11%, median Site+Yr AUC=0.531"
     },
     {
@@ -2442,6 +2694,9 @@
       "outcome_desc": "30-day inpatient hospital admission or inpatient/ED acute respiratory failure (non-mortality claims adaptation of CAP severity progression).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=693,808, median rate=12.26%, median Site+Yr AUC=0.572"
     },
     {
@@ -2476,6 +2731,9 @@
       "outcome_desc": "5-year incident non-fatal major adverse cardiovascular event (MACE): acute myocardial infarction hospitalization, ischemic or hemorrhagic stroke hospitalization, or coronary revascularization (PCI/CABG).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=26,077, median rate=3.83%, median Site+Yr AUC=0.602"
     },
     {
@@ -2509,6 +2767,9 @@
       "outcome_desc": "Unplanned acute inpatient hospital readmission (all-cause or recurrent sepsis hospitalization) within 1 year (days 1 to 365) after index sepsis discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=4,110,240, median rate=44.97%, median Site+Yr AUC=0.545"
     },
     {
@@ -2543,6 +2804,9 @@
       "outcome_desc": "30-day acute inpatient hospitalization with a primary diagnosis of UTI, acute pyelonephritis, or urosepsis/sepsis.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,864,060, median rate=5.24%, median Site+Yr AUC=0.528"
     },
     {
@@ -2563,7 +2827,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 91957,
+      "target_id": 96957,
       "outcome_id": 999,
       "recommended_rank": null,
       "quality_tier": "",
@@ -2577,6 +2841,9 @@
       "outcome_desc": "First non-traumatic lower-extremity amputation procedure (minor toe/transmetatarsal or major below-/above-knee amputation) in inpatient or outpatient procedural claims.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=74,235, median rate=0.26%, median Site+Yr AUC=0.583"
     },
     {
@@ -2597,7 +2864,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 15,
       "risk_window_end": 365,
-      "target_id": 91957,
+      "target_id": 96957,
       "outcome_id": 91996,
       "recommended_rank": null,
       "quality_tier": "",
@@ -2611,6 +2878,9 @@
       "outcome_desc": "Severe hypoglycemia requiring an emergency department (ED) visit or inpatient hospital admission within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=127,436, median rate=0.43%, median Site+Yr AUC=0.568"
     },
     {
@@ -2631,13 +2901,13 @@
       "domain": "surgery_ortho_msk",
       "risk_window_start": 1,
       "risk_window_end": 365,
-      "target_id": 770,
+      "target_id": 96771,
       "outcome_id": 91931,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #770",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #770 (+ Age >= 40)",
       "outcome_provenance": "Causal Athena-Verified OHDSI Circe JSON",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": false,
@@ -2645,6 +2915,9 @@
       "outcome_desc": "Injurious fall requiring inpatient hospital admission or emergency department care (fall external-cause code or fall-related fracture/head injury hospitalization) within 1 year (365 days).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=918,689, median rate=1.33%, median Site+Yr AUC=0.594"
     },
     {
@@ -2679,6 +2952,9 @@
       "outcome_desc": "First major adverse cardiovascular event (3-point MACE: inpatient/ED acute myocardial infarction, ischemic or hemorrhagic stroke, or sudden cardiac death) within 3 years (1,095 days).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=20,669, median rate=2.92%, median Site+Yr AUC=0.591"
     },
     {
@@ -2699,13 +2975,13 @@
       "domain": "surgery_ortho_msk",
       "risk_window_start": 1,
       "risk_window_end": 365,
-      "target_id": 1066,
+      "target_id": 96066,
       "outcome_id": 1074,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1066",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1066 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1074",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2713,6 +2989,9 @@
       "outcome_desc": "Serious infection requiring inpatient hospitalization (pneumonia, sepsis, bacteremia, osteomyelitis, septic arthritis, pyelonephritis, severe skin/soft-tissue, or opportunistic infection) within 1 year (365 days) of therapy initiation.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=30,104, median rate=6.21%, median Site+Yr AUC=0.552"
     },
     {
@@ -2746,6 +3025,9 @@
       "outcome_desc": "Incident chronic interstitial lung disease (RA-ILD / pulmonary fibrosis, excluding acute ARDS or drug-induced acute pneumonitis) diagnosed within 3 years (1,095 days).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=45,753, median rate=1.42%, median Site+Yr AUC=0.555"
     },
     {
@@ -2766,13 +3048,13 @@
       "domain": "surgery_ortho_msk",
       "risk_window_start": 90,
       "risk_window_end": 730,
-      "target_id": 990,
+      "target_id": 96990,
       "outcome_id": 990,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #990",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #990 (+ Age >= 50)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #990",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2780,6 +3062,9 @@
       "outcome_desc": "Imminent subsequent major osteoporotic fracture (hip, clinical vertebral, proximal humerus, or distal forearm fracture) occurring between 90 days and 2 years (730 days) after the sentinel non-hip fracture.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 50,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,609,190, median rate=14.71%, median Site+Yr AUC=0.547"
     },
     {
@@ -2814,6 +3099,9 @@
       "outcome_desc": "Drug-resistant epilepsy (DRE) proxy within 2 years: initiation of a >=3rd distinct ASM regimen (with adequate prior trial >=60\u201390 days), newly coded intractable/refractory epilepsy (ICD-10 G40.x1x), or epilepsy surgery / vagus nerve stimulation / responsive neurostimulation procedure (PL #254).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=354,089, median rate=19.74%, median Site+Yr AUC=0.555"
     },
     {
@@ -2834,13 +3122,13 @@
       "domain": "neuro_psych",
       "risk_window_start": 15,
       "risk_window_end": 730,
-      "target_id": 74,
+      "target_id": 96074,
       "outcome_id": 1007,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #74",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #74 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1007",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -2848,6 +3136,9 @@
       "outcome_desc": "Late post-ICH unprovoked seizure or new epilepsy diagnosis (ICD-10 G40.x or R56.9 in ED/inpatient or outpatient epilepsy diagnosis + antiseizure medication) occurring >7 days post-ICH through 2 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=90,711, median rate=6.89%, median Site+Yr AUC=0.546"
     },
     {
@@ -2882,6 +3173,9 @@
       "outcome_desc": "Recurrent acute ischemic stroke requiring a new acute inpatient or ED hospitalization (primary diagnosis ICD-10 I63.x) occurring from day 15 through day 365 after index discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=640,848, median rate=11.57%, median Site+Yr AUC=0.537"
     },
     {
@@ -2916,6 +3210,9 @@
       "outcome_desc": "Myasthenic crisis or severe MG exacerbation hospitalization within 1 year: inpatient admission with myasthenia gravis with acute exacerbation (ICD-10 G70.01), acute respiratory failure/mechanical ventilation (PL #403), or inpatient rescue IVIG or plasmapheresis.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=6,558, median rate=3.53%, median Site+Yr AUC=0.569"
     },
     {
@@ -2950,6 +3247,9 @@
       "outcome_desc": "Serious infection requiring inpatient hospitalization (bacterial pneumonia, sepsis/bacteremia, pyelonephritis/complicated UTI, cellulitis/abscess, opportunistic or CNS infection; PL #1074) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=8,879, median rate=4.09%, median Site+Yr AUC=0.563"
     },
     {
@@ -2983,6 +3283,9 @@
       "outcome_desc": "Incident distant metastasis following colorectal cancer resection (secondary malignant neoplasm of liver, lung, peritoneum, bone, or brain; PL 854)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=57,690, median rate=14.07%, median Site+Yr AUC=0.543"
     },
     {
@@ -3017,6 +3320,9 @@
       "outcome_desc": "Incident venous thromboembolism (deep vein thrombosis or pulmonary embolism; PL 1005)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,187, median rate=7.64%, median Site+Yr AUC=0.539"
     },
     {
@@ -3051,6 +3357,9 @@
       "outcome_desc": "Incident chronic kidney disease (PL #923: >=2 CKD diagnoses or dialysis procedure) or inpatient acute kidney injury / lithium nephrotoxicity hospitalization within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=17,407, median rate=2.78%, median Site+Yr AUC=0.597"
     },
     {
@@ -3087,6 +3396,9 @@
       "outcome_desc": "Treatment-resistant depression (TRD) proxy within 1 year (PL #1009): initiation of a >=3rd distinct antidepressant regimen, atypical antipsychotic/lithium/esketamine augmentation after first-line antidepressant, electroconvulsive therapy (ECT), or transcranial magnetic stimulation (TMS).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,272,489, median rate=6.62%, median Site+Yr AUC=0.542"
     },
     {
@@ -3121,6 +3433,9 @@
       "outcome_desc": "Non-fatal suicide attempt or intentional self-harm requiring emergency department or inpatient hospital care (ICD-10 X71\u2013X83, T14.91, or intentional self-poisoning T36\u2013T50 with intent=2; PL #123 restricted to ED/inpatient) within 90 days.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=104,648, median rate=0.07%, median Site+Yr AUC=0.570"
     },
     {
@@ -3155,6 +3470,9 @@
       "outcome_desc": "Unplanned acute psychiatric inpatient hospital readmission (new acute inpatient admission with primary psychiatric diagnosis, >=1 day after index discharge) within 30 days.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=7,583,835, median rate=18.93%, median Site+Yr AUC=0.525"
     },
     {
@@ -3175,13 +3493,13 @@
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 365,
-      "target_id": 571,
+      "target_id": 96571,
       "outcome_id": 23,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #571",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #571 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #23",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -3189,6 +3507,9 @@
       "outcome_desc": "Acute psychiatric inpatient hospitalization (or psychiatric emergency crisis admission) with a primary schizophrenia/psychotic relapse diagnosis within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=495,515, median rate=32.05%, median Site+Yr AUC=0.535"
     },
     {
@@ -3223,6 +3544,9 @@
       "outcome_desc": "Incident coded Advanced Chronic Kidney Disease (CKD Stage 4 or Stage 5) or End-Stage Kidney Disease / chronic kidney replacement therapy within 1 year of hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=298,346, median rate=2.86%, median Site+Yr AUC=0.587"
     },
     {
@@ -3243,7 +3567,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 365,
-      "target_id": 91924,
+      "target_id": 96924,
       "outcome_id": 91267,
       "recommended_rank": null,
       "quality_tier": "",
@@ -3257,6 +3581,9 @@
       "outcome_desc": "Hospitalized Acute Kidney Injury (acute-on-chronic AKI in inpatient or ED setting) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,312,345, median rate=7.57%, median Site+Yr AUC=0.551"
     },
     {
@@ -3277,7 +3604,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 91924,
+      "target_id": 96924,
       "outcome_id": 965,
       "recommended_rank": null,
       "quality_tier": "",
@@ -3291,6 +3618,9 @@
       "outcome_desc": "First Major Adverse Cardiovascular Event \u2014 inpatient or ED hospitalization for acute myocardial infarction or ischemic/hemorrhagic stroke within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,119,390, median rate=7.39%, median Site+Yr AUC=0.575"
     },
     {
@@ -3325,6 +3655,9 @@
       "outcome_desc": "30-day pneumonia hospitalization or inpatient/ED acute respiratory failure following outpatient seasonal influenza.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=97,324, median rate=0.32%, median Site+Yr AUC=0.589"
     },
     {
@@ -3345,13 +3678,13 @@
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 333,
+      "target_id": 96333,
       "outcome_id": 1334,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #333",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #333 (+ Age >= 18)",
       "outcome_provenance": "Stock OHDSI PhenotypeLibrary #1334",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": true,
@@ -3359,6 +3692,9 @@
       "outcome_desc": "Incident alcoholic liver cirrhosis (PL #1334; ICD-10 K70.3) or acute alcoholic hepatitis / advanced alcohol-associated liver disease (PL #713; ICD-10 K70.1, K70.4) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=160,843, median rate=1.23%, median Site+Yr AUC=0.578"
     },
     {
@@ -3393,6 +3729,9 @@
       "outcome_desc": "Postoperative venous thromboembolism (acute deep vein thrombosis or pulmonary embolism) diagnosed within 30 days after surgery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=94,830, median rate=1.60%, median Site+Yr AUC=0.543"
     },
     {
@@ -3427,6 +3766,9 @@
       "outcome_desc": "Recurrent inpatient hospitalization for small-bowel obstruction (with or without operative intervention) occurring between 30 days and 2 years (730 days) after index discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=355,157, median rate=12.37%, median Site+Yr AUC=0.538"
     },
     {
@@ -3461,6 +3803,9 @@
       "outcome_desc": "New-onset postoperative atrial fibrillation or atrial flutter (POAF) diagnosed within 30 days after the cardiac surgery index date.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=25,266, median rate=7.39%, median Site+Yr AUC=0.582"
     },
     {
@@ -3492,6 +3837,9 @@
       "outcome_desc": "Perioperative acute ischemic or hemorrhagic stroke requiring inpatient or emergency department care within 30 days after carotid endarterectomy.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=3,828, median rate=1.76%, median Site+Yr AUC=0.558"
     },
     {
@@ -3526,6 +3874,9 @@
       "outcome_desc": "Postoperative acute respiratory failure or unplanned postoperative endotracheal intubation / mechanical ventilation within 30 days of surgery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,579, median rate=1.45%, median Site+Yr AUC=0.548"
     },
     {
@@ -3559,6 +3910,9 @@
       "outcome_desc": "All-cause mortality within 1 year following hospital discharge alive.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=879,311, median rate=7.35%, median Site+Yr AUC=0.582"
     },
     {
@@ -3590,6 +3944,9 @@
       "outcome_desc": "All-cause mortality within 30 days of index acute pulmonary embolism presentation.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=63,688, median rate=2.38%, median Site+Yr AUC=0.611"
     },
     {
@@ -3623,6 +3980,9 @@
       "outcome_desc": "All-cause mortality within 1 year of AML diagnosis",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=25,955, median rate=12.00%, median Site+Yr AUC=0.604"
     },
     {
@@ -3656,6 +4016,9 @@
       "outcome_desc": "All-cause mortality within 180 days of systemic antineoplastic therapy initiation",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=142,293, median rate=3.27%, median Site+Yr AUC=0.559"
     },
     {
@@ -3689,6 +4052,9 @@
       "outcome_desc": "Incident Alzheimer's disease or all-cause dementia diagnosis (confirmed by a second cognitive/dementia code or initiation of cholinesterase inhibitor/memantine) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 65,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=353,633, median rate=24.49%, median Site+Yr AUC=0.600"
     },
     {
@@ -3722,6 +4088,9 @@
       "outcome_desc": "Incident Parkinson's disease dementia or all-cause dementia diagnosis (or initiation of rivastigmine, donepezil, galantamine, or memantine) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 65,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=124,951, median rate=18.42%, median Site+Yr AUC=0.584"
     },
     {
@@ -3755,6 +4124,9 @@
       "outcome_desc": "Acute hip/proximal femur fracture or major osteoporotic fracture (hip, clinical vertebral, proximal humerus, distal forearm) requiring emergency department or inpatient hospital care within 2 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 65,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=127,231, median rate=13.95%, median Site+Yr AUC=0.542"
     },
     {
@@ -3788,6 +4160,9 @@
       "outcome_desc": "Incident postpartum Type 2 Diabetes Mellitus occurring between 43 days and 3 years after delivery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": 50,
+      "sex": "female",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=64,169, median rate=4.78%, median Site+Yr AUC=0.576"
     },
     {
@@ -3821,6 +4196,9 @@
       "outcome_desc": "Severe maternal morbidity (SMM) during the delivery hospitalization through 42 days postpartum, defined by the CDC 21-indicator administrative claims algorithm (e.g., eclampsia, DIC, hysterectomy, transfusion, sepsis, acute renal failure, ARDS, pulmonary edema, stroke, cardiac arrest).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 12,
+      "max_age": 55,
+      "sex": "female",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=581,627, median rate=4.04%, median Site+Yr AUC=0.582"
     },
     {
@@ -3848,6 +4226,9 @@
       "outcome_desc": "Incident hospitalization or ED admission for acute chest syndrome (ACS; sickle cell crisis with acute chest syndrome ICD-10 D57.01, D57.211, D57.411, D57.431, D57.451, D57.811)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": null,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) \u2014 pending 6-DB confirmation"
     },
     {
@@ -3882,6 +4263,9 @@
       "outcome_desc": "Unplanned all-cause or vaso-occlusive crisis acute inpatient hospital readmission within 30 days of index discharge (PL 23)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": null,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=11,322, median rate=18.48%, median Site+Yr AUC=0.547"
     },
     {
@@ -3915,6 +4299,9 @@
       "outcome_desc": "1-year severe asthma exacerbation requiring an emergency department visit or acute inpatient hospitalization with primary diagnosis of asthma.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 5,
+      "max_age": 17,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=458,378, median rate=4.33%, median Site+Yr AUC=0.589"
     },
     {
@@ -3950,6 +4337,9 @@
       "outcome_desc": "5-year incident physician-diagnosed childhood asthma (by school age, >=2 outpatient asthma diagnoses, >=1 ED/inpatient asthma diagnosis, or asthma diagnosis plus controller dispensing).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 0,
+      "max_age": 3,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=504,022, median rate=18.85%, median Site+Yr AUC=0.582"
     },
     {
@@ -3983,6 +4373,9 @@
       "outcome_desc": "Incident substance use disorder (alcohol, cannabis, opioid, stimulant, or sedative-hypnotic use disorder diagnosis \u2014 >=2 outpatient codes or >=1 ED/inpatient substance-related encounter) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 12,
+      "max_age": 35,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=268,605, median rate=3.45%, median Site+Yr AUC=0.585"
     },
     {
@@ -4017,6 +4410,9 @@
       "outcome_desc": "All-cause unplanned acute inpatient hospital readmission within 30 days after discharge from the index bariatric surgery hospitalization.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,995, median rate=8.30%, median Site+Yr AUC=0.568"
     },
     {
@@ -4044,6 +4440,9 @@
       "outcome_desc": "Non-fatal major atherothrombotic event: recurrent acute myocardial infarction hospitalization or acute ischemic stroke hospitalization within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4078,6 +4477,9 @@
       "outcome_desc": "All-cause unplanned acute inpatient hospital readmission within 30 days of CABG hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=174,933, median rate=23.73%, median Site+Yr AUC=0.535"
     },
     {
@@ -4112,6 +4514,9 @@
       "outcome_desc": "Incident acute ischemic stroke hospitalization between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=250,548, median rate=4.46%, median Site+Yr AUC=0.568"
     },
     {
@@ -4139,6 +4544,9 @@
       "outcome_desc": "Incident major lower-extremity amputation (above-knee or below-knee amputation) within 1 year post-revascularization discharge.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) + TAR 15..365d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4159,13 +4567,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 90,
       "risk_window_end": 730,
-      "target_id": 1088,
+      "target_id": 96088,
       "outcome_id": 93004,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #1088",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #1088 (+ Age >= 18)",
       "outcome_provenance": "Causal Athena-Verified OHDSI Circe JSON",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": false,
@@ -4173,6 +4581,9 @@
       "outcome_desc": "Incident post-thrombotic syndrome or chronic venous insufficiency / venous stasis ulcer diagnosis occurring between days 90 and 730 after index DVT.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=215,109, median rate=4.68%, median Site+Yr AUC=0.550"
     },
     {
@@ -4207,6 +4618,9 @@
       "outcome_desc": "Acute heart failure hospitalization (inpatient admission with qualifying heart failure diagnosis) between days 15 and 365.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,293,480, median rate=15.13%, median Site+Yr AUC=0.557"
     },
     {
@@ -4241,6 +4655,9 @@
       "outcome_desc": "Hospitalized pathological ventricular tachycardia, ventricular fibrillation, or resuscitated sudden cardiac arrest between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=671,571, median rate=5.28%, median Site+Yr AUC=0.578"
     },
     {
@@ -4275,6 +4692,9 @@
       "outcome_desc": "30-day serious cardiac arrhythmic or ischemic event: hospitalization for bradycardia/high-grade AV block, ventricular tachycardia/cardiac arrest, acute MI, pulmonary embolism, or permanent pacemaker/ICD implantation.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=56,593, median rate=0.66%, median Site+Yr AUC=0.530"
     },
     {
@@ -4309,6 +4729,9 @@
       "outcome_desc": "Incident liver cirrhosis, hepatic decompensation (ascites, variceal hemorrhage, hepatic encephalopathy, hepatorenal syndrome), or hepatocellular carcinoma within 5 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=235,430, median rate=2.08%, median Site+Yr AUC=0.598"
     },
     {
@@ -4329,13 +4752,13 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 365,
-      "target_id": 775,
+      "target_id": 96775,
       "outcome_id": 93012,
       "recommended_rank": null,
       "quality_tier": "",
       "precedent_grade": "",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Stock OHDSI PhenotypeLibrary #775",
+      "target_provenance": "Stock OHDSI PhenotypeLibrary #775 (+ Age >= 18)",
       "outcome_provenance": "Causal Athena-Verified OHDSI Circe JSON",
       "target_is_stock_pl": true,
       "outcome_is_stock_pl": false,
@@ -4343,6 +4766,9 @@
       "outcome_desc": "IBD disease flare requiring unplanned IBD-related inpatient hospitalization, emergency department visit, or new outpatient systemic corticosteroid burst within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=202,155, median rate=6.42%, median Site+Yr AUC=0.541"
     },
     {
@@ -4375,6 +4801,9 @@
       "outcome_desc": "1-year acute angioedema (ED visit or inpatient hospitalization for angioedema / acute airway swelling; excluding hereditary angioedema or insect-bite/cellulitis mimics).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=64,157, median rate=0.27%, median Site+Yr AUC=0.570 \u00b7 Note: 4/6 PASS_V3 (clinically expected week-1 acute ACEi angioedema)"
     },
     {
@@ -4409,6 +4838,9 @@
       "outcome_desc": "90-day hospitalized or ED-attended acute kidney injury (AKI).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=351,326, median rate=0.49%, median Site+Yr AUC=0.585"
     },
     {
@@ -4443,6 +4875,9 @@
       "outcome_desc": "180-day hospitalized or ED-attended acute upper gastrointestinal bleeding (peptic ulcer hemorrhage, hemorrhagic gastritis/duodenitis, hematemesis, or melena with endoscopic hemostasis).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=253,316, median rate=0.34%, median Site+Yr AUC=0.538"
     },
     {
@@ -4477,6 +4912,9 @@
       "outcome_desc": "180-day incident first episode of Clostridioides difficile infection (CDI, inpatient/ED diagnosis or outpatient diagnosis accompanied by oral vancomycin, fidaxomicin, or metronidazole).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=84,945, median rate=0.19%, median Site+Yr AUC=0.568"
     },
     {
@@ -4511,6 +4949,9 @@
       "outcome_desc": "1-year incident venous thromboembolism (deep vein thrombosis or pulmonary embolism, inpatient/ED diagnosis or outpatient diagnosis with anticoagulant dispensing).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=170,510, median rate=1.38%, median Site+Yr AUC=0.551"
     },
     {
@@ -4545,6 +4986,9 @@
       "outcome_desc": "Diabetic ketoacidosis (DKA) requiring an emergency department visit or inpatient hospitalization within 180 days.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=27,628, median rate=1.10%, median Site+Yr AUC=0.606"
     },
     {
@@ -4564,7 +5008,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 91957,
+      "target_id": 96957,
       "outcome_id": 93018,
       "recommended_rank": null,
       "quality_tier": "",
@@ -4578,6 +5022,9 @@
       "outcome_desc": "Vision-threatening diabetic retinopathy or diabetic macular edema requiring ophthalmic procedural intervention (intravitreal anti-VEGF injection, panretinal photocoagulation, or pars plana vitrectomy) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=442,435, median rate=1.35%, median Site+Yr AUC=0.569 \u00b7 Note: 5/6 PASS_V3 (HEALTHVERITY syAUC 0.703, +0.003 over 0.70)"
     },
     {
@@ -4614,6 +5061,9 @@
       "outcome_desc": "Incident Type 2 Diabetes Mellitus (confirming T2DM diagnosis or initiation of glucose-lowering pharmacotherapy) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,305,647, median rate=10.68%, median Site+Yr AUC=0.613"
     },
     {
@@ -4647,6 +5097,9 @@
       "outcome_desc": "Acute postoperative venous thromboembolism (deep vein thrombosis or pulmonary embolism) within 30 days of bariatric surgery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=8,382, median rate=0.81%, median Site+Yr AUC=0.545"
     },
     {
@@ -4681,6 +5134,9 @@
       "outcome_desc": "Recurrent unprovoked seizure (new ED/inpatient seizure encounter >=8 days post-index) or confirmed incident epilepsy diagnosis (PL #1007) within 2 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=587,488, median rate=14.89%, median Site+Yr AUC=0.563"
     },
     {
@@ -4708,6 +5164,9 @@
       "outcome_desc": "Late post-traumatic epilepsy (unprovoked seizure ED/inpatient encounter or incident epilepsy diagnosis PL #1007) occurring >7 days post-TBI through 2 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4742,6 +5201,9 @@
       "outcome_desc": "Incident major osteoporotic or fragility bone fracture (hip, clinical vertebral, forearm, or humerus fracture; PL 990)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "female",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=123,351, median rate=11.12%, median Site+Yr AUC=0.559"
     },
     {
@@ -4776,6 +5238,9 @@
       "outcome_desc": "Incident heart failure or cardiomyopathy hospitalization (inpatient or ED visit with heart failure diagnosis; PL 938)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "female",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,776, median rate=3.92%, median Site+Yr AUC=0.563"
     },
     {
@@ -4810,6 +5275,9 @@
       "outcome_desc": "Febrile neutropenia hospitalization (inpatient or ED admission for febrile neutropenia, or neutropenia/agranulocytosis co-occurring with fever or serious infection; PL 208 claims-adapted)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=18,570, median rate=18.63%, median Site+Yr AUC=0.552"
     },
     {
@@ -4837,6 +5305,9 @@
       "outcome_desc": "Incident primary colorectal cancer (malignant neoplasm of colon, rectosigmoid junction, or rectum; PL 790)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d \u2014 pending 6-DB confirmation"
     },
     {
@@ -4871,6 +5342,9 @@
       "outcome_desc": "Incident immune-related thyroid dysfunction (thyroiditis, hypothyroidism, or hyperthyroidism indexed on diagnosis or new levothyroxine initiation; PL 290)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=64,474, median rate=12.86%, median Site+Yr AUC=0.544"
     },
     {
@@ -4898,6 +5372,9 @@
       "outcome_desc": "Severe or life-threatening bleeding hospitalization (inpatient or ED admission for intracranial hemorrhage [PL 74], acute GI bleeding [PL 77], or critical-site internal hemorrhage requiring inpatient admission or blood transfusion)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) \u2014 pending 6-DB confirmation"
     },
     {
@@ -4932,6 +5409,9 @@
       "outcome_desc": "Serious infection hospitalization (inpatient or ED admission for pneumonia, sepsis, bacteremia, cellulitis, pyelonephritis, or opportunistic infection; PL 1074)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=36,716, median rate=28.99%, median Site+Yr AUC=0.549"
     },
     {
@@ -4966,6 +5446,9 @@
       "outcome_desc": "Incident osteoporotic or major fragility bone fracture (hip, clinical vertebral, distal forearm, proximal humerus, or pelvis fracture; PL 990)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "male",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=63,601, median rate=10.87%, median Site+Yr AUC=0.574"
     },
     {
@@ -5000,6 +5483,9 @@
       "outcome_desc": "Incident 3-point major adverse cardiovascular event (hospitalized acute myocardial infarction, ischemic or hemorrhagic stroke, or sudden cardiac arrest in inpatient/ED setting; PL 965)",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "male",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,054, median rate=6.65%, median Site+Yr AUC=0.578"
     },
     {
@@ -5034,6 +5520,9 @@
       "outcome_desc": "Postoperative surgical site infection (superficial or deep spinal wound infection, wound dehiscence with infection, or return to operating room for spinal I&D/debridement) within 90 days after lumbar spine surgery.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=28,919, median rate=0.95%, median Site+Yr AUC=0.659"
     },
     {
@@ -5061,6 +5550,9 @@
       "outcome_desc": "Treatment-resistant schizophrenia (TRS) proxy within 2 years: initiation of clozapine therapy (RxNorm clozapine dispensing) OR meeting the claims TRS proxy of >=2 distinct prior adequate non-clozapine antipsychotic trials followed by a 3rd antipsychotic switch/augmentation and psychiatric hospitalization.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
@@ -5081,7 +5573,7 @@
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
-      "target_id": 91930,
+      "target_id": 96930,
       "outcome_id": 93035,
       "recommended_rank": null,
       "quality_tier": "",
@@ -5095,6 +5587,9 @@
       "outcome_desc": "Hospitalization for a major bleeding event (gastrointestinal hemorrhage, intracranial hemorrhage, or other major bleeding requiring inpatient admission) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=207,638, median rate=9.65%, median Site+Yr AUC=0.556"
     },
     {
@@ -5129,6 +5624,9 @@
       "outcome_desc": "1-year severe acute COPD exacerbation requiring an emergency department visit or acute inpatient hospital admission.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 40,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,301,772, median rate=11.49%, median Site+Yr AUC=0.556"
     },
     {
@@ -5163,6 +5661,9 @@
       "outcome_desc": "5-year incident atrial fibrillation or atrial flutter (inpatient, ED, or >=2 outpatient diagnoses).",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=761,059, median rate=4.39%, median Site+Yr AUC=0.603"
     },
     {
@@ -5190,6 +5691,9 @@
       "outcome_desc": "Injurious fall or fall-related fracture requiring emergency department or inpatient hospital care (PL #931 fall code or PL #990 acute non-pathologic fracture during an ED/inpatient visit) within 180 days.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam) \u2014 pending 6-DB confirmation"
     },
     {
@@ -5223,6 +5727,9 @@
       "outcome_desc": "Non-fatal acute opioid overdose / poisoning requiring emergency department or inpatient hospital care (ICD-10 T40.0\u2013T40.4, T40.6x; PL #1330 restricted to opioid poisoning + ED/IP) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=59,478, median rate=3.63%, median Site+Yr AUC=0.574"
     },
     {
@@ -5257,6 +5764,9 @@
       "outcome_desc": "Postoperative surgical site infection (superficial, deep, or organ-space wound infection or wound debridement/I&D) within 30 days of ventral hernia repair.",
       "named_score": "",
       "primary_pmid": "",
+      "min_age": 18,
+      "max_age": null,
+      "sex": "",
       "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=14,472, median rate=0.42%, median Site+Yr AUC=0.678"
     }
   ]

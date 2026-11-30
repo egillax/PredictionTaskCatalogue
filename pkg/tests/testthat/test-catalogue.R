@@ -53,11 +53,11 @@ test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load 
   c2c  <- getCatalogueCohorts("wave2c")
   cgp  <- getCatalogueCohorts("general_practice")
   chos <- getCatalogueCohorts("hospital_icu")
-  expect_equal(nrow(c1),   62L)
-  expect_equal(nrow(c2),   88L)
+  expect_equal(nrow(c1),   69L)
+  expect_equal(nrow(c2),   89L)
   expect_equal(nrow(c2c),  16L)
-  expect_equal(nrow(cgp),  52L)
-  expect_equal(nrow(chos), 41L)
+  expect_equal(nrow(cgp),  53L)
+  expect_equal(nrow(chos), 42L)
   expect_true(all(c(t1$targetId, t1$outcomeId) %in% c1$cohortId))
   expect_true(all(c(t2$targetId, t2$outcomeId) %in% c2$cohortId))
   expect_true(all(c(t2c$targetId, t2c$outcomeId) %in% c2c$cohortId))
@@ -87,7 +87,7 @@ test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load 
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
 })
 
-test_that("all 230 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+test_that("all 250 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
   cids <- sort(unique(c(
     getCatalogueCohorts("wave1")$cohortId,
     getCatalogueCohorts("wave2")$cohortId,

@@ -10,7 +10,7 @@ This guide shows how to materialize cohorts with **`CohortGenerator`** and run a
 library(PredictionTaskCatalogue)
 library(CohortGenerator)
 
-# Pick task #1 in General Practice: AF -> 1-year all-cause mortality (Stock PL #405 -> #25)
+# Pick task #1 in General Practice: AF -> 1-year all-cause mortality (Stock PL #405 + Age >= 18 -> #25)
 task    <- getCatalogueTasks(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 
@@ -37,7 +37,7 @@ Every row returned by `getCatalogueTasks()` maps 1-to-1 onto `PatientLevelPredic
 
 | Catalogue Column | `PatientLevelPrediction` Parameter | Example (`af_to_mortality_1y`) |
 |---|---|---|
-| `targetId` | `targetId` | `405` |
+| `targetId` | `targetId` | `96405` |
 | `outcomeId` | `outcomeId` | `25` |
 | `riskWindowStart` | `riskWindowStart` | `1` |
 | `riskWindowEnd` | `riskWindowEnd` | `365` |

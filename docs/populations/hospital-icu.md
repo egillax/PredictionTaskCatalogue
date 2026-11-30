@@ -1,6 +1,6 @@
 # Hospital & ICU Acute Care (38 Tasks)
 
-Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% [Grade A](../methodology.md#grades) external literature precedent**, validated **`38 / 38` [`PASS_V3`](../methodology.md#verdict)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`41` pre-compiled OHDSI cohorts**. While `2 / 38` tasks are Pure Circe JSON, `36 / 38` ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs because exact discharge timestamps and patient-relative KDIGO serum-creatinine rises cannot be expressed purely in standard Circe JSON.
+Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% [Grade A](../methodology.md#grades) external literature precedent**, validated **`38 / 38` [`PASS_V3`](../methodology.md#verdict)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`42` pre-compiled OHDSI cohorts**. While `2 / 38` tasks are Pure Circe JSON, `36 / 38` ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs because exact discharge timestamps and patient-relative KDIGO serum-creatinine rises cannot be expressed purely in standard Circe JSON.
 
 === "Python"
 
