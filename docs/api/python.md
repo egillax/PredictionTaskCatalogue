@@ -1,52 +1,107 @@
-# Python API & CLI Reference
+# Python API Reference
 
-`prediction_task_catalogue` is a pure-standard-library Python package (Python 3.9+, zero required third-party dependencies).
+`prediction_task_catalogue` is a pure-standard-library Python package (Python 3.9+, PEP 561 typed via `py.typed`, zero required third-party dependencies).
 
 ## Top-Level Functions
 
-::: prediction_task_catalogue.catalogue
+::: prediction_task_catalogue.list_settings
     options:
-      members:
-        - list_settings
-        - list_waves
-        - get_tasks
-        - get_tasks_df
-        - get_task
-        - get_cohorts
-        - get_cohort
-        - get_task_cohorts
-        - export_cohorts
-        - render_sql
-        - data_dir
+      heading_level: 3
+      show_root_heading: true
 
-## Data Models
-
-::: prediction_task_catalogue.catalogue
+::: prediction_task_catalogue.list_waves
     options:
-      members:
-        - SettingInfo
-        - WaveInfo
-        - TaskSpec
-        - CohortDef
+      heading_level: 3
+      show_root_heading: true
 
-## Command-Line Interface (`ptc-catalogue`)
+::: prediction_task_catalogue.get_tasks
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-Installing the Python package registers the `ptc-catalogue` CLI entry point (also runnable as `python -m prediction_task_catalogue`):
+::: prediction_task_catalogue.get_tasks_df
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-```bash
-# List care settings and aliases
-ptc-catalogue settings
+::: prediction_task_catalogue.get_tasks_polars
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-# List all bundled waves
-ptc-catalogue waves
+::: prediction_task_catalogue.get_task
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-# List top 10 General Practice tasks (or filter by domain / grade)
-ptc-catalogue tasks --setting general_practice --top 10
-ptc-catalogue tasks --setting general_practice --domain cardiovascular --grade A
+::: prediction_task_catalogue.get_cohorts
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-# Inspect full metadata + cohort IDs for one task (JSON output)
-ptc-catalogue show af_to_mortality_1y
+::: prediction_task_catalogue.get_cohort
+    options:
+      heading_level: 3
+      show_root_heading: true
 
-# Export Circe JSONs, OHDSI SQLs, and CSV manifests to a directory
-ptc-catalogue export --setting general_practice --tasks af_to_mortality_1y hf_to_mortality_1y --out ./out
-```
+::: prediction_task_catalogue.get_task_cohorts
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.export_cohorts
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.render_sql
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.data_dir
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+## Data Models & Type Aliases
+
+::: prediction_task_catalogue.SettingInfo
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.WaveInfo
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.TaskSpec
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.CohortDef
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.ExportResult
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.CareSetting
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.PrecedentGrade
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.DataFrameBackend
+    options:
+      heading_level: 3
+      show_root_heading: true

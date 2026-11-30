@@ -1,37 +1,40 @@
 # Getting Started
 
-`PredictionTaskCatalogue` is designed as a **zero-dependency Python package** with a **companion pure-R package**, both reading from the exact same pre-compiled OHDSI cohort definitions.
+`PredictionTaskCatalogue` ships as a **zero-dependency Python package** (`prediction_task_catalogue`) with a **companion pure-R package** (`PredictionTaskCatalogue`), both powered by the same pre-compiled OHDSI cohort definitions.
 
 ---
 
 ## Installation
 
-=== "Python (pip / uv)"
+=== "Python (`uv` / `pip`)"
 
-    Requires **Python 3.9+**. Core API has **zero third-party dependencies** (`pandas` is optional if you want DataFrame helpers).
+    Requires **Python 3.9+**. Core API uses the Python standard library only.
 
     ```bash
-    # Install directly from GitHub
+    # With uv (recommended)
+    uv add "prediction-task-catalogue @ git+https://github.com/egillax/PredictionTaskCatalogue.git"
+    # or into an existing environment:
+    uv pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
+
+    # With pip
     pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
 
-    # Or from a local checkout
+    # From a local clone (editable install for development)
     git clone https://github.com/egillax/PredictionTaskCatalogue.git
     cd PredictionTaskCatalogue
-    pip install .
+    uv pip install -e .
 
-    # Editable install for contributors (reads pkg/inst/ directly)
-    pip install -e .
-
-    # Optional pandas support for get_tasks_df()
-    pip install ".[pandas]"
+    # Optional Polars or pandas DataFrame support
+    uv pip install ".[polars]"
+    uv pip install ".[pandas]"
     ```
 
-=== "R (CohortGenerator / PLP)"
+=== "R (`CohortGenerator` / `PLP`)"
 
-    Requires only standard OHDSI lightweight packages (`CohortGenerator`, `DatabaseConnector`, `SqlRender`, `jsonlite`, `zip`). Requires **no** `PhenotypeLibrary`, `CirceR`, `Cyclops`, or Python at runtime.
+    Requires only lightweight OHDSI packages (`CohortGenerator`, `DatabaseConnector`, `SqlRender`, `jsonlite`, `zip`). Requires **no** `PhenotypeLibrary`, `CirceR`, `Cyclops`, or Python at runtime.
 
     ```r
-    # From a local checkout (from the repository root)
+    # From a local checkout (repository root)
     install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
 
     # Or directly from GitHub
@@ -40,24 +43,57 @@
 
 ---
 
-## Filtering Tasks by Care Setting & Clinical Properties
+## First Steps: Discovering Care Settings & Tasks
 
 === "Python"
 
     ```python
     import prediction_task_catalogue as ptc
 
-    # Browse care settings (general_practice, hospital_icu, claims, hospital_ehr)
     for s in ptc.list_settings():
-        print(f"{s.setting:18s} ({s.n_tasks} tasks) — validated on {', '.join(s.validated_on)}")
+        print(f"{s.setting:18s} | {s.n_primary_tasks:2d} primary | validated: {', '.join(s.validated_on)}")
+    ```
 
-    # Filter General Practice tasks by clinical domain, precedent grade, and horizon
+    Expected output:
+
+    ```text
+    general_practice   | 35 primary | validated: IPCI_vS
+    hospital_icu       | 38 primary | validated: MIMIC_IV_v3.1
+    claims             | 97 primary | validated: CCAE, MDCD, MDCR, OPTUM_CLAIMS, HEALTHVERITY
+    hospital_ehr       | 96 primary | validated: OPTUM_EHR
+    ```
+
+    Filter orthogonally by clinical domain, precedent grade, horizon, or empirically validated database:
+
+    ```python
+    # Grade-A cardiovascular tasks in General Practice
     gp_cv = ptc.get_tasks("general_practice", domain="cardiovascular", grade="A")
-    short_icu = ptc.get_tasks("hospital_icu", max_horizon_days=30)
-    ccae_verified = ptc.get_tasks("claims", validated_on="CCAE")
 
-    # Optional pandas DataFrame view
-    df = ptc.get_tasks_df("general_practice")
+    # Short-horizon (<= 30 day) Hospital & ICU tasks
+    icu_30d = ptc.get_tasks("hospital_icu", max_horizon_days=30)
+
+    # Claims tasks empirically validated on CCAE
+    ccae_ready = ptc.get_tasks("claims", validated_on="CCAE")
+
+    # Polars or pandas DataFrame views (optional extras)
+    df_pl = ptc.get_tasks_polars("general_practice")
+    df_pd = ptc.get_tasks_df("general_practice", backend="pandas")
+    ```
+
+=== "CLI"
+
+    ```bash
+    ptc-catalogue tasks --setting general_practice --top 5
+    ```
+
+    Expected output:
+
+    ```text
+      1. af_to_mortality_1y                           | T=  405 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
+      2. dementia_to_mortality_1y                     | T=  864 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
+      3. adults_to_incident_af_6m                     | T= 1071 -> O=  405 | TAR=1..180d [Tier 1: Flagship Start-Here]
+      4. adults40_to_ascvd_mace_5y                    | T=94029 -> O=94028 | TAR=1..1825d [Tier 1: Flagship Start-Here]
+      5. hf_to_mortality_1y                           | T=94002 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
     ```
 
 === "R"
@@ -68,98 +104,73 @@
     listCatalogueSettings()
     gp_cv <- getCatalogueTasks(setting = "general_practice", domain = "cardiovascular", grade = "A")
     icu   <- getCatalogueTasks(setting = "hospital_icu")
-    w1    <- getCatalogueTasks(wave = "wave1")
     ```
 
-!!! note "Backwards-Compatible Aliases"
-    Aliases such as `"primary_care"`, `"gp"`, `"ipci"` resolve transparently to `"general_practice"`, and `"icu"`, `"mimic"` resolve to `"hospital_icu"`. Existing Databricks screening scripts using `wave = "wave1"`, `"wave1c"`, or `"wave2"` continue to work unchanged.
+!!! note "Care-setting aliases"
+    `"primary_care"`, `"gp"`, and `"ipci"` map transparently to `"general_practice"`, while `"icu"` and `"mimic"` map to `"hospital_icu"`. Existing scripts referencing `wave="wave1"` or `wave="wave2"` continue to work unchanged.
 
 ---
 
-## Fetching Cohorts (Circe JSON & Multi-Dialect OHDSI SQL)
+## Fetching Cohorts & Exporting Files
 
 === "Python"
 
     ```python
     import prediction_task_catalogue as ptc
 
-    # Fetch both cohorts for a single task
+    # 1. Inspect target & outcome cohorts in memory (concise REPL repr!)
     target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
+    print(target)
+    # CohortDef(cohort_id=405, cohort_name='Atrial Fibrillation or Flutter',
+    #           source='PhenotypeLibrary_v3.37.0', waves=('wave1a', 'wave1b', 'wave2', 'general_practice'))
 
-    print(target.cohort_id, target.cohort_name)
-    print(target.source)       # PhenotypeLibrary_v3.37.0 (unmodified stock PL #405)
-
-    # 1. Circe JSON as a Python dict or raw string (for ATLAS, Circe, prognos, etc.)
+    # Access parsed Circe JSON dict or OHDSI T-SQL template
     circe_dict = target.json
-    circe_str  = target.json_str
-
-    # 2. Parameterized OHDSI SQL (ready for SqlRender dialect translation)
-    rendered = ptc.render_sql(
+    rendered_tsql = ptc.render_sql(
         target.sql,
         cdm_database_schema="cdm",
         target_database_schema="scratch",
         target_cohort_table="my_cohorts",
         target_cohort_id=target.cohort_id,
     )
+
+    # 2. Export standalone .json / .sql files + CSV manifests for any task(s)
+    res = ptc.export_cohorts("./exported_tasks", only_tasks=["af_to_mortality_1y", "mimic_admit_to_mort_30d"])
+    print(res["tasks_file"], len(res["json_files"]))
     ```
 
-=== "R (CohortGenerator)"
-
-    ```r
-    library(PredictionTaskCatalogue)
-    library(CohortGenerator)
-
-    # Get CohortGenerator-ready data.frame (cohortId, cohortName, json, sql)
-    cohorts <- getCatalogueCohorts("general_practice", onlyTasks = "af_to_mortality_1y")
-
-    # Materialize directly into any OMOP CDM supported by DatabaseConnector
-    tblNames <- getCohortTableNames("ptc_gp_demo")
-    createCohortTables(connectionDetails, cohortDatabaseSchema = "scratch", cohortTableNames = tblNames)
-    generateCohortSet(
-      connectionDetails = connectionDetails,
-      cdmDatabaseSchema = "cdm",
-      cohortDatabaseSchema = "scratch",
-      cohortTableNames = tblNames,
-      cohortDefinitionSet = cohorts
-    )
-    ```
-
----
-
-## Exporting JSON & SQL Files to Disk
-
-If you want standalone `.json` and `.sql` files (for importing into ATLAS, passing to `prognos` / MEDS pipelines, or archiving a study package):
-
-=== "Python"
-
-    ```python
-    res = ptc.export_cohorts(
-        "./exported_gp",
-        setting="general_practice",
-        only_tasks=["af_to_mortality_1y", "hf_to_mortality_1y"],
-    )
-    # Writes:
-    #   ./exported_gp/json/{25,405,94002}.json
-    #   ./exported_gp/sql/{25,405,94002}.sql
-    #   ./exported_gp/CohortsToCreate.csv
-    #   ./exported_gp/tasks_general_practice.csv
-    ```
-
-=== "CLI"
-
-    ```bash
-    ptc-catalogue export \
-      --setting general_practice \
-      --tasks af_to_mortality_1y hf_to_mortality_1y \
-      --out ./exported_gp
-    ```
+    !!! warning "SQL Dialect Note for `render_sql()`"
+        Bundled `.sql` files are **OHDSI SQL Server (T-SQL) templates** (using `#Codesets` temp tables and `DATEADD`). `render_sql()` performs `@parameter` substitution only. When running against PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle, translate the template using OHDSI `SqlRender` or a Circe-to-SQL engine (see [Python Pipelines Guide](guides/python-pipelines.md)).
 
 === "R"
 
     ```r
-    exportCatalogueCohorts(
-      outDir    = "./exported_gp",
-      setting   = "general_practice",
-      onlyTasks = c("af_to_mortality_1y", "hf_to_mortality_1y")
-    )
+    library(PredictionTaskCatalogue)
+
+    cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
+    exportCatalogueCohorts("./exported_tasks", onlyTasks = c("af_to_mortality_1y", "mimic_admit_to_mort_30d"))
     ```
+
+---
+
+## Next Steps
+
+<div class="grid cards" markdown>
+
+-   :material-table-search:{ .lg .middle } **Explore All 170 Tasks**
+
+    Filter by care setting, domain, horizon, and provenance in the [Interactive Task Explorer](explorer.md).
+
+-   :material-language-python:{ .lg .middle } **Python Pipelines Guide**
+
+    Integrate cohorts into Polars, pandas, DuckDB, `prognos`, or MEDS in [Python Pipelines](guides/python-pipelines.md).
+
+-   :material-language-r:{ .lg .middle } **OHDSI & PLP Guide**
+
+    Wire tasks directly into `CohortGenerator` and `PatientLevelPrediction` in [OHDSI & PLP](guides/ohdsi-plp.md).
+
+-   :material-shield-check:{ .lg .middle } **Quality Methodology**
+
+    Read how zero look-ahead, Precedent Grades, and `TaskDiagnosticsV3` work in [Methodology & QA](methodology.md).
+
+</div>

@@ -1,0 +1,95 @@
+# Python Pipelines Guide (`Polars`, `pandas`, `prognos`, `MEDS`)
+
+`prediction_task_catalogue` is built for Python-first clinical ML workflows with zero heavy runtime dependencies.
+
+---
+
+## 1. Browsing & Selecting Tasks with Polars or pandas
+
+```python
+import prediction_task_catalogue as ptc
+
+# Load General Practice tasks into Polars (pip install "prediction-task-catalogue[polars]")
+df = ptc.get_tasks_polars("general_practice")
+
+# Filter to Grade-A short/medium-horizon tasks with >= 2,000 events on IPCI version S
+short_med = df.filter(
+    (df["precedent_grade"] == "A") & (df["risk_window_end"] <= 365)
+)
+print(short_med.select(["recommended_rank", "task_id", "target_id", "outcome_id", "risk_window_end"]))
+```
+
+Prefer `pandas`? Pass `backend="pandas"` (the default of `get_tasks_df`):
+
+```python
+pdf = ptc.get_tasks_df("hospital_icu", max_horizon_days=30)
+```
+
+---
+
+## 2. Passing Circe JSONs into Python Cohort Engines (`prognos` / MEDS / ATLAS)
+
+Every cohort returned by `get_task_cohorts()` or `get_cohorts()` exposes both the parsed Circe JSON dictionary (`cohort.json`) and raw UTF-8 text (`cohort.json_str`):
+
+```python
+import prediction_task_catalogue as ptc
+
+task = ptc.get_task("af_to_mortality_1y")
+target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
+
+# Option A: Pass parsed Circe dicts directly in memory
+target_circe = target.json
+outcome_circe = outcome.json
+
+# Option B: Export clean files on disk for CLI / batch pipelines
+exported = ptc.export_cohorts("./work/af_mortality", only_tasks=["af_to_mortality_1y"])
+print("Target JSON:", exported["json_files"][0])
+print("Manifest:", exported["tasks_file"])
+```
+
+!!! info "Pure Circe JSON vs. Multi-Dialect OHDSI SQL"
+    - **`34 / 35` General Practice tasks** and **`97 / 97` Claims & EHR tasks** are **Pure Circe JSON** (`task.cohort_mode == "Pure Circe JSON"`).
+    - **Hospital & ICU (`38` tasks)** and **`1` General Practice lab task** (`lab_ckd3_to_ckd_progression_3y`, requiring a patient-relative `>=40%` eGFR decline) provide both a Circe reference JSON and a verified multi-dialect OHDSI SQL template (`cohort.sql`).
+
+---
+
+## 3. Working with Pre-Compiled OHDSI SQL Templates
+
+Bundled `.sql` files are **OHDSI SQL Server (T-SQL) templates** using standard `@parameter` placeholders (`@cdm_database_schema`, `@vocabulary_database_schema`, `@target_database_schema`, `@results_database_schema`, `@target_cohort_table`, `@target_cohort_id`).
+
+```python
+import prediction_task_catalogue as ptc
+
+target, _ = ptc.get_task_cohorts("af_to_mortality_1y")
+rendered_tsql = ptc.render_sql(
+    target.sql,
+    cdm_database_schema="cdm",
+    target_database_schema="scratch",
+    target_cohort_table="cohorts",
+    target_cohort_id=target.cohort_id,
+)
+```
+
+!!! warning "Translating to Non-SQL-Server Dialects"
+    `render_sql()` substitutes `@parameter` tokens only — it does **not** translate T-SQL constructs (`#Codesets` temp tables, `DATEADD`, `UPDATE STATISTICS`) to PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle.
+
+    To execute bundled `.sql` templates against another DBMS:
+
+    - **In Python:** Pass `cohort.json` into a Python Circe compiler (such as `prognos`), or translate `rendered_tsql` with OHDSI `SqlRender`.
+    - **In R:** Pass `getCatalogueCohorts()` directly to `CohortGenerator::generateCohortSet()`, which renders and translates across all 8 OHDSI dialects automatically.
+
+---
+
+## 4. Batch-Iterating Over a Care Setting
+
+```python
+import prediction_task_catalogue as ptc
+
+for task in ptc.get_tasks("general_practice", domain="cardiovascular"):
+    target, outcome = ptc.get_task_cohorts(task.task_id)
+    print(
+        f"#{task.recommended_rank:2d} {task.task_id:38s} | "
+        f"TAR {task.risk_window_start}..{task.risk_window_end}d | "
+        f"T={target.cohort_id} ({target.source}) -> O={outcome.cohort_id}"
+    )
+```

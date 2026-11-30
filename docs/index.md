@@ -1,28 +1,41 @@
 # PredictionTaskCatalogue
 
-A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting**, shipped as a **Python-first package** (`prediction_task_catalogue`, zero external dependencies) with a matching **R API** (`PredictionTaskCatalogue`) and **`226` pre-compiled OHDSI Circe JSON & multi-dialect SQL cohorts**.
+A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`226` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
 
-<div class="ptc-hero-grid">
-  <div class="ptc-card">
-    <div class="ptc-num">35</div>
-    <div class="ptc-lbl">General Practice Tasks</div>
-    <div class="ptc-sub">35/35 PASS_V3 on IPCI version S · ranked #1–#35</div>
-  </div>
-  <div class="ptc-card">
-    <div class="ptc-num">38</div>
-    <div class="ptc-lbl">Hospital &amp; ICU Tasks</div>
-    <div class="ptc-sub">38/38 PASS_V3 on MIMIC-IV v3.1 · 100% Grade A</div>
-  </div>
-  <div class="ptc-card">
-    <div class="ptc-num">97</div>
-    <div class="ptc-lbl">US Claims &amp; Hospital EHR</div>
-    <div class="ptc-sub">Wave 1: 44/44 verified across 6 US DBs · Wave 2: 53 tasks</div>
-  </div>
-  <div class="ptc-card">
-    <div class="ptc-num">0</div>
-    <div class="ptc-lbl">Target Look-Ahead</div>
-    <div class="ptc-sub">170/170 causal targets · 226 cohorts × 8 SQL dialects</div>
-  </div>
+<div class="grid cards" markdown>
+
+-   :material-stethoscope:{ .lg .middle } **General Practice — 35 Tasks**
+
+    ---
+
+    Longitudinal primary-care screening, chronic disease progression, labs, and medication safety. Validated **35/35 [`PASS_V3`](methodology.md)** on IPCI version S and ranked `#1`–`#35`.
+
+    [:octicons-arrow-right-24: Browse General Practice](populations/general-practice.md)
+
+-   :material-hospital-building:{ .lg .middle } **Hospital & ICU — 38 Tasks**
+
+    ---
+
+    Acute inpatient, emergency department, ICU organ failure, mortality, and 30-day readmission. **100% Grade A** external precedent, validated **38/38 [`PASS_V3`](methodology.md)** on MIMIC-IV v3.1.
+
+    [:octicons-arrow-right-24: Browse Hospital & ICU](populations/hospital-icu.md)
+
+-   :material-database-check:{ .lg .middle } **Claims & Hospital EHR — 97 Tasks**
+
+    ---
+
+    Multi-domain longitudinal tasks across commercial, Medicaid, Medicare claims and integrated EHRs. **44/44** Wave 1 verified across 6 US databases + **53** Wave 2 causal tasks.
+
+    [:octicons-arrow-right-24: Browse Claims & EHR](populations/claims-and-ehr.md)
+
+-   :material-table-search:{ .lg .middle } **Interactive Task Explorer**
+
+    ---
+
+    Search and filter all **170 zero-lookahead tasks** by care setting, clinical domain, horizon, or Stock PhenotypeLibrary provenance with one-click copyable Python, CLI, and R snippets.
+
+    [:octicons-arrow-right-24: Open Task Explorer](explorer.md)
+
 </div>
 
 ---
@@ -32,9 +45,8 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 === "Python (Primary)"
 
     ```bash
-    pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
-    # or from a local clone:
-    pip install .
+    uv pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
+    # or: pip install git+https://github.com/egillax/PredictionTaskCatalogue.git
     ```
 
     ```python
@@ -42,29 +54,30 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     # 1. Discover available care settings
     ptc.list_settings()
-    # -> general_practice, hospital_icu, claims, hospital_ehr
+    # general_practice (35 primary), hospital_icu (38), claims (97), hospital_ehr (96)
 
-    # 2. Fetch General Practice tasks (already ranked #1 -> #35 by plug-and-play quality)
+    # 2. Fetch General Practice tasks (ranked #1 -> #35 by plug-and-play quality)
     gp_tasks = ptc.get_tasks("general_practice")
-    top = gp_tasks[0]  # #1: af_to_mortality_1y (100% Stock PhenotypeLibrary #405 -> #25)
+    gp_tasks[0]
+    # TaskSpec(rank=1, task_id='af_to_mortality_1y', settings=('general_practice',),
+    #          target_id=405, outcome_id=25, tar='1..365d')
 
-    # 3. Grab Circe JSON (dict) and pre-compiled OHDSI SQL directly — no PhenotypeLibrary/CirceR needed
+    # 3. Pull parsed Circe JSON (dict) and parameterized OHDSI SQL directly
     target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
-    print(target.cohort_id, target.source)   # 405, PhenotypeLibrary_v3.37.0
-    circe_dict = target.json                 # parsed dict ready for Circe / ATLAS / prognos
-    ohdsi_sql  = target.sql                  # parameterized OHDSI SQL
+    circe_dict = target.json   # parsed dict ready for Circe / ATLAS / prognos
+    ohdsi_sql  = target.sql    # parameterized OHDSI T-SQL template
 
-    # 4. Or export raw .json / .sql files + CSV manifest to a folder
-    ptc.export_cohorts("./my_cohorts", setting="general_practice", only_tasks=["af_to_mortality_1y"])
+    # 4. Export raw .json / .sql files + CSV manifest in one line
+    ptc.export_cohorts("./my_cohorts", only_tasks=["af_to_mortality_1y"])
     ```
 
 === "CLI"
 
     ```bash
     ptc-catalogue settings
-    ptc-catalogue tasks --setting general_practice --top 10
+    ptc-catalogue tasks --setting general_practice --top 5
     ptc-catalogue show af_to_mortality_1y
-    ptc-catalogue export --setting general_practice --tasks af_to_mortality_1y --out ./my_cohorts
+    ptc-catalogue export --tasks af_to_mortality_1y --out ./my_cohorts
     ```
 
 === "R (Companion API)"
@@ -75,31 +88,17 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     listCatalogueSettings()
     tasks   <- getCatalogueTasks(setting = "general_practice")
-    cohorts <- getCatalogueCohorts("general_practice", onlyTasks = "af_to_mortality_1y")
+    cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
     # `cohorts` is directly CohortGenerator::generateCohortSet()-compatible!
 
-    exportCatalogueCohorts("./my_cohorts", setting = "general_practice", onlyTasks = "af_to_mortality_1y")
+    exportCatalogueCohorts("./my_cohorts", onlyTasks = "af_to_mortality_1y")
     ```
 
 ---
 
-## Care Settings at a Glance
+## Core Design Principles
 
-| Care Setting (`setting=`) | Accepted Aliases | Tasks | Empirically Validated On | Start Here |
-|---|---|---:|---|---|
-| **`general_practice`** | `primary_care`, `gp`, `ipci` | **35** *(+6 cross-setting)* | **IPCI version S** (`35/35 PASS_V3`) | [General Practice Catalogue](populations/general-practice.md) |
-| **`hospital_icu`** | `icu`, `mimic`, `inpatient_icu` | **38** | **MIMIC-IV v3.1** (`38/38 PASS_V3`) | [Hospital & ICU Catalogue](populations/hospital-icu.md) |
-| **`claims`** | `us_claims`, `big6` | **97** (`44` W1 + `53` W2) | **CCAE, MDCD, MDCR, Optum Claims, HealthVerity** (`44/44` W1) | [Claims & EHR Catalogue](populations/claims-and-ehr.md) |
-| **`hospital_ehr`** | `ehr`, `idn_ehr` | **96** | **Optum EHR** (`43/44` W1) | [Claims & EHR Catalogue](populations/claims-and-ehr.md) |
-
-!!! tip "Not sure which task to try first?"
-    Open the interactive **[Task Explorer](explorer.md)** to filter all 170 tasks by care setting, domain, horizon, and provenance — or start with **#1 in General Practice** (`af_to_mortality_1y`, **100% stock OHDSI PhenotypeLibrary `#405 → #25`**, GARFIELD-AF external precedent, `3,424` events on IPCI version S, `Site+Year AUC = 0.569`).
-
----
-
-## Why PredictionTaskCatalogue?
-
-1. **Zero Target Look-Ahead by Construction:** Every target cohort across all 170 tasks is programmatically tested to ensure inclusion criteria never peek past Day 0 (replacing look-ahead PhenotypeLibrary cohorts such as `#923`, `#957`, `#134`, `#290`, `#1433`, etc.).
-2. **Empirically Screened Across Real OMOP Databases:** Tasks are not just pulled blindly from a library — every cohort has been checked with `TaskDiagnosticsV3` (index-code purity, orphan concepts, temporal corroboration, visit context, drug routes, lab units, early-event spikes, and site+year confounding).
-3. **Single Source of Truth Across Python & R:** One set of pre-compiled OHDSI Circe JSONs and 8-dialect-verified SQL files (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`) powers both `prediction_task_catalogue` (Python) and `PredictionTaskCatalogue` (R).
-4. **Transparent Cohort Provenance:** Every cohort explicitly labels whether it is an **unmodified Stock PhenotypeLibrary** definition (keeping its original PL ID), an **Erasmus MC OHDSI study JSON**, a **GP/claims-adapted Circe JSON**, or a **custom lab / multi-dialect SQL** cohort.
+1. **Zero Target Look-Ahead:** Every target cohort across all 170 tasks is programmatically tested in CI to ensure inclusion rules never peek past index Day 0.
+2. **Empirically Audited on Real OMOP Data:** Tasks are screened through our 7-module aggregate-only [`TaskDiagnosticsV3`](methodology.md) pipeline (index-code purity, orphan concepts, temporal corroboration, visit context, site+year confounding, 3-way censoring, and drug route / lab unit checks).
+3. **Single Source of Truth Across Python & R:** One pre-compiled set of `226` OHDSI Circe JSONs and 8-dialect-verified SQL templates (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`) powers both packages — requiring neither `PhenotypeLibrary` nor `CirceR` at runtime.
+4. **Transparent Cohort Provenance:** Every cohort explicitly declares whether it is an unmodified **Stock OHDSI PhenotypeLibrary** definition (preserving its original ID) or a **GP/claims-adapted** or **lab/SQL** cohort.

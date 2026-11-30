@@ -1,12 +1,27 @@
 # Methodology & Quality Assurance
 
-Every task in `PredictionTaskCatalogue` is vetted along three axes before inclusion: **clinical literature precedent**, **zero-lookahead cohort engineering**, and **empirical multi-module diagnostics (`TaskDiagnosticsV3`)** on real OMOP CDM data.
+Every task in `PredictionTaskCatalogue` is vetted along three axes before inclusion: **clinical literature precedent**, **zero-lookahead causal cohort design**, and **empirical 7-module screening (`TaskDiagnosticsV3`)** on real OMOP CDM databases.
 
 ---
 
-## 1. Literature Precedent Grades
+## 1. Causal Prediction Timeline (Zero Target Look-Ahead)
 
-For our confirmatory **General Practice** and **Hospital & ICU** batteries, every candidate task was matched against peer-reviewed PubMed clinical prediction literature (primary PMIDs live-verified against NCBI E-utilities):
+Target cohorts must be fully determined using only information available on or before **Day 0** (the index prediction moment). Outcomes are evaluated strictly after Day 0, with optional short blanking (`7–90d`) when acute diagnostic-workup artifacts occur immediately around index.
+
+```mermaid
+flowchart LR
+    W["Prior Observation Washout\n(Day -365 to Day 0)"] --> I["Index Event (Day 0)\n0 Target Look-Ahead Allowed"]
+    I --> B["Optional TAR Blanking\n(Days 1 to start - 1)"]
+    B --> T["Time-at-Risk Window\n(risk_window_start .. risk_window_end)"]
+```
+
+Every bundled target cohort across all **170 tasks** is programmatically audited in automated tests (`python/tests/test_catalogue.py` and `pkg/tests/testthat/test-catalogue.R`) to guarantee **zero** inclusion criteria extending past Day 0 (replacing look-ahead PhenotypeLibrary cohorts such as `#923` CKD, `#957` T2DM, `#134` ADHD, `#290` thyroiditis, and `#1433` pregnancy).
+
+---
+
+## 2. Literature Precedent Grades
+
+For the **General Practice** and **Hospital & ICU** batteries, every candidate task was matched against peer-reviewed PubMed clinical prediction literature (primary PMIDs verified against NCBI E-utilities):
 
 | Grade | Meaning | Examples |
 |:---:|---|---|
@@ -16,30 +31,29 @@ For our confirmatory **General Practice** and **Hospital & ICU** batteries, ever
 
 ---
 
-## 2. Automated Quality Diagnostics (`TaskDiagnosticsV3`)
+## 3. Seven-Module Empirical Screening (`TaskDiagnosticsV3`)
 
-Before promotion to a ready wave, tasks are screened across **7 aggregate-only diagnostic modules** (strictly enforcing `minCellCount = 5` with automated small-cell gating):
+Tasks are evaluated across **7 aggregate-only diagnostic modules** (strictly enforcing `minCellCount = 5` with automated small-cell gating before any CSV leaves a site):
 
-| Check | Threshold (`PASS_V3`) | What It Catches |
-|---|---|---|
-| **Zero Target Look-Ahead** | `0` criteria peeking past Day 0 | Prevents silent survival/conditioning bias (e.g., PhenotypeLibrary `#923` CKD `+Inf`, `#957` T2DM `+Inf`, `#134` ADHD `+365d`, `#1433` pregnancy `+301d`). |
-| **Early Ratio (Days 1–7)** | `< 5.0` | Detects same-week diagnostic workup or coding re-labeling spikes; resolved via proactive TAR blanking (`7–90d`) where clinically indicated. |
-| **Site + Year 5-Fold CV AUROC (`syAUC`)** | `< 0.70` | Fits a trivial model using *only* care-site ID and calendar year. Flags practice coding heterogeneity or ICD-9 → ICD-10 vocabulary shifts (e.g., fixed via `RA >= 2016` in `#91858`). |
-| **Zero-Event Sites (%)** | `< 25%` *(when events ≥ 50)* | Ensures broad multi-practice / multi-site capture rather than localized site artifacts. |
-| **M1 Index Codes & M2 Orphans** | Manual + automated code purity review | Catches subtle SNOMED/ATC hierarchy traps before production — e.g., `celecoxib` in `ATC L01` (`32.8%`), CVA/cerebral infarction under SNOMED `Intracranial injury` (`95%`), AKI under `Renal failure syndrome` (`30–57%`), and tobacco under `Substance abuse` (`38.8%`). |
-| **M3 Temporal & M4 Visit Context** | Corroboration around outcome date | Distinguishes genuine acute inpatient/ED events from outpatient history codes. |
-| **M7 Drug Route & Lab Units** | Systemic vs. topical/ophthalmic & unit harmony | Excludes topical/ophthalmic drug forms (e.g., 66 topical NSAIDs removed from `#93013`) and verifies LOINC/unit alignment in lab-defined cohorts. |
+| Module | Check | `PASS_V3` Criterion | What It Catches |
+|:---:|---|---|---|
+| **M1** | **Index Code Purity** | Clinical audit of top Target & Outcome standard concepts | Subtle vocabulary hierarchy traps — e.g. `celecoxib` in `ATC L01`, CVA/cerebral infarction under SNOMED `Intracranial injury`, AKI under `Renal failure syndrome`, or tobacco under `Substance abuse`. |
+| **M2** | **Database-Native Orphan Scan** | Flags unincluded standard concepts (`>= 500` persons) | Missing vocabulary mappings or OMOP Oncology `Measurement` migrations (e.g. distant organ metastasis `#91854`). |
+| **M3** | **Temporal Corroboration** | Outcome-window corroboration (`[-365,-31]`, `[-30,-1]`, `d0`, `[+1,+30]`) | Distinguishes true incident clinical events from historical carry-forward codes; paired with **Early Ratio (`< 5.0`)** on Days 1–7 to detect workup spikes. |
+| **M4** | **Visit Context** | `% Inpatient / ED / Outpatient` & `% on visit_start_date` | Verifies inpatient/ED anchoring for acute hospital outcomes and non-visit-restricted capture for outpatient GP tasks. |
+| **M5** | **Site + Year Confounding** | 5-fold CV AUROC (`syAUC < 0.70`) & `Zero-Event Sites < 25%` | Fits a trivial model using *only* care-site ID and calendar year to catch practice coding heterogeneity or ICD-9 → ICD-10 transitions. |
+| **M6** | **3-Way Censoring & Competing Risk** | Complete non-cases, admin censoring, true LTFU, competing death | Identifies cohorts dominated by short follow-up, missing death linkage, or heavy competing mortality. |
+| **M7** | **Drug Route & Lab Units** | Clinical Drug Form & Measurement unit distributions | Removes topical/ophthalmic drug leakage (e.g. 66 topical NSAIDs excluded from `#93013`) and verifies LOINC unit consistency in lab-defined cohorts. |
 
 ---
 
-## 3. Cohort Provenance Transparency
+## 4. Cohort Provenance & Multi-Dialect Portability
 
-All cohort JSONs and pre-compiled SQL files live in a single directory (`pkg/inst/cohorts/`) shared by both the Python and R packages:
+Every cohort explicitly records its exact provenance so researchers know whether a definition is untouched PhenotypeLibrary or adapted for a care setting:
 
-- **Stock PhenotypeLibrary (`#23`–`#1272`):** Unmodified cohorts directly from **OHDSI PhenotypeLibrary v3.37.0**, keeping their exact original PhenotypeLibrary cohort IDs (e.g., `#25` All-cause mortality, `#405` Atrial Fibrillation, `#864` Dementia, `#990` Bone Fracture, `#991` Breast Cancer, `#1009` TRD, `#1020` MDD, `#1030` Prostate Cancer, `#1071` General adults at risk).
-- **Wave-1 / Wave-2 Repaired & Athena-Verified Cohorts (`#91xxx`–`#93xxx`):** Causal rebuilds replacing look-ahead or vocabulary-rotted PL definitions (including OMOP Oncology `Measurement` metastasis `#91854`, pure CKD excl. AKI `#91924`, 14-day recurrent stroke ERA `#92249`, dual CPT4+SNOMED procedures).
-- **General Practice Cohorts (`#94xxx`):** Validated Erasmus MC primary-care JSONs and GP-adapted / lab-rule Circe definitions (removing inpatient-only visit restrictions so GP diagnoses fire cleanly).
-- **Hospital & ICU Cohorts (`#95xxx`):** Acute-care admission, discharge, ED, ICU, and KDIGO/lab cohorts with verified multi-dialect OHDSI SQL sidecars for exact timestamp alignment.
+- **Stock OHDSI PhenotypeLibrary (`#23`–`#1272`):** Unmodified cohorts directly from OHDSI PhenotypeLibrary v3.37.0, retaining their original cohort IDs (e.g. `#25` All-cause mortality, `#405` Atrial Fibrillation, `#864` Dementia, `#990` Bone Fracture, `#991` Breast Cancer, `#1009` TRD, `#1020` MDD, `#1030` Prostate Cancer, `#1071` Adults at risk).
+- **Causal Claims & EHR Cohorts (`#91xxx`–`#93xxx`):** Zero-lookahead rebuilds replacing vocabulary-rotted or look-ahead PL definitions (OMOP Oncology `Measurement` metastasis, pure CKD excluding AKI, 14-day recurrent stroke ERA, dual CPT4+SNOMED procedures).
+- **General Practice Cohorts (`#94xxx`):** Primary-care Circe JSONs and outpatient laboratory cohorts without inpatient-only visit restrictions.
+- **Hospital & ICU Cohorts (`#95xxx`):** Acute-care admission, discharge, ED, ICU, and KDIGO/lab cohorts with multi-dialect OHDSI SQL sidecars for exact timestamp alignment.
 
-### Multi-Dialect SQL Verification
-Every bundled cohort SQL script (`226 / 226`) is automatically tested in CI (`R CMD check`) across **all 8 OHDSI SQL dialects**: `spark` (Databricks), `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`.
+All **`226 / 226`** bundled cohort SQL templates are verified across **all 8 OHDSI SQL dialects**: `spark` (Databricks), `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`.

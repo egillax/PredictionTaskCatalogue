@@ -1,6 +1,6 @@
 # R API Reference (`PredictionTaskCatalogue`)
 
-The companion R package lives in `pkg/` and shares the exact same bundled cohort definitions and task registries (`pkg/inst/`) with the Python API. It installs cleanly without C++ compilation, `PhenotypeLibrary`, `CirceR`, or Python.
+The companion R package lives under `pkg/` and reads the exact same single-source-of-truth cohorts and task registries as the Python package. It installs cleanly without C++ compilation, `PhenotypeLibrary`, `CirceR`, or Python.
 
 ```r
 install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
@@ -9,54 +9,55 @@ library(PredictionTaskCatalogue)
 
 ---
 
-## Core Catalogue Functions
+## Catalogue & Cohort Discovery
 
 ### `listCatalogueSettings()`
-Returns a `data.frame` of the four canonical clinical care settings (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`), accepted aliases, validated databases, and task/cohort counts.
+Returns a `data.frame` describing the canonical clinical care settings (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`), accepted aliases, validated databases, and task/cohort counts.
 
 ### `listCatalogueWaves()`
-Returns a `data.frame` of all bundled versioned waves (`general_practice`, `hospital_icu`, `wave1`, `wave2`, `wave1c`, `wave1a`, `wave1b`).
+Returns a `data.frame` of all bundled versioned waves (`general_practice`, `hospital_icu`, `wave1`, `wave2`, plus historical subsets).
 
 ### `getCatalogueTasks(wave = NULL, onlyTasks = NULL, setting = NULL, domain = NULL, grade = NULL)`
-Loads task specifications by care setting or wave. Accepts aliases such as `"ipci"`, `"gp"`, `"primary_care"`, and `"icu"`.
 
-```r
-# General Practice tasks ranked #1 -> #35
-gp_tasks <- getCatalogueTasks(setting = "general_practice")
+| Argument | Type | Description |
+|---|---|---|
+| `wave` | `character(1)` or `NULL` | Wave name or alias (`"general_practice"`, `"hospital_icu"`, `"wave1"`, `"wave2"`, `"ipci"`, `"gp"`, `"icu"`). Defaults to `"wave1"` if both `wave` and `setting` are `NULL`. |
+| `onlyTasks` | `character` or `NULL` | Optional subset of `taskId` values. |
+| `setting` | `character(1)` or `NULL` | Care setting from `listCatalogueSettings()`. |
+| `domain` | `character(1)` or `NULL` | Optional clinical domain filter (case-insensitive). |
+| `grade` | `character` or `NULL` | Optional precedent grade filter (`"A"`, `"B"`). |
 
-# Filter by clinical domain and precedent grade
-gp_cv <- getCatalogueTasks(setting = "general_practice", domain = "cardiovascular", grade = "A")
-
-# Or load a specific production screening wave
-w1 <- getCatalogueTasks(wave = "wave1")
-```
+**Returns:** `data.frame` of task definitions (`taskId`, `targetId`, `outcomeId`, `riskWindowStart`, `riskWindowEnd`, `removePriorOutcome`, plus care-setting metadata).
 
 ### `getCatalogueCohorts(wave = NULL, cohortIds = NULL, onlyTasks = NULL, setting = NULL)`
-Returns a `CohortGenerator`-ready `cohortDefinitionSet` (`cohortId`, `cohortName`, `json`, `sql`) directly from pre-compiled files under `inst/cohorts/`.
 
-```r
-cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
-```
+| Argument | Type | Description |
+|---|---|---|
+| `wave` / `setting` | `character(1)` or `NULL` | Scope from which to collect referenced target/outcome cohorts. |
+| `cohortIds` | `integer` or `NULL` | Explicit cohort IDs to load directly (overrides `wave`/`setting`). |
+| `onlyTasks` | `character` or `NULL` | Restrict loaded cohorts to specific `taskId` values. |
+
+**Returns:** `CohortGenerator`-compatible `data.frame` with columns `cohortId`, `cohortName`, `json`, `sql`.
 
 ### `exportCatalogueCohorts(outDir, wave = NULL, onlyTasks = NULL, cohortIds = NULL, overwrite = TRUE, setting = NULL)`
-Writes `<cohortId>.json`, `<cohortId>.sql`, `CohortsToCreate.csv`, and `tasks_<label>.csv` to `outDir`.
+Writes `json/<id>.json`, `sql/<id>.sql`, `CohortsToCreate.csv`, and `tasks_<label>.csv` into `outDir`. When `onlyTasks` is supplied without `wave` or `setting`, searches across all 170 canonical tasks.
 
-```r
-exportCatalogueCohorts("./my_cohorts", setting = "general_practice", onlyTasks = "af_to_mortality_1y")
-```
+**Returns:** Invisibly returns a named `list` (`outDir`, `tasksFile`, `cohortsFile`, `jsonFiles`, `sqlFiles`).
 
 ---
 
-## Production Database Screening Functions
+## Site Screening & Privacy Enforcement
 
-### `runCatalogueScreening(...)`
-Materializes cohorts via `CohortGenerator`, records strictly censored cohort counts (`minCellCount = 5`), executes multi-dialect `TaskDiagnosticsV3` (Modules M1–M7), verifies zero small-cell privacy violations via `assertNoSmallCells()`, and writes one aggregate-only zip archive safe to return from production sites.
+### `runCatalogueScreening(connectionDetails, cdmDatabaseSchema, cohortDatabaseSchema, databaseName, outputFolder, wave = "wave1", ...)`
+Materializes cohorts via `CohortGenerator`, records censored cohort counts, executes 7-module `TaskDiagnosticsV3`, enforces `assertNoSmallCells(..., minCellCount = 5L)`, and writes a single aggregate-only `.zip` archive safe to share from production sites.
 
-```r
-# CLI screening across all configured Databricks databases (see pkg/README_PRODUCTION.md)
-# Rscript pkg/extras/runCatalogueScreening.R --wave=wave1
-# Rscript pkg/extras/runCatalogueScreening.R --wave=wave2
-```
+**Returns:** Invisibly returns the path to the aggregate-only `.zip` archive.
+
+### `runTaskDiagnosticsV3(connection, cdmDatabaseSchema, vocabDatabaseSchema, cohortDatabaseSchema, cohortTable, tasks, cohortDefinitionSet, databaseName, outputFolder, minCellCount = 5L, runOrphanScan = TRUE)`
+Low-level runner for the 7-module aggregate-only `TaskDiagnosticsV3` battery against an open `DatabaseConnector` connection and pre-materialized cohort table.
+
+### `createDatabricksConnectionDetails(server, httpPath, password, pathToDriver, enableArrow = TRUE)`
+Convenience helper reading standard `DATABASE_SERVER`, `DATABASE_PATH`, `DATABASE_PASSWORD`, and `DATABASE_DRIVER` environment variables to build a `DatabaseConnector` Spark/Databricks `connectionDetails` object without hardcoding credentials.
 
 ### `assertNoSmallCells(files, minCellCount = 5L)`
-Privacy gate that scans aggregate CSV files before export and aborts if any patient count column contains an uncensored integer strictly between `0` and `minCellCount`.
+Scans one or more aggregate CSV files and aborts with an informative error if any patient-count column contains an uncensored integer strictly between `0` and `minCellCount`.

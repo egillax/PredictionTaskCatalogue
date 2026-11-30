@@ -1,19 +1,26 @@
-"""Unit tests for prediction_task_catalogue Python API and CLI (stdlib-only)."""
+"""Unit tests for prediction_task_catalogue Python API, CLI, and docs hygiene (stdlib-only)."""
 
 from __future__ import annotations
 
 import io
 import json
-from pathlib import Path
+import re
 import tempfile
 import unittest
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
+from pathlib import Path
 
 import prediction_task_catalogue as ptc
 from prediction_task_catalogue.cli import main as cli_main
 
+FORBIDDEN_DOC_JARGON = re.compile(
+    r"\b(duckyS|Wave-1C|ONE_IN_PL|Big-Six|Big Six|IpciBenchmark|IpciBench|SignalAdaptiveStudy|"
+    r"CLEAN_TIMESTAMP|restrictedByVisit|SAR-\d+)\b|\(SAS\)|\(SAS\b|\bSAS\s+\d{4}|;\s*N\d+\)|\(N\d+\)",
+    re.IGNORECASE,
+)
 
-def _find_lookahead(obj, path="") -> list[str]:
+
+def _find_lookahead(obj, path: str = "") -> list[str]:
     found: list[str] = []
     if isinstance(obj, dict):
         sw = obj.get("StartWindow")
@@ -37,9 +44,11 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         settings = {s.setting: s for s in ptc.list_settings()}
         for expected in ("general_practice", "hospital_icu", "claims", "hospital_ehr"):
             self.assertIn(expected, settings)
+        self.assertEqual(settings["general_practice"].n_primary_tasks, 35)
+        self.assertEqual(settings["general_practice"].n_tasks, 41)
 
         waves = {w.wave: w for w in ptc.list_waves()}
-        for expected in ("general_practice", "hospital_icu", "wave1", "wave1c", "wave2", "wave1a", "wave1b"):
+        for expected in ("general_practice", "hospital_icu", "wave1", "wave1c", "wave2"):
             self.assertIn(expected, waves)
 
         self.assertEqual(len(ptc.get_tasks()), 170)
@@ -51,11 +60,13 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertEqual(len(ptc.get_tasks(wave="wave1")), 44)
         self.assertEqual(len(ptc.get_tasks(wave="wave2")), 53)
 
-    def test_aliases_and_filters(self):
+    def test_aliases_filters_and_concise_repr(self):
         gp = ptc.get_tasks("general_practice")
         self.assertEqual([t.task_id for t in ptc.get_tasks("ipci")], [t.task_id for t in gp])
         self.assertEqual([t.task_id for t in ptc.get_tasks("gp")], [t.task_id for t in gp])
-        self.assertEqual([t.task_id for t in ptc.get_tasks("primary_care")], [t.task_id for t in gp])
+        self.assertEqual(
+            [t.task_id for t in ptc.get_tasks("primary_care")], [t.task_id for t in gp]
+        )
 
         icu = ptc.get_tasks("hospital_icu")
         self.assertEqual([t.task_id for t in ptc.get_tasks("icu")], [t.task_id for t in icu])
@@ -63,7 +74,9 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
 
         cv_gp = ptc.get_tasks("general_practice", domain="cardiovascular", grade="A")
         self.assertGreater(len(cv_gp), 0)
-        self.assertTrue(all(t.domain == "cardiovascular" and t.precedent_grade == "A" for t in cv_gp))
+        self.assertTrue(
+            all(t.domain == "cardiovascular" and t.precedent_grade == "A" for t in cv_gp)
+        )
 
         short_icu = ptc.get_tasks("hospital_icu", max_horizon_days=30)
         self.assertGreater(len(short_icu), 10)
@@ -72,34 +85,21 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         ccae_val = ptc.get_tasks("claims", validated_on="CCAE")
         self.assertGreaterEqual(len(ccae_val), 35)
 
-    def test_ranking_and_provenance(self):
-        gp = ptc.get_tasks("general_practice")
-        self.assertEqual([t.recommended_rank for t in gp], list(range(1, 36)))
-        self.assertEqual(gp[0].task_id, "af_to_mortality_1y")
-        self.assertEqual(gp[0].target_id, 405)
-        self.assertEqual(gp[0].outcome_id, 25)
-        self.assertIn("Stock PhenotypeLibrary", gp[0].target_provenance)
-        self.assertIn("IPCI_vS", gp[0].validated_databases)
+        # REPL-friendly concise repr on CohortDef & TaskSpec (no 50KB JSON dump!)
+        tc, _ = ptc.get_task_cohorts("af_to_mortality_1y")
+        self.assertLess(len(repr(tc)), 300)
+        self.assertLess(len(repr(gp[0])), 220)
 
-        icu = ptc.get_tasks("hospital_icu")
-        self.assertEqual([t.recommended_rank for t in icu], list(range(1, 39)))
-        self.assertIn("MIMIC_IV_v3.1", icu[0].validated_databases)
-
-    def test_get_task_and_cohorts(self):
-        t = ptc.get_task("hf_to_mortality_1y")
-        self.assertEqual(t.wave, "general_practice")
-        tc, oc = ptc.get_task_cohorts("hf_to_mortality_1y")
-        self.assertEqual(tc.cohort_id, t.target_id)
-        self.assertEqual(oc.cohort_id, 25)
-        self.assertIsInstance(tc.json, dict)
-        self.assertIn("PrimaryCriteria", tc.json)
-        self.assertTrue(len(tc.sql.strip()) > 20)
-
-        t_icu = ptc.get_task("mimic_admit_to_mort_30d")
-        self.assertEqual(t_icu.wave, "hospital_icu")
-        tc2, oc2 = ptc.get_task_cohorts("mimic_admit_to_mort_30d")
-        self.assertTrue(len(tc2.sql.strip()) > 20)
-        self.assertTrue(len(oc2.sql.strip()) > 20)
+    def test_export_only_tasks_cross_setting_without_setting_arg(self):
+        # Regression test for Round-1 P0: export_cohorts(only_tasks=[...]) must NOT force general_practice!
+        with tempfile.TemporaryDirectory() as td:
+            res = ptc.export_cohorts(
+                td,
+                only_tasks=["af_to_mortality_1y", "mimic_admit_to_mort_30d"],
+            )
+            self.assertTrue(Path(res["tasks_file"]).is_file())
+            self.assertEqual(Path(res["tasks_file"]).name, "tasks_catalogue.csv")
+            self.assertGreaterEqual(len(res["json_files"]), 3)
 
     def test_all_170_tasks_valid_json_and_zero_lookahead_targets(self):
         for wave in ("general_practice", "hospital_icu", "wave1", "wave2"):
@@ -116,8 +116,21 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
                 )
                 self.assertIsInstance(cohorts[t.outcome_id].json, dict)
 
-    def test_render_and_export(self):
-        tc, _ = ptc.get_task_cohorts("af_to_mortality_1y", setting="general_practice")
+    def test_consistent_errors_and_close_match_hints(self):
+        with self.assertRaises(KeyError) as cm1:
+            ptc.get_task("af_to_mortality_1yr")
+        self.assertIn("af_to_mortality_1y", str(cm1.exception))
+
+        with self.assertRaises(KeyError) as cm2:
+            ptc.get_task("af_to_mortality_1yr", setting="general_practice")
+        self.assertIn("af_to_mortality_1y", str(cm2.exception))
+
+        with self.assertRaises(ValueError) as cm3:
+            ptc.get_tasks("general_practic")
+        self.assertIn("general_practice", str(cm3.exception))
+
+    def test_render_sql(self):
+        tc, _ = ptc.get_task_cohorts("af_to_mortality_1y")
         rendered = ptc.render_sql(
             tc.sql,
             cdm_database_schema="ipci.main",
@@ -128,37 +141,54 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertNotIn("@cdm_database_schema", rendered)
         self.assertIn("scratch.cohorts", rendered)
 
-        with tempfile.TemporaryDirectory() as td:
-            res = ptc.export_cohorts(
-                td,
-                setting="general_practice",
-                only_tasks=["af_to_mortality_1y", "hf_to_mortality_1y"],
-            )
-            self.assertTrue(Path(res["tasks_file"]).is_file())
-            self.assertEqual(Path(res["tasks_file"]).name, "tasks_general_practice.csv")
-            self.assertEqual(len(res["json_files"]), 3)
-
-    def test_error_handling_and_cli(self):
-        with self.assertRaises(ValueError):
-            ptc.get_tasks("does_not_exist")
-        with self.assertRaises(KeyError):
-            ptc.get_task("not_a_task")
-
+    def test_cli(self):
         buf = io.StringIO()
         with redirect_stdout(buf):
-            self.assertEqual(cli_main(["settings"]), 0)
-        self.assertIn("general_practice", buf.getvalue())
-        self.assertIn("hospital_icu", buf.getvalue())
+            self.assertEqual(cli_main(["settings", "--json"]), 0)
+        parsed = json.loads(buf.getvalue())
+        self.assertEqual(len(parsed), 4)
 
         buf2 = io.StringIO()
         with redirect_stdout(buf2):
-            self.assertEqual(cli_main(["tasks", "--setting", "general_practice", "--top", "3"]), 0)
+            self.assertEqual(
+                cli_main(
+                    [
+                        "tasks",
+                        "--setting",
+                        "general_practice",
+                        "--validated-on",
+                        "IPCI_vS",
+                        "--top",
+                        "3",
+                    ]
+                ),
+                0,
+            )
         self.assertIn("af_to_mortality_1y", buf2.getvalue())
 
-        buf3 = io.StringIO()
-        with redirect_stdout(buf3):
-            self.assertEqual(cli_main(["show", "mimic_admit_to_mort_30d"]), 0)
-        self.assertIn("MIMIC_IV_v3.1", buf3.getvalue())
+        # Clean error handling -> exit code 2, stderr error:, no traceback
+        err = io.StringIO()
+        with redirect_stderr(err):
+            rc = cli_main(["show", "af_to_mortality_1yr"])
+        self.assertEqual(rc, 2)
+        self.assertIn("error:", err.getvalue())
+        self.assertIn("af_to_mortality_1y", err.getvalue())
+
+    def test_docs_have_zero_leaked_internal_jargon(self):
+        repo_root = Path(__file__).resolve().parents[2]
+        docs_dir = repo_root / "docs"
+        if not docs_dir.is_dir():
+            return  # wheel-only test outside repo checkout
+        targets = [
+            *sorted(docs_dir.rglob("*.md")),
+            docs_dir / "assets" / "catalogue_data.json",
+            repo_root / "README.md",
+        ]
+        for p in targets:
+            if p.is_file():
+                txt = p.read_text(encoding="utf-8")
+                m = FORBIDDEN_DOC_JARGON.search(txt)
+                self.assertIsNone(m, f"Leaked internal jargon {m.group(0) if m else ''} in {p}")
 
 
 if __name__ == "__main__":

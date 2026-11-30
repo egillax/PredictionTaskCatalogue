@@ -5,8 +5,9 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from typing import Optional, Sequence
+from collections.abc import Sequence
 
+from . import __version__
 from .catalogue import (
     export_cohorts,
     get_task,
@@ -17,22 +18,46 @@ from .catalogue import (
 )
 
 
-def main(argv: Optional[Sequence[str]] = None) -> int:
-    """Entry point for the ``ptc-catalogue`` command-line interface."""
+def main(argv: Sequence[str] | None = None) -> int:
+    """Entry point for the `ptc-catalogue` command-line interface."""
     parser = argparse.ArgumentParser(
         prog="ptc-catalogue",
         description="Browse and export OMOP CDM prediction tasks and OHDSI cohort JSON/SQL files.",
     )
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    sub.add_parser("settings", help="List available clinical care settings")
-    sub.add_parser("waves", help="List available catalogue waves")
+    p_set = sub.add_parser("settings", help="List available clinical care settings")
+    p_set.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
+
+    p_wav = sub.add_parser("waves", help="List available catalogue waves")
+    p_wav.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
 
     p_tasks = sub.add_parser("tasks", help="List tasks by care setting or wave")
-    p_tasks.add_argument("--setting", default=None, help="Care setting (general_practice, hospital_icu, claims, hospital_ehr)")
-    p_tasks.add_argument("--wave", default=None, help="Specific wave name (e.g. wave1, wave2, general_practice)")
+    p_tasks.add_argument(
+        "--setting",
+        default=None,
+        help="Care setting (general_practice, hospital_icu, claims, hospital_ehr)",
+    )
+    p_tasks.add_argument(
+        "--wave",
+        default=None,
+        help="Specific wave name (general_practice, hospital_icu, wave1, wave2)",
+    )
     p_tasks.add_argument("--domain", default=None, help="Filter by clinical domain")
     p_tasks.add_argument("--grade", default=None, help="Filter by precedent grade (A or B)")
+    p_tasks.add_argument("--min-horizon", type=int, default=None, help="Minimum horizon in days")
+    p_tasks.add_argument("--max-horizon", type=int, default=None, help="Maximum horizon in days")
+    p_tasks.add_argument(
+        "--validated-on",
+        default=None,
+        help="Filter to tasks validated on a database (e.g. IPCI_vS, MIMIC_IV_v3.1, CCAE)",
+    )
+    p_tasks.add_argument(
+        "--include-cross-setting",
+        action="store_true",
+        help="Include cross-setting GP-viable tasks when --setting general_practice",
+    )
     p_tasks.add_argument("--top", type=int, default=None, help="Show only the top N tasks")
     p_tasks.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
 
@@ -41,69 +66,106 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     p_show.add_argument("--setting", default=None, help="Optional care setting")
     p_show.add_argument("--wave", default=None, help="Optional wave name")
 
-    p_exp = sub.add_parser("export", help="Export cohort JSON/SQL files and task manifest to a directory")
-    p_exp.add_argument("--setting", default=None, help="Care setting (default: general_practice if --wave omitted)")
-    p_exp.add_argument("--wave", default=None, help="Wave name")
-    p_exp.add_argument("--tasks", nargs="*", default=None, help="Optional subset of task IDs")
+    p_exp = sub.add_parser(
+        "export",
+        help="Export cohort JSON/SQL files and task manifest to a directory "
+        "(exports all 170 canonical tasks if --setting, --wave, and --tasks are all omitted)",
+    )
+    p_exp.add_argument("--setting", default=None, help="Care setting to export")
+    p_exp.add_argument("--wave", default=None, help="Wave name to export")
+    p_exp.add_argument(
+        "--tasks",
+        nargs="*",
+        default=None,
+        help="Optional subset of task IDs (searched across all settings when --setting/--wave omitted)",
+    )
     p_exp.add_argument("--out", required=True, help="Destination directory")
 
     args = parser.parse_args(argv)
 
-    if args.cmd == "settings":
-        for s in list_settings():
-            als = ", ".join(s.aliases)
-            print(f"{s.setting:18s} | {s.n_tasks:3d} tasks | {s.n_cohorts:3d} cohorts | aliases: {als}")
-        return 0
-
-    if args.cmd == "waves":
-        for w in list_waves():
-            print(f"{w.wave:18s} | {w.n_tasks:2d} tasks | {w.n_cohorts:3d} cohorts | {w.title}")
-        return 0
-
-    if args.cmd == "tasks":
-        tasks = get_tasks(
-            setting=args.setting,
-            wave=args.wave,
-            domain=args.domain,
-            grade=args.grade,
-        )
-        if args.top is not None:
-            tasks = tasks[: args.top]
-        if args.as_json:
-            print(json.dumps([t.to_dict() for t in tasks], indent=2))
+    try:
+        if args.cmd == "settings":
+            settings = list_settings()
+            if args.as_json:
+                print(json.dumps([s.to_dict() for s in settings], indent=2))
+                return 0
+            for s in settings:
+                als = ", ".join(s.aliases)
+                print(
+                    f"{s.setting:18s} | {s.n_primary_tasks:3d} primary "
+                    f"({s.n_tasks:3d} total) | {s.n_cohorts:3d} cohorts | aliases: {als}"
+                )
             return 0
-        for idx, t in enumerate(tasks, 1):
-            rk = t.recommended_rank if t.recommended_rank is not None else idx
-            tier = f" [{t.quality_tier}]" if t.quality_tier else ""
-            print(
-                f"{rk:3d}. {t.task_id:44s} | T={t.target_id:5d} -> O={t.outcome_id:5d} "
-                f"| TAR={t.risk_window_start}..{t.risk_window_end}d{tier}"
+
+        if args.cmd == "waves":
+            waves = list_waves()
+            if args.as_json:
+                print(json.dumps([w.to_dict() for w in waves], indent=2))
+                return 0
+            for w in waves:
+                print(f"{w.wave:18s} | {w.n_tasks:3d} tasks | {w.n_cohorts:3d} cohorts | {w.title}")
+            return 0
+
+        if args.cmd == "tasks":
+            tasks = get_tasks(
+                setting=args.setting,
+                wave=args.wave,
+                domain=args.domain,
+                grade=args.grade,
+                min_horizon_days=args.min_horizon,
+                max_horizon_days=args.max_horizon,
+                validated_on=args.validated_on,
+                include_cross_setting=args.include_cross_setting,
             )
-        return 0
+            if args.top is not None:
+                tasks = tasks[: args.top]
+            if args.as_json:
+                print(json.dumps([t.to_dict() for t in tasks], indent=2))
+                return 0
+            for idx, t in enumerate(tasks, 1):
+                rk = t.recommended_rank if t.recommended_rank is not None else idx
+                tier = f" [{t.quality_tier}]" if t.quality_tier else ""
+                print(
+                    f"{rk:3d}. {t.task_id:44s} | T={t.target_id:5d} -> O={t.outcome_id:5d} "
+                    f"| TAR={t.risk_window_start}..{t.risk_window_end}d{tier}"
+                )
+            return 0
 
-    if args.cmd == "show":
-        t = get_task(args.task_id, setting=args.setting, wave=args.wave)
-        tc, oc = get_task_cohorts(args.task_id, setting=args.setting, wave=args.wave)
-        payload = {
-            "task": t.to_dict(),
-            "target_cohort": {"cohort_id": tc.cohort_id, "cohort_name": tc.cohort_name, "source": tc.source},
-            "outcome_cohort": {"cohort_id": oc.cohort_id, "cohort_name": oc.cohort_name, "source": oc.source},
-        }
-        print(json.dumps(payload, indent=2))
-        return 0
+        if args.cmd == "show":
+            t = get_task(args.task_id, setting=args.setting, wave=args.wave)
+            tc, oc = get_task_cohorts(args.task_id, setting=args.setting, wave=args.wave)
+            payload = {
+                "task": t.to_dict(),
+                "target_cohort": {
+                    "cohort_id": tc.cohort_id,
+                    "cohort_name": tc.cohort_name,
+                    "source": tc.source,
+                },
+                "outcome_cohort": {
+                    "cohort_id": oc.cohort_id,
+                    "cohort_name": oc.cohort_name,
+                    "source": oc.source,
+                },
+            }
+            print(json.dumps(payload, indent=2))
+            return 0
 
-    if args.cmd == "export":
-        res = export_cohorts(
-            out_dir=args.out,
-            setting=args.setting,
-            wave=args.wave,
-            only_tasks=args.tasks,
-        )
-        print(
-            f"Exported {len(res['json_files'])} cohorts -> {res['out_dir']} "
-            f"(manifest: {res['tasks_file']})"
-        )
-        return 0
+        if args.cmd == "export":
+            res = export_cohorts(
+                out_dir=args.out,
+                setting=args.setting,
+                wave=args.wave,
+                only_tasks=args.tasks,
+            )
+            print(
+                f"Exported {len(res['json_files'])} cohorts -> {res['out_dir']} "
+                f"(manifest: {res['tasks_file']})"
+            )
+            return 0
+    except (KeyError, ValueError, FileNotFoundError) as exc:
+        msg = exc.args[0] if isinstance(exc, KeyError) and exc.args else str(exc)
+        print(f"error: {msg}", file=sys.stderr)
+        return 2
 
     return 1
 

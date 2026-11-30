@@ -1,6 +1,7 @@
 # Internal helper: resolve canonical care-setting aliases
 .resolveSetting <- function(setting) {
   s <- tolower(trimws(setting))
+  if (identical(s, "big6")) return("claims")
   settingsDf <- listCatalogueSettings()
   if (s %in% settingsDf$setting) return(s)
   for (i in seq_len(nrow(settingsDf))) {
@@ -269,11 +270,31 @@ exportCatalogueCohorts <- function(outDir,
                                    overwrite = TRUE,
                                    setting = NULL) {
   stopifnot(is.character(outDir), length(outDir) == 1L, nzchar(outDir))
-  if (is.null(wave) && is.null(setting) && is.null(cohortIds)) {
+  if (is.null(wave) && is.null(setting) && is.null(cohortIds) && is.null(onlyTasks)) {
     wave <- "general_practice"
   }
-  cohorts <- getCatalogueCohorts(wave = wave, cohortIds = cohortIds, onlyTasks = onlyTasks, setting = setting)
-  tasks <- if (is.null(cohortIds)) getCatalogueTasks(wave = wave, onlyTasks = onlyTasks, setting = setting) else NULL
+  if (is.null(wave) && is.null(setting) && is.null(cohortIds) && !is.null(onlyTasks)) {
+    # Search across all canonical waves when onlyTasks is given without wave/setting
+    allCanon <- do.call(rbind, lapply(c("general_practice", "hospital_icu", "wave1", "wave2"), function(cw) {
+      df <- .readWaveTasks(cw)
+      common <- c("taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd", "removePriorOutcome")
+      out <- df[, common, drop = FALSE]
+      out$wave <- cw
+      out
+    }))
+    allCanon <- allCanon[!duplicated(allCanon$taskId), , drop = FALSE]
+    unknown <- setdiff(onlyTasks, allCanon$taskId)
+    if (length(unknown) > 0L) {
+      stop(sprintf("Unknown taskId(s): %s", paste(unknown, collapse = ", ")), call. = FALSE)
+    }
+    tasks <- allCanon[allCanon$taskId %in% onlyTasks, , drop = FALSE]
+    rownames(tasks) <- NULL
+    cids <- sort(unique(c(tasks$targetId, tasks$outcomeId)))
+    cohorts <- getCatalogueCohorts(cohortIds = cids)
+  } else {
+    cohorts <- getCatalogueCohorts(wave = wave, cohortIds = cohortIds, onlyTasks = onlyTasks, setting = setting)
+    tasks <- if (is.null(cohortIds)) getCatalogueTasks(wave = wave, onlyTasks = onlyTasks, setting = setting) else NULL
+  }
 
   jsonDir <- file.path(outDir, "json")
   sqlDir  <- file.path(outDir, "sql")
@@ -307,7 +328,7 @@ exportCatalogueCohorts <- function(outDir,
 
   tasksFile <- NULL
   if (!is.null(tasks)) {
-    label <- if (!is.null(setting)) .resolveSetting(setting) else .resolveWave(wave)
+    label <- if (!is.null(setting)) .resolveSetting(setting) else if (!is.null(wave)) .resolveWave(wave) else "catalogue"
     tasksFile <- file.path(outDir, paste0("tasks_", label, ".csv"))
     utils::write.csv(tasks, tasksFile, row.names = FALSE)
   }

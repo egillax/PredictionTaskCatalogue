@@ -4,22 +4,53 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prediction-task-catalogue"
-version = "0.6.0"
-description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue across General Practice, Hospital/ICU, US Claims, and EHR with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
+version = "0.7.0"
+description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue across General Practice, Hospital/ICU, Claims, and Hospital EHR with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Apache-2.0" }
 authors = [
-  { name = "Egill Fridgeirsson" }
+  { name = "Egill Fridgeirsson" },
+]
+keywords = [
+  "omop",
+  "ohdsi",
+  "clinical-prediction",
+  "ehr",
+  "healthcare-ml",
+  "cohorts",
+  "epidemiology",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Typing :: Typed",
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://egillax.github.io/PredictionTaskCatalogue/"
+Documentation = "https://egillax.github.io/PredictionTaskCatalogue/"
+Repository = "https://github.com/egillax/PredictionTaskCatalogue"
+Issues = "https://github.com/egillax/PredictionTaskCatalogue/issues"
+
 [project.optional-dependencies]
 pandas = ["pandas>=1.5"]
+polars = ["polars>=1.0"]
 docs = [
   "mkdocs>=1.6",
   "mkdocs-material>=9.5",
   "mkdocstrings[python]>=0.26",
+  "ruff>=0.8",
 ]
 
 [project.scripts]
@@ -32,3 +63,18 @@ include-package-data = true
 [tool.setuptools.packages.find]
 where = ["python"]
 include = ["prediction_task_catalogue*"]
+
+[tool.setuptools.package-data]
+prediction_task_catalogue = ["py.typed"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+src = ["python"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["prediction_task_catalogue"]

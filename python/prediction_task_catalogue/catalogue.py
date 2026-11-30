@@ -1,21 +1,30 @@
 """Core Python API for PredictionTaskCatalogue.
 
-Pure-stdlib interface (zero required third-party dependencies) sharing the exact
-single source of truth (``pkg/inst/tasks/`` and ``pkg/inst/cohorts/``) with the
-companion R ``PredictionTaskCatalogue`` package.
+Zero-dependency standard-library interface sharing the single source of truth
+(`pkg/inst/tasks/` and `pkg/inst/cohorts/`) with the companion R package.
 """
 
 from __future__ import annotations
 
 import csv
-from dataclasses import asdict, dataclass, field
 import json
-from pathlib import Path
 import re
-from typing import Any, Iterable, Optional, Sequence, Tuple, Union
+from collections.abc import Iterable, Sequence
+from dataclasses import asdict, dataclass, field
+from difflib import get_close_matches
+from functools import cache
+from pathlib import Path
+from typing import TYPE_CHECKING, Any, Literal, TypedDict
 
+if TYPE_CHECKING:
+    import pandas as pd
+    import polars as pl
 
-CANONICAL_WAVES: Tuple[str, ...] = ("general_practice", "hospital_icu", "wave1", "wave2")
+CareSetting = Literal["general_practice", "hospital_icu", "claims", "hospital_ehr"]
+PrecedentGrade = Literal["A", "B"]
+DataFrameBackend = Literal["pandas", "polars"]
+
+CANONICAL_WAVES: tuple[str, ...] = ("general_practice", "hospital_icu", "wave1", "wave2")
 
 _WAVE_ALIASES: dict[str, str] = {
     "ipci": "general_practice",
@@ -26,35 +35,53 @@ _WAVE_ALIASES: dict[str, str] = {
     "inpatient_icu": "hospital_icu",
 }
 
+_SETTING_ALIASES: dict[str, str] = {
+    "big6": "claims",
+}
+
+
+class ExportResult(TypedDict):
+    """Return structure from [`export_cohorts`][prediction_task_catalogue.export_cohorts]."""
+
+    out_dir: Path
+    tasks_file: Path | None
+    cohorts_file: Path
+    json_files: list[Path]
+    sql_files: list[Path]
+
 
 @dataclass(frozen=True)
 class SettingInfo:
-    """Metadata for a clinical care setting / population category.
+    """Metadata describing a clinical care setting / population category.
 
     Attributes:
-        setting: Canonical setting identifier (e.g. ``"general_practice"``,
-            ``"hospital_icu"``, ``"claims"``, ``"hospital_ehr"``).
+        setting: Canonical setting identifier (`"general_practice"`,
+            `"hospital_icu"`, `"claims"`, or `"hospital_ehr"`).
         title: Human-readable care setting name.
-        aliases: Alternative names accepted by :func:`get_tasks`.
+        aliases: Alternative names accepted by [`get_tasks`][prediction_task_catalogue.get_tasks].
         primary_waves: Primary bundled waves belonging to this care setting.
-        validated_on: Databases on which tasks in this setting have passed
-            ``TaskDiagnosticsV3`` screening.
-        n_tasks: Number of tasks applicable to this care setting.
-        n_cohorts: Number of unique OHDSI cohorts referenced in this setting.
+        validated_on: Databases on which tasks in this setting passed
+            `TaskDiagnosticsV3` validation.
+        n_primary_tasks: Number of tasks in this setting's primary curated battery
+            (returned by default from `get_tasks(setting)`).
+        n_tasks: Total tasks applicable to this setting, including cross-setting
+            tasks returned when `include_cross_setting=True`.
+        n_cohorts: Unique OHDSI cohorts referenced across all applicable tasks.
         description: Concise clinical summary of the care setting.
     """
 
     setting: str
     title: str
-    aliases: Tuple[str, ...]
-    primary_waves: Tuple[str, ...]
-    validated_on: Tuple[str, ...]
+    aliases: tuple[str, ...]
+    primary_waves: tuple[str, ...]
+    validated_on: tuple[str, ...]
+    n_primary_tasks: int
     n_tasks: int
     n_cohorts: int
     description: str
 
     def to_dict(self) -> dict[str, Any]:
-        """Serialize this setting summary to a plain Python dictionary."""
+        """Serialize this care-setting summary to a plain Python dictionary."""
         d = asdict(self)
         d["aliases"] = list(self.aliases)
         d["primary_waves"] = list(self.primary_waves)
@@ -64,7 +91,7 @@ class SettingInfo:
 
 @dataclass(frozen=True)
 class WaveInfo:
-    """Metadata for a versioned catalogue wave."""
+    """Metadata describing a versioned catalogue wave."""
 
     wave: str
     title: str
@@ -84,28 +111,28 @@ class TaskSpec:
 
     Attributes:
         wave: Primary bundled wave containing this task.
-        task_id: Unique task identifier (e.g. ``"af_to_mortality_1y"``).
+        task_id: Unique task identifier (e.g. `"af_to_mortality_1y"`).
         target_id: Integer cohort ID for the target population.
         outcome_id: Integer cohort ID for the outcome event.
         risk_window_start: Time-at-risk start offset in days relative to index.
         risk_window_end: Time-at-risk end offset in days relative to index.
         remove_prior_outcome: Whether subjects with prior outcome are excluded.
         settings: Canonical care settings where this task applies.
-        validated_databases: Databases with empirical ``PASS_V3`` verification.
+        validated_databases: Databases with empirical `PASS_V3` verification.
         washout_days: Minimum prior observation period in days (typically 365).
-        outcome_kind: Outcome modality (e.g. ``"condition"``, ``"mortality"``).
+        outcome_kind: Outcome modality (e.g. `"condition"`, `"mortality"`).
         target_desc: Short clinical description of the target population.
         outcome_desc: Short clinical description of the outcome.
-        recommended_rank: Quality rank within the care-setting battery (1 = best start).
-        quality_tier: Quality tier label (e.g. ``"Tier 1: Flagship Start-Here"``).
-        precedent_grade: Literature precedent grade (``"A"`` or ``"B"``).
-        domain: Clinical domain (e.g. ``"cardiovascular"``, ``"oncology_redflag"``).
-        target_provenance: Exact origin of the target cohort definition.
-        outcome_provenance: Exact origin of the outcome cohort definition.
-        cohort_mode: Execution mode (``"Pure Circe JSON"`` or ``"Circe JSON + OHDSI SQL"``).
-        named_score: Reference clinical score / landmark study name.
+        recommended_rank: Quality rank within the care-setting battery (`1` = best start).
+        quality_tier: Quality tier label (e.g. `"Tier 1: Flagship Start-Here"`).
+        precedent_grade: Literature precedent grade (`"A"` or `"B"`).
+        domain: Clinical domain (e.g. `"cardiovascular"`, `"oncology_redflag"`).
+        target_provenance: Origin of the target cohort definition.
+        outcome_provenance: Origin of the outcome cohort definition.
+        cohort_mode: Execution mode (`"Pure Circe JSON"` or `"Circe JSON + OHDSI SQL"`).
+        named_score: Reference clinical risk score or landmark study name.
         primary_pmid: Primary PubMed identifier (PMID).
-        extra: Additional wave-specific metadata columns.
+        extra: Additional wave-specific aggregate metadata columns.
     """
 
     wave: str
@@ -115,13 +142,13 @@ class TaskSpec:
     risk_window_start: int
     risk_window_end: int
     remove_prior_outcome: bool
-    settings: Tuple[str, ...] = ()
-    validated_databases: Tuple[str, ...] = ()
-    washout_days: Optional[int] = None
+    settings: tuple[str, ...] = ()
+    validated_databases: tuple[str, ...] = ()
+    washout_days: int | None = None
     outcome_kind: str = ""
     target_desc: str = ""
     outcome_desc: str = ""
-    recommended_rank: Optional[int] = None
+    recommended_rank: int | None = None
     quality_tier: str = ""
     precedent_grade: str = ""
     domain: str = ""
@@ -130,11 +157,11 @@ class TaskSpec:
     cohort_mode: str = ""
     named_score: str = ""
     primary_pmid: str = ""
-    extra: dict[str, str] = field(default_factory=dict)
+    extra: dict[str, str] = field(default_factory=dict, repr=False)
 
     @property
     def horizon_days(self) -> int:
-        """Return nominal prediction horizon in days (``risk_window_end``)."""
+        """Return the nominal prediction horizon in days (`risk_window_end`)."""
         return self.risk_window_end
 
     def to_dict(self) -> dict[str, Any]:
@@ -146,23 +173,36 @@ class TaskSpec:
         d.update(extra)
         return d
 
+    def __repr__(self) -> str:
+        rank = f"rank={self.recommended_rank}, " if self.recommended_rank is not None else ""
+        return (
+            f"TaskSpec({rank}task_id={self.task_id!r}, "
+            f"settings={self.settings!r}, "
+            f"target_id={self.target_id}, outcome_id={self.outcome_id}, "
+            f"tar='{self.risk_window_start}..{self.risk_window_end}d')"
+        )
+
 
 @dataclass(frozen=True)
 class CohortDef:
-    """Pre-compiled OHDSI cohort definition (Circe JSON + parameterized SQL)."""
+    """Pre-compiled OHDSI cohort definition (Circe JSON + parameterized OHDSI SQL).
+
+    Large payload fields (`json_str`, `sql`, `json_path`, `sql_path`) are hidden
+    from `__repr__` so interactive REPL and notebook inspection stays concise.
+    """
 
     cohort_id: int
     cohort_name: str
     source: str
-    waves: Tuple[str, ...]
-    json_str: str
-    sql: str
-    json_path: Path
-    sql_path: Path
+    waves: tuple[str, ...]
+    json_str: str = field(repr=False)
+    sql: str = field(repr=False)
+    json_path: Path = field(repr=False)
+    sql_path: Path = field(repr=False)
 
     @property
     def json(self) -> dict[str, Any]:
-        """Return the parsed OHDSI Circe JSON expression as a Python dict."""
+        """Return the parsed OHDSI Circe JSON expression as a Python `dict`."""
         return json.loads(self.json_str)
 
     def to_dict(self, *, parse_json: bool = False) -> dict[str, Any]:
@@ -180,10 +220,10 @@ class CohortDef:
 
 
 def data_dir() -> Path:
-    """Locate the bundled catalogue data directory (``tasks/`` and ``cohorts/``).
+    """Locate the bundled catalogue data directory (`tasks/` and `cohorts/`).
 
-    Resolves ``_data/`` inside wheel installs first, falling back to
-    ``pkg/inst/`` in an editable checkout of the repository.
+    Resolves `_data/` inside wheel installs first, falling back to `pkg/inst/`
+    in an editable checkout of the repository.
     """
     pkg_dir = Path(__file__).resolve().parent
     bundled = pkg_dir / "_data"
@@ -207,7 +247,7 @@ def _parse_bool(val: str) -> bool:
     return str(val).strip().lower() in {"true", "t", "1", "yes"}
 
 
-def _parse_opt_int(val: Optional[str]) -> Optional[int]:
+def _parse_opt_int(val: str | None) -> int | None:
     if val is None:
         return None
     s = str(val).strip()
@@ -216,39 +256,43 @@ def _parse_opt_int(val: Optional[str]) -> Optional[int]:
     return int(float(s))
 
 
-def _split_semi(val: Optional[str]) -> Tuple[str, ...]:
+def _split_semi(val: str | None) -> tuple[str, ...]:
     if not val:
         return ()
     return tuple(x.strip() for x in str(val).split(";") if x.strip())
 
 
-def list_settings() -> list[SettingInfo]:
-    """List canonical clinical care settings available in the catalogue.
+def _hint(unknown: str, candidates: Iterable[str]) -> str:
+    matches = get_close_matches(unknown, list(candidates), n=3, cutoff=0.5)
+    if not matches:
+        return ""
+    quoted = ", ".join(repr(m) for m in matches)
+    return f" Did you mean: {quoted}?"
 
-    Returns:
-        A list of :class:`SettingInfo` records covering ``general_practice``,
-        ``hospital_icu``, ``claims``, and ``hospital_ehr``.
-    """
+
+@cache
+def _load_settings_cached() -> tuple[SettingInfo, ...]:
     rows = _read_csv(data_dir() / "tasks" / "settings.csv")
-    return [
+    return tuple(
         SettingInfo(
             setting=r["setting"],
             title=r["title"],
             aliases=_split_semi(r.get("aliases")),
             primary_waves=_split_semi(r.get("primaryWaves")),
             validated_on=_split_semi(r.get("validatedOn")),
+            n_primary_tasks=int(r.get("nPrimaryTasks") or r["nTasks"]),
             n_tasks=int(r["nTasks"]),
             n_cohorts=int(r["nCohorts"]),
             description=r["description"],
         )
         for r in rows
-    ]
+    )
 
 
-def list_waves() -> list[WaveInfo]:
-    """List all bundled versioned catalogue waves."""
+@cache
+def _load_waves_cached() -> tuple[WaveInfo, ...]:
     rows = _read_csv(data_dir() / "tasks" / "waves.csv")
-    return [
+    return tuple(
         WaveInfo(
             wave=r["wave"],
             title=r["title"],
@@ -258,20 +302,52 @@ def list_waves() -> list[WaveInfo]:
             status=r["status"],
         )
         for r in rows
-    ]
+    )
 
 
-def _resolve_setting(name: str) -> Optional[str]:
+def list_settings() -> list[SettingInfo]:
+    """List canonical clinical care settings available in the catalogue.
+
+    Returns:
+        List of [`SettingInfo`][prediction_task_catalogue.SettingInfo] entries covering `general_practice`, `hospital_icu`, `claims`, and `hospital_ehr`.
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        for s in ptc.list_settings():
+            print(s.setting, s.n_primary_tasks, s.validated_on)
+        # general_practice 35 ('IPCI_vS',)
+        # hospital_icu 38 ('MIMIC_IV_v3.1',)
+        # claims 97 ('CCAE', 'MDCD', 'MDCR', 'OPTUM_CLAIMS', 'HEALTHVERITY')
+        # hospital_ehr 96 ('OPTUM_EHR',)
+        ```
+    """
+    return list(_load_settings_cached())
+
+
+def list_waves() -> list[WaveInfo]:
+    """List all bundled versioned catalogue waves.
+
+    Returns:
+        List of [`WaveInfo`][prediction_task_catalogue.WaveInfo] entries.
+    """
+    return list(_load_waves_cached())
+
+
+def _resolve_setting(name: str) -> str | None:
     low = name.strip().lower()
-    for s in list_settings():
+    if low in _SETTING_ALIASES:
+        return _SETTING_ALIASES[low]
+    for s in _load_settings_cached():
         if low == s.setting or low in (a.lower() for a in s.aliases):
             return s.setting
     return None
 
 
-def _resolve_wave(name: str) -> Optional[str]:
+def _resolve_wave(name: str) -> str | None:
     low = name.strip().lower()
-    wave_names = {w.wave for w in list_waves()}
+    wave_names = {w.wave for w in _load_waves_cached()}
     if low in wave_names:
         return low
     if low in _WAVE_ALIASES and _WAVE_ALIASES[low] in wave_names:
@@ -281,11 +357,27 @@ def _resolve_wave(name: str) -> Optional[str]:
 
 def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
     known = {
-        "taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd",
-        "removePriorOutcome", "washoutDays", "outcomeKind", "targetDesc", "outcomeDesc",
-        "recommendedRank", "qualityTier", "precedentGrade", "domain",
-        "targetProvenance", "outcomeProvenance", "cohortMode", "namedScore", "primaryPmid",
-        "settings", "validatedDatabases",
+        "taskId",
+        "targetId",
+        "outcomeId",
+        "riskWindowStart",
+        "riskWindowEnd",
+        "removePriorOutcome",
+        "washoutDays",
+        "outcomeKind",
+        "targetDesc",
+        "outcomeDesc",
+        "recommendedRank",
+        "qualityTier",
+        "precedentGrade",
+        "domain",
+        "targetProvenance",
+        "outcomeProvenance",
+        "cohortMode",
+        "namedScore",
+        "primaryPmid",
+        "settings",
+        "validatedDatabases",
     }
     extra = {k: v for k, v in row.items() if k not in known}
     return TaskSpec(
@@ -315,77 +407,100 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
     )
 
 
-def _load_wave_tasks(wave: str) -> list[TaskSpec]:
+@cache
+def _load_wave_tasks(wave: str) -> tuple[TaskSpec, ...]:
     task_file = data_dir() / "tasks" / f"{wave}.csv"
     if not task_file.is_file():
-        avail = ", ".join(w.wave for w in list_waves())
-        raise ValueError(f"Unknown wave '{wave}'. Available waves: {avail}")
-    return [_row_to_task(wave, r) for r in _read_csv(task_file)]
+        avail = [w.wave for w in _load_waves_cached()]
+        raise ValueError(
+            f"Unknown wave '{wave}'. Available waves: {', '.join(avail)}.{_hint(wave, avail)}"
+        )
+    return tuple(_row_to_task(wave, r) for r in _read_csv(task_file))
 
 
 def get_tasks(
-    setting: Optional[str] = None,
+    setting: CareSetting | str | None = None,
     *,
-    wave: Optional[str] = None,
-    domain: Optional[str] = None,
-    grade: Optional[str] = None,
-    min_horizon_days: Optional[int] = None,
-    max_horizon_days: Optional[int] = None,
-    cohort_mode: Optional[str] = None,
-    validated_on: Optional[str] = None,
+    wave: str | None = None,
+    domain: str | None = None,
+    grade: PrecedentGrade | str | None = None,
+    min_horizon_days: int | None = None,
+    max_horizon_days: int | None = None,
+    cohort_mode: str | None = None,
+    validated_on: str | None = None,
     include_cross_setting: bool = False,
-    only_tasks: Optional[Sequence[str]] = None,
+    only_tasks: Sequence[str] | None = None,
 ) -> list[TaskSpec]:
     """Load prediction task specifications by clinical care setting or wave.
 
     The first positional argument accepts either a canonical care setting (or
-    alias such as ``"general_practice"``, ``"primary_care"``, ``"gp"``,
-    ``"ipci"``, ``"hospital_icu"``, ``"icu"``, ``"claims"``, ``"hospital_ehr"``)
-    or a specific screening wave (``"wave1"``, ``"wave2"``, ``"wave1c"``).
-    Calling ``get_tasks()`` with no arguments returns all 170 unique canonical
-    tasks across every care setting.
+    alias such as `"general_practice"`, `"primary_care"`, `"gp"`, `"ipci"`,
+    `"hospital_icu"`, `"icu"`, `"claims"`, `"hospital_ehr"`) or a specific wave
+    name (`"wave1"`, `"wave2"`). Calling `get_tasks()` with no arguments returns
+    all 170 unique canonical tasks across every care setting.
 
     Args:
-        setting: Care setting name/alias, or wave name when passed positionally.
-        wave: Explicit wave name (e.g. ``"wave1"``, ``"wave2"``, ``"general_practice"``).
+        setting: Care setting name/alias, or wave name passed positionally.
+        wave: Explicit wave name (e.g. `"general_practice"`, `"hospital_icu"`,
+            `"wave1"`, `"wave2"`).
         domain: Optional clinical domain filter (case-insensitive exact match).
-        grade: Optional literature precedent grade filter (e.g. ``"A"`` or ``"B"``).
-        min_horizon_days: Optional lower bound on ``risk_window_end``.
-        max_horizon_days: Optional upper bound on ``risk_window_end``.
-        cohort_mode: Optional substring filter on ``cohort_mode`` (e.g. ``"Pure Circe"``).
-        validated_on: Optional database name filter (e.g. ``"IPCI_vS"``, ``"CCAE"``,
-            ``"MIMIC_IV_v3.1"``).
-        include_cross_setting: When ``setting="general_practice"``, include
-            additional GP-viable tasks from Big-Six waves (`False` returns the
-            35 ranked primary GP tasks; `True` returns all 41).
-        only_tasks: Optional sequence of ``task_id`` values to subset to.
+        grade: Optional literature precedent grade filter (`"A"` or `"B"`).
+        min_horizon_days: Optional lower bound on `risk_window_end`.
+        max_horizon_days: Optional upper bound on `risk_window_end`.
+        cohort_mode: Optional substring filter on `cohort_mode` (e.g. `"Pure Circe"`).
+        validated_on: Optional database name filter (e.g. `"IPCI_vS"`, `"CCAE"`,
+            `"MIMIC_IV_v3.1"`).
+        include_cross_setting: When `setting="general_practice"`, include
+            additional GP-viable tasks from claims/EHR waves (`False` returns
+            the 35 primary ranked GP tasks; `True` returns all 41).
+        only_tasks: Optional sequence of `task_id` values to subset to.
 
     Returns:
-        List of matching :class:`TaskSpec` objects.
+        List of matching [`TaskSpec`][prediction_task_catalogue.TaskSpec] objects.
+
+    Raises:
+        ValueError: If `setting`, `wave`, or any entry in `only_tasks` is unknown.
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        gp = ptc.get_tasks("general_practice")
+        len(gp)  # 35
+
+        gp_cv = ptc.get_tasks("general_practice", domain="cardiovascular", grade="A")
+        short_icu = ptc.get_tasks("hospital_icu", max_horizon_days=30)
+        ```
     """
     tasks: list[TaskSpec] = []
     scope_label = "catalogue"
+    all_settings = _load_settings_cached()
+    all_waves = _load_waves_cached()
 
     if wave is not None:
         resolved_w = _resolve_wave(wave)
         if resolved_w is None:
-            avail = ", ".join(w.wave for w in list_waves())
-            raise ValueError(f"Unknown wave '{wave}'. Available waves: {avail}")
-        tasks = _load_wave_tasks(resolved_w)
+            avail = [w.wave for w in all_waves]
+            raise ValueError(
+                f"Unknown wave '{wave}'. Available waves: {', '.join(avail)}.{_hint(wave, avail)}"
+            )
+        tasks = list(_load_wave_tasks(resolved_w))
         scope_label = f"wave '{resolved_w}'"
         if setting is not None:
             resolved_s = _resolve_setting(setting)
             if resolved_s is None:
-                avail = ", ".join(s.setting for s in list_settings())
-                raise ValueError(f"Unknown care setting '{setting}'. Available settings: {avail}")
+                avail = [s.setting for s in all_settings]
+                raise ValueError(
+                    f"Unknown care setting '{setting}'. "
+                    f"Available settings: {', '.join(avail)}.{_hint(setting, avail)}"
+                )
             tasks = [t for t in tasks if resolved_s in t.settings]
     elif setting is not None:
-        # Accept either a setting name/alias OR a wave name (e.g. get_tasks("wave1"))
         resolved_s = _resolve_setting(setting)
         resolved_w = _resolve_wave(setting)
         if resolved_s is not None:
             scope_label = f"setting '{resolved_s}'"
-            s_info = next(s for s in list_settings() if s.setting == resolved_s)
+            s_info = next(s for s in all_settings if s.setting == resolved_s)
             waves_to_scan = CANONICAL_WAVES if include_cross_setting else s_info.primary_waves
             seen: set[str] = set()
             for w in waves_to_scan:
@@ -395,13 +510,14 @@ def get_tasks(
                         seen.add(t.task_id)
         elif resolved_w is not None:
             scope_label = f"wave '{resolved_w}'"
-            tasks = _load_wave_tasks(resolved_w)
+            tasks = list(_load_wave_tasks(resolved_w))
         else:
-            avail_s = ", ".join(s.setting for s in list_settings())
-            avail_w = ", ".join(w.wave for w in list_waves())
+            avail_s = [s.setting for s in all_settings]
+            avail_w = [w.wave for w in all_waves]
             raise ValueError(
                 f"Unknown care setting or wave '{setting}'. "
-                f"Settings: {avail_s}. Waves: {avail_w}."
+                f"Settings: {', '.join(avail_s)}. Waves: {', '.join(avail_w)}."
+                f"{_hint(setting, avail_s + avail_w)}"
             )
     else:
         seen_all: set[str] = set()
@@ -433,52 +549,148 @@ def get_tasks(
         by_id = {t.task_id: t for t in tasks}
         unknown = [tid for tid in wanted if tid not in by_id]
         if unknown:
-            raise ValueError(
-                f"Unknown task_id(s) in {scope_label}: {', '.join(unknown)}"
-            )
+            hint = _hint(unknown[0], by_id.keys()) if len(unknown) == 1 else ""
+            raise ValueError(f"Unknown task_id(s) in {scope_label}: {', '.join(unknown)}.{hint}")
         wanted_set = set(wanted)
         tasks = [t for t in tasks if t.task_id in wanted_set]
     return tasks
 
 
 def get_tasks_df(
-    setting: Optional[str] = None,
-    **kwargs: Any,
-):
-    """Load prediction task specifications as a ``pandas.DataFrame`` (requires pandas).
+    setting: CareSetting | str | None = None,
+    *,
+    wave: str | None = None,
+    domain: str | None = None,
+    grade: PrecedentGrade | str | None = None,
+    min_horizon_days: int | None = None,
+    max_horizon_days: int | None = None,
+    cohort_mode: str | None = None,
+    validated_on: str | None = None,
+    include_cross_setting: bool = False,
+    only_tasks: Sequence[str] | None = None,
+    backend: DataFrameBackend = "pandas",
+) -> pd.DataFrame | pl.DataFrame:
+    """Load prediction task specifications as a `pandas` or `polars` DataFrame.
 
-    Accepts the exact same filter arguments as :func:`get_tasks`.
+    Args:
+        setting: Care setting name/alias, or wave name passed positionally.
+        wave: Explicit wave name.
+        domain: Optional clinical domain filter.
+        grade: Optional precedent grade filter (`"A"` or `"B"`).
+        min_horizon_days: Optional lower bound on `risk_window_end`.
+        max_horizon_days: Optional upper bound on `risk_window_end`.
+        cohort_mode: Optional substring filter on `cohort_mode`.
+        validated_on: Optional database name filter.
+        include_cross_setting: Include cross-setting tasks for `general_practice`.
+        only_tasks: Optional sequence of `task_id` values.
+        backend: DataFrame library (`"pandas"` or `"polars"`).
+
+    Returns:
+        A `pandas.DataFrame` or `polars.DataFrame` with one row per task.
     """
-    try:
-        import pandas as pd  # type: ignore
-    except ImportError as exc:
-        raise ImportError(
-            "pandas is required for get_tasks_df(). Install with "
-            "`pip install 'prediction-task-catalogue[pandas]'` or use get_tasks()."
-        ) from exc
-    return pd.DataFrame([t.to_dict() for t in get_tasks(setting=setting, **kwargs)])
+    rows = [
+        t.to_dict()
+        for t in get_tasks(
+            setting=setting,
+            wave=wave,
+            domain=domain,
+            grade=grade,
+            min_horizon_days=min_horizon_days,
+            max_horizon_days=max_horizon_days,
+            cohort_mode=cohort_mode,
+            validated_on=validated_on,
+            include_cross_setting=include_cross_setting,
+            only_tasks=only_tasks,
+        )
+    ]
+    if backend == "polars":
+        try:
+            import polars as pl  # type: ignore[import-not-found]
+        except ImportError as exc:
+            raise ImportError(
+                "polars is required for backend='polars'. Install with "
+                "`pip install 'prediction-task-catalogue[polars]'`."
+            ) from exc
+        return pl.DataFrame(rows)
+    if backend == "pandas":
+        try:
+            import pandas as pd  # type: ignore[import-not-found]
+        except ImportError as exc:
+            raise ImportError(
+                "pandas is required for backend='pandas'. Install with "
+                "`pip install 'prediction-task-catalogue[pandas]'` or pass backend='polars'."
+            ) from exc
+        return pd.DataFrame(rows)
+    raise ValueError(f"Unsupported backend '{backend}'. Choose 'pandas' or 'polars'.")
+
+
+def get_tasks_polars(
+    setting: CareSetting | str | None = None,
+    *,
+    wave: str | None = None,
+    domain: str | None = None,
+    grade: PrecedentGrade | str | None = None,
+    min_horizon_days: int | None = None,
+    max_horizon_days: int | None = None,
+    cohort_mode: str | None = None,
+    validated_on: str | None = None,
+    include_cross_setting: bool = False,
+    only_tasks: Sequence[str] | None = None,
+) -> pl.DataFrame:
+    """Convenience wrapper returning tasks as a `polars.DataFrame`."""
+    return get_tasks_df(  # type: ignore[return-value]
+        setting=setting,
+        wave=wave,
+        domain=domain,
+        grade=grade,
+        min_horizon_days=min_horizon_days,
+        max_horizon_days=max_horizon_days,
+        cohort_mode=cohort_mode,
+        validated_on=validated_on,
+        include_cross_setting=include_cross_setting,
+        only_tasks=only_tasks,
+        backend="polars",
+    )
 
 
 def get_task(
     task_id: str,
     *,
-    setting: Optional[str] = None,
-    wave: Optional[str] = None,
+    setting: CareSetting | str | None = None,
+    wave: str | None = None,
 ) -> TaskSpec:
-    """Fetch a single :class:`TaskSpec` by ``task_id``.
+    """Fetch a single [`TaskSpec`][prediction_task_catalogue.TaskSpec] by `task_id`.
 
-    Searches across all canonical waves when neither ``setting`` nor ``wave`` is given.
+    Searches across all canonical waves when neither `setting` nor `wave` is given.
+
+    Raises:
+        KeyError: If `task_id` is not found in the requested scope (with close-match hints).
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        t = ptc.get_task("af_to_mortality_1y")
+        print(t.target_id, t.outcome_id, t.risk_window_start, t.risk_window_end)
+        # 405 25 1 365
+        ```
     """
-    if setting is not None or wave is not None:
-        return get_tasks(setting=setting, wave=wave, only_tasks=[task_id])[0]
+    candidates = get_tasks(setting=setting, wave=wave)
+    for t in candidates:
+        if t.task_id == task_id:
+            return t
+    scope = (
+        f"wave '{wave}'"
+        if wave is not None
+        else f"setting '{setting}'"
+        if setting is not None
+        else "any bundled wave"
+    )
+    hint = _hint(task_id, (t.task_id for t in candidates))
+    raise KeyError(f"Task '{task_id}' not found in {scope}.{hint}")
 
-    for w in CANONICAL_WAVES:
-        for t in _load_wave_tasks(w):
-            if t.task_id == task_id:
-                return t
-    raise KeyError(f"Task '{task_id}' not found in any bundled wave.")
 
-
+@cache
 def _cohort_registry() -> dict[int, dict[str, str]]:
     meta_file = data_dir() / "cohorts" / "CohortsToCreate.csv"
     return {int(r["cohortId"]): r for r in _read_csv(meta_file)}
@@ -490,19 +702,22 @@ def get_cohort(cohort_id: int) -> CohortDef:
 
 
 def get_cohorts(
-    setting: Optional[str] = None,
+    setting: CareSetting | str | None = None,
     *,
-    wave: Optional[str] = None,
-    cohort_ids: Optional[Iterable[int]] = None,
-    only_tasks: Optional[Sequence[str]] = None,
+    wave: str | None = None,
+    cohort_ids: Iterable[int] | None = None,
+    only_tasks: Sequence[str] | None = None,
 ) -> list[CohortDef]:
     """Load pre-compiled OHDSI Circe JSON and SQL cohort definitions.
 
     Args:
         setting: Care setting name/alias (or wave name passed positionally).
-        wave: Explicit wave name (ignored when ``cohort_ids`` is given).
-        cohort_ids: Explicit integer cohort IDs to load.
-        only_tasks: Optional sequence of ``task_id`` values to restrict to.
+        wave: Explicit wave name (ignored when `cohort_ids` is given).
+        cohort_ids: Explicit integer cohort IDs to load directly.
+        only_tasks: Optional sequence of `task_id` values to restrict to.
+
+    Returns:
+        List of [`CohortDef`][prediction_task_catalogue.CohortDef] objects sorted by `cohort_id`.
     """
     reg = _cohort_registry()
     if cohort_ids is None:
@@ -525,13 +740,12 @@ def get_cohorts(
             raise FileNotFoundError(
                 f"Missing bundled cohort files for cohort_id={cid}: {jpath}, {spath}"
             )
-        waves_tuple = _split_semi(row.get("wave"))
         out.append(
             CohortDef(
                 cohort_id=cid,
                 cohort_name=row["cohortName"],
                 source=row.get("source", ""),
-                waves=waves_tuple,
+                waves=_split_semi(row.get("wave")),
                 json_str=jpath.read_text(encoding="utf-8"),
                 sql=spath.read_text(encoding="utf-8"),
                 json_path=jpath,
@@ -544,10 +758,20 @@ def get_cohorts(
 def get_task_cohorts(
     task_id: str,
     *,
-    setting: Optional[str] = None,
-    wave: Optional[str] = None,
-) -> Tuple[CohortDef, CohortDef]:
-    """Return ``(target_cohort, outcome_cohort)`` for a single prediction task."""
+    setting: CareSetting | str | None = None,
+    wave: str | None = None,
+) -> tuple[CohortDef, CohortDef]:
+    """Return `(target_cohort, outcome_cohort)` for a single prediction task.
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
+        target.cohort_id, outcome.cohort_id  # (405, 25)
+        circe_expr = target.json             # parsed OHDSI Circe dict
+        ```
+    """
     task = get_task(task_id=task_id, setting=setting, wave=wave)
     return get_cohort(task.target_id), get_cohort(task.outcome_id)
 
@@ -559,10 +783,32 @@ def render_sql(
     target_database_schema: str,
     target_cohort_table: str,
     target_cohort_id: int,
-    vocabulary_database_schema: Optional[str] = None,
-    results_database_schema: Optional[str] = None,
+    vocabulary_database_schema: str | None = None,
+    results_database_schema: str | None = None,
 ) -> str:
-    """Substitute standard OHDSI SqlRender ``@parameter`` tokens in cohort SQL."""
+    """Substitute standard OHDSI SqlRender `@parameter` tokens in cohort SQL.
+
+    Note:
+        Bundled `.sql` files are OHDSI SQL Server (T-SQL) templates (using
+        `#Codesets` temp tables and `DATEADD`). This helper performs `@parameter`
+        substitution only — when targeting PostgreSQL, DuckDB, Spark/Databricks,
+        Snowflake, BigQuery, Redshift, or Oracle, translate the rendered SQL
+        through OHDSI `SqlRender` (or a Circe-to-SQL translator such as `prognos`).
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        target, _ = ptc.get_task_cohorts("af_to_mortality_1y")
+        rendered = ptc.render_sql(
+            target.sql,
+            cdm_database_schema="cdm",
+            target_database_schema="scratch",
+            target_cohort_table="cohorts",
+            target_cohort_id=target.cohort_id,
+        )
+        ```
+    """
     params = {
         "cdm_database_schema": cdm_database_schema,
         "vocabulary_database_schema": vocabulary_database_schema or cdm_database_schema,
@@ -576,21 +822,35 @@ def render_sql(
 
 
 def export_cohorts(
-    out_dir: Union[str, Path],
-    setting: Optional[str] = None,
+    out_dir: str | Path,
+    setting: CareSetting | str | None = None,
     *,
-    wave: Optional[str] = None,
-    only_tasks: Optional[Sequence[str]] = None,
-    cohort_ids: Optional[Iterable[int]] = None,
+    wave: str | None = None,
+    only_tasks: Sequence[str] | None = None,
+    cohort_ids: Iterable[int] | None = None,
     overwrite: bool = True,
-) -> dict[str, Any]:
+) -> ExportResult:
     """Export Circe JSON, OHDSI SQL, and CSV manifests to a local directory.
 
+    Matches [`get_tasks`][prediction_task_catalogue.get_tasks] scope semantics:
+    pass `setting` or `wave` to export a care setting / wave, `only_tasks` to
+    export specific tasks across any care setting, `cohort_ids` to export
+    specific cohorts, or omit all filters to export all 170 canonical tasks.
+
     Writes:
-      - ``<out_dir>/json/<cohortId>.json``
-      - ``<out_dir>/sql/<cohortId>.sql``
-      - ``<out_dir>/CohortsToCreate.csv``
-      - ``<out_dir>/tasks_<label>.csv`` (when ``cohort_ids`` is ``None``)
+
+    - `<out_dir>/json/<cohortId>.json`
+    - `<out_dir>/sql/<cohortId>.sql`
+    - `<out_dir>/CohortsToCreate.csv`
+    - `<out_dir>/tasks_<label>.csv` (when `cohort_ids` is `None`)
+
+    Examples:
+        ```python
+        import prediction_task_catalogue as ptc
+
+        res = ptc.export_cohorts("./my_task", only_tasks=["af_to_mortality_1y"])
+        print(res["tasks_file"], len(res["json_files"]))
+        ```
     """
     dest = Path(out_dir)
     json_dir = dest / "json"
@@ -598,11 +858,10 @@ def export_cohorts(
     json_dir.mkdir(parents=True, exist_ok=True)
     sql_dir.mkdir(parents=True, exist_ok=True)
 
-    if setting is None and wave is None and cohort_ids is None:
-        setting = "general_practice"
-
     cohorts = get_cohorts(setting=setting, wave=wave, cohort_ids=cohort_ids, only_tasks=only_tasks)
-    tasks = get_tasks(setting=setting, wave=wave, only_tasks=only_tasks) if cohort_ids is None else None
+    tasks = (
+        get_tasks(setting=setting, wave=wave, only_tasks=only_tasks) if cohort_ids is None else None
+    )
 
     json_files: list[Path] = []
     sql_files: list[Path] = []
@@ -621,20 +880,24 @@ def export_cohorts(
         w = csv.writer(f)
         w.writerow(["cohortId", "cohortName", "source", "jsonFile", "sqlFile"])
         for c in cohorts:
-            w.writerow([
-                c.cohort_id,
-                c.cohort_name,
-                c.source,
-                f"json/{c.cohort_id}.json",
-                f"sql/{c.cohort_id}.sql",
-            ])
+            w.writerow(
+                [
+                    c.cohort_id,
+                    c.cohort_name,
+                    c.source,
+                    f"json/{c.cohort_id}.json",
+                    f"sql/{c.cohort_id}.sql",
+                ]
+            )
 
-    tasks_file: Optional[Path] = None
+    tasks_file: Path | None = None
     if tasks is not None and len(tasks) > 0:
         label = (
-            _resolve_wave(wave) if wave is not None
+            _resolve_wave(wave)
+            if wave is not None
             else (_resolve_setting(setting) or _resolve_wave(setting) or "catalogue")
-            if setting is not None else "catalogue"
+            if setting is not None
+            else "catalogue"
         )
         tasks_file = dest / f"tasks_{label}.csv"
         rows = [t.to_dict() for t in tasks]
@@ -648,10 +911,10 @@ def export_cohorts(
             dw.writeheader()
             dw.writerows(rows)
 
-    return {
-        "out_dir": dest.resolve(),
-        "tasks_file": tasks_file,
-        "cohorts_file": cohorts_file,
-        "json_files": json_files,
-        "sql_files": sql_files,
-    }
+    return ExportResult(
+        out_dir=dest.resolve(),
+        tasks_file=tasks_file,
+        cohorts_file=cohorts_file,
+        json_files=json_files,
+        sql_files=sql_files,
+    )
