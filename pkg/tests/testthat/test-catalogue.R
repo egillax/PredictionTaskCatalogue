@@ -1,37 +1,44 @@
-test_that("bundled waves (wave1, wave1c, wave2, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
+test_that("bundled waves (wave1, wave1c, wave2, ipci, wave1a, wave1b) and pre-compiled cohorts load cleanly with zero look-ahead targets", {
   waves <- listCatalogueWaves()
   expect_true(is.data.frame(waves))
-  expect_true(all(c("wave1", "wave1c", "wave2", "wave1a", "wave1b") %in% waves$wave))
+  expect_true(all(c("wave1", "wave1c", "wave2", "ipci", "wave1a", "wave1b") %in% waves$wave))
 
-  t1a <- getCatalogueTasks("wave1a")
-  t1b <- getCatalogueTasks("wave1b")
-  t1c <- getCatalogueTasks("wave1c")
-  t1  <- getCatalogueTasks("wave1")
-  t2  <- getCatalogueTasks("wave2")
+  t1a  <- getCatalogueTasks("wave1a")
+  t1b  <- getCatalogueTasks("wave1b")
+  t1c  <- getCatalogueTasks("wave1c")
+  t1   <- getCatalogueTasks("wave1")
+  t2   <- getCatalogueTasks("wave2")
+  tip  <- getCatalogueTasks("ipci")
   expect_equal(nrow(t1a), 17L)
   expect_equal(nrow(t1b), 27L)
   expect_equal(nrow(t1c), 18L)
   expect_equal(nrow(t1),  44L)
   expect_equal(nrow(t2),  53L)
+  expect_equal(nrow(tip), 35L)
   expect_length(intersect(t1a$taskId, t1b$taskId), 0L)
   expect_length(intersect(t1$taskId, t2$taskId), 0L)
   expect_true(all(t1c$taskId %in% t1$taskId))
   expect_true(all(c("taskId", "targetId", "outcomeId", "riskWindowStart", "riskWindowEnd", "removePriorOutcome") %in% names(t1)))
+  expect_true(all(c("recommendedRank", "qualityTier", "targetProvenance", "outcomeProvenance") %in% names(tip)))
+  expect_equal(tip$recommendedRank, seq_len(nrow(tip)))
 
   # Verified PhenotypeLibrary target cohorts with future look-ahead leakage must NEVER appear as targets in any wave
   lookaheadIds <- c(36L, 54L, 134L, 290L, 730L, 739L, 748L, 813L, 923L, 930L, 957L, 1021L, 1433L)
-  expect_length(intersect(c(t1$targetId, t2$targetId), lookaheadIds), 0L)
-  # Broken / AKI-contaminated cohorts must NOT appear in canonical wave1, wave1c, or wave2
-  expect_length(intersect(c(t1$targetId, t1$outcomeId, t2$targetId, t2$outcomeId), c(854L, 789L, 91923L)), 0L)
+  expect_length(intersect(c(t1$targetId, t2$targetId, tip$targetId), lookaheadIds), 0L)
+  # Broken / AKI-contaminated cohorts must NOT appear in canonical wave1, wave1c, wave2, or ipci
+  expect_length(intersect(c(t1$targetId, t1$outcomeId, t2$targetId, t2$outcomeId, tip$targetId, tip$outcomeId), c(854L, 789L, 91923L)), 0L)
 
-  c1 <- getCatalogueCohorts("wave1")
-  c2 <- getCatalogueCohorts("wave2")
-  expect_equal(nrow(c1), 62L)
-  expect_equal(nrow(c2), 88L)
+  c1  <- getCatalogueCohorts("wave1")
+  c2  <- getCatalogueCohorts("wave2")
+  cip <- getCatalogueCohorts("ipci")
+  expect_equal(nrow(c1),  62L)
+  expect_equal(nrow(c2),  88L)
+  expect_gte(nrow(cip),   45L)
   expect_true(all(c(t1$targetId, t1$outcomeId) %in% c1$cohortId))
   expect_true(all(c(t2$targetId, t2$outcomeId) %in% c2$cohortId))
-  expect_true(all(nzchar(c1$json)) && all(nzchar(c2$json)))
-  expect_true(all(nzchar(c1$sql))  && all(nzchar(c2$sql)))
+  expect_true(all(c(tip$targetId, tip$outcomeId) %in% cip$cohortId))
+  expect_true(all(nzchar(c1$json)) && all(nzchar(c2$json)) && all(nzchar(cip$json)))
+  expect_true(all(nzchar(c1$sql))  && all(nzchar(c2$sql))  && all(nzchar(cip$sql)))
 
   # Subsetting by onlyTasks loads only the matching task and its cohorts
   subTasks <- getCatalogueTasks("wave1c", onlyTasks = "big6_surg_ra_to_ild_3y")
@@ -39,14 +46,28 @@ test_that("bundled waves (wave1, wave1c, wave2, wave1a, wave1b) and pre-compiled
   subCoh <- getCatalogueCohorts("wave1c", onlyTasks = "big6_surg_ra_to_ild_3y")
   expect_equal(sort(subCoh$cohortId), c(1272L, 91858L))
 
+  # exportCatalogueCohorts exports JSON/SQL + manifests cleanly
+  expDir <- tempfile("ptc_export_")
+  on.exit(unlink(expDir, recursive = TRUE), add = TRUE)
+  resExp <- exportCatalogueCohorts(expDir, wave = "ipci", onlyTasks = "af_to_mortality_1y")
+  expect_true(file.exists(resExp$tasksFile))
+  expect_true(file.exists(resExp$cohortsFile))
+  expect_equal(length(resExp$jsonFiles), 2L)
+  expect_true(all(file.exists(resExp$jsonFiles)))
+  expect_true(all(file.exists(resExp$sqlFiles)))
+
   expect_error(getCatalogueTasks("nonexistent_wave"), "Unknown wave")
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
 })
 
-test_that("all 139 wave1 + wave2 pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
-  cids <- sort(unique(c(getCatalogueCohorts("wave1")$cohortId, getCatalogueCohorts("wave2")$cohortId)))
+test_that("all wave1 + wave2 + ipci pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+  cids <- sort(unique(c(
+    getCatalogueCohorts("wave1")$cohortId,
+    getCatalogueCohorts("wave2")$cohortId,
+    getCatalogueCohorts("ipci")$cohortId
+  )))
   cohorts <- getCatalogueCohorts(cohortIds = cids)
-  expect_gte(nrow(cohorts), 120L)
+  expect_gte(nrow(cohorts), 170L)
   dialects <- c("spark", "postgresql", "redshift", "snowflake", "bigquery", "sql server", "oracle", "duckdb")
   for (d in dialects) {
     for (i in seq_len(nrow(cohorts))) {

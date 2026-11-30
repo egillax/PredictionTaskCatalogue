@@ -2,6 +2,7 @@
 
 export(assertNoSmallCells)
 export(createDatabricksConnectionDetails)
+export(exportCatalogueCohorts)
 export(getCatalogueCohorts)
 export(getCatalogueTasks)
 export(listCatalogueWaves)

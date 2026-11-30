@@ -1,8 +1,43 @@
 # Prediction task catalogue
 
-A literature-driven scoping review of patient-level prediction tasks that can be defined in OMOP CDM data, as the basis of a versioned task catalogue for prediction-methods developers. The protocol lives in a shared doc; this repository holds the search, screening and extraction code.
+A literature-driven scoping review and versioned OMOP CDM clinical prediction task catalogue (**132 unique causal tasks** across **`185` pre-compiled OHDSI Circe JSON & multi-dialect SQL cohorts**), shipped with matching **R** (`pkg/`) and **Python** (`python/`) APIs reading from a single source of truth (`pkg/inst/`).
+
+## Quickstart (v0.5.0)
+
+### Python API (zero external dependencies)
+```bash
+pip install .
+```
+```python
+import prediction_task_catalogue as ptc
+
+ptc.list_waves()  # ipci (35 GP tasks), wave1 (44 Big-Six), wave2 (53 Big-Six), wave1c (18 polish)
+tasks = ptc.get_tasks("ipci")  # ranked #1 -> #35 by plug-and-play quality
+target, outcome = ptc.get_task_cohorts("af_to_mortality_1y", wave="ipci")
+ptc.export_cohorts("./my_cohorts", wave="ipci", only_tasks=["af_to_mortality_1y"])
+```
+CLI: `ptc-catalogue waves` · `ptc-catalogue tasks --wave ipci --top 10` · `ptc-catalogue export --wave ipci --tasks af_to_mortality_1y --out ./out`
+
+### R API (`CohortGenerator` / `PatientLevelPrediction`-ready)
+```r
+install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
+library(PredictionTaskCatalogue)
+
+listCatalogueWaves()
+tasks   <- getCatalogueTasks(wave = "ipci")
+cohorts <- getCatalogueCohorts(wave = "ipci", onlyTasks = "af_to_mortality_1y")
+exportCatalogueCohorts("./my_cohorts", wave = "ipci", onlyTasks = "af_to_mortality_1y")
+```
+
+### Catalogue Docs
+- **IPCI (Dutch GP) 35-task colleague catalogue:** `data/confirmatory_selection/IPCI_GP_TASK_CATALOGUE.md`
+- **US Big-Six Wave-1 final 6-DB report (44/44 ready):** `data/us_big6_catalogue/wave1_pl44/us_big6_wave1c_results/WAVE1_FINAL_BIG6_PRODUCTION_REPORT.md`
+- **Production Databricks screening guide:** `pkg/README_PRODUCTION.md`
 
 ## Layout
+
+- `pkg/`: standalone pure-R `PredictionTaskCatalogue` package + single-source-of-truth cohorts (`pkg/inst/cohorts/`) and task tables (`pkg/inst/tasks/`).
+- `python/`: pure-stdlib Python `prediction_task_catalogue` package & CLI (`ptc-catalogue`) sharing `pkg/inst/`.
 
 - `config/search_strings.json`: versioned PubMed search strings for the three streams (A systematic reviews, B routine-data studies, C OMOP/OHDSI), plus the pilot-only stream X.
 - `prompts/`: LLM prompts and output schemas, versioned; every output row records the prompt's hash.

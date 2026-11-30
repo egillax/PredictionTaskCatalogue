@@ -21,6 +21,10 @@ pkg/output/
 __pycache__/
 *.pyc
 .venv/
+build/
+dist/
+*.egg-info/
+python/*.egg-info/
 
 # Large or regenerable caches & diagnostic zips/rds caches
 data/cache/

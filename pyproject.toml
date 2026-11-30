@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prediction-task-catalogue"
+version = "0.5.0"
+description = "Curated, zero-lookahead OMOP CDM clinical prediction task catalogue (IPCI GP + US Big-Six waves) with pre-compiled OHDSI Circe JSONs and multi-dialect SQL."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Egill Fridgeirsson" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+
+[project.scripts]
+ptc-catalogue = "prediction_task_catalogue.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["python"]
+include = ["prediction_task_catalogue*"]

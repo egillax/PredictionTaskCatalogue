@@ -1,0 +1,486 @@
+{
+  "cdmVersionRange": ">=5.0.0",
+  "PrimaryCriteria": {
+    "CriteriaList": [
+      {
+        "Measurement": {
+          "CodesetId": 0,
+          "ValueAsNumber": {
+            "Value": 64,
+            "Extent": 200,
+            "Op": "bt"
+          }
+        }
+      },
+      {
+        "Measurement": {
+          "CodesetId": 1,
+          "ValueAsNumber": {
+            "Value": 8,
+            "Extent": 25,
+            "Op": "bt"
+          }
+        }
+      },
+      {
+        "Measurement": {
+          "CodesetId": 2,
+          "ValueAsNumber": {
+            "Value": 64,
+            "Extent": 200,
+            "Op": "bt"
+          }
+        }
+      },
+      {
+        "Measurement": {
+          "CodesetId": 2,
+          "ValueAsNumber": {
+            "Value": 8,
+            "Extent": 25,
+            "Op": "bt"
+          }
+        }
+      },
+      {
+        "DrugExposure": {
+          "CodesetId": 3
+        }
+      }
+    ],
+    "ObservationWindow": {
+      "PriorDays": 0,
+      "PostDays": 0
+    },
+    "PrimaryCriteriaLimit": {
+      "Type": "All"
+    }
+  },
+  "ConceptSets": [
+    {
+      "id": 0,
+      "name": "HbA1c IFCC mmol/mol (40762352)",
+      "expression": {
+        "items": [
+          {
+            "concept": {
+              "CONCEPT_ID": 40762352,
+              "CONCEPT_NAME": "Hemoglobin A1c/Hemoglobin.total in Blood by IFCC protocol",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "59261-8",
+              "DOMAIN_ID": "Measurement",
+              "VOCABULARY_ID": "LOINC",
+              "CONCEPT_CLASS_ID": "Lab Test"
+            },
+            "isExcluded": false,
+            "includeDescendants": false,
+            "includeMapped": false
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "name": "HbA1c DCCT percent (42869630)",
+      "expression": {
+        "items": [
+          {
+            "concept": {
+              "CONCEPT_ID": 42869630,
+              "CONCEPT_NAME": "Hemoglobin A1c/Hemoglobin.total [Pure mass fraction] in Blood",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "71875-9",
+              "DOMAIN_ID": "Measurement",
+              "VOCABULARY_ID": "LOINC",
+              "CONCEPT_CLASS_ID": "Lab Test"
+            },
+            "isExcluded": false,
+            "includeDescendants": false,
+            "includeMapped": false
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "HbA1c Blood generic (LOINC 3004410)",
+      "expression": {
+        "items": [
+          {
+            "concept": {
+              "CONCEPT_ID": 3004410,
+              "CONCEPT_NAME": "Hemoglobin A1c/Hemoglobin.total in Blood",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "4548-4",
+              "DOMAIN_ID": "Measurement",
+              "VOCABULARY_ID": "LOINC",
+              "CONCEPT_CLASS_ID": "Lab Test"
+            },
+            "isExcluded": false,
+            "includeDescendants": false,
+            "includeMapped": false
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "name": "2nd-line T2DM drugs (SU, DPP4i, SGLT2i, GLP1-RA, TZD, Insulin)",
+      "expression": {
+        "items": [
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 44816332,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1534763",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "albiglutide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 45774435,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1551291",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "dulaglutide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1583722,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "60548",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "exenatide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 40170911,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "475968",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "liraglutide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 44506754,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1440051",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "Lixisenatide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 793143,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1991302",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "semaglutide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 43526465,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1373458",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "canagliflozin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 44785829,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1488564",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "dapagliflozin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 45774751,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1545653",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "empagliflozin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 793293,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1992672",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "ertugliflozin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1525215,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "33738",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "pioglitazone",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1547504,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "84108",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "rosiglitazone",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 43013884,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1368001",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "alogliptin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 40239216,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1100699",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "Linagliptin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 40166035,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "857974",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "saxagliptin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1580747,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "593411",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "sitagliptin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1597756,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "25789",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "glimepiride",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1560171,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "4821",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "Glipizide",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          },
+          {
+            "concept": {
+              "CONCEPT_ID": 21600713,
+              "CONCEPT_NAME": "INSULINS AND ANALOGUES",
+              "STANDARD_CONCEPT": "C",
+              "STANDARD_CONCEPT_CAPTION": "Classification",
+              "INVALID_REASON": "V",
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "A10A",
+              "DOMAIN_ID": "Drug",
+              "VOCABULARY_ID": "ATC",
+              "CONCEPT_CLASS_ID": "ATC 3rd"
+            },
+            "isExcluded": false,
+            "includeDescendants": true,
+            "includeMapped": false
+          }
+        ]
+      }
+    }
+  ],
+  "QualifiedLimit": {
+    "Type": "All"
+  },
+  "ExpressionLimit": {
+    "Type": "All"
+  },
+  "InclusionRules": [],
+  "CensoringCriteria": [],
+  "CollapseSettings": {
+    "CollapseType": "ERA",
+    "EraPad": 0
+  },
+  "CensorWindow": {},
+  "EndStrategy": {
+    "DateOffset": {
+      "DateField": "StartDate",
+      "Offset": 0
+    }
+  }
+}

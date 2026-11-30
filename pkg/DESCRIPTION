@@ -1,7 +1,7 @@
 Package: PredictionTaskCatalogue
 Type: Package
 Title: OMOP CDM Prediction Task Catalogue and Phenotype Screening
-Version: 0.4.0
+Version: 0.5.0
 Authors@R: person("Egill", "Fridgeirsson", email = "egillax@gmail.com", role = c("aut", "cre"))
 Description: Versioned, literature-driven catalogue of OMOP CDM patient-level
     prediction tasks with pre-compiled causal cohort definitions and

@@ -112,6 +112,78 @@ getCatalogueCohorts <- function(wave = "wave1", cohortIds = NULL, onlyTasks = NU
   )
 }
 
+#' Export Bundled Cohort JSON/SQL Files and Task Manifest to a Directory
+#'
+#' Writes the pre-compiled OHDSI Circe JSON and parameterized SQL files for a
+#' catalogue wave (or a subset of `onlyTasks` / `cohortIds`) into `outDir`
+#' alongside `CohortsToCreate.csv` and `tasks.csv`. Useful when importing
+#' cohorts into ATLAS, `PatientLevelPrediction`, Python pipelines, or custom
+#' benchmark runners.
+#'
+#' @param outDir Destination directory (created if it does not exist).
+#' @param wave Character scalar naming a wave returned by [listCatalogueWaves()]
+#'   (default `"ipci"`).
+#' @param onlyTasks Optional character vector of `taskId` values to export.
+#' @param cohortIds Optional integer vector of cohort IDs to export directly.
+#' @param overwrite Logical; overwrite existing files in `outDir` (default `TRUE`).
+#'
+#' @return Invisibly returns a list with `outDir`, `tasksFile`, `cohortsFile`,
+#'   `jsonFiles`, and `sqlFiles`.
+#' @export
+exportCatalogueCohorts <- function(outDir,
+                                   wave = "ipci",
+                                   onlyTasks = NULL,
+                                   cohortIds = NULL,
+                                   overwrite = TRUE) {
+  stopifnot(is.character(outDir), length(outDir) == 1L, nzchar(outDir))
+  cohorts <- getCatalogueCohorts(wave = wave, cohortIds = cohortIds, onlyTasks = onlyTasks)
+  tasks <- if (is.null(cohortIds)) getCatalogueTasks(wave = wave, onlyTasks = onlyTasks) else NULL
+
+  jsonDir <- file.path(outDir, "json")
+  sqlDir  <- file.path(outDir, "sql")
+  dir.create(jsonDir, recursive = TRUE, showWarnings = FALSE)
+  dir.create(sqlDir,  recursive = TRUE, showWarnings = FALSE)
+
+  jsonFiles <- character(nrow(cohorts))
+  sqlFiles  <- character(nrow(cohorts))
+  for (i in seq_len(nrow(cohorts))) {
+    cid <- cohorts$cohortId[i]
+    jf <- file.path(jsonDir, paste0(cid, ".json"))
+    sf <- file.path(sqlDir,  paste0(cid, ".sql"))
+    if (isTRUE(overwrite) || !file.exists(jf)) writeLines(cohorts$json[i], jf, useBytes = TRUE)
+    if (isTRUE(overwrite) || !file.exists(sf)) writeLines(cohorts$sql[i],  sf, useBytes = TRUE)
+    jsonFiles[i] <- jf
+    sqlFiles[i]  <- sf
+  }
+
+  cohortsFile <- file.path(outDir, "CohortsToCreate.csv")
+  utils::write.csv(
+    data.frame(
+      cohortId = cohorts$cohortId,
+      cohortName = cohorts$cohortName,
+      jsonFile = file.path("json", paste0(cohorts$cohortId, ".json")),
+      sqlFile  = file.path("sql",  paste0(cohorts$cohortId, ".sql")),
+      stringsAsFactors = FALSE
+    ),
+    cohortsFile,
+    row.names = FALSE
+  )
+
+  tasksFile <- NULL
+  if (!is.null(tasks)) {
+    tasksFile <- file.path(outDir, paste0("tasks_", wave, ".csv"))
+    utils::write.csv(tasks, tasksFile, row.names = FALSE)
+  }
+
+  invisible(list(
+    outDir = normalizePath(outDir, mustWork = FALSE),
+    tasksFile = tasksFile,
+    cohortsFile = cohortsFile,
+    jsonFiles = jsonFiles,
+    sqlFiles = sqlFiles
+  ))
+}
+
 #' Assert Zero Small-Cell Privacy Violations Across Exported CSVs
 #'
 #' Scans one or more aggregate CSV files prior to zipping and aborts if any
