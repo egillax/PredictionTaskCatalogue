@@ -5,7 +5,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 - **170 unique causal prediction tasks** (`0` target look-ahead criteria, verified programmatically)
 - **General Practice (`35` primary tasks):** `35/35` validated on IPCI version S, ranked `#1` to `#35`
 - **Hospital & ICU (`38` tasks):** `38/38` validated on MIMIC-IV v3.1 OMOP CDM, 100% Grade A external precedent
-- **Claims & Hospital EHR (`97` tasks):** `44/44` Wave 1 verified + `53` Wave 2 screened across 6 US databases (`45/53` passing 100% of eligible databases on Pass 1)
+- **Claims & Hospital EHR (`97` tasks):** `44/44` Wave 1 verified + `53` Wave 2 screened across 6 US databases (`45/53` clean on initial screening, `8` queued for polish confirmation)
 - **Documentation & Interactive Task Explorer:** [egillax.github.io/PredictionTaskCatalogue](https://egillax.github.io/PredictionTaskCatalogue/)
 
 ## Installation

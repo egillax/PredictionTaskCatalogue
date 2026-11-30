@@ -25,8 +25,8 @@ ptc settings
 ```text
 general_practice   |  35 primary ( 41 total) |  60 cohorts | aliases: primary_care, gp, ipci
 hospital_icu       |  38 primary ( 38 total) |  41 cohorts | aliases: icu, mimic, inpatient_icu
-claims             |  97 primary ( 97 total) | 134 cohorts | aliases: us_claims
-hospital_ehr       |  96 primary ( 96 total) | 132 cohorts | aliases: ehr, idn_ehr
+claims             |  97 primary ( 97 total) | 135 cohorts | aliases: us_claims
+hospital_ehr       |  96 primary ( 96 total) | 133 cohorts | aliases: ehr, idn_ehr
 ```
 
 ---

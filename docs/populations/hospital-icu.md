@@ -1,6 +1,6 @@
 # Hospital & ICU Acute Care (38 Tasks)
 
-Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% Grade A external literature precedent**, validated **`38 / 38` [`PASS_V3`](../methodology.md)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`41` pre-compiled OHDSI cohorts**.
+Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% [Grade A](../methodology.md#grades) external literature precedent**, validated **`38 / 38` [`PASS_V3`](../methodology.md#verdict)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`41` pre-compiled OHDSI cohorts**. While `2 / 38` tasks are Pure Circe JSON, `36 / 38` ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs because exact discharge timestamps and patient-relative KDIGO serum-creatinine rises cannot be expressed purely in standard Circe JSON.
 
 === "Python"
 
@@ -33,8 +33,8 @@ Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-da
 | **#4** | [`mimic_nephrotoxin_to_aki_30d`](../explorer.md?task=mimic_nephrotoxin_to_aki_30d) | `95019 → 95018` | `1..30` | 22,727 | 0.522 | [PMID 39039992](https://pubmed.ncbi.nlm.nih.gov/39039992/) — Multicenter OMOP DRN Nephrotoxic Drug AKI Study (IMV-LSTM) |
 | **#5** | [`mimic_admit_to_icu_transfer_7d`](../explorer.md?task=mimic_admit_to_icu_transfer_7d) | `95011 → 95012` | `1..7` | 17,223 | 0.526 | [PMID 25089847](https://pubmed.ncbi.nlm.nih.gov/25089847/) — eCART (Churpek 2014) / NEWS (Smith 2013) |
 
-!!! info "Why do we report Calendar-Year AUC (`Yr AUC`)?"
-    Because MIMIC-IV comes from a single health system with shifted anchor years, we fit a 5-fold CV baseline using **only anchor year** (`Yr AUC`) to confirm that coding-era or database-drift artifacts do not trivially predict outcomes (all 38 tasks sit cleanly at `0.51–0.55`, near random chance `0.50`). See [Methodology & QA](../methodology.md).
+!!! info "Why do we report Calendar-Year AUC (`Yr AUC`) instead of Site+Yr AUC or Early Ratio?"
+    Because MIMIC-IV comes from a single health system with shifted anchor years, we fit a 5-fold CV baseline using **only anchor year** ([`Yr AUC`](../methodology.md#m5)) to confirm that coding-era or database-drift artifacts do not trivially predict outcomes (all 38 tasks sit cleanly at `0.51–0.55`, near random chance `0.50`). Early Ratio (`ER`) is omitted because most acute hospital/ICU tasks have `risk_window_end <= 30` days, where a first-7-day workup ratio is not applicable. See [Methodology & QA](../methodology.md).
 
 ---
 

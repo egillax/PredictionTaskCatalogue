@@ -12,7 +12,7 @@ import prediction_task_catalogue as ptc
 # Load General Practice tasks into Polars (pip install "prediction-task-catalogue[polars]")
 df = ptc.get_tasks_polars("general_practice")
 
-# Filter to Grade-A short/medium-horizon tasks with >= 2,000 events on IPCI version S
+# Filter to Grade-A tasks with horizon <= 1 year (365 days)
 short_med = df.filter(
     (df["precedent_grade"] == "A") & (df["risk_window_end"] <= 365)
 )
@@ -27,9 +27,9 @@ pdf = ptc.get_tasks_df("hospital_icu", max_horizon_days=30)
 
 ---
 
-## 2. Passing Circe JSONs into Python Cohort Engines (`prognos` / MEDS / ATLAS)
+## 2. Passing Circe JSONs into Python Cohort Engines (`prognos`, MEDS, or ATLAS)
 
-Every cohort returned by `get_task_cohorts()` or `get_cohorts()` exposes both the parsed Circe JSON dictionary (`cohort.json`) and raw UTF-8 text (`cohort.json_str`):
+Every cohort returned by `get_task_cohorts()` or `get_cohorts()` exposes both the parsed OHDSI Circe JSON dictionary (`cohort.json`, compatible with ATLAS and Python Circe compilers such as `prognos`) and raw UTF-8 text (`cohort.json_str`):
 
 ```python
 import prediction_task_catalogue as ptc
@@ -48,8 +48,8 @@ print("Manifest:", exported["tasks_file"])
 ```
 
 !!! info "Pure Circe JSON vs. Multi-Dialect OHDSI SQL"
-    - **`34 / 35` General Practice tasks** and **`97 / 97` Claims & EHR tasks** are **Pure Circe JSON** (`task.cohort_mode == "Pure Circe JSON"`).
-    - **Hospital & ICU (`38` tasks)** and **`1` General Practice lab task** (`lab_ckd3_to_ckd_progression_3y`, requiring a patient-relative `>=40%` eGFR decline) provide both a Circe reference JSON and a verified multi-dialect OHDSI SQL template (`cohort.sql`).
+    - **`34 / 35` General Practice tasks**, **`2 / 38` Hospital & ICU tasks**, and **`97 / 97` Claims & EHR tasks** are **Pure Circe JSON** (`task.cohort_mode == "Pure Circe JSON"`).
+    - **`36 / 38` Hospital & ICU tasks** (requiring exact hospital/ICU discharge timestamps or patient-relative KDIGO creatinine rises) and **`1 / 35` General Practice task** (`lab_ckd3_to_ckd_progression_3y`, requiring a patient-relative `>=40%` eGFR decline) provide both a Circe reference JSON and a verified multi-dialect OHDSI SQL template (`cohort.sql`).
 
 ---
 

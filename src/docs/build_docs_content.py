@@ -18,7 +18,7 @@ import prediction_task_catalogue as ptc  # noqa: E402
 
 FORBIDDEN_JARGON = re.compile(
     r"\b(duckyS|Wave-1C|ONE_IN_PL|Big-Six|Big Six|IpciBenchmark|IpciBench|SignalAdaptiveStudy|"
-    r"CLEAN_TIMESTAMP|restrictedByVisit|SAR-\d+)\b|\(SAS\)|\(SAS\b|\bSAS\s+\d{4}|;\s*N\d+\)|\(N\d+\)",
+    r"CLEAN_TIMESTAMP|restrictedByVisit|SAR-\d+|Stream\s+[A-CX])\b|\(SAS\)|\(SAS\b|\bSAS\s+\d{4}|;\s*N\d+\)|\(N\d+\)",
     re.IGNORECASE,
 )
 
@@ -71,6 +71,8 @@ def sanitize(text: str) -> str:
     s = re.sub(r"\bBig-Six\b|\bBig Six\b", "US Claims & EHR", s, flags=re.I)
     s = re.sub(r"\bONE_IN_PL\b", "Wave 2", s)
     s = re.sub(r"\bWave-1C\b", "Wave 1", s, flags=re.I)
+    s = re.sub(r"\s*\(OHDSI\s+Stream\s+[A-CX][^)]*\)", "", s, flags=re.I)
+    s = re.sub(r"\bOHDSI\s+Stream\s+[A-CX]\b", "", s, flags=re.I)
     s = re.sub(r"\bCLEAN_TIMESTAMP\b", "exact hospital/ICU timestamps", s)
     s = re.sub(r"\s{2,}", " ", s).strip()
     return s
@@ -148,6 +150,22 @@ def main() -> None:
         r["task_id"]: r
         for r in load_csv("data/us_big6_catalogue/wave2_one_in_pl/us_big6_results/wave2_big6_master_matrix.csv")
     }
+    w2_pending_ids = {
+        "big6_onc_itp_to_severe_bleeding_1y",
+        "big6_np_bzd_new_user_to_injurious_fall_180d",
+        "big6_cv_clti_revasc_to_major_amputation_1y",
+        "big6_onc_scd_to_acute_chest_syndrome_1y",
+        "big6_cv_ami_discharge_to_recurrent_mi_stroke_3y",
+        "big6_np_schizophrenia_to_clozapine_trs_2y",
+        "big6_onc_hematochezia_to_crc_1y",
+        "big6_np_tbi_to_pte_2y",
+    }
+    w1_elig_map = {
+        "big6_mrgi_14_incident_hemodialysis_to_mortality_1y": 3,
+        "big6_mrgi_17_acute_pancreatitis_to_mortality_30d": 3,
+        "big6_surg_cardiac_to_mortality_30d": 3,
+        "big6_idrs_postpartum_vte_42d": 5,
+    }
     w2_notes = {
         "big6_onc_itp_to_severe_bleeding_1y": "Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) — pending 6-DB confirmation",
         "big6_np_bzd_new_user_to_injurious_fall_180d": "Refined to oral benzodiazepines (#93063, excl. IV midazolam) — pending 6-DB confirmation",
@@ -194,10 +212,11 @@ def main() -> None:
             )
         elif t.wave == "wave1" and t.task_id in w1_mat:
             mr = w1_mat[t.task_id]
+            w1_elig = w1_elig_map.get(t.task_id, 6)
             check_min5(mr["total_population"], f"{t.task_id}:pop")
             check_min5(mr["total_events"], f"{t.task_id}:ev")
             val_summary = (
-                f"US Claims & EHR (6 databases): {mr['n_pass_v3']}/6 PASS_V3 · "
+                f"US Claims & EHR (6 databases): {mr['n_pass_v3']}/{w1_elig} eligible PASS_V3 · "
                 f"total events={fmt_int(mr['total_events'])}, "
                 f"median rate={fmt_flt(mr['median_event_rate_pct'])}%, "
                 f"median Site+Yr AUC={fmt_flt(mr['median_sy_auroc'], 3)}"
@@ -206,8 +225,9 @@ def main() -> None:
             mr = w2_mat[t.task_id]
             check_min5(mr["total_population"], f"{t.task_id}:pop")
             check_min5(mr["total_events"], f"{t.task_id}:ev")
+            prefix = "Pre-polish Pass-1 (US Claims & EHR)" if t.task_id in w2_pending_ids else "US Claims & EHR (6 databases)"
             val_summary = (
-                f"US Claims & EHR (6 databases): {mr['n_pass_v3']}/{mr['n_eligible_dbs']} eligible PASS_V3 · "
+                f"{prefix}: {mr['n_pass_v3']}/{mr['n_eligible_dbs']} eligible PASS_V3 · "
                 f"total events={fmt_int(mr['total_events'])}, "
                 f"median rate={fmt_flt(mr['median_event_rate_pct'])}%, "
                 f"median Site+Yr AUC={fmt_flt(mr['median_sy_auroc'], 3)}"
@@ -259,7 +279,7 @@ def main() -> None:
     gp_lines = [
         f"# General Practice / Primary Care ({len(gp_tasks)} Tasks)",
         "",
-        f"Curated longitudinal primary-care prediction battery validated **`{len(gp_tasks)} / {len(gp_tasks)}` [`PASS_V3`](../methodology.md)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead** and **`{len(gp_cohorts)}` pre-compiled OHDSI cohorts** (`{gp_stock_n}` unmodified Stock OHDSI PhenotypeLibrary cohorts + `{len(gp_cohorts) - gp_stock_n}` primary-care / lab-rule cohorts).",
+        f"Curated longitudinal primary-care prediction battery validated **`{len(gp_tasks)} / {len(gp_tasks)}` [`PASS_V3`](../methodology.md#verdict)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead** and **`{len(gp_cohorts)}` pre-compiled OHDSI cohorts** (`{gp_stock_n}` unmodified Stock OHDSI PhenotypeLibrary (PL) cohorts + `{len(gp_cohorts) - gp_stock_n}` primary-care / lab-rule cohorts).",
         "",
         f"Tasks are ranked **`#1` to `#{len(gp_tasks)}`** by plug-and-play quality so you can start directly at `#1`. Click any task ID to open its full definition and copyable code in the [Task Explorer](../explorer.md).",
         "",
@@ -292,7 +312,7 @@ def main() -> None:
     ]
     why_gp = {
         "af_to_mortality_1y": "**100% Stock PL** (`#405 → #25`), [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/), lowest confounding (`0.569`).",
-        "dementia_to_mortality_1y": "**100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean `ER = 0.26`.",
+        "dementia_to_mortality_1y": "**100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean Early Ratio `0.26`.",
         "adults_to_incident_af_6m": "**100% Stock PL** (`#1071 → #405`), [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/), 6-month screening.",
         "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) CVD benchmark, highest power (`84,479` events, `0.7%` zero sites).",
         "hf_to_mortality_1y": "[MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/), `7,764` events (`17.3%`), broadest coverage (`0.3%` zero sites).",
@@ -307,13 +327,13 @@ def main() -> None:
     gp_lines += [
         "",
         "!!! info \"Why do we check Site + Year AUC (`syAUC`) and Early Ratio (`ER`)?\"",
-        "    In multi-practice EHR databases, a model can look deceptively accurate simply by learning **which GP practice** recorded a patient or **which calendar year** they entered (e.g., when coding guidelines change or only a subset of practices record a diagnosis). To rule that out, we fit a trivial 5-fold CV baseline using **only care-site ID and index year** (`Site+Yr AUC`). A low score (`< 0.70`, ideally `0.50–0.65`) confirms that practice and calendar-time confounding cannot trivially predict the outcome — forcing clinical models to learn real patient risk. Similarly, **Early Ratio (`< 5.0`)** checks that outcomes are not spiked in Days 1–7 from same-week diagnostic workup. See [Methodology & QA](../methodology.md) for all 7 diagnostic checks.",
+        "    In multi-practice EHR databases, a model can look deceptively accurate simply by learning **which GP practice** recorded a patient or **which calendar year** they entered (e.g., when coding guidelines change or only a subset of practices record a diagnosis). To rule that out, we fit a trivial 5-fold CV baseline using **only care-site ID and index year** ([`Site+Yr AUC`](../methodology.md#m5)). A low score (`< 0.70`, ideally `0.50–0.65`) confirms that practice and calendar-time confounding cannot trivially predict the outcome — forcing clinical models to learn real patient risk. Similarly, [**Early Ratio (`< 5.0`)**](../methodology.md#m3) checks that outcomes are not spiked in the **first 7 days of the Time-at-Risk window** (`risk_window_start` to `risk_window_start + 6`) from baseline diagnostic workup. See [Methodology & QA](../methodology.md) for all 7 diagnostic modules.",
         "",
         "---",
         "",
         f"## Complete Ranked General Practice Slate (`#1`–`#{len(gp_tasks)}`)",
         "",
-        "*Metrics key ([Methodology](../methodology.md)): **TAR** = risk window days; **ER** = Days 1–7 early-event ratio (`< 5.0`); **syAUC** = Site + Year 5-fold CV AUROC (`< 0.70`); **Grade** = literature precedent (`A` external / `B` internal).*",
+        "*Metrics key ([Methodology](../methodology.md)): **TAR** = Time-at-Risk window in days; **ER** = first-7-day TAR early-event ratio (`< 5.0` for `risk_window_end >= 31d`); **syAUC** = Site + Year 5-fold CV AUROC (`< 0.70`); [**Grade**](../methodology.md#grades) = literature precedent (`A` external / `B` internal).*",
         "",
         "| # | Task ID | Domain | TAR (d) | Grade | Events (Rate) | ER / syAUC | Provenance (`T` / `O`) | Precedent |",
         "|:---:|---|---|---:|:---:|---:|---:|---|---|",
@@ -347,7 +367,7 @@ def main() -> None:
     icu_lines = [
         f"# Hospital & ICU Acute Care ({len(icu_tasks)} Tasks)",
         "",
-        f"Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% Grade A external literature precedent**, validated **`{len(icu_tasks)} / {len(icu_tasks)}` [`PASS_V3`](../methodology.md)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`{len(icu_cohorts)}` pre-compiled OHDSI cohorts**.",
+        f"Curated inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission battery — **100% [Grade A](../methodology.md#grades) external literature precedent**, validated **`{len(icu_tasks)} / {len(icu_tasks)}` [`PASS_V3`](../methodology.md#verdict)** on **MIMIC-IV v3.1 OMOP CDM** (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all year-confounding AUROCs `0.51–0.55`), with **`{len(icu_cohorts)}` pre-compiled OHDSI cohorts**. While `2 / 38` tasks are Pure Circe JSON, `36 / 38` ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs because exact discharge timestamps and patient-relative KDIGO serum-creatinine rises cannot be expressed purely in standard Circe JSON.",
         "",
         "=== \"Python\"",
         "",
@@ -386,8 +406,8 @@ def main() -> None:
 
     icu_lines += [
         "",
-        "!!! info \"Why do we report Calendar-Year AUC (`Yr AUC`)?\"",
-        "    Because MIMIC-IV comes from a single health system with shifted anchor years, we fit a 5-fold CV baseline using **only anchor year** (`Yr AUC`) to confirm that coding-era or database-drift artifacts do not trivially predict outcomes (all 38 tasks sit cleanly at `0.51–0.55`, near random chance `0.50`). See [Methodology & QA](../methodology.md).",
+        "!!! info \"Why do we report Calendar-Year AUC (`Yr AUC`) instead of Site+Yr AUC or Early Ratio?\"",
+        "    Because MIMIC-IV comes from a single health system with shifted anchor years, we fit a 5-fold CV baseline using **only anchor year** ([`Yr AUC`](../methodology.md#m5)) to confirm that coding-era or database-drift artifacts do not trivially predict outcomes (all 38 tasks sit cleanly at `0.51–0.55`, near random chance `0.50`). Early Ratio (`ER`) is omitted because most acute hospital/ICU tasks have `risk_window_end <= 30` days, where a first-7-day workup ratio is not applicable. See [Methodology & QA](../methodology.md).",
         "",
         "---",
         "",
@@ -422,10 +442,10 @@ def main() -> None:
     ce_lines = [
         f"# Claims & Hospital EHR ({claims_n} Tasks)",
         "",
-        f"Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic/Renal/GI`, `Oncology/Hematology`, `Neurology/Psychiatry`, `ID/Respiratory/OB/Peds`, `Surgery/Ortho/MSK`) designed for US commercial, Medicaid, Medicare claims (`CCAE`, `MDCD`, `MDCR`, `OPTUM_CLAIMS`, `HEALTHVERITY` — **{claims_n} tasks**) and integrated hospital EHRs (`OPTUM_EHR` — **{ehr_n} tasks**).",
+        f"Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic/Renal/GI`, `Oncology/Hematology`, `Neurology/Psychiatry`, `ID/Respiratory/OB/Peds`, `Surgery/Ortho/MSK`) designed for US commercial, Medicaid, and Medicare claims (`CCAE`, `MDCD`, `MDCR`, `OPTUM_CLAIMS`, `HEALTHVERITY` — **{claims_n} tasks**) and integrated hospital EHRs (`OPTUM_EHR` — **{ehr_n} tasks**). See the [Validated Databases Reference](index.md#validated-databases) for each database's population scope and death-table availability.",
         "",
-        f"- **Wave 1 (`{len(w1_tasks)}` tasks, `{len(w1_cohorts)}` cohorts):** **`{len(w1_tasks)} / {len(w1_tasks)}` benchmark-ready** across all 6 US databases — **`249 / 254` (`98.0%`) eligible database-task cells [`PASS_V3`](../methodology.md)**, **`0 / 264` confounding flags**, **`36 / 44` passing all `6/6` databases**.",
-        f"- **Wave 2 (`{len(w2_tasks)}` tasks, `{len(w2_cohorts)}` cohorts):** Screened across all 6 US databases (`528 / 528` cohort generations succeeded, `0` SQL failures) — **`45 / 53` (`84.9%`) passing `100%` of eligible databases on Pass 1** (`270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)).",
+        f"- **Wave 1 (`{len(w1_tasks)}` tasks, `{len(w1_cohorts)}` cohorts):** **`{len(w1_tasks)} / {len(w1_tasks)}` benchmark-ready** across all 6 US databases — **`249 / 254` (`98.0%`) eligible database-task cells [`PASS_V3`](../methodology.md#verdict)**, **`0 / 264` confounding flags**, **`40 / 44` passing `100%` of eligible databases**.",
+        f"- **Wave 2 (`{len(w2_tasks)}` tasks, `{len(w2_cohorts)}` cohorts):** Screened across all 6 US databases (`528 / 528` cohort generations succeeded, `0` SQL failures) — **`45 / 53` (`84.9%`) passing `100%` of eligible databases on initial screening** (`270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md#verdict)), with `8` refined tasks queued for confirmation (`wave2c`).",
         "",
         "=== \"Python\"",
         "",
@@ -475,23 +495,31 @@ def main() -> None:
     ce_lines += [
         "",
         "!!! info \"Why do we report Site + Year AUC (`syAUC`)?\"",
-        "    In multi-site claims and EHR databases, a trivial baseline using **only care-site ID and index year** (`syAUC`) catches coding-era shifts (such as ICD-9 → ICD-10 transitions) or site-specific capture artifacts before model training. Every Wave 1 task achieves `0 / 6` confounding flags (`syAUC < 0.70`). See [Methodology & QA](../methodology.md).",
+        "    In multi-site claims and EHR databases, a trivial baseline using **only care-site ID and index year** ([`syAUC`](../methodology.md#m5)) catches coding-era shifts (such as ICD-9 → ICD-10 transitions) or site-specific capture artifacts before model training. Every Wave 1 task achieves `0 / 6` confounding flags (`syAUC < 0.70`). See [Methodology & QA](../methodology.md).",
         "",
         "---",
         "",
         f"## Wave 1: 6-Database Validated Tasks (`{len(w1_tasks)} / {len(w1_tasks)}` Ready)",
         "",
-        "*Metrics key ([Methodology](../methodology.md)): **PASS_V3** = US databases passing all quality gates (mortality tasks evaluate on the 3 databases with populated death tables; postpartum VTE evaluates on the 5 non-Medicare databases); **Med ER** = median Days 1–7 early-event ratio; **Med syAUC** = median Site + Year CV AUROC.*",
+        "*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of structurally/biologically eligible databases (mortality tasks evaluate on the 3 databases with populated `death` tables; postpartum VTE evaluates on the 5 non-Medicare databases — see [Database Key](index.md#validated-databases)); **Med ER** = median first-7-day TAR early-event ratio (`risk_window_start` to `risk_window_start + 6`, computed for `risk_window_end >= 31d`); **Med syAUC** = median Site + Year CV AUROC.*",
         "",
-        "| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` | Total Events | Med Rate (%) | Med ER | Med syAUC |",
+        "| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` / Elig | Total Events | Med Rate (%) | Med ER | Med syAUC |",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
-    w1_sorted = sorted(w1_tasks, key=lambda t: (-int(w1_mat[t.task_id]["n_pass_v3"]), t.task_id))
+    w1_sorted = sorted(
+        w1_tasks,
+        key=lambda t: (
+            -(int(w1_mat[t.task_id]["n_pass_v3"]) == w1_elig_map.get(t.task_id, 6)),
+            -int(w1_mat[t.task_id]["n_pass_v3"]),
+            t.task_id,
+        ),
+    )
     for t in w1_sorted:
         mr = w1_mat[t.task_id]
+        w1_elig = w1_elig_map.get(t.task_id, 6)
         ce_lines.append(
             f"| [`{t.task_id}`](../explorer.md?task={t.task_id}) | `{t.domain}` | `{t.target_id}→{t.outcome_id}` | "
-            f"`{t.risk_window_start}..{t.risk_window_end}` | **{mr['n_pass_v3']}/6** | "
+            f"`{t.risk_window_start}..{t.risk_window_end}` | **{mr['n_pass_v3']}/{w1_elig}** | "
             f"{fmt_int(mr['total_events'])} | {fmt_flt(mr['median_event_rate_pct'])} | "
             f"{fmt_flt(mr['median_early_ratio'])} | {fmt_flt(mr['median_sy_auroc'], 3)} |"
         )
@@ -503,12 +531,14 @@ def main() -> None:
         "",
         "---",
         "",
-        f"## Wave 2: 6-Database Screened Expansion Tasks (`{w2_n_clean} / {len(w2_tasks)}` Clean on Pass 1)",
+        f"## Wave 2: 6-Database Screened Expansion Tasks (`{w2_n_clean} / {len(w2_tasks)}` Clean on Initial Screening)",
         "",
-        "!!! note \"Wave 2 Pass-1 Audit Transparency\"",
-        "    All **53 Wave 2 tasks** completed `TaskDiagnosticsV3` M1–M7 screening across all 6 US databases (`528 / 528` cohort generations, `0` SQL errors, `270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)). **`45 / 53`** pass 100% of biologically eligible databases immediately (`31` `6/6`, `10` `5/5`, `4` `3/3` mortality). M1/M7 clinical review also transparently flags **2 passing tasks queued for cohort narrowing** (`big6_onc_itp_to_severe_bleeding_1y` inherits broad thrombocytopenia/pancytopenia codes; `big6_np_bzd_new_user_to_injurious_fall_180d` includes injectable IV midazolam procedural sedation) plus **6 TAR/cohort polish candidates** noted in the table below.",
+        "!!! note \"Wave 2 Audit Transparency & `wave2c` Polish Rerun\"",
+        "    All **53 Wave 2 tasks** completed `TaskDiagnosticsV3` M1–M7 screening across all 6 US databases (`528 / 528` cohort generations, `0` SQL errors, `270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md#verdict)). **`45 / 53`** passed 100% of eligible databases immediately (**`43` ready as-is** + **`2` passing tasks proactively refined via M1/M7**: pure primary ITP `#93062` and oral-only benzodiazepines `#93063`). Of the remaining `8` tasks, **`2`** are kept as-is (diabetic retinopathy `5/6` with `HEALTHVERITY syAUC = 0.703`; ACEi angioedema `4/6` with clinically expected week-1 acute onset) and **`6`** were refined for cohort or TAR-start polish → **`8` total updated tasks queued in `wave2c`**.",
         "",
-        "*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of biologically/structurally eligible databases (excluding mortality in databases without death tables, pediatric/maternal cohorts in Medicare `>=65`, and geriatric `>=65` cohorts in commercial `<65`); **Med ER** = median Days 1–7 early-event ratio; **Med syAUC** = median Site + Year CV AUROC.*",
+        "    **Important reading note:** For the 8 rows marked `pending 6-DB confirmation` below, the **Cohorts** and **TAR (d)** columns show the *updated* `v0.8.0` definitions bundled in the package, while the numeric metrics (`PASS_V3 / Elig`, Events, Rate, ER, syAUC) reflect the **pre-polish initial screening results** that motivated each fix.",
+        "",
+        "*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of biologically/structurally eligible databases (see [Database Key](index.md#validated-databases)); **Med ER** = median first-7-day TAR early-event ratio (`risk_window_start` to `risk_window_start + 6`, computed for `risk_window_end >= 31d`); **Med syAUC** = median Site + Year CV AUROC.*",
         "",
         "| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` / Elig | Total Events | Med Rate (%) | Med ER | Med syAUC | Notes |",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|---|",

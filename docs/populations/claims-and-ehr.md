@@ -1,9 +1,9 @@
 # Claims & Hospital EHR (97 Tasks)
 
-Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic/Renal/GI`, `Oncology/Hematology`, `Neurology/Psychiatry`, `ID/Respiratory/OB/Peds`, `Surgery/Ortho/MSK`) designed for US commercial, Medicaid, Medicare claims (`CCAE`, `MDCD`, `MDCR`, `OPTUM_CLAIMS`, `HEALTHVERITY` — **97 tasks**) and integrated hospital EHRs (`OPTUM_EHR` — **96 tasks**).
+Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic/Renal/GI`, `Oncology/Hematology`, `Neurology/Psychiatry`, `ID/Respiratory/OB/Peds`, `Surgery/Ortho/MSK`) designed for US commercial, Medicaid, and Medicare claims (`CCAE`, `MDCD`, `MDCR`, `OPTUM_CLAIMS`, `HEALTHVERITY` — **97 tasks**) and integrated hospital EHRs (`OPTUM_EHR` — **96 tasks**). See the [Validated Databases Reference](index.md#validated-databases) for each database's population scope and death-table availability.
 
-- **Wave 1 (`44` tasks, `62` cohorts):** **`44 / 44` benchmark-ready** across all 6 US databases — **`249 / 254` (`98.0%`) eligible database-task cells [`PASS_V3`](../methodology.md)**, **`0 / 264` confounding flags**, **`36 / 44` passing all `6/6` databases**.
-- **Wave 2 (`53` tasks, `88` cohorts):** Screened across all 6 US databases (`528 / 528` cohort generations succeeded, `0` SQL failures) — **`45 / 53` (`84.9%`) passing `100%` of eligible databases on Pass 1** (`270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)).
+- **Wave 1 (`44` tasks, `62` cohorts):** **`44 / 44` benchmark-ready** across all 6 US databases — **`249 / 254` (`98.0%`) eligible database-task cells [`PASS_V3`](../methodology.md#verdict)**, **`0 / 264` confounding flags**, **`40 / 44` passing `100%` of eligible databases**.
+- **Wave 2 (`53` tasks, `88` cohorts):** Screened across all 6 US databases (`528 / 528` cohort generations succeeded, `0` SQL failures) — **`45 / 53` (`84.9%`) passing `100%` of eligible databases on initial screening** (`270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md#verdict)), with `8` refined tasks queued for confirmation (`wave2c`).
 
 === "Python"
 
@@ -38,15 +38,15 @@ Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic
 | [`big6_np_bipolar_lithium_to_ckd_3y`](../explorer.md?task=big6_np_bipolar_lithium_to_ckd_3y) | `neuro_psych` | `1..1095` | **6/6** | 17,407 | 2.78 | 0.597 |
 
 !!! info "Why do we report Site + Year AUC (`syAUC`)?"
-    In multi-site claims and EHR databases, a trivial baseline using **only care-site ID and index year** (`syAUC`) catches coding-era shifts (such as ICD-9 → ICD-10 transitions) or site-specific capture artifacts before model training. Every Wave 1 task achieves `0 / 6` confounding flags (`syAUC < 0.70`). See [Methodology & QA](../methodology.md).
+    In multi-site claims and EHR databases, a trivial baseline using **only care-site ID and index year** ([`syAUC`](../methodology.md#m5)) catches coding-era shifts (such as ICD-9 → ICD-10 transitions) or site-specific capture artifacts before model training. Every Wave 1 task achieves `0 / 6` confounding flags (`syAUC < 0.70`). See [Methodology & QA](../methodology.md).
 
 ---
 
 ## Wave 1: 6-Database Validated Tasks (`44 / 44` Ready)
 
-*Metrics key ([Methodology](../methodology.md)): **PASS_V3** = US databases passing all quality gates (mortality tasks evaluate on the 3 databases with populated death tables; postpartum VTE evaluates on the 5 non-Medicare databases); **Med ER** = median Days 1–7 early-event ratio; **Med syAUC** = median Site + Year CV AUROC.*
+*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of structurally/biologically eligible databases (mortality tasks evaluate on the 3 databases with populated `death` tables; postpartum VTE evaluates on the 5 non-Medicare databases — see [Database Key](index.md#validated-databases)); **Med ER** = median first-7-day TAR early-event ratio (`risk_window_start` to `risk_window_start + 6`, computed for `risk_window_end >= 31d`); **Med syAUC** = median Site + Year CV AUROC.*
 
-| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` | Total Events | Med Rate (%) | Med ER | Med syAUC |
+| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` / Elig | Total Events | Med Rate (%) | Med ER | Med syAUC |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | [`big6_cv_af_no_hf_to_incident_hf_hosp_3y`](../explorer.md?task=big6_cv_af_no_hf_to_incident_hf_hosp_3y) | `cardiovascular` | `405→938` | `30..1095` | **6/6** | 1,009,925 | 11.63 | 2.54 | 0.570 |
 | [`big6_cv_cad_no_hf_to_incident_hf_hosp_3y`](../explorer.md?task=big6_cv_cad_no_hf_to_incident_hf_hosp_3y) | `cardiovascular` | `1031→938` | `30..1095` | **6/6** | 1,720,152 | 7.01 | 2.33 | 0.576 |
@@ -84,23 +84,25 @@ Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic
 | [`big6_surg_psa_to_mace_3y`](../explorer.md?task=big6_surg_psa_to_mace_3y) | `surgery_ortho_msk` | `91748→965` | `1..1095` | **6/6** | 20,669 | 2.92 | 1.98 | 0.591 |
 | [`big6_surg_ra_bdmard_to_serious_inf_1y`](../explorer.md?task=big6_surg_ra_bdmard_to_serious_inf_1y) | `surgery_ortho_msk` | `1066→1074` | `1..365` | **6/6** | 30,104 | 6.21 | 0.82 | 0.552 |
 | [`big6_surg_sentinel_fx_to_imminent_mof_2y`](../explorer.md?task=big6_surg_sentinel_fx_to_imminent_mof_2y) | `surgery_ortho_msk` | `990→990` | `90..730` | **6/6** | 5,609,190 | 14.71 | 0.42 | 0.547 |
-| [`big6_idrs_postpartum_vte_42d`](../explorer.md?task=big6_idrs_postpartum_vte_42d) | `infectious_respiratory_ob` | `92433→1005` | `1..42` | **5/6** | 32,947 | 0.23 | 2.23 | 0.556 |
+| [`big6_idrs_postpartum_vte_42d`](../explorer.md?task=big6_idrs_postpartum_vte_42d) | `infectious_respiratory_ob` | `92433→1005` | `1..42` | **5/5** | 32,947 | 0.23 | 2.23 | 0.556 |
+| [`big6_mrgi_14_incident_hemodialysis_to_mortality_1y`](../explorer.md?task=big6_mrgi_14_incident_hemodialysis_to_mortality_1y) | `metabolic_renal_gi` | `91930→25` | `1..365` | **3/3** | 231,344 | 8.71 | 1.60 | 0.569 |
+| [`big6_mrgi_17_acute_pancreatitis_to_mortality_30d`](../explorer.md?task=big6_mrgi_17_acute_pancreatitis_to_mortality_30d) | `metabolic_renal_gi` | `986→25` | `0..30` | **3/3** | 16,146 | 0.70 | — | 0.622 |
+| [`big6_surg_cardiac_to_mortality_30d`](../explorer.md?task=big6_surg_cardiac_to_mortality_30d) | `surgery_ortho_msk` | `875→25` | `1..30` | **3/3** | 2,290 | 0.44 | — | 0.556 |
 | [`big6_idrs_sepsis_survivor_readmit_1y`](../explorer.md?task=big6_idrs_sepsis_survivor_readmit_1y) | `infectious_respiratory_ob` | `91411→23` | `7..365` | **5/6** | 4,110,240 | 44.97 | 4.01 | 0.545 |
 | [`big6_onc_crc_resection_to_distant_met_3y`](../explorer.md?task=big6_onc_crc_resection_to_distant_met_3y) | `oncology_hematology` | `91813→91854` | `31..1095` | **5/6** | 57,690 | 14.07 | 4.08 | 0.543 |
 | [`big6_surg_ra_to_ild_3y`](../explorer.md?task=big6_surg_ra_to_ild_3y) | `surgery_ortho_msk` | `91858→1272` | `1..1095` | **5/6** | 45,753 | 1.42 | 3.29 | 0.555 |
 | [`big6_surg_cea_to_stroke_30d`](../explorer.md?task=big6_surg_cea_to_stroke_30d) | `surgery_ortho_msk` | `868→982` | `1..30` | **4/6** | 3,828 | 1.76 | — | 0.558 |
-| [`big6_mrgi_14_incident_hemodialysis_to_mortality_1y`](../explorer.md?task=big6_mrgi_14_incident_hemodialysis_to_mortality_1y) | `metabolic_renal_gi` | `91930→25` | `1..365` | **3/6** | 231,344 | 8.71 | 1.60 | 0.569 |
-| [`big6_mrgi_17_acute_pancreatitis_to_mortality_30d`](../explorer.md?task=big6_mrgi_17_acute_pancreatitis_to_mortality_30d) | `metabolic_renal_gi` | `986→25` | `0..30` | **3/6** | 16,146 | 0.70 | — | 0.622 |
-| [`big6_surg_cardiac_to_mortality_30d`](../explorer.md?task=big6_surg_cardiac_to_mortality_30d) | `surgery_ortho_msk` | `875→25` | `1..30` | **3/6** | 2,290 | 0.44 | — | 0.556 |
 
 ---
 
-## Wave 2: 6-Database Screened Expansion Tasks (`45 / 53` Clean on Pass 1)
+## Wave 2: 6-Database Screened Expansion Tasks (`45 / 53` Clean on Initial Screening)
 
-!!! note "Wave 2 Pass-1 Audit Transparency"
-    All **53 Wave 2 tasks** completed `TaskDiagnosticsV3` M1–M7 screening across all 6 US databases (`528 / 528` cohort generations, `0` SQL errors, `270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)). **`45 / 53`** pass 100% of biologically eligible databases immediately (`31` `6/6`, `10` `5/5`, `4` `3/3` mortality). M1/M7 clinical review also transparently flags **2 passing tasks queued for cohort narrowing** (`big6_onc_itp_to_severe_bleeding_1y` inherits broad thrombocytopenia/pancytopenia codes; `big6_np_bzd_new_user_to_injurious_fall_180d` includes injectable IV midazolam procedural sedation) plus **6 TAR/cohort polish candidates** noted in the table below.
+!!! note "Wave 2 Audit Transparency & `wave2c` Polish Rerun"
+    All **53 Wave 2 tasks** completed `TaskDiagnosticsV3` M1–M7 screening across all 6 US databases (`528 / 528` cohort generations, `0` SQL errors, `270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md#verdict)). **`45 / 53`** passed 100% of eligible databases immediately (**`43` ready as-is** + **`2` passing tasks proactively refined via M1/M7**: pure primary ITP `#93062` and oral-only benzodiazepines `#93063`). Of the remaining `8` tasks, **`2`** are kept as-is (diabetic retinopathy `5/6` with `HEALTHVERITY syAUC = 0.703`; ACEi angioedema `4/6` with clinically expected week-1 acute onset) and **`6`** were refined for cohort or TAR-start polish → **`8` total updated tasks queued in `wave2c`**.
 
-*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of biologically/structurally eligible databases (excluding mortality in databases without death tables, pediatric/maternal cohorts in Medicare `>=65`, and geriatric `>=65` cohorts in commercial `<65`); **Med ER** = median Days 1–7 early-event ratio; **Med syAUC** = median Site + Year CV AUROC.*
+    **Important reading note:** For the 8 rows marked `pending 6-DB confirmation` below, the **Cohorts** and **TAR (d)** columns show the *updated* `v0.8.0` definitions bundled in the package, while the numeric metrics (`PASS_V3 / Elig`, Events, Rate, ER, syAUC) reflect the **pre-polish initial screening results** that motivated each fix.
+
+*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of biologically/structurally eligible databases (see [Database Key](index.md#validated-databases)); **Med ER** = median first-7-day TAR early-event ratio (`risk_window_start` to `risk_window_start + 6`, computed for `risk_window_end >= 31d`); **Med syAUC** = median Site + Year CV AUROC.*
 
 | Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` / Elig | Total Events | Med Rate (%) | Med ER | Med syAUC | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|

@@ -29,7 +29,7 @@
     uv pip install ".[pandas]"
     ```
 
-=== "R (`CohortGenerator` / `PLP`)"
+=== "R (`CohortGenerator` / `PatientLevelPrediction`)"
 
     Requires only lightweight OHDSI packages (`CohortGenerator`, `DatabaseConnector`, `SqlRender`, `jsonlite`, `zip`). Requires **no** `PhenotypeLibrary`, `CirceR`, `Cyclops`, or Python at runtime.
 
@@ -86,7 +86,7 @@
     ptc tasks --setting general_practice --top 5
     ```
 
-    Expected output:
+    Expected output (`T`/`O` = Target/Outcome cohort IDs; `TAR` = Time-at-Risk window in days):
 
     ```text
       1. af_to_mortality_1y                           | T=  405 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
@@ -106,8 +106,8 @@
     icu   <- getCatalogueTasks(setting = "hospital_icu")
     ```
 
-!!! note "Care-setting aliases"
-    `"primary_care"`, `"gp"`, and `"ipci"` map transparently to `"general_practice"`, while `"icu"` and `"mimic"` map to `"hospital_icu"`. Existing scripts referencing `wave="wave1"` or `wave="wave2"` continue to work unchanged.
+!!! note "Care settings vs. waves (and aliases)"
+    Use **`setting=`** (default) to pick tasks for your clinical environment (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`). Use **`wave=`** when pinning a specific release batch (such as `wave="wave1"` for the 44-task fully verified Claims & EHR core, or `wave="wave2"` for the 53-task expansion). Friendly aliases `"primary_care"`, `"gp"`, and `"ipci"` map to `"general_practice"`, while `"icu"` and `"mimic"` map to `"hospital_icu"`.
 
 ---
 
@@ -163,7 +163,7 @@
 
 -   :material-language-python:{ .lg .middle } **Python Pipelines Guide**
 
-    Integrate cohorts into Polars, pandas, DuckDB, `prognos`, or MEDS in [Python Pipelines](guides/python-pipelines.md).
+    Integrate cohorts into Polars, pandas, DuckDB, MEDS, or Python Circe compilers (`prognos`) in [Python Pipelines](guides/python-pipelines.md).
 
 -   :material-language-r:{ .lg .middle } **OHDSI & PLP Guide**
 

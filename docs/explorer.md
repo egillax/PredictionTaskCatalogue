@@ -1,6 +1,6 @@
 # Task Explorer
 
-Search and filter all **170 curated OMOP CDM prediction tasks** by care setting, clinical domain, horizon, or cohort provenance. Click any row (or press `Enter`) to inspect cohort definitions, GitHub links to the Circe JSON & OHDSI SQL, empirical validation metrics, PubMed links, and one-click copyable **Python**, **CLI**, and **R** snippets.
+Search and filter all **170 curated OMOP CDM prediction tasks** by care setting, clinical domain, Time-at-Risk (`TAR`) horizon, or cohort provenance (`T → O` = Target → Outcome cohort IDs). Click any row (or press `Enter`) to inspect cohort definitions, GitHub links to the Circe JSON & OHDSI SQL, empirical validation metrics, PubMed links, and one-click copyable **Python**, **CLI**, and **R** snippets.
 
 <div id="ptc-explorer-root">
   <div class="ptc-controls">

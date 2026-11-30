@@ -8,7 +8,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     ---
 
-    Longitudinal primary-care screening, chronic disease progression, labs, and medication safety. Validated **35/35 [`PASS_V3`](methodology.md)** on IPCI version S and ranked `#1`–`#35`.
+    Longitudinal primary-care screening, chronic disease progression, labs, and medication safety. **35/35** passed empirical screening ([`PASS_V3`](methodology.md#verdict)) on IPCI version S and ranked `#1`–`#35`.
 
     [:octicons-arrow-right-24: Browse General Practice](populations/general-practice.md)
 
@@ -16,7 +16,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     ---
 
-    Acute inpatient, emergency department, ICU organ failure, mortality, and 30-day readmission. **100% Grade A** external precedent, validated **38/38 [`PASS_V3`](methodology.md)** on MIMIC-IV v3.1.
+    Acute inpatient, emergency department, ICU organ failure, mortality, and 30-day readmission. **100% [Grade A](methodology.md#grades)** external literature precedent, **38/38** [`PASS_V3`](methodology.md#verdict) on MIMIC-IV v3.1.
 
     [:octicons-arrow-right-24: Browse Hospital & ICU](populations/hospital-icu.md)
 
@@ -24,7 +24,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     ---
 
-    Multi-domain longitudinal tasks across commercial, Medicaid, Medicare claims and integrated EHRs. **44/44** Wave 1 verified + **53** Wave 2 screened across 6 US databases (**45/53** passing 100% of eligible DBs on Pass 1).
+    Multi-domain longitudinal tasks across US commercial, Medicaid, Medicare claims and integrated EHRs: **Wave 1** (`44/44` benchmark-ready across 6 US databases) + **Wave 2** (`53` expansion tasks, `45/53` clean with `8` queued for polish confirmation).
 
     [:octicons-arrow-right-24: Browse Claims & EHR](populations/claims-and-ehr.md)
 
@@ -64,7 +64,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     # 3. Pull parsed Circe JSON (dict) and parameterized OHDSI SQL directly
     target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
-    circe_dict = target.json   # parsed dict ready for Circe / ATLAS / prognos
+    circe_dict = target.json   # parsed Circe dict ready for ATLAS or Python compilers (e.g. prognos)
     ohdsi_sql  = target.sql    # parameterized OHDSI T-SQL template
 
     # 4. Export raw .json / .sql files + CSV manifest in one line

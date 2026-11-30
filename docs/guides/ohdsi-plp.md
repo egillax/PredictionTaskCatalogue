@@ -31,7 +31,7 @@ generateCohortSet(
 
 ---
 
-## 2. Map `TaskSpec` Columns to `PatientLevelPrediction`
+## 2. Map Task Columns to `PatientLevelPrediction`
 
 Every row returned by `getCatalogueTasks()` maps 1-to-1 onto `PatientLevelPrediction::createStudyPopulationSettings()`:
 
@@ -72,7 +72,7 @@ populationSettings <- createStudyPopulationSettings(
   requireTimeAtRisk              = FALSE
 )
 
-# Covariates must end on or before Day 0 (strictly prior to riskWindowStart)
+# Covariates must end strictly before riskWindowStart (prevents Day-0 discharge-code leakage on riskWindowStart = 0 tasks)
 covariateSettings <- createDefaultCovariateSettings(
   endDays = min(0L, task$riskWindowStart[1] - 1L)
 )

@@ -400,7 +400,7 @@ def _row_to_task(wave: str, row: dict[str, str]) -> TaskSpec:
         domain=row.get("domain", ""),
         target_provenance=row.get("targetProvenance", ""),
         outcome_provenance=row.get("outcomeProvenance", ""),
-        cohort_mode=row.get("cohortMode", ""),
+        cohort_mode=row.get("cohortMode") or "Pure Circe JSON",
         named_score=row.get("namedScore", ""),
         primary_pmid=row.get("primaryPmid", ""),
         extra=extra,

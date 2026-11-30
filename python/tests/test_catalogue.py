@@ -15,7 +15,7 @@ from prediction_task_catalogue.cli import main as cli_main
 
 FORBIDDEN_DOC_JARGON = re.compile(
     r"\b(duckyS|Wave-1C|ONE_IN_PL|Big-Six|Big Six|IpciBenchmark|IpciBench|SignalAdaptiveStudy|"
-    r"CLEAN_TIMESTAMP|restrictedByVisit|SAR-\d+)\b|\(SAS\)|\(SAS\b|\bSAS\s+\d{4}|;\s*N\d+\)|\(N\d+\)",
+    r"CLEAN_TIMESTAMP|restrictedByVisit|SAR-\d+|Stream\s+[A-CX])\b|\(SAS\)|\(SAS\b|\bSAS\s+\d{4}|;\s*N\d+\)|\(N\d+\)",
     re.IGNORECASE,
 )
 
@@ -88,6 +88,9 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertGreaterEqual(len(ccae_val), 70)
         w2_optum = ptc.get_tasks(wave="wave2", validated_on="OPTUM_CLAIMS")
         self.assertGreaterEqual(len(w2_optum), 40)
+        pure_claims = ptc.get_tasks("claims", cohort_mode="Pure Circe")
+        self.assertEqual(len(pure_claims), 97)
+        self.assertTrue(all(t.cohort_mode == "Pure Circe JSON" for t in pure_claims))
 
         # REPL-friendly concise repr on CohortDef & TaskSpec (no 50KB JSON dump!)
         tc, _ = ptc.get_task_cohorts("af_to_mortality_1y")

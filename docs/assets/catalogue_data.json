@@ -222,7 +222,7 @@
       "outcome_is_stock_pl": false,
       "target_desc": "Adults aged >=18 with newly recorded peripheral artery disease / intermittent claudication (365-day prior observation)",
       "outcome_desc": "Major adverse cardiovascular event or all-cause mortality within 3 years (GP-coded MI, stroke, or death)",
-      "named_score": "SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE (OHDSI Stream C)",
+      "named_score": "SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE",
       "primary_pmid": "35165703",
       "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=30,467, events=4,549 (14.93%), Site+Yr AUC=0.587"
     },
@@ -2075,7 +2075,7 @@
       "outcome_desc": "All-cause mortality within 30 days of hospital admission for acute pancreatitis.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 3/6 PASS_V3 \u00b7 total events=16,146, median rate=0.70%, median Site+Yr AUC=0.622"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=16,146, median rate=0.70%, median Site+Yr AUC=0.622"
     },
     {
       "task_id": "big6_mrgi_14_incident_hemodialysis_to_mortality_1y",
@@ -2106,7 +2106,7 @@
       "outcome_desc": "All-cause mortality within 1 year of initiating chronic hemodialysis.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 3/6 PASS_V3 \u00b7 total events=231,344, median rate=8.71%, median Site+Yr AUC=0.569"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=231,344, median rate=8.71%, median Site+Yr AUC=0.569"
     },
     {
       "task_id": "big6_surg_cardiac_to_mortality_30d",
@@ -2137,7 +2137,7 @@
       "outcome_desc": "All-cause operative mortality (in-hospital or post-discharge death) within 30 days of the index cardiac surgery date.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 3/6 PASS_V3 \u00b7 total events=2,290, median rate=0.44%, median Site+Yr AUC=0.556"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=2,290, median rate=0.44%, median Site+Yr AUC=0.556"
     },
     {
       "task_id": "big6_idrs_postpartum_vte_42d",
@@ -2170,7 +2170,7 @@
       "outcome_desc": "Early postpartum venous thromboembolism (deep vein thrombosis, pulmonary embolism, or cerebral venous sinus thrombosis) within 42 days (6 weeks) following delivery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 5/6 PASS_V3 \u00b7 total events=32,947, median rate=0.23%, median Site+Yr AUC=0.556"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=32,947, median rate=0.23%, median Site+Yr AUC=0.556"
     },
     {
       "task_id": "big6_idrs_peds_febrile_seizure_recur_2y",
@@ -2204,7 +2204,7 @@
       "outcome_desc": "2-year recurrent febrile seizure (subsequent febrile seizure encounter >=7 days post-index, days 7 to 730).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=132,772, median rate=21.24%, median Site+Yr AUC=0.545"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=132,772, median rate=21.24%, median Site+Yr AUC=0.545"
     },
     {
       "task_id": "big6_np_stimulant_ud_to_overdose_1y",
@@ -2238,7 +2238,7 @@
       "outcome_desc": "Non-fatal cocaine- or psychostimulant-involved overdose requiring emergency department or inpatient hospital treatment (ICD-10 T40.5 or T43.6x; PL #1330 restricted to stimulant poisoning + ED/IP) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=146,438, median rate=2.49%, median Site+Yr AUC=0.578"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=146,438, median rate=2.49%, median Site+Yr AUC=0.578"
     },
     {
       "task_id": "big6_cv_af_no_hf_to_incident_hf_hosp_3y",
@@ -2272,7 +2272,7 @@
       "outcome_desc": "Incident heart failure hospitalization (inpatient or ED-to-inpatient admission with heart failure diagnosis) between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=1,009,925, median rate=11.63%, median Site+Yr AUC=0.570"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,009,925, median rate=11.63%, median Site+Yr AUC=0.570"
     },
     {
       "task_id": "big6_cv_cad_no_hf_to_incident_hf_hosp_3y",
@@ -2306,7 +2306,7 @@
       "outcome_desc": "Incident heart failure hospitalization (inpatient or ED-to-inpatient admission with primary/qualifying heart failure diagnosis) between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=1,720,152, median rate=7.01%, median Site+Yr AUC=0.576"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,720,152, median rate=7.01%, median Site+Yr AUC=0.576"
     },
     {
       "task_id": "big6_cv_htn_to_ischemic_stroke_3y",
@@ -2340,7 +2340,7 @@
       "outcome_desc": "Incident acute ischemic stroke hospitalization between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=747,097, median rate=1.28%, median Site+Yr AUC=0.582"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=747,097, median rate=1.28%, median Site+Yr AUC=0.582"
     },
     {
       "task_id": "big6_cv_post_stroke_no_af_to_incident_af_2y",
@@ -2374,7 +2374,7 @@
       "outcome_desc": "Incident atrial fibrillation or atrial flutter diagnosis (inpatient, ED, or outpatient) within 2 years after stroke hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=293,188, median rate=7.98%, median Site+Yr AUC=0.550"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=293,188, median rate=7.98%, median Site+Yr AUC=0.550"
     },
     {
       "task_id": "big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y",
@@ -2408,7 +2408,7 @@
       "outcome_desc": "Recurrent acute pancreatitis requiring an ED visit or inpatient hospital admission occurring between 30 days and 2 years post-discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=184,525, median rate=12.11%, median Site+Yr AUC=0.531"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=184,525, median rate=12.11%, median Site+Yr AUC=0.531"
     },
     {
       "task_id": "big6_idrs_cap_outpt_hosp_30d",
@@ -2442,7 +2442,7 @@
       "outcome_desc": "30-day inpatient hospital admission or inpatient/ED acute respiratory failure (non-mortality claims adaptation of CAP severity progression).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=693,808, median rate=12.26%, median Site+Yr AUC=0.572"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=693,808, median rate=12.26%, median Site+Yr AUC=0.572"
     },
     {
       "task_id": "big6_idrs_hiv_art_mace_5y",
@@ -2476,7 +2476,7 @@
       "outcome_desc": "5-year incident non-fatal major adverse cardiovascular event (MACE): acute myocardial infarction hospitalization, ischemic or hemorrhagic stroke hospitalization, or coronary revascularization (PCI/CABG).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=26,077, median rate=3.83%, median Site+Yr AUC=0.602"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=26,077, median rate=3.83%, median Site+Yr AUC=0.602"
     },
     {
       "task_id": "big6_idrs_sepsis_survivor_readmit_1y",
@@ -2509,7 +2509,7 @@
       "outcome_desc": "Unplanned acute inpatient hospital readmission (all-cause or recurrent sepsis hospitalization) within 1 year (days 1 to 365) after index sepsis discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 5/6 PASS_V3 \u00b7 total events=4,110,240, median rate=44.97%, median Site+Yr AUC=0.545"
+      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=4,110,240, median rate=44.97%, median Site+Yr AUC=0.545"
     },
     {
       "task_id": "big6_idrs_uti_outpt_hosp_30d",
@@ -2543,7 +2543,7 @@
       "outcome_desc": "30-day acute inpatient hospitalization with a primary diagnosis of UTI, acute pyelonephritis, or urosepsis/sepsis.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=2,864,060, median rate=5.24%, median Site+Yr AUC=0.528"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,864,060, median rate=5.24%, median Site+Yr AUC=0.528"
     },
     {
       "task_id": "big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y",
@@ -2577,7 +2577,7 @@
       "outcome_desc": "First non-traumatic lower-extremity amputation procedure (minor toe/transmetatarsal or major below-/above-knee amputation) in inpatient or outpatient procedural claims.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=74,235, median rate=0.26%, median Site+Yr AUC=0.583"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=74,235, median rate=0.26%, median Site+Yr AUC=0.583"
     },
     {
       "task_id": "big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y",
@@ -2611,7 +2611,7 @@
       "outcome_desc": "Severe hypoglycemia requiring an emergency department (ED) visit or inpatient hospital admission within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=127,436, median rate=0.43%, median Site+Yr AUC=0.568"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=127,436, median rate=0.43%, median Site+Yr AUC=0.568"
     },
     {
       "task_id": "big6_surg_htn_adults_to_injurious_fall_1y",
@@ -2645,7 +2645,7 @@
       "outcome_desc": "Injurious fall requiring inpatient hospital admission or emergency department care (fall external-cause code or fall-related fracture/head injury hospitalization) within 1 year (365 days).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=918,689, median rate=1.33%, median Site+Yr AUC=0.594"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=918,689, median rate=1.33%, median Site+Yr AUC=0.594"
     },
     {
       "task_id": "big6_surg_psa_to_mace_3y",
@@ -2679,7 +2679,7 @@
       "outcome_desc": "First major adverse cardiovascular event (3-point MACE: inpatient/ED acute myocardial infarction, ischemic or hemorrhagic stroke, or sudden cardiac death) within 3 years (1,095 days).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=20,669, median rate=2.92%, median Site+Yr AUC=0.591"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=20,669, median rate=2.92%, median Site+Yr AUC=0.591"
     },
     {
       "task_id": "big6_surg_ra_bdmard_to_serious_inf_1y",
@@ -2713,7 +2713,7 @@
       "outcome_desc": "Serious infection requiring inpatient hospitalization (pneumonia, sepsis, bacteremia, osteomyelitis, septic arthritis, pyelonephritis, severe skin/soft-tissue, or opportunistic infection) within 1 year (365 days) of therapy initiation.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=30,104, median rate=6.21%, median Site+Yr AUC=0.552"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=30,104, median rate=6.21%, median Site+Yr AUC=0.552"
     },
     {
       "task_id": "big6_surg_ra_to_ild_3y",
@@ -2746,7 +2746,7 @@
       "outcome_desc": "Incident chronic interstitial lung disease (RA-ILD / pulmonary fibrosis, excluding acute ARDS or drug-induced acute pneumonitis) diagnosed within 3 years (1,095 days).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 5/6 PASS_V3 \u00b7 total events=45,753, median rate=1.42%, median Site+Yr AUC=0.555"
+      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=45,753, median rate=1.42%, median Site+Yr AUC=0.555"
     },
     {
       "task_id": "big6_surg_sentinel_fx_to_imminent_mof_2y",
@@ -2780,7 +2780,7 @@
       "outcome_desc": "Imminent subsequent major osteoporotic fracture (hip, clinical vertebral, proximal humerus, or distal forearm fracture) occurring between 90 days and 2 years (730 days) after the sentinel non-hip fracture.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=5,609,190, median rate=14.71%, median Site+Yr AUC=0.547"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,609,190, median rate=14.71%, median Site+Yr AUC=0.547"
     },
     {
       "task_id": "big6_np_epilepsy_asm_to_dre_2y",
@@ -2814,7 +2814,7 @@
       "outcome_desc": "Drug-resistant epilepsy (DRE) proxy within 2 years: initiation of a >=3rd distinct ASM regimen (with adequate prior trial >=60\u201390 days), newly coded intractable/refractory epilepsy (ICD-10 G40.x1x), or epilepsy surgery / vagus nerve stimulation / responsive neurostimulation procedure (PL #254).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=354,089, median rate=19.74%, median Site+Yr AUC=0.555"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=354,089, median rate=19.74%, median Site+Yr AUC=0.555"
     },
     {
       "task_id": "big6_np_ich_to_late_seizure_2y",
@@ -2848,7 +2848,7 @@
       "outcome_desc": "Late post-ICH unprovoked seizure or new epilepsy diagnosis (ICD-10 G40.x or R56.9 in ED/inpatient or outpatient epilepsy diagnosis + antiseizure medication) occurring >7 days post-ICH through 2 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=90,711, median rate=6.89%, median Site+Yr AUC=0.546"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=90,711, median rate=6.89%, median Site+Yr AUC=0.546"
     },
     {
       "task_id": "big6_np_ischemic_stroke_to_recurrent_stroke_1y",
@@ -2882,7 +2882,7 @@
       "outcome_desc": "Recurrent acute ischemic stroke requiring a new acute inpatient or ED hospitalization (primary diagnosis ICD-10 I63.x) occurring from day 15 through day 365 after index discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=640,848, median rate=11.57%, median Site+Yr AUC=0.537"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=640,848, median rate=11.57%, median Site+Yr AUC=0.537"
     },
     {
       "task_id": "big6_np_mg_to_myasthenic_crisis_1y",
@@ -2916,7 +2916,7 @@
       "outcome_desc": "Myasthenic crisis or severe MG exacerbation hospitalization within 1 year: inpatient admission with myasthenia gravis with acute exacerbation (ICD-10 G70.01), acute respiratory failure/mechanical ventilation (PL #403), or inpatient rescue IVIG or plasmapheresis.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=6,558, median rate=3.53%, median Site+Yr AUC=0.569"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=6,558, median rate=3.53%, median Site+Yr AUC=0.569"
     },
     {
       "task_id": "big6_np_ms_dmt_to_serious_infection_1y",
@@ -2950,7 +2950,7 @@
       "outcome_desc": "Serious infection requiring inpatient hospitalization (bacterial pneumonia, sepsis/bacteremia, pyelonephritis/complicated UTI, cellulitis/abscess, opportunistic or CNS infection; PL #1074) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=8,879, median rate=4.09%, median Site+Yr AUC=0.563"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=8,879, median rate=4.09%, median Site+Yr AUC=0.563"
     },
     {
       "task_id": "big6_onc_crc_resection_to_distant_met_3y",
@@ -2983,7 +2983,7 @@
       "outcome_desc": "Incident distant metastasis following colorectal cancer resection (secondary malignant neoplasm of liver, lung, peritoneum, bone, or brain; PL 854)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 5/6 PASS_V3 \u00b7 total events=57,690, median rate=14.07%, median Site+Yr AUC=0.543"
+      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=57,690, median rate=14.07%, median Site+Yr AUC=0.543"
     },
     {
       "task_id": "big6_onc_glioma_to_vte_1y",
@@ -3017,7 +3017,7 @@
       "outcome_desc": "Incident venous thromboembolism (deep vein thrombosis or pulmonary embolism; PL 1005)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=38,187, median rate=7.64%, median Site+Yr AUC=0.539"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,187, median rate=7.64%, median Site+Yr AUC=0.539"
     },
     {
       "task_id": "big6_np_bipolar_lithium_to_ckd_3y",
@@ -3051,7 +3051,7 @@
       "outcome_desc": "Incident chronic kidney disease (PL #923: >=2 CKD diagnoses or dialysis procedure) or inpatient acute kidney injury / lithium nephrotoxicity hospitalization within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=17,407, median rate=2.78%, median Site+Yr AUC=0.597"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=17,407, median rate=2.78%, median Site+Yr AUC=0.597"
     },
     {
       "task_id": "big6_np_mdd_antidepressant_to_trd_1y",
@@ -3087,7 +3087,7 @@
       "outcome_desc": "Treatment-resistant depression (TRD) proxy within 1 year (PL #1009): initiation of a >=3rd distinct antidepressant regimen, atypical antipsychotic/lithium/esketamine augmentation after first-line antidepressant, electroconvulsive therapy (ECT), or transcranial magnetic stimulation (TMS).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=1,272,489, median rate=6.62%, median Site+Yr AUC=0.542"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,272,489, median rate=6.62%, median Site+Yr AUC=0.542"
     },
     {
       "task_id": "big6_np_mh_outpatient_to_suicide_attempt_90d",
@@ -3121,7 +3121,7 @@
       "outcome_desc": "Non-fatal suicide attempt or intentional self-harm requiring emergency department or inpatient hospital care (ICD-10 X71\u2013X83, T14.91, or intentional self-poisoning T36\u2013T50 with intent=2; PL #123 restricted to ED/inpatient) within 90 days.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=104,648, median rate=0.07%, median Site+Yr AUC=0.570"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=104,648, median rate=0.07%, median Site+Yr AUC=0.570"
     },
     {
       "task_id": "big6_np_psych_discharge_to_readmission_30d",
@@ -3155,7 +3155,7 @@
       "outcome_desc": "Unplanned acute psychiatric inpatient hospital readmission (new acute inpatient admission with primary psychiatric diagnosis, >=1 day after index discharge) within 30 days.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=7,583,835, median rate=18.93%, median Site+Yr AUC=0.525"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=7,583,835, median rate=18.93%, median Site+Yr AUC=0.525"
     },
     {
       "task_id": "big6_np_schizophrenia_to_relapse_hosp_1y",
@@ -3189,7 +3189,7 @@
       "outcome_desc": "Acute psychiatric inpatient hospitalization (or psychiatric emergency crisis admission) with a primary schizophrenia/psychotic relapse diagnosis within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=495,515, median rate=32.05%, median Site+Yr AUC=0.535"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=495,515, median rate=32.05%, median Site+Yr AUC=0.535"
     },
     {
       "task_id": "big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y",
@@ -3223,7 +3223,7 @@
       "outcome_desc": "Incident coded Advanced Chronic Kidney Disease (CKD Stage 4 or Stage 5) or End-Stage Kidney Disease / chronic kidney replacement therapy within 1 year of hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=298,346, median rate=2.86%, median Site+Yr AUC=0.587"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=298,346, median rate=2.86%, median Site+Yr AUC=0.587"
     },
     {
       "task_id": "big6_mrgi_11_ckd_to_hospitalized_aki_1y",
@@ -3257,7 +3257,7 @@
       "outcome_desc": "Hospitalized Acute Kidney Injury (acute-on-chronic AKI in inpatient or ED setting) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=1,312,345, median rate=7.57%, median Site+Yr AUC=0.551"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,312,345, median rate=7.57%, median Site+Yr AUC=0.551"
     },
     {
       "task_id": "big6_mrgi_12_ckd_to_ascvd_mace_3y",
@@ -3291,7 +3291,7 @@
       "outcome_desc": "First Major Adverse Cardiovascular Event \u2014 inpatient or ED hospitalization for acute myocardial infarction or ischemic/hemorrhagic stroke within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=1,119,390, median rate=7.39%, median Site+Yr AUC=0.575"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,119,390, median rate=7.39%, median Site+Yr AUC=0.575"
     },
     {
       "task_id": "big6_idrs_influenza_pneumonia_hosp_30d",
@@ -3325,7 +3325,7 @@
       "outcome_desc": "30-day pneumonia hospitalization or inpatient/ED acute respiratory failure following outpatient seasonal influenza.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=97,324, median rate=0.32%, median Site+Yr AUC=0.589"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=97,324, median rate=0.32%, median Site+Yr AUC=0.589"
     },
     {
       "task_id": "big6_np_aud_to_alcoholic_cirrhosis_3y",
@@ -3359,7 +3359,7 @@
       "outcome_desc": "Incident alcoholic liver cirrhosis (PL #1334; ICD-10 K70.3) or acute alcoholic hepatitis / advanced alcohol-associated liver disease (PL #713; ICD-10 K70.1, K70.4) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=160,843, median rate=1.23%, median Site+Yr AUC=0.578"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=160,843, median rate=1.23%, median Site+Yr AUC=0.578"
     },
     {
       "task_id": "big6_surg_abdom_surg_to_vte_30d",
@@ -3393,7 +3393,7 @@
       "outcome_desc": "Postoperative venous thromboembolism (acute deep vein thrombosis or pulmonary embolism) diagnosed within 30 days after surgery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=94,830, median rate=1.60%, median Site+Yr AUC=0.543"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=94,830, median rate=1.60%, median Site+Yr AUC=0.543"
     },
     {
       "task_id": "big6_surg_asbo_to_recurrent_sbo_2y",
@@ -3427,7 +3427,7 @@
       "outcome_desc": "Recurrent inpatient hospitalization for small-bowel obstruction (with or without operative intervention) occurring between 30 days and 2 years (730 days) after index discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=355,157, median rate=12.37%, median Site+Yr AUC=0.538"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=355,157, median rate=12.37%, median Site+Yr AUC=0.538"
     },
     {
       "task_id": "big6_surg_cabg_to_poaf_30d",
@@ -3461,7 +3461,7 @@
       "outcome_desc": "New-onset postoperative atrial fibrillation or atrial flutter (POAF) diagnosed within 30 days after the cardiac surgery index date.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=25,266, median rate=7.39%, median Site+Yr AUC=0.582"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=25,266, median rate=7.39%, median Site+Yr AUC=0.582"
     },
     {
       "task_id": "big6_surg_cea_to_stroke_30d",
@@ -3492,7 +3492,7 @@
       "outcome_desc": "Perioperative acute ischemic or hemorrhagic stroke requiring inpatient or emergency department care within 30 days after carotid endarterectomy.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 4/6 PASS_V3 \u00b7 total events=3,828, median rate=1.76%, median Site+Yr AUC=0.558"
+      "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=3,828, median rate=1.76%, median Site+Yr AUC=0.558"
     },
     {
       "task_id": "big6_surg_mncs_to_resp_failure_30d",
@@ -3526,7 +3526,7 @@
       "outcome_desc": "Postoperative acute respiratory failure or unplanned postoperative endotracheal intubation / mechanical ventilation within 30 days of surgery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 PASS_V3 \u00b7 total events=72,579, median rate=1.45%, median Site+Yr AUC=0.548"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,579, median rate=1.45%, median Site+Yr AUC=0.548"
     },
     {
       "task_id": "big6_cv_hf_discharge_to_mortality_1y",
@@ -3848,7 +3848,7 @@
       "outcome_desc": "Incident hospitalization or ED admission for acute chest syndrome (ACS; sickle cell crisis with acute chest syndrome ICD-10 D57.01, D57.211, D57.411, D57.431, D57.451, D57.811)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_scd_voc_to_readmission_30d",
@@ -4044,7 +4044,7 @@
       "outcome_desc": "Non-fatal major atherothrombotic event: recurrent acute myocardial infarction hospitalization or acute ischemic stroke hospitalization within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_cv_cabg_discharge_to_readmit_30d",
@@ -4139,7 +4139,7 @@
       "outcome_desc": "Incident major lower-extremity amputation (above-knee or below-knee amputation) within 1 year post-revascularization discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) + TAR 15..365d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) + TAR 15..365d \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_cv_dvt_to_post_thrombotic_syndrome_2y",
@@ -4708,7 +4708,7 @@
       "outcome_desc": "Late post-traumatic epilepsy (unprovoked seizure ED/inpatient encounter or incident epilepsy diagnosis PL #1007) occurring >7 days post-TBI through 2 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_breast_ai_to_fracture_3y",
@@ -4837,7 +4837,7 @@
       "outcome_desc": "Incident primary colorectal cancer (malignant neoplasm of colon, rectosigmoid junction, or rectum; PL 790)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_ici_to_thyroid_dysfunction_1y",
@@ -4898,7 +4898,7 @@
       "outcome_desc": "Severe or life-threatening bleeding hospitalization (inpatient or ED admission for intracranial hemorrhage [PL 74], acute GI bleeding [PL 77], or critical-site internal hemorrhage requiring inpatient admission or blood transfusion)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_myeloma_to_serious_infection_1y",
@@ -5061,7 +5061,7 @@
       "outcome_desc": "Treatment-resistant schizophrenia (TRS) proxy within 2 years: initiation of clozapine therapy (RxNorm clozapine dispensing) OR meeting the claims TRS proxy of >=2 distinct prior adequate non-clozapine antipsychotic trials followed by a 3rd antipsychotic switch/augmentation and psychiatric hospitalization.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_mrgi_13_hemodialysis_to_major_bleeding_3y",
@@ -5190,7 +5190,7 @@
       "outcome_desc": "Injurious fall or fall-related fracture requiring emergency department or inpatient hospital care (PL #931 fall code or PL #990 acute non-pathologic fracture during an ED/inpatient visit) within 180 days.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam) \u2014 pending 6-DB confirmation"
     },
     {
       "task_id": "big6_np_oud_moud_to_overdose_1y",

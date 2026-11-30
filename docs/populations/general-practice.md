@@ -1,6 +1,6 @@
 # General Practice / Primary Care (35 Tasks)
 
-Curated longitudinal primary-care prediction battery validated **`35 / 35` [`PASS_V3`](../methodology.md)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead** and **`52` pre-compiled OHDSI cohorts** (`12` unmodified Stock OHDSI PhenotypeLibrary cohorts + `40` primary-care / lab-rule cohorts).
+Curated longitudinal primary-care prediction battery validated **`35 / 35` [`PASS_V3`](../methodology.md#verdict)** on **IPCI version S** (Dutch General Practice OMOP CDM), with **zero target look-ahead** and **`52` pre-compiled OHDSI cohorts** (`12` unmodified Stock OHDSI PhenotypeLibrary (PL) cohorts + `40` primary-care / lab-rule cohorts).
 
 Tasks are ranked **`#1` to `#35`** by plug-and-play quality so you can start directly at `#1`. Click any task ID to open its full definition and copyable code in the [Task Explorer](../explorer.md).
 
@@ -31,19 +31,19 @@ Tasks are ranked **`#1` to `#35`** by plug-and-play quality so you can start dir
 | Rank | Task ID | Cohorts (`T → O`) | TAR (d) | IPCI Events | Site+Yr AUC | Paper / Why Start Here |
 |:---:|---|---|---:|---:|---:|---|
 | **#1** | [`af_to_mortality_1y`](../explorer.md?task=af_to_mortality_1y) | `405 → 25` | `1..365` | 3,424 | 0.569 | **100% Stock PL** (`#405 → #25`), [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/), lowest confounding (`0.569`). |
-| **#2** | [`dementia_to_mortality_1y`](../explorer.md?task=dementia_to_mortality_1y) | `864 → 25` | `1..365` | 2,483 | 0.572 | **100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean `ER = 0.26`. |
+| **#2** | [`dementia_to_mortality_1y`](../explorer.md?task=dementia_to_mortality_1y) | `864 → 25` | `1..365` | 2,483 | 0.572 | **100% Stock PL** (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/), ultra-clean Early Ratio `0.26`. |
 | **#3** | [`adults_to_incident_af_6m`](../explorer.md?task=adults_to_incident_af_6m) | `1071 → 405` | `1..180` | 3,764 | 0.634 | **100% Stock PL** (`#1071 → #405`), [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/), 6-month screening. |
 | **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 84,479 | 0.624 | [SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) CVD benchmark, highest power (`84,479` events, `0.7%` zero sites). |
 | **#5** | [`hf_to_mortality_1y`](../explorer.md?task=hf_to_mortality_1y) | `94002 → 25` | `1..365` | 7,764 | 0.583 | [MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/), `7,764` events (`17.3%`), broadest coverage (`0.3%` zero sites). |
 
 !!! info "Why do we check Site + Year AUC (`syAUC`) and Early Ratio (`ER`)?"
-    In multi-practice EHR databases, a model can look deceptively accurate simply by learning **which GP practice** recorded a patient or **which calendar year** they entered (e.g., when coding guidelines change or only a subset of practices record a diagnosis). To rule that out, we fit a trivial 5-fold CV baseline using **only care-site ID and index year** (`Site+Yr AUC`). A low score (`< 0.70`, ideally `0.50–0.65`) confirms that practice and calendar-time confounding cannot trivially predict the outcome — forcing clinical models to learn real patient risk. Similarly, **Early Ratio (`< 5.0`)** checks that outcomes are not spiked in Days 1–7 from same-week diagnostic workup. See [Methodology & QA](../methodology.md) for all 7 diagnostic checks.
+    In multi-practice EHR databases, a model can look deceptively accurate simply by learning **which GP practice** recorded a patient or **which calendar year** they entered (e.g., when coding guidelines change or only a subset of practices record a diagnosis). To rule that out, we fit a trivial 5-fold CV baseline using **only care-site ID and index year** ([`Site+Yr AUC`](../methodology.md#m5)). A low score (`< 0.70`, ideally `0.50–0.65`) confirms that practice and calendar-time confounding cannot trivially predict the outcome — forcing clinical models to learn real patient risk. Similarly, [**Early Ratio (`< 5.0`)**](../methodology.md#m3) checks that outcomes are not spiked in the **first 7 days of the Time-at-Risk window** (`risk_window_start` to `risk_window_start + 6`) from baseline diagnostic workup. See [Methodology & QA](../methodology.md) for all 7 diagnostic modules.
 
 ---
 
 ## Complete Ranked General Practice Slate (`#1`–`#35`)
 
-*Metrics key ([Methodology](../methodology.md)): **TAR** = risk window days; **ER** = Days 1–7 early-event ratio (`< 5.0`); **syAUC** = Site + Year 5-fold CV AUROC (`< 0.70`); **Grade** = literature precedent (`A` external / `B` internal).*
+*Metrics key ([Methodology](../methodology.md)): **TAR** = Time-at-Risk window in days; **ER** = first-7-day TAR early-event ratio (`< 5.0` for `risk_window_end >= 31d`); **syAUC** = Site + Year 5-fold CV AUROC (`< 0.70`); [**Grade**](../methodology.md#grades) = literature precedent (`A` external / `B` internal).*
 
 | # | Task ID | Domain | TAR (d) | Grade | Events (Rate) | ER / syAUC | Provenance (`T` / `O`) | Precedent |
 |:---:|---|---|---:|:---:|---:|---:|---|---|
@@ -54,7 +54,7 @@ Tasks are ranked **`#1` to `#35`** by plug-and-play quality so you can start dir
 | **5** | [`hf_to_mortality_1y`](../explorer.md?task=hf_to_mortality_1y) | `cardiovascular` | `1..365` | **A** | 7,764 (17.28%) | 0.80 / 0.583 | Primary-Care JSON / Stock PL #25 | [PMID 23095984](https://pubmed.ncbi.nlm.nih.gov/23095984/) — MAGGIC Heart Failure Risk Score / Seattle Heart Failure Model |
 | **6** | [`older_adults65_to_mortality_1y`](../explorer.md?task=older_adults65_to_mortality_1y) | `msk_geriatric` | `1..365` | **A** | 12,133 (2.95%) | 0.00 / 0.603 | GP-Adapted Circe / Stock PL #25 | [PMID 28931509](https://pubmed.ncbi.nlm.nih.gov/28931509/) — QMortality (Hippisley-Cox & Coupland 2017) / Electronic Frailty Index (eFI, Clegg et al. 2016) |
 | **7** | [`adults50_to_major_osteoporotic_fracture_5y`](../explorer.md?task=adults50_to_major_osteoporotic_fracture_5y) | `msk_geriatric` | `1..1825` | **A** | 29,375 (3.34%) | 0.83 / 0.626 | GP-Adapted Circe / GP-Adapted Circe | [PMID 22619194](https://pubmed.ncbi.nlm.nih.gov/22619194/) — QFracture (Hippisley-Cox & Coupland 2012) / FRAX |
-| **8** | [`pad_to_mace_3y`](../explorer.md?task=pad_to_mace_3y) | `cardiovascular` | `1..1095` | **A** | 4,549 (14.93%) | 1.07 / 0.587 | GP-Adapted Circe / GP-Adapted Circe | [PMID 35165703](https://pubmed.ncbi.nlm.nih.gov/35165703/) — SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE (OHDSI Stream C) |
+| **8** | [`pad_to_mace_3y`](../explorer.md?task=pad_to_mace_3y) | `cardiovascular` | `1..1095` | **A** | 4,549 (14.93%) | 1.07 / 0.587 | GP-Adapted Circe / GP-Adapted Circe | [PMID 35165703](https://pubmed.ncbi.nlm.nih.gov/35165703/) — SMART2 Risk Score / SMART-REACH / Ross EHR PAD-MACE |
 | **9** | [`copd_to_mortality_1y`](../explorer.md?task=copd_to_mortality_1y) | `respiratory` | `1..365` | **A** | 2,739 (5.01%) | 0.42 / 0.581 | Primary-Care JSON / Stock PL #25 | [PMID 30947728](https://pubmed.ncbi.nlm.nih.gov/30947728/) — BARC index (primary care 1y COPD mortality) / ADO index |
 | **10** | [`women40_to_breast_cancer_5y`](../explorer.md?task=women40_to_breast_cancer_5y) | `oncology_redflag` | `1..1825` | **A** | 7,763 (1.21%) | 1.03 / 0.638 | GP-Adapted Circe / Stock PL #991 | [PMID 43052333](https://pubmed.ncbi.nlm.nih.gov/43052333/) — Gail / BCSC / BOADICEA / IBIS (Tyrer-Cuzick) Dutch External Validation & QCancer |
 | **11** | [`incident_t2dm_to_hf_5y`](../explorer.md?task=incident_t2dm_to_hf_5y) | `metabolic_endocrine` | `1..1825` | **A** | 5,101 (4.51%) | 2.01 / 0.632 | Primary-Care JSON / Primary-Care JSON | [PMID 31519694](https://pubmed.ncbi.nlm.nih.gov/31519694/) — WATCH-DM risk score (and TRS-HFDM) |
