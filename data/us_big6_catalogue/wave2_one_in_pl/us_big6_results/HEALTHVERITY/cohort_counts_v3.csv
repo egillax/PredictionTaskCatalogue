@@ -1,0 +1,89 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"HEALTHVERITY","wave2",23,"Inpatient Hospitalization (1Pe, 0Era)",198383766,57226027
+"HEALTHVERITY","wave2",25,"All cause mortality",2456137,2456137
+"HEALTHVERITY","wave2",75,"Ischemic stroke with inpatient admission",22312028,3754664
+"HEALTHVERITY","wave2",77,"Gastrointestinal bleeding with inpatient admission",18189602,3870505
+"HEALTHVERITY","wave2",274,"Cardiac arrest or Pathological Ventricular tachycardia",2594741,2594741
+"HEALTHVERITY","wave2",334,"Asthma",181482598,32894480
+"HEALTHVERITY","wave2",405,"Atrial Fibrillation or Flutter",48347947,7925920
+"HEALTHVERITY","wave2",710,"Cirrhosis of liver or its sequela",1966513,1966513
+"HEALTHVERITY","wave2",768,"Sickle Cell Anemia",856901,856901
+"HEALTHVERITY","wave2",775,"Inflammatory Bowel Disease",2195317,2195317
+"HEALTHVERITY","wave2",790,"Colorectal Cancer",689130,689130
+"HEALTHVERITY","wave2",864,"Earliest event of Dementia",4186883,4186883
+"HEALTHVERITY","wave2",898,"Acute renal failure events",13061626,8527063
+"HEALTHVERITY","wave2",938,"Hospitalization with heart failure events",21491741,7141100
+"HEALTHVERITY","wave2",965,"3-point MACE",9542563,7746620
+"HEALTHVERITY","wave2",990,"Bone Fracture",34560832,25880204
+"HEALTHVERITY","wave2",999,"Lower extremity amputation",678816,474973
+"HEALTHVERITY","wave2",1005,"Venous thromboembolism",7165723,5212608
+"HEALTHVERITY","wave2",1007,"Earliest event of Epilepsy",4681243,4681243
+"HEALTHVERITY","wave2",1074,"Serious Infection",30452114,21957678
+"HEALTHVERITY","wave2",1088,"Deep Vein Thrombosis (DVT)",4328327,3640564
+"HEALTHVERITY","wave2",1105,"Clostridium difficile - first episode",973015,973015
+"HEALTHVERITY","wave2",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",1648844,1648844
+"HEALTHVERITY","wave2",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",18383417,15254973
+"HEALTHVERITY","wave2",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",21611329,21611329
+"HEALTHVERITY","wave2",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",2633358,1845578
+"HEALTHVERITY","wave2",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",16021225,11872751
+"HEALTHVERITY","wave2",93001,"[Wave2] AMI inpatient discharge alive (from PL#71)",6398660,3325632
+"HEALTHVERITY","wave2",93002,"[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA)",10176026,6603156
+"HEALTHVERITY","wave2",93003,"[Wave2] Outpatient Carotid Artery Stenosis age >= 40",3981438,3981438
+"HEALTHVERITY","wave2",93004,"[Wave2] Post-thrombotic syndrome or chronic venous insufficiency",4768095,4768095
+"HEALTHVERITY","wave2",93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)",5418236,5418236
+"HEALTHVERITY","wave2",93006,"[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS)",8937789,8937789
+"HEALTHVERITY","wave2",93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)",6691058,5577892
+"HEALTHVERITY","wave2",93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD",4430767,3037870
+"HEALTHVERITY","wave2",93009,"[Wave2] CABG inpatient discharge alive (from PL#1299)",470507,350295
+"HEALTHVERITY","wave2",93010,"[Wave2] PAD/CLTI Lower-Extremity Revascularization",439801,439801
+"HEALTHVERITY","wave2",93011,"[Wave2] Incident MASLD / NAFLD age >= 18",10827587,10827587
+"HEALTHVERITY","wave2",93012,"[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA)",2135415,956533
+"HEALTHVERITY","wave2",93013,"[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth)",58102435,58102435
+"HEALTHVERITY","wave2",93014,"[Wave2] New Outpatient PPI User age >= 18",27415435,27415435
+"HEALTHVERITY","wave2",93015,"[Wave2] New Second-Generation Antipsychotic User age >= 18",8289912,8289912
+"HEALTHVERITY","wave2",93016,"[Wave2] New Oral ACE Inhibitor User age >= 18",16670583,16670583
+"HEALTHVERITY","wave2",93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)",2398643,2171494
+"HEALTHVERITY","wave2",93018,"[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR",2701325,2701325
+"HEALTHVERITY","wave2",93019,"[Wave2] Incident Prediabetes age >= 18",19879679,19879679
+"HEALTHVERITY","wave2",93020,"[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18",699341,699341
+"HEALTHVERITY","wave2",93021,"[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18",1164322,1164322
+"HEALTHVERITY","wave2",93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)",1528799,816483
+"HEALTHVERITY","wave2",93023,"[Wave2] First Unprovoked Seizure age >= 18",4829732,4829732
+"HEALTHVERITY","wave2",93024,"[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18",2457666,2457666
+"HEALTHVERITY","wave2",93025,"[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991)",629667,629667
+"HEALTHVERITY","wave2",93026,"[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40",4363668,4363668
+"HEALTHVERITY","wave2",93027,"[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991)",132312,132312
+"HEALTHVERITY","wave2",93028,"[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy",63615,63615
+"HEALTHVERITY","wave2",93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)",1326635,1024207
+"HEALTHVERITY","wave2",93030,"[Wave2] New ADT User nested in Prostate Cancer (PL#1030)",345298,345298
+"HEALTHVERITY","wave2",93031,"[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791)",78092,78092
+"HEALTHVERITY","wave2",93032,"[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy",469563,469563
+"HEALTHVERITY","wave2",93033,"[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290)",17871839,17871839
+"HEALTHVERITY","wave2",93034,"[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739)",1353093,1353093
+"HEALTHVERITY","wave2",93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)",5535872,3870505
+"HEALTHVERITY","wave2",93036,"[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18",1344347,1344347
+"HEALTHVERITY","wave2",93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)",864701,680029
+"HEALTHVERITY","wave2",93038,"[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571)",383988,383988
+"HEALTHVERITY","wave2",93039,"[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy)",71989,71989
+"HEALTHVERITY","wave2",93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)",7294992,7294992
+"HEALTHVERITY","wave2",93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)",22675731,7171468
+"HEALTHVERITY","wave2",93042,"[Wave2] Incident Obstructive Sleep Apnea age >= 18",13058065,13058065
+"HEALTHVERITY","wave2",93043,"[Wave2] New Systemic Benzodiazepine User age >= 18",35321954,35321954
+"HEALTHVERITY","wave2",93044,"[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18",1228476,1228476
+"HEALTHVERITY","wave2",93045,"[Wave2] Ventral or Incisional Hernia Repair age >= 18",1604661,1604661
+"HEALTHVERITY","wave2",93046,"[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50)",1667856,1470847
+"HEALTHVERITY","wave2",93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)",20795424,11981079
+"HEALTHVERITY","wave2",93048,"[Wave2] Acute Chest Syndrome IP/ED (14d ERA)",77717,29185
+"HEALTHVERITY","wave2",93049,"[Wave2] Sickle Cell VOC Inpatient Discharge Alive",544218,60920
+"HEALTHVERITY","wave2",93050,"[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3",3660681,3660681
+"HEALTHVERITY","wave2",93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)",5444867,5444867
+"HEALTHVERITY","wave2",93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)",30082373,11671547
+"HEALTHVERITY","wave2",93053,"[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134)",6053588,6053588
+"HEALTHVERITY","wave2",93054,"[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine)",13380444,13380444
+"HEALTHVERITY","wave2",93055,"[Wave2] Bariatric Surgery Inpatient Discharge Alive",700563,635531
+"HEALTHVERITY","wave2",93056,"[Wave2] Parkinson's Disease age >= 65",435315,435315
+"HEALTHVERITY","wave2",93057,"[Wave2] Mild Cognitive Impairment age >= 65",1219457,1219457
+"HEALTHVERITY","wave2",93058,"[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979)",30019175,6680274
+"HEALTHVERITY","wave2",93059,"[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090)",2310463,1620830
+"HEALTHVERITY","wave2",93060,"[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18",113936,113936
+"HEALTHVERITY","wave2",93061,"[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18",2508306,2508306

@@ -24,7 +24,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 
     ---
 
-    Multi-domain longitudinal tasks across commercial, Medicaid, Medicare claims and integrated EHRs. **44/44** Wave 1 verified across 6 US databases + **53** Wave 2 causal tasks.
+    Multi-domain longitudinal tasks across commercial, Medicaid, Medicare claims and integrated EHRs. **44/44** Wave 1 verified + **53** Wave 2 screened across 6 US databases (**45/53** passing 100% of eligible DBs on Pass 1).
 
     [:octicons-arrow-right-24: Browse Claims & EHR](populations/claims-and-ehr.md)
 

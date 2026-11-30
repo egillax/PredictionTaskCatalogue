@@ -1,0 +1,89 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"CCAE","wave2",23,"Inpatient Hospitalization (1Pe, 0Era)",58882976,27293817
+"CCAE","wave2",25,"All cause mortality",0,0
+"CCAE","wave2",75,"Ischemic stroke with inpatient admission",1109401,592461
+"CCAE","wave2",77,"Gastrointestinal bleeding with inpatient admission",1166103,788067
+"CCAE","wave2",274,"Cardiac arrest or Pathological Ventricular tachycardia",503495,503495
+"CCAE","wave2",334,"Asthma",55527974,15126738
+"CCAE","wave2",405,"Atrial Fibrillation or Flutter",6031582,1541731
+"CCAE","wave2",710,"Cirrhosis of liver or its sequela",362299,362299
+"CCAE","wave2",768,"Sickle Cell Anemia",219765,219765
+"CCAE","wave2",775,"Inflammatory Bowel Disease",1114392,1114392
+"CCAE","wave2",790,"Colorectal Cancer",192986,192986
+"CCAE","wave2",864,"Earliest event of Dementia",212745,212745
+"CCAE","wave2",898,"Acute renal failure events",1346424,1081992
+"CCAE","wave2",938,"Hospitalization with heart failure events",1871151,1027612
+"CCAE","wave2",965,"3-point MACE",1588093,1448913
+"CCAE","wave2",990,"Bone Fracture",12919619,10554425
+"CCAE","wave2",999,"Lower extremity amputation",114322,85558
+"CCAE","wave2",1005,"Venous thromboembolism",2020566,1598791
+"CCAE","wave2",1007,"Earliest event of Epilepsy",1265598,1265598
+"CCAE","wave2",1074,"Serious Infection",6775415,5820225
+"CCAE","wave2",1088,"Deep Vein Thrombosis (DVT)",1107935,974080
+"CCAE","wave2",1105,"Clostridium difficile - first episode",223197,223197
+"CCAE","wave2",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",352513,352513
+"CCAE","wave2",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",2664535,2526643
+"CCAE","wave2",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",10372545,10372545
+"CCAE","wave2",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",388466,337874
+"CCAE","wave2",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",6338576,5269564
+"CCAE","wave2",93001,"[Wave2] AMI inpatient discharge alive (from PL#71)",929889,633538
+"CCAE","wave2",93002,"[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA)",1569313,1204660
+"CCAE","wave2",93003,"[Wave2] Outpatient Carotid Artery Stenosis age >= 40",991257,991257
+"CCAE","wave2",93004,"[Wave2] Post-thrombotic syndrome or chronic venous insufficiency",1295589,1295589
+"CCAE","wave2",93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)",1429775,1429775
+"CCAE","wave2",93006,"[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS)",2094927,2094927
+"CCAE","wave2",93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)",1609753,1479052
+"CCAE","wave2",93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD",596990,487341
+"CCAE","wave2",93009,"[Wave2] CABG inpatient discharge alive (from PL#1299)",64343,57695
+"CCAE","wave2",93010,"[Wave2] PAD/CLTI Lower-Extremity Revascularization",52790,52790
+"CCAE","wave2",93011,"[Wave2] Incident MASLD / NAFLD age >= 18",1974816,1974816
+"CCAE","wave2",93012,"[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA)",672138,350956
+"CCAE","wave2",93013,"[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth)",36389411,36389411
+"CCAE","wave2",93014,"[Wave2] New Outpatient PPI User age >= 18",14903438,14903438
+"CCAE","wave2",93015,"[Wave2] New Second-Generation Antipsychotic User age >= 18",2649211,2649211
+"CCAE","wave2",93016,"[Wave2] New Oral ACE Inhibitor User age >= 18",12216141,12216141
+"CCAE","wave2",93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)",803087,749379
+"CCAE","wave2",93018,"[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR",522598,522598
+"CCAE","wave2",93019,"[Wave2] Incident Prediabetes age >= 18",4916807,4916807
+"CCAE","wave2",93020,"[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18",338201,338201
+"CCAE","wave2",93021,"[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18",623477,623477
+"CCAE","wave2",93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)",271524,186977
+"CCAE","wave2",93023,"[Wave2] First Unprovoked Seizure age >= 18",1586839,1586839
+"CCAE","wave2",93024,"[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18",684625,684625
+"CCAE","wave2",93025,"[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991)",254555,254555
+"CCAE","wave2",93026,"[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40",2187925,2187925
+"CCAE","wave2",93027,"[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991)",59574,59574
+"CCAE","wave2",93028,"[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy",12587,12587
+"CCAE","wave2",93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)",248199,196750
+"CCAE","wave2",93030,"[Wave2] New ADT User nested in Prostate Cancer (PL#1030)",61409,61409
+"CCAE","wave2",93031,"[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791)",23844,23844
+"CCAE","wave2",93032,"[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy",51925,51925
+"CCAE","wave2",93033,"[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290)",10642625,10642625
+"CCAE","wave2",93034,"[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739)",334127,334127
+"CCAE","wave2",93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)",944076,788067
+"CCAE","wave2",93036,"[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18",697632,697632
+"CCAE","wave2",93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)",132422,114910
+"CCAE","wave2",93038,"[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571)",45090,45090
+"CCAE","wave2",93039,"[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy)",14531,14531
+"CCAE","wave2",93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)",2087067,2087067
+"CCAE","wave2",93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)",2003633,1104017
+"CCAE","wave2",93042,"[Wave2] Incident Obstructive Sleep Apnea age >= 18",5892359,5892359
+"CCAE","wave2",93043,"[Wave2] New Systemic Benzodiazepine User age >= 18",21581361,21581361
+"CCAE","wave2",93044,"[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18",212542,212542
+"CCAE","wave2",93045,"[Wave2] Ventral or Incisional Hernia Repair age >= 18",779204,779204
+"CCAE","wave2",93046,"[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50)",267546,247612
+"CCAE","wave2",93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)",3749173,2991200
+"CCAE","wave2",93048,"[Wave2] Acute Chest Syndrome IP/ED (14d ERA)",9733,6151
+"CCAE","wave2",93049,"[Wave2] Sickle Cell VOC Inpatient Discharge Alive",79188,17582
+"CCAE","wave2",93050,"[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3",2527189,2527189
+"CCAE","wave2",93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)",2744384,2744384
+"CCAE","wave2",93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)",5681419,3500102
+"CCAE","wave2",93053,"[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134)",3513208,3513208
+"CCAE","wave2",93054,"[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine)",3413649,3413649
+"CCAE","wave2",93055,"[Wave2] Bariatric Surgery Inpatient Discharge Alive",339179,316447
+"CCAE","wave2",93056,"[Wave2] Parkinson's Disease age >= 65",5945,5945
+"CCAE","wave2",93057,"[Wave2] Mild Cognitive Impairment age >= 65",3939,3939
+"CCAE","wave2",93058,"[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979)",1965525,935725
+"CCAE","wave2",93059,"[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090)",478363,360063
+"CCAE","wave2",93060,"[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18",46538,46538
+"CCAE","wave2",93061,"[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18",851419,851419

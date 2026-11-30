@@ -83,7 +83,9 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertTrue(all(t.risk_window_end <= 30 for t in short_icu))
 
         ccae_val = ptc.get_tasks("claims", validated_on="CCAE")
-        self.assertGreaterEqual(len(ccae_val), 35)
+        self.assertGreaterEqual(len(ccae_val), 75)
+        w2_optum = ptc.get_tasks(wave="wave2", validated_on="OPTUM_CLAIMS")
+        self.assertGreaterEqual(len(w2_optum), 45)
 
         # REPL-friendly concise repr on CohortDef & TaskSpec (no 50KB JSON dump!)
         tc, _ = ptc.get_task_cohorts("af_to_mortality_1y")

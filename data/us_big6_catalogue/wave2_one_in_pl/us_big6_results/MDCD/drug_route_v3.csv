@@ -1,0 +1,132 @@
+"task_id","role","cohort_id","concept_id","clinical_drug_form","n_persons","pct_of_sample"
+"big6_idrs_acei_angioedema_1y","target",93016,40000499,"lisinopril Oral Tablet",18181,72.72
+"big6_idrs_acei_angioedema_1y","target",93016,40044817,"hydrochlorothiazide / lisinopril Oral Tablet",4608,18.43
+"big6_idrs_acei_angioedema_1y","target",93016,40042337,"enalapril Oral Tablet",641,2.56
+"big6_idrs_acei_angioedema_1y","target",93016,40008942,"amlodipine / benazepril Oral Capsule",559,2.24
+"big6_idrs_acei_angioedema_1y","target",93016,40096446,"benazepril Oral Tablet",435,1.74
+"big6_idrs_acei_angioedema_1y","target",93016,40083794,"ramipril Oral Capsule",168,0.67
+"big6_idrs_acei_angioedema_1y","target",93016,40096153,"benazepril / hydrochlorothiazide Oral Tablet",147,0.59
+"big6_idrs_acei_angioedema_1y","target",93016,40098150,"quinapril Oral Tablet",77,0.31
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40054158,"ibuprofen Oral Tablet",12520,50.08
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40064724,"naproxen Oral Tablet",4769,19.08
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40048828,"ketorolac Injectable Solution",3310,13.24
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,46287318,"ketorolac Injection",1233,4.93
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40055251,"meloxicam Oral Tablet",1219,4.88
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40032109,"diclofenac Delayed Release Oral Tablet",690,2.76
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40048836,"ketorolac Oral Tablet",461,1.84
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40092942,"celecoxib Oral Capsule",173,0.69
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40054158,"ibuprofen Oral Tablet",12520,50.08
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40064724,"naproxen Oral Tablet",4769,19.08
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40048828,"ketorolac Injectable Solution",3310,13.24
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,46287318,"ketorolac Injection",1233,4.93
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40055251,"meloxicam Oral Tablet",1219,4.88
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40032109,"diclofenac Delayed Release Oral Tablet",690,2.76
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40048836,"ketorolac Oral Tablet",461,1.84
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40092942,"celecoxib Oral Capsule",173,0.69
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1356108,"albuterol Inhalation Solution",1917,38.34
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,40142703,"albuterol Metered Dose Inhaler",915,18.3
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1356140,"budesonide Inhalation Suspension",425,8.5
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,40144037,"fluticasone Metered Dose Inhaler",195,3.9
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1356213,"ipratropium Inhalation Solution",46,0.92
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,40142784,"beclomethasone Metered Dose Inhaler",17,0.34
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1356123,"albuterol / ipratropium Inhalation Solution",12,0.24
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,40143326,"mometasone Dry Powder Inhaler",-5,NA
+"big6_idrs_ppi_cdi_180d","target",93014,40069718,"omeprazole Delayed Release Oral Capsule",13420,53.68
+"big6_idrs_ppi_cdi_180d","target",93014,40098064,"pantoprazole Delayed Release Oral Tablet",5331,21.32
+"big6_idrs_ppi_cdi_180d","target",93014,40069721,"omeprazole Delayed Release Oral Tablet",2393,9.57
+"big6_idrs_ppi_cdi_180d","target",93014,35604331,"pantoprazole Injection",2017,8.07
+"big6_idrs_ppi_cdi_180d","target",93014,36886582,"pantoprazole Injectable Solution",1931,7.72
+"big6_idrs_ppi_cdi_180d","target",93014,40128068,"esomeprazole Delayed Release Oral Capsule",867,3.47
+"big6_idrs_ppi_cdi_180d","target",93014,40058168,"lansoprazole Delayed Release Oral Capsule",863,3.45
+"big6_idrs_ppi_cdi_180d","target",93014,40009472,"amoxicillin Oral Capsule",230,0.92
+"big6_idrs_sga_vte_1y","target",93015,40098114,"quetiapine Oral Tablet",7872,31.49
+"big6_idrs_sga_vte_1y","target",93015,40094887,"aripiprazole Oral Tablet",6216,24.86
+"big6_idrs_sga_vte_1y","target",93015,40080296,"risperidone Oral Tablet",4474,17.9
+"big6_idrs_sga_vte_1y","target",93015,40101922,"olanzapine Oral Tablet",2068,8.27
+"big6_idrs_sga_vte_1y","target",93015,40101535,"ziprasidone Oral Capsule",923,3.69
+"big6_idrs_sga_vte_1y","target",93015,40230762,"lurasidone Oral Tablet",815,3.26
+"big6_idrs_sga_vte_1y","target",93015,40140902,"quetiapine Extended Release Oral Tablet",709,2.84
+"big6_idrs_sga_vte_1y","target",93015,35604629,"ziprasidone Injection",426,1.7
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40064205,"midazolam Injectable Solution",7479,29.92
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40006093,"alprazolam Oral Tablet",3554,14.22
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40035924,"diazepam Oral Tablet",3013,12.05
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40000862,"lorazepam Oral Tablet",3011,12.04
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40026128,"clonazepam Oral Tablet",2296,9.18
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,46287617,"midazolam Injection",1771,7.08
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40000858,"lorazepam Injectable Solution",1659,6.64
+"big6_np_bzd_new_user_to_injurious_fall_180d","target",93043,40085319,"temazepam Oral Capsule",759,3.04
+"big6_np_oud_moud_to_overdose_1y","target",93044,37498350,"buprenorphine / naloxone Sublingual Film",9214,36.86
+"big6_np_oud_moud_to_overdose_1y","target",93044,40015149,"buprenorphine / naloxone Sublingual Tablet",4812,19.25
+"big6_np_oud_moud_to_overdose_1y","target",93044,40063517,"naltrexone Oral Tablet",3370,13.48
+"big6_np_oud_moud_to_overdose_1y","target",93044,40064071,"methadone Oral Tablet",2529,10.12
+"big6_np_oud_moud_to_overdose_1y","target",93044,40221142,"buprenorphine Transdermal System",2095,8.38
+"big6_np_oud_moud_to_overdose_1y","target",93044,40015181,"buprenorphine Sublingual Tablet",1852,7.41
+"big6_np_oud_moud_to_overdose_1y","target",93044,35605493,"naltrexone Injection",611,2.44
+"big6_np_oud_moud_to_overdose_1y","target",93044,40166388,"morphine / naltrexone Extended Release Oral Capsule",311,1.24
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40080296,"risperidone Oral Tablet",5638,22.55
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40098114,"quetiapine Oral Tablet",4308,17.23
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40094887,"aripiprazole Oral Tablet",3034,12.14
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40101922,"olanzapine Oral Tablet",2908,11.63
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,35603237,"haloperidol Injection",1816,7.26
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40046616,"haloperidol Oral Tablet",1478,5.91
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40101535,"ziprasidone Oral Capsule",1045,4.18
+"big6_np_schizophrenia_to_clozapine_trs_2y","target",93038,40165674,"paliperidone Prefilled Syringe",745,2.98
+"big6_np_schizophrenia_to_clozapine_trs_2y","outcome",93039,40027334,"clozapine Oral Tablet",175,98.31
+"big6_np_schizophrenia_to_clozapine_trs_2y","outcome",93039,40027332,"clozapine Disintegrating Oral Tablet",-5,NA
+"big6_onc_breast_ai_to_fracture_3y","target",93025,40094444,"anastrozole Oral Tablet",7686,62.34
+"big6_onc_breast_ai_to_fracture_3y","target",93025,40058597,"letrozole Oral Tablet",3828,31.05
+"big6_onc_breast_ai_to_fracture_3y","target",93025,40054617,"exemestane Oral Tablet",819,6.64
+"big6_onc_breast_ai_to_fracture_3y","target",93025,1592921,"ribociclib Oral Tablet",11,0.09
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,1594431,"trastuzumab Injection",1820,63.08
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,46276273,"pertuzumab Injection",1443,50.02
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,40099452,"trastuzumab Injectable Solution",898,31.13
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,1146566,"hyaluronidase / pertuzumab / trastuzumab Injection",94,3.26
+"big6_onc_breast_trastuzumab_to_hf_1y","target",93027,1366686,"hyaluronidase / trastuzumab Injection",12,0.42
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40022178,"carboplatin Injectable Solution",5000,20
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40068931,"paclitaxel Injectable Solution",3174,12.7
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40029100,"cisplatin Injectable Solution",2951,11.8
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,35606511,"cyclophosphamide Injection",2747,10.99
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40032338,"doxorubicin Injectable Solution",2440,9.76
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40057906,"docetaxel Injectable Solution",2236,8.94
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,42628972,"fluorouracil Injection",1806,7.22
+"big6_onc_cancer_systemic_to_mortality_180d","target",93061,40041386,"etoposide Injectable Solution",1425,5.7
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,46275076,"rituximab Injection",924,85.87
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,1592861,"vincristine Injection",682,63.38
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,35606511,"cyclophosphamide Injection",676,62.83
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,40032338,"doxorubicin Injectable Solution",661,61.43
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,42629343,"doxorubicin Injection",34,3.16
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,40028476,"cyclophosphamide Injectable Solution",29,2.7
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,1593151,"hyaluronidase / rituximab Injection",19,1.77
+"big6_onc_dlbcl_rchop_to_fn_180d","target",93028,43560512,"cyclophosphamide Oral Capsule",-5,NA
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,46276408,"pembrolizumab Injection",4351,49.02
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,46276082,"nivolumab Injection",2350,26.48
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,42629081,"atezolizumab Injection",995,11.21
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,1594037,"durvalumab Injection",953,10.74
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,46275954,"ipilimumab Injection",553,6.23
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,35200786,"cemiplimab Injection",88,0.99
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,1593276,"avelumab Injection",33,0.37
+"big6_onc_ici_to_thyroid_dysfunction_1y","target",93032,741854,"tremelimumab Injection",31,0.35
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,40220991,"bortezomib Injection",613,55.13
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,44043163,"bortezomib Injectable Solution",612,55.04
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,40129549,"lenalidomide Oral Capsule",419,37.68
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,1146177,"daratumumab / hyaluronidase Injection",87,7.82
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,40088185,"thalidomide Oral Capsule",26,2.34
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,40221275,"carfilzomib Injection",25,2.25
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,35605746,"daratumumab Injection",21,1.89
+"big6_onc_myeloma_to_serious_infection_1y","target",93031,40066101,"melphalan Oral Tablet",15,1.35
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,1525346,"leuprolide Injection",2484,68.75
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,40141913,"leuprolide Prefilled Syringe",464,12.84
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,1718074,"degarelix Injection",353,9.77
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,40047620,"goserelin Drug Implant",120,3.32
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,1593019,"triptorelin Injection",103,2.85
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,739475,"relugolix Oral Tablet",86,2.38
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,44120601,"degarelix Injectable Solution",31,0.86
+"big6_onc_prostate_adt_to_fracture_3y","target",93030,40128014,"histrelin Drug Implant",6,0.17
+"big6_onc_prostate_adt_to_mace_3y","target",93030,1525346,"leuprolide Injection",2192,69.17
+"big6_onc_prostate_adt_to_mace_3y","target",93030,40141913,"leuprolide Prefilled Syringe",393,12.4
+"big6_onc_prostate_adt_to_mace_3y","target",93030,1718074,"degarelix Injection",315,9.94
+"big6_onc_prostate_adt_to_mace_3y","target",93030,40047620,"goserelin Drug Implant",110,3.47
+"big6_onc_prostate_adt_to_mace_3y","target",93030,1593019,"triptorelin Injection",87,2.75
+"big6_onc_prostate_adt_to_mace_3y","target",93030,739475,"relugolix Oral Tablet",69,2.18
+"big6_onc_prostate_adt_to_mace_3y","target",93030,44120601,"degarelix Injectable Solution",25,0.79
+"big6_onc_prostate_adt_to_mace_3y","target",93030,40128014,"histrelin Drug Implant",5,0.16

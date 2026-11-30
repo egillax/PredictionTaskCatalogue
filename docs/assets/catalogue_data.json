@@ -3537,6 +3537,9 @@
         "general_practice"
       ],
       "validated_databases": [
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY",
         "IPCI_vS"
       ],
       "domain": "cardiovascular",
@@ -3556,7 +3559,7 @@
       "outcome_desc": "All-cause mortality within 1 year following hospital discharge alive.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "IPCI version S sanity check: PASS_V3 (events=939); queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=879,311, median rate=7.35%, median Site+Yr AUC=0.582"
     },
     {
       "task_id": "big6_cv_pe_acute_to_mortality_30d",
@@ -3565,7 +3568,11 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 0,
       "risk_window_end": 30,
@@ -3583,7 +3590,7 @@
       "outcome_desc": "All-cause mortality within 30 days of index acute pulmonary embolism presentation.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=63,688, median rate=2.38%, median Site+Yr AUC=0.611"
     },
     {
       "task_id": "big6_onc_aml_to_mortality_1y",
@@ -3594,6 +3601,9 @@
         "general_practice"
       ],
       "validated_databases": [
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY",
         "IPCI_vS"
       ],
       "domain": "oncology_hematology",
@@ -3613,7 +3623,7 @@
       "outcome_desc": "All-cause mortality within 1 year of AML diagnosis",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "IPCI version S sanity check: PASS_V3 (events=262); queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=25,955, median rate=12.00%, median Site+Yr AUC=0.604"
     },
     {
       "task_id": "big6_onc_cancer_systemic_to_mortality_180d",
@@ -3624,6 +3634,9 @@
         "general_practice"
       ],
       "validated_databases": [
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY",
         "IPCI_vS"
       ],
       "domain": "oncology_hematology",
@@ -3643,7 +3656,7 @@
       "outcome_desc": "All-cause mortality within 180 days of systemic antineoplastic therapy initiation",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "IPCI version S sanity check: PASS_V3 (events=689); queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 3/3 eligible PASS_V3 \u00b7 total events=142,293, median rate=3.27%, median Site+Yr AUC=0.559"
     },
     {
       "task_id": "big6_np_mci_to_dementia_3y",
@@ -3652,7 +3665,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -3670,7 +3689,7 @@
       "outcome_desc": "Incident Alzheimer's disease or all-cause dementia diagnosis (confirmed by a second cognitive/dementia code or initiation of cholinesterase inhibitor/memantine) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=353,633, median rate=24.49%, median Site+Yr AUC=0.600"
     },
     {
       "task_id": "big6_np_pd_to_dementia_3y",
@@ -3679,7 +3698,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -3697,7 +3722,7 @@
       "outcome_desc": "Incident Parkinson's disease dementia or all-cause dementia diagnosis (or initiation of rivastigmine, donepezil, galantamine, or memantine) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=124,951, median rate=18.42%, median Site+Yr AUC=0.584"
     },
     {
       "task_id": "big6_np_pd_to_hip_fracture_2y",
@@ -3706,7 +3731,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 15,
       "risk_window_end": 730,
@@ -3724,7 +3755,7 @@
       "outcome_desc": "Acute hip/proximal femur fracture or major osteoporotic fracture (hip, clinical vertebral, proximal humerus, distal forearm) requiring emergency department or inpatient hospital care within 2 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=127,231, median rate=13.95%, median Site+Yr AUC=0.542"
     },
     {
       "task_id": "big6_mrgi_06_gdm_to_postpartum_t2dm_3y",
@@ -3733,7 +3764,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 43,
       "risk_window_end": 1095,
@@ -3751,7 +3788,7 @@
       "outcome_desc": "Incident postpartum Type 2 Diabetes Mellitus occurring between 43 days and 3 years after delivery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=64,169, median rate=4.78%, median Site+Yr AUC=0.576"
     },
     {
       "task_id": "big6_idrs_delivery_smm_42d",
@@ -3760,7 +3797,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 0,
       "risk_window_end": 42,
@@ -3778,7 +3821,7 @@
       "outcome_desc": "Severe maternal morbidity (SMM) during the delivery hospitalization through 42 days postpartum, defined by the CDC 21-indicator administrative claims algorithm (e.g., eclampsia, DIC, hysterectomy, transfusion, sepsis, acute renal failure, ARDS, pulmonary edema, stroke, cardiac arrest).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=581,627, median rate=4.04%, median Site+Yr AUC=0.582"
     },
     {
       "task_id": "big6_onc_scd_to_acute_chest_syndrome_1y",
@@ -3805,7 +3848,7 @@
       "outcome_desc": "Incident hospitalization or ED admission for acute chest syndrome (ACS; sickle cell crisis with acute chest syndrome ICD-10 D57.01, D57.211, D57.411, D57.431, D57.451, D57.811)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: True SCD target + ICD-10 (>=2016) cohort refinement queued"
     },
     {
       "task_id": "big6_onc_scd_voc_to_readmission_30d",
@@ -3814,7 +3857,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -3832,7 +3882,7 @@
       "outcome_desc": "Unplanned all-cause or vaso-occlusive crisis acute inpatient hospital readmission within 30 days of index discharge (PL 23)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=11,322, median rate=18.48%, median Site+Yr AUC=0.547"
     },
     {
       "task_id": "big6_idrs_peds_asthma_severe_exac_1y",
@@ -3841,7 +3891,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -3859,7 +3915,7 @@
       "outcome_desc": "1-year severe asthma exacerbation requiring an emergency department visit or acute inpatient hospitalization with primary diagnosis of asthma.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=458,378, median rate=4.33%, median Site+Yr AUC=0.589"
     },
     {
       "task_id": "big6_idrs_peds_wheeze_eczema_asthma_5y",
@@ -3870,6 +3926,11 @@
         "general_practice"
       ],
       "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY",
         "IPCI_vS"
       ],
       "domain": "infectious_respiratory_ob",
@@ -3889,7 +3950,7 @@
       "outcome_desc": "5-year incident physician-diagnosed childhood asthma (by school age, >=2 outpatient asthma diagnoses, >=1 ED/inpatient asthma diagnosis, or asthma diagnosis plus controller dispensing).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "IPCI version S sanity check: PASS_V3 (events=962); queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=504,022, median rate=18.85%, median Site+Yr AUC=0.582"
     },
     {
       "task_id": "big6_np_adhd_youth_to_sud_3y",
@@ -3898,7 +3959,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -3916,7 +3983,7 @@
       "outcome_desc": "Incident substance use disorder (alcohol, cannabis, opioid, stimulant, or sedative-hypnotic use disorder diagnosis \u2014 >=2 outpatient codes or >=1 ED/inpatient substance-related encounter) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=268,605, median rate=3.45%, median Site+Yr AUC=0.585"
     },
     {
       "task_id": "big6_surg_bariatric_to_readmit_30d",
@@ -3925,7 +3992,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "surgery_ortho_msk",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -3943,7 +4017,7 @@
       "outcome_desc": "All-cause unplanned acute inpatient hospital readmission within 30 days after discharge from the index bariatric surgery hospitalization.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=72,995, median rate=8.30%, median Site+Yr AUC=0.568"
     },
     {
       "task_id": "big6_cv_ami_discharge_to_recurrent_mi_stroke_3y",
@@ -3952,7 +4026,10 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "MDCD",
+        "MDCR"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 15,
       "risk_window_end": 1095,
@@ -3970,7 +4047,7 @@
       "outcome_desc": "Non-fatal major atherothrombotic event: recurrent acute myocardial infarction hospitalization or acute ischemic stroke hospitalization within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR 30..1095d refinement queued (early carry-over billing)"
     },
     {
       "task_id": "big6_cv_cabg_discharge_to_readmit_30d",
@@ -3979,7 +4056,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -3997,7 +4081,7 @@
       "outcome_desc": "All-cause unplanned acute inpatient hospital readmission within 30 days of CABG hospital discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=174,933, median rate=23.73%, median Site+Yr AUC=0.535"
     },
     {
       "task_id": "big6_cv_carotid_stenosis_to_ischemic_stroke_3y",
@@ -4006,7 +4090,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -4024,7 +4115,7 @@
       "outcome_desc": "Incident acute ischemic stroke hospitalization between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=250,548, median rate=4.46%, median Site+Yr AUC=0.568"
     },
     {
       "task_id": "big6_cv_clti_revasc_to_major_amputation_1y",
@@ -4033,7 +4124,11 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4051,7 +4146,7 @@
       "outcome_desc": "Incident major lower-extremity amputation (above-knee or below-knee amputation) within 1 year post-revascularization discharge.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Major-only amputation + TAR 15..365d refinement queued"
     },
     {
       "task_id": "big6_cv_dvt_to_post_thrombotic_syndrome_2y",
@@ -4060,7 +4155,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 90,
       "risk_window_end": 730,
@@ -4078,7 +4180,7 @@
       "outcome_desc": "Incident post-thrombotic syndrome or chronic venous insufficiency / venous stasis ulcer diagnosis occurring between days 90 and 730 after index DVT.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=215,109, median rate=4.68%, median Site+Yr AUC=0.550"
     },
     {
       "task_id": "big6_cv_hf_outpatient_to_hf_hosp_1y",
@@ -4087,7 +4189,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -4105,7 +4214,7 @@
       "outcome_desc": "Acute heart failure hospitalization (inpatient admission with qualifying heart failure diagnosis) between days 15 and 365.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,293,480, median rate=15.13%, median Site+Yr AUC=0.557"
     },
     {
       "task_id": "big6_cv_hf_to_vt_vf_cardiac_arrest_3y",
@@ -4114,7 +4223,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -4132,7 +4248,7 @@
       "outcome_desc": "Hospitalized pathological ventricular tachycardia, ventricular fibrillation, or resuscitated sudden cardiac arrest between days 30 and 1095.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=671,571, median rate=5.28%, median Site+Yr AUC=0.578"
     },
     {
       "task_id": "big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d",
@@ -4141,7 +4257,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -4159,7 +4282,7 @@
       "outcome_desc": "30-day serious cardiac arrhythmic or ischemic event: hospitalization for bradycardia/high-grade AV block, ventricular tachycardia/cardiac arrest, acute MI, pulmonary embolism, or permanent pacemaker/ICD implantation.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=56,593, median rate=0.66%, median Site+Yr AUC=0.530"
     },
     {
       "task_id": "big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y",
@@ -4168,7 +4291,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 90,
       "risk_window_end": 1825,
@@ -4186,7 +4316,7 @@
       "outcome_desc": "Incident liver cirrhosis, hepatic decompensation (ascites, variceal hemorrhage, hepatic encephalopathy, hepatorenal syndrome), or hepatocellular carcinoma within 5 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=235,430, median rate=2.08%, median Site+Yr AUC=0.598"
     },
     {
       "task_id": "big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y",
@@ -4195,7 +4325,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 365,
@@ -4213,7 +4350,7 @@
       "outcome_desc": "IBD disease flare requiring unplanned IBD-related inpatient hospitalization, emergency department visit, or new outpatient systemic corticosteroid burst within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=202,155, median rate=6.42%, median Site+Yr AUC=0.541"
     },
     {
       "task_id": "big6_idrs_acei_angioedema_1y",
@@ -4222,7 +4359,12 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4240,7 +4382,7 @@
       "outcome_desc": "1-year acute angioedema (ED visit or inpatient hospitalization for angioedema / acute airway swelling; excluding hereditary angioedema or insect-bite/cellulitis mimics).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 4/6 eligible PASS_V3 \u00b7 total events=64,157, median rate=0.27%, median Site+Yr AUC=0.570 \u00b7 Note: 4/6 PASS_V3 (clinically expected week-1 acute ACEi angioedema)"
     },
     {
       "task_id": "big6_idrs_nsaid_aki_hosp_90d",
@@ -4249,7 +4391,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 1,
       "risk_window_end": 90,
@@ -4267,7 +4416,7 @@
       "outcome_desc": "90-day hospitalized or ED-attended acute kidney injury (AKI).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=351,326, median rate=0.49%, median Site+Yr AUC=0.585"
     },
     {
       "task_id": "big6_idrs_nsaid_upper_gi_bleed_180d",
@@ -4276,7 +4425,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 1,
       "risk_window_end": 180,
@@ -4294,7 +4450,7 @@
       "outcome_desc": "180-day hospitalized or ED-attended acute upper gastrointestinal bleeding (peptic ulcer hemorrhage, hemorrhagic gastritis/duodenitis, hematemesis, or melena with endoscopic hemostasis).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=253,316, median rate=0.34%, median Site+Yr AUC=0.538"
     },
     {
       "task_id": "big6_idrs_ppi_cdi_180d",
@@ -4303,7 +4459,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 1,
       "risk_window_end": 180,
@@ -4321,7 +4484,7 @@
       "outcome_desc": "180-day incident first episode of Clostridioides difficile infection (CDI, inpatient/ED diagnosis or outpatient diagnosis accompanied by oral vancomycin, fidaxomicin, or metronidazole).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=84,945, median rate=0.19%, median Site+Yr AUC=0.568"
     },
     {
       "task_id": "big6_idrs_sga_vte_1y",
@@ -4330,7 +4493,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4348,7 +4518,7 @@
       "outcome_desc": "1-year incident venous thromboembolism (deep vein thrombosis or pulmonary embolism, inpatient/ED diagnosis or outpatient diagnosis with anticoagulant dispensing).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=170,510, median rate=1.38%, median Site+Yr AUC=0.551"
     },
     {
       "task_id": "big6_mrgi_03_t1dm_to_dka_hospitalization_180d",
@@ -4357,7 +4527,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 15,
       "risk_window_end": 180,
@@ -4375,7 +4552,7 @@
       "outcome_desc": "Diabetic ketoacidosis (DKA) requiring an emergency department visit or inpatient hospitalization within 180 days.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=27,628, median rate=1.10%, median Site+Yr AUC=0.606"
     },
     {
       "task_id": "big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y",
@@ -4384,7 +4561,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -4402,7 +4585,7 @@
       "outcome_desc": "Vision-threatening diabetic retinopathy or diabetic macular edema requiring ophthalmic procedural intervention (intravitreal anti-VEGF injection, panretinal photocoagulation, or pars plana vitrectomy) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=442,435, median rate=1.35%, median Site+Yr AUC=0.569 \u00b7 Note: 5/6 PASS_V3 (HEALTHVERITY syAUC 0.703, +0.003 over 0.70)"
     },
     {
       "task_id": "big6_mrgi_05_prediabetes_to_incident_t2dm_3y",
@@ -4413,6 +4596,12 @@
         "general_practice"
       ],
       "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY",
         "IPCI_vS"
       ],
       "domain": "metabolic_renal_gi",
@@ -4432,7 +4621,7 @@
       "outcome_desc": "Incident Type 2 Diabetes Mellitus (confirming T2DM diagnosis or initiation of glucose-lowering pharmacotherapy) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "IPCI version S sanity check: PASS_V3 (events=1,920); queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=2,305,647, median rate=10.68%, median Site+Yr AUC=0.613"
     },
     {
       "task_id": "big6_mrgi_07_bariatric_surgery_to_vte_30d",
@@ -4441,7 +4630,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -4459,7 +4654,7 @@
       "outcome_desc": "Acute postoperative venous thromboembolism (deep vein thrombosis or pulmonary embolism) within 30 days of bariatric surgery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=8,382, median rate=0.81%, median Site+Yr AUC=0.545"
     },
     {
       "task_id": "big6_np_first_seizure_to_epilepsy_2y",
@@ -4468,7 +4663,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 30,
       "risk_window_end": 730,
@@ -4486,7 +4688,7 @@
       "outcome_desc": "Recurrent unprovoked seizure (new ED/inpatient seizure encounter >=8 days post-index) or confirmed incident epilepsy diagnosis (PL #1007) within 2 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=587,488, median rate=14.89%, median Site+Yr AUC=0.563"
     },
     {
       "task_id": "big6_np_tbi_to_pte_2y",
@@ -4495,7 +4697,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 15,
       "risk_window_end": 730,
@@ -4513,7 +4721,7 @@
       "outcome_desc": "Late post-traumatic epilepsy (unprovoked seizure ED/inpatient encounter or incident epilepsy diagnosis PL #1007) occurring >7 days post-TBI through 2 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: 5/6 PASS_V3 (OPTUM_CLAIMS ER 5.22; TAR 30..730d optional)"
     },
     {
       "task_id": "big6_onc_breast_ai_to_fracture_3y",
@@ -4522,7 +4730,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 1095,
@@ -4540,7 +4755,7 @@
       "outcome_desc": "Incident major osteoporotic or fragility bone fracture (hip, clinical vertebral, forearm, or humerus fracture; PL 990)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=123,351, median rate=11.12%, median Site+Yr AUC=0.559"
     },
     {
       "task_id": "big6_onc_breast_trastuzumab_to_hf_1y",
@@ -4549,7 +4764,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4567,7 +4789,7 @@
       "outcome_desc": "Incident heart failure or cardiomyopathy hospitalization (inpatient or ED visit with heart failure diagnosis; PL 938)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=5,776, median rate=3.92%, median Site+Yr AUC=0.563"
     },
     {
       "task_id": "big6_onc_dlbcl_rchop_to_fn_180d",
@@ -4576,7 +4798,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 180,
@@ -4594,7 +4823,7 @@
       "outcome_desc": "Febrile neutropenia hospitalization (inpatient or ED admission for febrile neutropenia, or neutropenia/agranulocytosis co-occurring with fever or serious infection; PL 208 claims-adapted)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=18,570, median rate=18.63%, median Site+Yr AUC=0.552"
     },
     {
       "task_id": "big6_onc_hematochezia_to_crc_1y",
@@ -4603,7 +4832,9 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "OPTUM_EHR"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -4621,7 +4852,7 @@
       "outcome_desc": "Incident primary colorectal cancer (malignant neoplasm of colon, rectosigmoid junction, or rectum; PL 790)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: Early diagnostic colonoscopy workup peak (Days 15\u201330)"
     },
     {
       "task_id": "big6_onc_ici_to_thyroid_dysfunction_1y",
@@ -4630,7 +4861,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4648,7 +4886,7 @@
       "outcome_desc": "Incident immune-related thyroid dysfunction (thyroiditis, hypothyroidism, or hyperthyroidism indexed on diagnosis or new levothyroxine initiation; PL 290)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=64,474, median rate=12.86%, median Site+Yr AUC=0.544"
     },
     {
       "task_id": "big6_onc_itp_to_severe_bleeding_1y",
@@ -4657,7 +4895,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -4675,7 +4920,7 @@
       "outcome_desc": "Severe or life-threatening bleeding hospitalization (inpatient or ED admission for intracranial hemorrhage [PL 74], acute GI bleeding [PL 77], or critical-site internal hemorrhage requiring inpatient admission or blood transfusion)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: M1 purity refinement queued (restrict broad thrombocytopenia to primary ITP)"
     },
     {
       "task_id": "big6_onc_myeloma_to_serious_infection_1y",
@@ -4684,7 +4929,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 365,
@@ -4702,7 +4954,7 @@
       "outcome_desc": "Serious infection hospitalization (inpatient or ED admission for pneumonia, sepsis, bacteremia, cellulitis, pyelonephritis, or opportunistic infection; PL 1074)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=36,716, median rate=28.99%, median Site+Yr AUC=0.549"
     },
     {
       "task_id": "big6_onc_prostate_adt_to_fracture_3y",
@@ -4711,7 +4963,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 1095,
@@ -4729,7 +4988,7 @@
       "outcome_desc": "Incident osteoporotic or major fragility bone fracture (hip, clinical vertebral, distal forearm, proximal humerus, or pelvis fracture; PL 990)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=63,601, median rate=10.87%, median Site+Yr AUC=0.574"
     },
     {
       "task_id": "big6_onc_prostate_adt_to_mace_3y",
@@ -4738,7 +4997,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "oncology_hematology",
       "risk_window_start": 1,
       "risk_window_end": 1095,
@@ -4756,7 +5022,7 @@
       "outcome_desc": "Incident 3-point major adverse cardiovascular event (hospitalized acute myocardial infarction, ischemic or hemorrhagic stroke, or sudden cardiac arrest in inpatient/ED setting; PL 965)",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=38,054, median rate=6.65%, median Site+Yr AUC=0.578"
     },
     {
       "task_id": "big6_surg_lumbar_surg_to_ssi_90d",
@@ -4765,7 +5031,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "surgery_ortho_msk",
       "risk_window_start": 1,
       "risk_window_end": 90,
@@ -4783,7 +5056,7 @@
       "outcome_desc": "Postoperative surgical site infection (superficial or deep spinal wound infection, wound dehiscence with infection, or return to operating room for spinal I&D/debridement) within 90 days after lumbar spine surgery.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=28,919, median rate=0.95%, median Site+Yr AUC=0.659"
     },
     {
       "task_id": "big6_np_schizophrenia_to_clozapine_trs_2y",
@@ -4792,7 +5065,10 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "OPTUM_CLAIMS"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 1,
       "risk_window_end": 730,
@@ -4810,7 +5086,7 @@
       "outcome_desc": "Treatment-resistant schizophrenia (TRS) proxy within 2 years: initiation of clozapine therapy (RxNorm clozapine dispensing) OR meeting the claims TRS proxy of >=2 distinct prior adequate non-clozapine antipsychotic trials followed by a 3rd antipsychotic switch/augmentation and psychiatric hospitalization.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR 30..730d refinement queued (same-week cross-titration)"
     },
     {
       "task_id": "big6_mrgi_13_hemodialysis_to_major_bleeding_3y",
@@ -4819,7 +5095,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "metabolic_renal_gi",
       "risk_window_start": 30,
       "risk_window_end": 1095,
@@ -4837,7 +5120,7 @@
       "outcome_desc": "Hospitalization for a major bleeding event (gastrointestinal hemorrhage, intracranial hemorrhage, or other major bleeding requiring inpatient admission) within 3 years.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=207,638, median rate=9.65%, median Site+Yr AUC=0.556"
     },
     {
       "task_id": "big6_idrs_copd_severe_exac_1y",
@@ -4846,7 +5129,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -4864,7 +5154,7 @@
       "outcome_desc": "1-year severe acute COPD exacerbation requiring an emergency department visit or acute inpatient hospital admission.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=1,301,772, median rate=11.49%, median Site+Yr AUC=0.556"
     },
     {
       "task_id": "big6_idrs_osa_incident_af_5y",
@@ -4873,7 +5163,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "infectious_respiratory_ob",
       "risk_window_start": 30,
       "risk_window_end": 1825,
@@ -4891,7 +5188,7 @@
       "outcome_desc": "5-year incident atrial fibrillation or atrial flutter (inpatient, ED, or >=2 outpatient diagnoses).",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=761,059, median rate=4.39%, median Site+Yr AUC=0.603"
     },
     {
       "task_id": "big6_np_bzd_new_user_to_injurious_fall_180d",
@@ -4900,7 +5197,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 1,
       "risk_window_end": 180,
@@ -4918,7 +5222,7 @@
       "outcome_desc": "Injurious fall or fall-related fracture requiring emergency department or inpatient hospital care (PL #931 fall code or PL #990 acute non-pathologic fracture during an ED/inpatient visit) within 180 days.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: M7 route refinement queued (restrict to oral benzodiazepines; exclude IV midazolam sedation)"
     },
     {
       "task_id": "big6_np_oud_moud_to_overdose_1y",
@@ -4927,7 +5231,13 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "neuro_psych",
       "risk_window_start": 15,
       "risk_window_end": 365,
@@ -4945,7 +5255,7 @@
       "outcome_desc": "Non-fatal acute opioid overdose / poisoning requiring emergency department or inpatient hospital care (ICD-10 T40.0\u2013T40.4, T40.6x; PL #1330 restricted to opioid poisoning + ED/IP) within 1 year.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 5/5 eligible PASS_V3 \u00b7 total events=59,478, median rate=3.63%, median Site+Yr AUC=0.574"
     },
     {
       "task_id": "big6_surg_ventral_hernia_to_ssi_30d",
@@ -4954,7 +5264,14 @@
         "claims",
         "hospital_ehr"
       ],
-      "validated_databases": [],
+      "validated_databases": [
+        "CCAE",
+        "MDCD",
+        "MDCR",
+        "OPTUM_CLAIMS",
+        "OPTUM_EHR",
+        "HEALTHVERITY"
+      ],
       "domain": "surgery_ortho_msk",
       "risk_window_start": 1,
       "risk_window_end": 30,
@@ -4972,7 +5289,7 @@
       "outcome_desc": "Postoperative surgical site infection (superficial, deep, or organ-space wound infection or wound debridement/I&D) within 30 days of ventral hernia repair.",
       "named_score": "",
       "primary_pmid": "",
-      "validation_summary": "Zero-lookahead & 8-dialect SQL verified; queued for multi-database US Claims & EHR Wave 2 screening"
+      "validation_summary": "US Claims & EHR (6 databases): 6/6 eligible PASS_V3 \u00b7 total events=14,472, median rate=0.42%, median Site+Yr AUC=0.678"
     }
   ]
 }

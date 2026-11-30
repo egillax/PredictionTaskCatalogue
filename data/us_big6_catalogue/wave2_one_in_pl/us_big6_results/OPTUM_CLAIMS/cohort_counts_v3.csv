@@ -1,0 +1,89 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"OPTUM_CLAIMS","wave2",23,"Inpatient Hospitalization (1Pe, 0Era)",61357332,24792285
+"OPTUM_CLAIMS","wave2",25,"All cause mortality",3635063,3635063
+"OPTUM_CLAIMS","wave2",75,"Ischemic stroke with inpatient admission",8749202,1647331
+"OPTUM_CLAIMS","wave2",77,"Gastrointestinal bleeding with inpatient admission",7051452,1487929
+"OPTUM_CLAIMS","wave2",274,"Cardiac arrest or Pathological Ventricular tachycardia",1210337,1210337
+"OPTUM_CLAIMS","wave2",334,"Asthma",42498744,9730980
+"OPTUM_CLAIMS","wave2",405,"Atrial Fibrillation or Flutter",28122031,4453096
+"OPTUM_CLAIMS","wave2",710,"Cirrhosis of liver or its sequela",634129,634129
+"OPTUM_CLAIMS","wave2",768,"Sickle Cell Anemia",203626,203626
+"OPTUM_CLAIMS","wave2",775,"Inflammatory Bowel Disease",875230,875230
+"OPTUM_CLAIMS","wave2",790,"Colorectal Cancer",320225,320225
+"OPTUM_CLAIMS","wave2",864,"Earliest event of Dementia",2608386,2608386
+"OPTUM_CLAIMS","wave2",898,"Acute renal failure events",5267310,3530786
+"OPTUM_CLAIMS","wave2",938,"Hospitalization with heart failure events",9500527,3579862
+"OPTUM_CLAIMS","wave2",965,"3-point MACE",4090485,3361918
+"OPTUM_CLAIMS","wave2",990,"Bone Fracture",12200709,8938755
+"OPTUM_CLAIMS","wave2",999,"Lower extremity amputation",244069,177544
+"OPTUM_CLAIMS","wave2",1005,"Venous thromboembolism",2967929,2200870
+"OPTUM_CLAIMS","wave2",1007,"Earliest event of Epilepsy",1278694,1278694
+"OPTUM_CLAIMS","wave2",1074,"Serious Infection",9014111,6512060
+"OPTUM_CLAIMS","wave2",1088,"Deep Vein Thrombosis (DVT)",1790275,1511765
+"OPTUM_CLAIMS","wave2",1105,"Clostridium difficile - first episode",426912,426912
+"OPTUM_CLAIMS","wave2",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",817893,817893
+"OPTUM_CLAIMS","wave2",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",3833538,3072196
+"OPTUM_CLAIMS","wave2",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",12356126,12356126
+"OPTUM_CLAIMS","wave2",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",278996,224463
+"OPTUM_CLAIMS","wave2",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",3415571,2834954
+"OPTUM_CLAIMS","wave2",93001,"[Wave2] AMI inpatient discharge alive (from PL#71)",2422131,1540732
+"OPTUM_CLAIMS","wave2",93002,"[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA)",4241895,2917415
+"OPTUM_CLAIMS","wave2",93003,"[Wave2] Outpatient Carotid Artery Stenosis age >= 40",2373551,2373551
+"OPTUM_CLAIMS","wave2",93004,"[Wave2] Post-thrombotic syndrome or chronic venous insufficiency",2153125,2153125
+"OPTUM_CLAIMS","wave2",93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)",3405637,3405637
+"OPTUM_CLAIMS","wave2",93006,"[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS)",5413534,5413534
+"OPTUM_CLAIMS","wave2",93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)",1418195,1152697
+"OPTUM_CLAIMS","wave2",93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD",2099478,1475962
+"OPTUM_CLAIMS","wave2",93009,"[Wave2] CABG inpatient discharge alive (from PL#1299)",162363,144505
+"OPTUM_CLAIMS","wave2",93010,"[Wave2] PAD/CLTI Lower-Extremity Revascularization",212577,212577
+"OPTUM_CLAIMS","wave2",93011,"[Wave2] Incident MASLD / NAFLD age >= 18",2474126,2474126
+"OPTUM_CLAIMS","wave2",93012,"[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA)",683221,338902
+"OPTUM_CLAIMS","wave2",93013,"[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth)",24388229,24388229
+"OPTUM_CLAIMS","wave2",93014,"[Wave2] New Outpatient PPI User age >= 18",12457064,12457064
+"OPTUM_CLAIMS","wave2",93015,"[Wave2] New Second-Generation Antipsychotic User age >= 18",2669600,2669600
+"OPTUM_CLAIMS","wave2",93016,"[Wave2] New Oral ACE Inhibitor User age >= 18",11065143,11065143
+"OPTUM_CLAIMS","wave2",93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)",305341,268845
+"OPTUM_CLAIMS","wave2",93018,"[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR",1185476,1185476
+"OPTUM_CLAIMS","wave2",93019,"[Wave2] Incident Prediabetes age >= 18",6343429,6343429
+"OPTUM_CLAIMS","wave2",93020,"[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18",108000,108000
+"OPTUM_CLAIMS","wave2",93021,"[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18",625751,625751
+"OPTUM_CLAIMS","wave2",93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)",292440,208432
+"OPTUM_CLAIMS","wave2",93023,"[Wave2] First Unprovoked Seizure age >= 18",1895273,1895273
+"OPTUM_CLAIMS","wave2",93024,"[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18",656557,656557
+"OPTUM_CLAIMS","wave2",93025,"[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991)",288188,288188
+"OPTUM_CLAIMS","wave2",93026,"[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40",2152904,2152904
+"OPTUM_CLAIMS","wave2",93027,"[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991)",51109,51109
+"OPTUM_CLAIMS","wave2",93028,"[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy",26055,26055
+"OPTUM_CLAIMS","wave2",93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)",449297,360434
+"OPTUM_CLAIMS","wave2",93030,"[Wave2] New ADT User nested in Prostate Cancer (PL#1030)",240182,240182
+"OPTUM_CLAIMS","wave2",93031,"[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791)",45217,45217
+"OPTUM_CLAIMS","wave2",93032,"[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy",165233,165233
+"OPTUM_CLAIMS","wave2",93033,"[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290)",10424830,10424830
+"OPTUM_CLAIMS","wave2",93034,"[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739)",608160,608160
+"OPTUM_CLAIMS","wave2",93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)",2016165,1487929
+"OPTUM_CLAIMS","wave2",93036,"[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18",659080,659080
+"OPTUM_CLAIMS","wave2",93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)",199805,160944
+"OPTUM_CLAIMS","wave2",93038,"[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571)",70995,70995
+"OPTUM_CLAIMS","wave2",93039,"[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy)",17559,17559
+"OPTUM_CLAIMS","wave2",93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)",4614142,4614142
+"OPTUM_CLAIMS","wave2",93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)",8845217,3261182
+"OPTUM_CLAIMS","wave2",93042,"[Wave2] Incident Obstructive Sleep Apnea age >= 18",5499217,5499217
+"OPTUM_CLAIMS","wave2",93043,"[Wave2] New Systemic Benzodiazepine User age >= 18",16368269,16368269
+"OPTUM_CLAIMS","wave2",93044,"[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18",163533,163533
+"OPTUM_CLAIMS","wave2",93045,"[Wave2] Ventral or Incisional Hernia Repair age >= 18",601746,601746
+"OPTUM_CLAIMS","wave2",93046,"[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50)",138745,129112
+"OPTUM_CLAIMS","wave2",93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)",8472863,5080900
+"OPTUM_CLAIMS","wave2",93048,"[Wave2] Acute Chest Syndrome IP/ED (14d ERA)",7312,4348
+"OPTUM_CLAIMS","wave2",93049,"[Wave2] Sickle Cell VOC Inpatient Discharge Alive",57717,11194
+"OPTUM_CLAIMS","wave2",93050,"[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3",1379165,1379165
+"OPTUM_CLAIMS","wave2",93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)",1389873,1389873
+"OPTUM_CLAIMS","wave2",93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)",4767761,2522645
+"OPTUM_CLAIMS","wave2",93053,"[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134)",1870101,1870101
+"OPTUM_CLAIMS","wave2",93054,"[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine)",3431863,3431863
+"OPTUM_CLAIMS","wave2",93055,"[Wave2] Bariatric Surgery Inpatient Discharge Alive",111748,103342
+"OPTUM_CLAIMS","wave2",93056,"[Wave2] Parkinson's Disease age >= 65",403214,403214
+"OPTUM_CLAIMS","wave2",93057,"[Wave2] Mild Cognitive Impairment age >= 65",633080,633080
+"OPTUM_CLAIMS","wave2",93058,"[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979)",9186091,3416778
+"OPTUM_CLAIMS","wave2",93059,"[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090)",838358,620573
+"OPTUM_CLAIMS","wave2",93060,"[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18",63125,63125
+"OPTUM_CLAIMS","wave2",93061,"[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18",1274781,1274781

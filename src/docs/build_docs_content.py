@@ -144,9 +144,21 @@ def main() -> None:
         r["task_id"]: r
         for r in load_csv("data/us_big6_catalogue/wave1_pl44/us_big6_wave1c_results/wave1_final_big6_master_matrix.csv")
     }
-    w2_ipci = {
+    w2_mat = {
         r["task_id"]: r
-        for r in load_csv("data/us_big6_catalogue/wave2_one_in_pl/diagnostics_v3_ipci/taskDiagnosticsV3/ipci_wave2/summary_v3.csv")
+        for r in load_csv("data/us_big6_catalogue/wave2_one_in_pl/us_big6_results/wave2_big6_master_matrix.csv")
+    }
+    w2_notes = {
+        "big6_onc_itp_to_severe_bleeding_1y": "M1 purity refinement queued (restrict broad thrombocytopenia to primary ITP)",
+        "big6_np_bzd_new_user_to_injurious_fall_180d": "M7 route refinement queued (restrict to oral benzodiazepines; exclude IV midazolam sedation)",
+        "big6_cv_clti_revasc_to_major_amputation_1y": "Major-only amputation + TAR 15..365d refinement queued",
+        "big6_onc_scd_to_acute_chest_syndrome_1y": "True SCD target + ICD-10 (>=2016) cohort refinement queued",
+        "big6_cv_ami_discharge_to_recurrent_mi_stroke_3y": "TAR 30..1095d refinement queued (early carry-over billing)",
+        "big6_np_schizophrenia_to_clozapine_trs_2y": "TAR 30..730d refinement queued (same-week cross-titration)",
+        "big6_onc_hematochezia_to_crc_1y": "Early diagnostic colonoscopy workup peak (Days 15–30)",
+        "big6_np_tbi_to_pte_2y": "5/6 PASS_V3 (OPTUM_CLAIMS ER 5.22; TAR 30..730d optional)",
+        "big6_idrs_acei_angioedema_1y": "4/6 PASS_V3 (clinically expected week-1 acute ACEi angioedema)",
+        "big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y": "5/6 PASS_V3 (HEALTHVERITY syAUC 0.703, +0.003 over 0.70)",
     }
 
     # 1. Build docs/assets/catalogue_data.json for Interactive Task Explorer (all 170 unique tasks)
@@ -190,18 +202,18 @@ def main() -> None:
                 f"median rate={fmt_flt(mr['median_event_rate_pct'])}%, "
                 f"median Site+Yr AUC={fmt_flt(mr['median_sy_auroc'], 3)}"
             )
-        elif t.wave == "wave2":
-            if t.task_id in w2_ipci and w2_ipci[t.task_id]["v3_verdict"] == "PASS_V3":
-                wr = w2_ipci[t.task_id]
-                val_summary = (
-                    f"IPCI version S sanity check: PASS_V3 (events={fmt_int(wr['events'])}); "
-                    "queued for multi-database US Claims & EHR Wave 2 screening"
-                )
-            else:
-                val_summary = (
-                    "Zero-lookahead & 8-dialect SQL verified; "
-                    "queued for multi-database US Claims & EHR Wave 2 screening"
-                )
+        elif t.wave == "wave2" and t.task_id in w2_mat:
+            mr = w2_mat[t.task_id]
+            check_min5(mr["total_population"], f"{t.task_id}:pop")
+            check_min5(mr["total_events"], f"{t.task_id}:ev")
+            val_summary = (
+                f"US Claims & EHR (6 databases): {mr['n_pass_v3']}/{mr['n_eligible_dbs']} eligible PASS_V3 · "
+                f"total events={fmt_int(mr['total_events'])}, "
+                f"median rate={fmt_flt(mr['median_event_rate_pct'])}%, "
+                f"median Site+Yr AUC={fmt_flt(mr['median_sy_auroc'], 3)}"
+            )
+            if t.task_id in w2_notes:
+                val_summary += f" · Note: {w2_notes[t.task_id]}"
 
         explorer_rows.append(
             {
@@ -413,7 +425,7 @@ def main() -> None:
         f"Longitudinal tasks spanning **6 clinical domains** (`Cardiovascular`, `Metabolic/Renal/GI`, `Oncology/Hematology`, `Neurology/Psychiatry`, `ID/Respiratory/OB/Peds`, `Surgery/Ortho/MSK`) designed for US commercial, Medicaid, Medicare claims (`CCAE`, `MDCD`, `MDCR`, `OPTUM_CLAIMS`, `HEALTHVERITY` — **{claims_n} tasks**) and integrated hospital EHRs (`OPTUM_EHR` — **{ehr_n} tasks**).",
         "",
         f"- **Wave 1 (`{len(w1_tasks)}` tasks, `{len(w1_cohorts)}` cohorts):** **`{len(w1_tasks)} / {len(w1_tasks)}` benchmark-ready** across all 6 US databases — **`249 / 254` (`98.0%`) eligible database-task cells [`PASS_V3`](../methodology.md)**, **`0 / 264` confounding flags**, **`36 / 44` passing all `6/6` databases**.",
-        f"- **Wave 2 (`{len(w2_tasks)}` tasks, `{len(w2_cohorts)}` cohorts):** `61` Athena-verified causal cohorts (zero look-ahead, dual CPT4+SNOMED procedures, systemic oral drug routes, pre-production vocabulary hierarchy audit completed).",
+        f"- **Wave 2 (`{len(w2_tasks)}` tasks, `{len(w2_cohorts)}` cohorts):** Screened across all 6 US databases (`528 / 528` cohort generations succeeded, `0` SQL failures) — **`45 / 53` (`84.9%`) passing `100%` of eligible databases on Pass 1** (`270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)).",
         "",
         "=== \"Python\"",
         "",
@@ -484,19 +496,40 @@ def main() -> None:
             f"{fmt_flt(mr['median_early_ratio'])} | {fmt_flt(mr['median_sy_auroc'], 3)} |"
         )
 
+    w2_n_clean = sum(
+        1 for t in w2_tasks if int(w2_mat[t.task_id]["n_pass_v3"]) == int(w2_mat[t.task_id]["n_eligible_dbs"])
+    )
     ce_lines += [
         "",
         "---",
         "",
-        f"## Wave 2: Causal Expansion Tasks (`{len(w2_tasks)}` Tasks)",
+        f"## Wave 2: 6-Database Screened Expansion Tasks (`{w2_n_clean} / {len(w2_tasks)}` Clean on Pass 1)",
         "",
-        "| Task ID | Domain | Cohorts | TAR (d) | Target | Outcome |",
-        "|---|---|---:|---:|---|---|",
+        "!!! note \"Wave 2 Pass-1 Audit Transparency\"",
+        "    All **53 Wave 2 tasks** completed `TaskDiagnosticsV3` M1–M7 screening across all 6 US databases (`528 / 528` cohort generations, `0` SQL errors, `270 / 295 = 91.5%` eligible cells [`PASS_V3`](../methodology.md)). **`45 / 53`** pass 100% of biologically eligible databases immediately (`31` `6/6`, `10` `5/5`, `4` `3/3` mortality). M1/M7 clinical review also transparently flags **2 passing tasks queued for cohort narrowing** (`big6_onc_itp_to_severe_bleeding_1y` inherits broad thrombocytopenia/pancytopenia codes; `big6_np_bzd_new_user_to_injurious_fall_180d` includes injectable IV midazolam procedural sedation) plus **6 TAR/cohort polish candidates** noted in the table below.",
+        "",
+        "*Metrics key ([Methodology](../methodology.md)): **PASS_V3 / Elig** = passing US databases out of biologically/structurally eligible databases (excluding mortality in databases without death tables, pediatric/maternal cohorts in Medicare `>=65`, and geriatric `>=65` cohorts in commercial `<65`); **Med ER** = median Days 1–7 early-event ratio; **Med syAUC** = median Site + Year CV AUROC.*",
+        "",
+        "| Task ID | Domain | Cohorts | TAR (d) | `PASS_V3` / Elig | Total Events | Med Rate (%) | Med ER | Med syAUC | Notes |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|---|",
     ]
-    for t in sorted(w2_tasks, key=lambda x: (x.domain, x.task_id)):
+    w2_sorted = sorted(
+        w2_tasks,
+        key=lambda t: (
+            -(int(w2_mat[t.task_id]["n_pass_v3"]) == int(w2_mat[t.task_id]["n_eligible_dbs"])),
+            t.task_id in w2_notes,
+            -int(w2_mat[t.task_id]["n_pass_v3"]),
+            t.task_id,
+        ),
+    )
+    for t in w2_sorted:
+        mr = w2_mat[t.task_id]
+        note = w2_notes.get(t.task_id, "Ready")
         ce_lines.append(
             f"| [`{t.task_id}`](../explorer.md?task={t.task_id}) | `{t.domain}` | `{t.target_id}→{t.outcome_id}` | "
-            f"`{t.risk_window_start}..{t.risk_window_end}` | {sanitize(t.target_desc)} | {sanitize(t.outcome_desc)} |"
+            f"`{t.risk_window_start}..{t.risk_window_end}` | **{mr['n_pass_v3']}/{mr['n_eligible_dbs']}** | "
+            f"{fmt_int(mr['total_events'])} | {fmt_flt(mr['median_event_rate_pct'])} | "
+            f"{fmt_flt(mr['median_early_ratio'])} | {fmt_flt(mr['median_sy_auroc'], 3)} | {note} |"
         )
 
     ce_md = "\n".join(ce_lines) + "\n"

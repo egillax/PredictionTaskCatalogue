@@ -1,0 +1,536 @@
+"task_id","role","cohort_id","concept_id","concept_name","domain_id","vocabulary_id","person_count"
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,764123,"Atherosclerosis of coronary artery without angina pectoris","Condition","SNOMED",1106616
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,373503,"Transient cerebral ischemia","Condition","SNOMED",785674
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,314666,"Old myocardial infarction","Condition","SNOMED",592806
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,374384,"Cerebral ischemia","Condition","SNOMED",501833
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,315296,"Preinfarction syndrome","Condition","SNOMED",488347
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,374371,"Stenosis of precerebral artery","Condition","SNOMED",413596
+"big6_cv_ami_discharge_to_recurrent_mi_stroke_3y","outcome",93002,4168666,"Cerebral degeneration","Condition","SNOMED",391831
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,764123,"Atherosclerosis of coronary artery without angina pectoris","Condition","SNOMED",1106616
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,443211,"Benign prostatic hyperplasia with outflow obstruction","Condition","SNOMED",924856
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,201072,"Benign prostatic hyperplasia without outflow obstruction","Condition","SNOMED",872210
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,372924,"Cerebral artery occlusion","Condition","SNOMED",544401
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,444367,"Cholelithiasis without obstruction","Condition","SNOMED",424677
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,374371,"Stenosis of precerebral artery","Condition","SNOMED",413596
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,193518,"Intestinal obstruction","Condition","SNOMED",281110
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","target",93003,321887,"Disorder of artery","Condition","SNOMED",270214
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,764123,"Atherosclerosis of coronary artery without angina pectoris","Condition","SNOMED",1106616
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,373503,"Transient cerebral ischemia","Condition","SNOMED",785674
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,374384,"Cerebral ischemia","Condition","SNOMED",501833
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,374371,"Stenosis of precerebral artery","Condition","SNOMED",413596
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,4168666,"Cerebral degeneration","Condition","SNOMED",391831
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,321887,"Disorder of artery","Condition","SNOMED",270214
+"big6_cv_carotid_stenosis_to_ischemic_stroke_3y","outcome",75,37110250,"Atherosclerosis of artery of lower limb","Condition","SNOMED",255039
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2313982,"Limited bilateral noninvasive physiologic studies of upper or lower extremity arteries, (eg, for lower extremity: ankle/brachial indices at distal posterior tibial and anterior tibial/dorsalis pedis arteries plus bidirectional, Doppler waveform recordi...","Procedure","CPT4",555519
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,42738801,"Imaging supervision, interpretation and report for injection procedure(s) during cardiac catheterization; pulmonary angiography, aortography, and/or selective coronary angiography including venous bypass grafts and arterial conduits (wheth... (Deprecated)","Procedure","CPT4",524427
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2313983,"Complete bilateral noninvasive physiologic studies of upper or lower extremity arteries, 3 or more levels (eg, for lower extremity: ankle/brachial indices at distal posterior tibial and anterior tibial/dorsalis pedis arteries plus segmental blood press...","Procedure","CPT4",521796
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2313985,"Duplex scan of lower extremity arteries or arterial bypass grafts; complete bilateral study","Procedure","CPT4",468490
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2313994,"Duplex scan of aorta, inferior vena cava, iliac vasculature, or bypass grafts; complete study","Procedure","CPT4",244393
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2313986,"Duplex scan of lower extremity arteries or arterial bypass grafts; unilateral or limited study","Procedure","CPT4",163861
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2107231,"Coronary artery bypass, using arterial graft(s); single arterial graft","Procedure","CPT4",119079
+"big6_cv_clti_revasc_to_major_amputation_1y","target",93010,2100850,"Anesthesia for procedures on heart, pericardial sac, and great vessels of chest; with pump oxygenator, age 1 year or older, for all noncoronary bypass procedures (eg, valve procedures) or for re-operation for coronary bypass more than 1 month after ori...","Procedure","CPT4",118247
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2211488,"Radiologic examination, ankle; complete, minimum of 3 views","Procedure","CPT4",787650
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2313982,"Limited bilateral noninvasive physiologic studies of upper or lower extremity arteries, (eg, for lower extremity: ankle/brachial indices at distal posterior tibial and anterior tibial/dorsalis pedis arteries plus bidirectional, Doppler waveform recordi...","Procedure","CPT4",555519
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2313983,"Complete bilateral noninvasive physiologic studies of upper or lower extremity arteries, 3 or more levels (eg, for lower extremity: ankle/brachial indices at distal posterior tibial and anterior tibial/dorsalis pedis arteries plus segmental blood press...","Procedure","CPT4",521796
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2211485,"Radiologic examination; tibia and fibula, 2 views","Procedure","CPT4",404303
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2102901,"Arthrocentesis, aspiration and/or injection, intermediate joint or bursa (eg, temporomandibular, acromioclavicular, wrist, elbow or ankle, olecranon bursa); without ultrasound guidance","Procedure","CPT4",375985
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2211797,"Fluoroscopic guidance for central venous access device placement, replacement (catheter only or complete), or removal (includes fluoroscopic guidance for vascular access and catheter manipulation, any necessary contrast injections through access site o...","Procedure","CPT4",253156
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2211487,"Radiologic examination, ankle; 2 views","Procedure","CPT4",220864
+"big6_cv_clti_revasc_to_major_amputation_1y","outcome",999,2105913,"Strapping; ankle and/or foot","Procedure","CPT4",131767
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,321596,"Peripheral venous insufficiency","Condition","SNOMED",603050
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,4110192,"Cerebral infarction due to thrombosis of cerebral arteries","Condition","SNOMED",542381
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,44784105,"Injury of free lower limb","Condition","SNOMED",495828
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,195083,"Left lower quadrant pain","Condition","SNOMED",475384
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,193322,"Right lower quadrant pain","Condition","SNOMED",415551
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,4115171,"Pain in right lower limb","Condition","SNOMED",385203
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,4066371,"Cellulitis and abscess of lower leg","Condition","SNOMED",382137
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","target",1088,4117695,"Pain in left lower limb","Condition","SNOMED",377459
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,378427,"Tear film insufficiency","Condition","SNOMED",1352413
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,321052,"Peripheral vascular disease","Condition","SNOMED",1350745
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,4027396,"Peripheral neuritis","Condition","SNOMED",769971
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,4164092,"Acute cerebrovascular insufficiency","Condition","SNOMED",582748
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,4175154,"Disorder of the peripheral nervous system","Condition","SNOMED",419824
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,443729,"Peripheral circulatory disorder due to type 2 diabetes mellitus","Condition","SNOMED",245974
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,321822,"Peripheral vascular disorder due to diabetes mellitus","Condition","SNOMED",233942
+"big6_cv_dvt_to_post_thrombotic_syndrome_2y","outcome",93004,4117779,"Peripheral nerve disease","Condition","SNOMED",227534
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,315286,"Chronic ischemic heart disease","Condition","SNOMED",757899
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,319049,"Acute respiratory failure","Condition","SNOMED",655308
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,316822,"Heart murmur","Condition","SNOMED",598110
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,319034,"Hypertensive heart disease without congestive heart failure","Condition","SNOMED",518127
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,321588,"Heart disease","Condition","SNOMED",451612
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,44784439,"Benign hypertensive renal disease with renal failure","Condition","SNOMED",418663
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,192359,"Renal failure syndrome","Condition","SNOMED",345748
+"big6_cv_hf_outpatient_to_hf_hosp_1y","target",93005,313502,"Benign hypertensive heart disease without congestive heart failure","Condition","SNOMED",343553
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,315286,"Chronic ischemic heart disease","Condition","SNOMED",757899
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,319049,"Acute respiratory failure","Condition","SNOMED",655308
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,316822,"Heart murmur","Condition","SNOMED",598110
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,319034,"Hypertensive heart disease without congestive heart failure","Condition","SNOMED",518127
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,321588,"Heart disease","Condition","SNOMED",451612
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,44784439,"Benign hypertensive renal disease with renal failure","Condition","SNOMED",418663
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,192359,"Renal failure syndrome","Condition","SNOMED",345748
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","target",93006,313502,"Benign hypertensive heart disease without congestive heart failure","Condition","SNOMED",343553
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,2213282,"Level III - Surgical pathology, gross and microscopic examination Abortion, induced Abscess Aneurysm - arterial/ventricular Anus, tag Appendix, other than incidental Artery, atheromatous plaque Bartholin's gland cyst Bone fragment(s), other than pathol...","Procedure","CPT4",1120899
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,444070,"Tachycardia","Condition","SNOMED",704623
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,42734804,"Injection procedure during cardiac catheterization; for selective left ventricular or left atrial angiography (Deprecated)","Procedure","CPT4",483239
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,42738800,"Imaging supervision, interpretation and report for injection procedure(s) during cardiac catheterization; ventricular and/or atrial angiography (Deprecated)","Procedure","CPT4",479506
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,314379,"First degree atrioventricular block","Condition","SNOMED",303298
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,4089462,"Ventricular premature complex","Condition","SNOMED",253506
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,317893,"Paroxysmal supraventricular tachycardia","Condition","SNOMED",206223
+"big6_cv_hf_to_vt_vf_cardiac_arrest_3y","outcome",274,439846,"Left ventricular failure","Condition","SNOMED",203102
+"big6_cv_pe_acute_to_mortality_30d","target",93059,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",1902847
+"big6_cv_pe_acute_to_mortality_30d","target",93059,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_cv_pe_acute_to_mortality_30d","target",93059,314666,"Old myocardial infarction","Condition","SNOMED",592806
+"big6_cv_pe_acute_to_mortality_30d","target",93059,261325,"Pulmonary emphysema","Condition","SNOMED",571672
+"big6_cv_pe_acute_to_mortality_30d","target",93059,4110192,"Cerebral infarction due to thrombosis of cerebral arteries","Condition","SNOMED",542381
+"big6_cv_pe_acute_to_mortality_30d","target",93059,315296,"Preinfarction syndrome","Condition","SNOMED",488347
+"big6_cv_pe_acute_to_mortality_30d","target",93059,438791,"Pulmonary congestion and hypostasis","Condition","SNOMED",446841
+"big6_cv_pe_acute_to_mortality_30d","target",93059,443454,"Cerebral infarction","Condition","SNOMED",399029
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4204781,"Collapse of lumbar vertebra","Condition","SNOMED",45049
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4203555,"Collapse of thoracic vertebra","Condition","SNOMED",38148
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4222001,"Collapse of vertebra","Condition","SNOMED",13086
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,436392,"Carotid sinus syncope","Condition","SNOMED",4564
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,140586,"Heat syncope","Condition","SNOMED",3737
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4203556,"Collapse of cervical vertebra","Condition","SNOMED",1750
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4176172,"Collapse of nasal valve","Condition","SNOMED",753
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","target",93007,4164911,"Acquired tracheal collapse","Condition","SNOMED",666
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,44784217,"Cardiac arrhythmia","Condition","SNOMED",1710207
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,2111004,"Discission of secondary membranous cataract (opacified posterior lens capsule and/or anterior hyaloid); laser surgery (eg, YAG laser) (1 or more stages)","Procedure","CPT4",739744
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,72990,"Localized osteoarthrosis uncertain if primary OR secondary","Condition","SNOMED",726237
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,42734805,"Injection procedure during cardiac catheterization; for selective coronary angiography (injection of radiopaque material may be by hand) (Deprecated)","Procedure","CPT4",537558
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,42738801,"Imaging supervision, interpretation and report for injection procedure(s) during cardiac catheterization; pulmonary angiography, aortography, and/or selective coronary angiography including venous bypass grafts and arterial conduits (wheth... (Deprecated)","Procedure","CPT4",524427
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,42734804,"Injection procedure during cardiac catheterization; for selective left ventricular or left atrial angiography (Deprecated)","Procedure","CPT4",483239
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,42738800,"Imaging supervision, interpretation and report for injection procedure(s) during cardiac catheterization; ventricular and/or atrial angiography (Deprecated)","Procedure","CPT4",479506
+"big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d","outcome",93008,43021237,"Secondary erectile dysfunction","Condition","SNOMED",344650
+"big6_idrs_acei_angioedema_1y","outcome",93017,436118,"Posterior capsule opacification with vision obscured following extraction of cataract","Condition","SNOMED",704662
+"big6_idrs_acei_angioedema_1y","outcome",93017,4150125,"Persistent pain following procedure","Condition","SNOMED",311730
+"big6_idrs_acei_angioedema_1y","outcome",93017,4228361,"Asteatosis cutis","Condition","SNOMED",254957
+"big6_idrs_acei_angioedema_1y","outcome",93017,441846,"Posterior capsule opacification not obscuring vision following extraction of cataract","Condition","SNOMED",69011
+"big6_idrs_acei_angioedema_1y","outcome",93017,35624756,"Anemia due to and following chemotherapy","Condition","SNOMED",45260
+"big6_idrs_acei_angioedema_1y","outcome",93017,42873157,"Intracranial hemorrhage following injury","Condition","SNOMED",44944
+"big6_idrs_acei_angioedema_1y","outcome",93017,35624757,"Neutropenia due to and following chemotherapy","Condition","SNOMED",24913
+"big6_idrs_acei_angioedema_1y","outcome",93017,438021,"Disorder due to and following fracture of upper limb","Condition","SNOMED",19349
+"big6_idrs_copd_severe_exac_1y","target",93040,260139,"Acute bronchitis","Condition","SNOMED",1836053
+"big6_idrs_copd_severe_exac_1y","target",93040,442588,"Obstructive sleep apnea syndrome","Condition","SNOMED",948680
+"big6_idrs_copd_severe_exac_1y","target",93040,256451,"Bronchitis","Condition","SNOMED",846543
+"big6_idrs_copd_severe_exac_1y","target",93040,255841,"Chronic bronchitis","Condition","SNOMED",137048
+"big6_idrs_copd_severe_exac_1y","target",93040,261889,"Simple chronic bronchitis","Condition","SNOMED",79615
+"big6_idrs_copd_severe_exac_1y","target",93040,40481299,"Idiopathic sleep related non-obstructive alveolar hypoventilation","Condition","SNOMED",34612
+"big6_idrs_copd_severe_exac_1y","target",93040,440385,"Obstructive hydrocephalus","Condition","SNOMED",32961
+"big6_idrs_copd_severe_exac_1y","target",93040,257905,"Mucopurulent chronic bronchitis","Condition","SNOMED",26306
+"big6_idrs_copd_severe_exac_1y","outcome",93041,260139,"Acute bronchitis","Condition","SNOMED",1836053
+"big6_idrs_copd_severe_exac_1y","outcome",93041,442588,"Obstructive sleep apnea syndrome","Condition","SNOMED",948680
+"big6_idrs_copd_severe_exac_1y","outcome",93041,256451,"Bronchitis","Condition","SNOMED",846543
+"big6_idrs_copd_severe_exac_1y","outcome",93041,255841,"Chronic bronchitis","Condition","SNOMED",137048
+"big6_idrs_copd_severe_exac_1y","outcome",93041,261889,"Simple chronic bronchitis","Condition","SNOMED",79615
+"big6_idrs_copd_severe_exac_1y","outcome",93041,40481299,"Idiopathic sleep related non-obstructive alveolar hypoventilation","Condition","SNOMED",34612
+"big6_idrs_copd_severe_exac_1y","outcome",93041,440385,"Obstructive hydrocephalus","Condition","SNOMED",32961
+"big6_idrs_copd_severe_exac_1y","outcome",93041,257905,"Mucopurulent chronic bronchitis","Condition","SNOMED",26306
+"big6_idrs_delivery_smm_42d","target",92433,2213418,"Immunization administration (includes percutaneous, intradermal, subcutaneous, or intramuscular injections); 1 vaccine (single or combination vaccine/toxoid)","Procedure","CPT4",2450678
+"big6_idrs_delivery_smm_42d","target",92433,2101931,"Biopsy of skin, subcutaneous tissue and/or mucous membrane (including simple closure), unless otherwise listed; single lesion (Deprecated)","Procedure","CPT4",1679317
+"big6_idrs_delivery_smm_42d","target",92433,2109196,"Colonoscopy, flexible; with biopsy, single or multiple","Procedure","CPT4",1193967
+"big6_idrs_delivery_smm_42d","target",92433,2314215,"Therapeutic, prophylactic, or diagnostic injection (specify substance or drug); intravenous push, single or initial substance/drug","Procedure","CPT4",1156089
+"big6_idrs_delivery_smm_42d","target",92433,725068,"Radiologic examination, chest; single view","Procedure","CPT4",1009913
+"big6_idrs_delivery_smm_42d","target",92433,2211741,"Ultrasound, abdominal, real time with image documentation; limited (eg, single organ, quadrant, follow-up)","Procedure","CPT4",893649
+"big6_idrs_delivery_smm_42d","target",92433,2211506,"Radiologic examination, abdomen; single anteroposterior view (Deprecated)","Procedure","CPT4",853170
+"big6_idrs_delivery_smm_42d","target",92433,2314047,"Noninvasive ear or pulse oximetry for oxygen saturation; single determination","Procedure","CPT4",837406
+"big6_idrs_delivery_smm_42d","outcome",93047,192671,"Gastrointestinal hemorrhage","Condition","SNOMED",678858
+"big6_idrs_delivery_smm_42d","outcome",93047,197925,"Hemorrhage of rectum and anus","Condition","SNOMED",635076
+"big6_idrs_delivery_smm_42d","outcome",93047,378756,"Conjunctival hemorrhage","Condition","SNOMED",248089
+"big6_idrs_delivery_smm_42d","outcome",93047,2106306,"Control nasal hemorrhage, anterior, simple (limited cautery and/or packing) any method","Procedure","CPT4",123299
+"big6_idrs_delivery_smm_42d","outcome",93047,374025,"Retinal hemorrhage","Condition","SNOMED",123155
+"big6_idrs_delivery_smm_42d","outcome",93047,195851,"Gastric ulcer without hemorrhage, without perforation AND without obstruction","Condition","SNOMED",106852
+"big6_idrs_delivery_smm_42d","outcome",93047,376713,"Cerebral hemorrhage","Condition","SNOMED",94758
+"big6_idrs_delivery_smm_42d","outcome",93047,315276,"Vitreous hemorrhage","Condition","SNOMED",80839
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,40175472,"diclofenac sodium 15 MG/ML Topical Solution [Pennsaid]","Drug","RxNorm",9562
+"big6_idrs_nsaid_aki_hosp_90d","target",93013,44785204,"diclofenac sodium 20 MG/ML Topical Solution [Pennsaid]","Drug","RxNorm",6425
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,319835,"Congestive heart failure","Condition","SNOMED",1747273
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,194686,"Acquired renal cystic disease","Condition","SNOMED",822999
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,319049,"Acute respiratory failure","Condition","SNOMED",655308
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,316139,"Heart failure","Condition","SNOMED",651176
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,319034,"Hypertensive heart disease without congestive heart failure","Condition","SNOMED",518127
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,44784439,"Benign hypertensive renal disease with renal failure","Condition","SNOMED",418663
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,40479576,"Chronic diastolic heart failure","Condition","SNOMED",349076
+"big6_idrs_nsaid_aki_hosp_90d","outcome",898,444101,"Hypertensive heart failure","Condition","SNOMED",346948
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,40175472,"diclofenac sodium 15 MG/ML Topical Solution [Pennsaid]","Drug","RxNorm",9562
+"big6_idrs_nsaid_upper_gi_bleed_180d","target",93013,44785204,"diclofenac sodium 20 MG/ML Topical Solution [Pennsaid]","Drug","RxNorm",6425
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,197925,"Hemorrhage of rectum and anus","Condition","SNOMED",635076
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,74719,"Ulcer of foot","Condition","SNOMED",294973
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,378756,"Conjunctival hemorrhage","Condition","SNOMED",248089
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,197304,"Ulcer of lower extremity","Condition","SNOMED",213260
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,134441,"Chronic ulcer of skin","Condition","SNOMED",179991
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,2106306,"Control nasal hemorrhage, anterior, simple (limited cautery and/or packing) any method","Procedure","CPT4",123299
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,374025,"Retinal hemorrhage","Condition","SNOMED",123155
+"big6_idrs_nsaid_upper_gi_bleed_180d","outcome",77,4181965,"Chronic ulcer of foot","Condition","SNOMED",119058
+"big6_idrs_osa_incident_af_5y","target",93042,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",1902847
+"big6_idrs_osa_incident_af_5y","target",93042,46270376,"Acute exacerbation of chronic obstructive bronchitis","Condition","SNOMED",502134
+"big6_idrs_osa_incident_af_5y","target",93042,313459,"Sleep apnea","Condition","SNOMED",311405
+"big6_idrs_osa_incident_af_5y","target",93042,439794,"Central sleep apnea syndrome","Condition","SNOMED",248847
+"big6_idrs_osa_incident_af_5y","target",93042,257004,"Acute exacerbation of chronic obstructive pulmonary disease","Condition","SNOMED",220887
+"big6_idrs_osa_incident_af_5y","target",93042,439150,"Hypersomnia with sleep apnea","Condition","SNOMED",208752
+"big6_idrs_osa_incident_af_5y","target",93042,435524,"Sleep disorder","Condition","SNOMED",163836
+"big6_idrs_osa_incident_af_5y","target",93042,4110056,"Chronic obstructive pulmonary disease with acute lower respiratory infection","Condition","SNOMED",91173
+"big6_idrs_osa_incident_af_5y","outcome",405,4115173,"Atrial premature complex","Condition","SNOMED",161347
+"big6_idrs_osa_incident_af_5y","outcome",405,437894,"Ventricular fibrillation","Condition","SNOMED",54452
+"big6_idrs_osa_incident_af_5y","outcome",405,434467,"Ostium secundum type atrial septal defect","Condition","SNOMED",25355
+"big6_idrs_osa_incident_af_5y","outcome",405,4289309,"Atrial septal defect","Condition","SNOMED",17436
+"big6_idrs_osa_incident_af_5y","outcome",405,433225,"Ventricular flutter","Condition","SNOMED",8224
+"big6_idrs_osa_incident_af_5y","outcome",405,438172,"Atrial septal defect due to and following acute myocardial infarction","Condition","SNOMED",839
+"big6_idrs_osa_incident_af_5y","outcome",405,4068155,"Atrial arrhythmia","Condition","SNOMED",767
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,27918,"Eosinophilic esophagitis","Condition","SNOMED",10480
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,443406,"Eosinophilic gastroenteritis","Condition","SNOMED",956
+"big6_idrs_peds_asthma_severe_exac_1y","target",93051,77923,"Eosinophilic colitis","Condition","SNOMED",938
+"big6_idrs_peds_asthma_severe_exac_1y","outcome",93052,27918,"Eosinophilic esophagitis","Condition","SNOMED",10480
+"big6_idrs_peds_asthma_severe_exac_1y","outcome",93052,443406,"Eosinophilic gastroenteritis","Condition","SNOMED",956
+"big6_idrs_peds_asthma_severe_exac_1y","outcome",93052,77923,"Eosinophilic colitis","Condition","SNOMED",938
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,256439,"Allergic rhinitis caused by pollen","Condition","SNOMED",368502
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,46273463,"Upper respiratory tract infection caused by influenza virus","Condition","SNOMED",241591
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,4152351,"Distension of abdomen caused by intestinal gas","Condition","SNOMED",198940
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,4187218,"Pneumonitis caused by inhaled substance","Condition","SNOMED",177429
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,440320,"Infection caused by Escherichia coli","Condition","SNOMED",154977
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,4066733,"Contact dermatitis caused by plants","Condition","SNOMED",106751
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,440321,"Disease caused by Helicobacter","Condition","SNOMED",93309
+"big6_idrs_peds_wheeze_eczema_asthma_5y","target",93050,4110180,"Pneumonitis caused by inhalation of vomitus","Condition","SNOMED",91197
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1113078,"200 ACTUAT albuterol 0.09 MG/ACTUAT / ipratropium bromide 0.018 MG/ACTUAT Inhalation Spray [Combivent]","Drug","RxNorm",303540
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,40243203,"120 ACTUAT albuterol 0.1 MG/ACTUAT / ipratropium bromide 0.02 MG/ACTUAT Inhalation Spray [Combivent]","Drug","RxNorm",58832
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1192272,"200 ACTUAT levalbuterol 0.045 MG/ACTUAT Metered Dose Inhaler [Xopenex]","Drug","RxNorm",55354
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,19133818,"levalbuterol 0.417 MG/ML Inhalation Solution [Xopenex]","Drug","RxNorm",35139
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1356103,"levalbuterol Inhalation Solution","Drug","RxNorm",32722
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1192220,"levalbuterol 0.21 MG/ML Inhalation Solution [Xopenex]","Drug","RxNorm",22886
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,1192251,"200 ACTUAT levalbuterol 0.045 MG/ACTUAT Metered Dose Inhaler","Drug","RxNorm",10628
+"big6_idrs_peds_wheeze_eczema_asthma_5y","outcome",334,27918,"Eosinophilic esophagitis","Condition","SNOMED",10480
+"big6_idrs_ppi_cdi_180d","outcome",1105,257011,"Acute upper respiratory infection","Condition","SNOMED",1727370
+"big6_idrs_ppi_cdi_180d","outcome",1105,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",362883
+"big6_idrs_ppi_cdi_180d","outcome",1105,46273463,"Upper respiratory tract infection caused by influenza virus","Condition","SNOMED",241591
+"big6_idrs_ppi_cdi_180d","outcome",1105,440320,"Infection caused by Escherichia coli","Condition","SNOMED",154977
+"big6_idrs_ppi_cdi_180d","outcome",1105,444428,"Nonvenomous insect bite without infection","Condition","SNOMED",125772
+"big6_idrs_ppi_cdi_180d","outcome",1105,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft","Condition","SNOMED",115118
+"big6_idrs_ppi_cdi_180d","outcome",1105,44812155,"Clostridium difficile glutamate dehydrogenase immunoassay","Measurement","SNOMED",113462
+"big6_idrs_ppi_cdi_180d","outcome",1105,437474,"Postoperative infection","Condition","SNOMED",105335
+"big6_idrs_sga_vte_1y","target",93015,1716744,"gemifloxacin 320 MG Oral Tablet [Factive]","Drug","RxNorm",14947
+"big6_idrs_sga_vte_1y","target",93015,42902240,"{28 (estradiol 1 MG / norethindrone acetate 0.5 MG Oral Tablet) } Pack [Activella 1/0.5 28 Day]","Drug","RxNorm",3183
+"big6_idrs_sga_vte_1y","target",93015,42902237,"{28 (estradiol 0.5 MG / norethindrone acetate 0.1 MG Oral Tablet) } Pack [Activella 0.5/0.1 28 Day]","Drug","RxNorm",1100
+"big6_idrs_sga_vte_1y","outcome",1005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",1902847
+"big6_idrs_sga_vte_1y","outcome",1005,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_idrs_sga_vte_1y","outcome",1005,321596,"Peripheral venous insufficiency","Condition","SNOMED",603050
+"big6_idrs_sga_vte_1y","outcome",1005,314666,"Old myocardial infarction","Condition","SNOMED",592806
+"big6_idrs_sga_vte_1y","outcome",1005,261325,"Pulmonary emphysema","Condition","SNOMED",571672
+"big6_idrs_sga_vte_1y","outcome",1005,4110192,"Cerebral infarction due to thrombosis of cerebral arteries","Condition","SNOMED",542381
+"big6_idrs_sga_vte_1y","outcome",1005,315296,"Preinfarction syndrome","Condition","SNOMED",488347
+"big6_idrs_sga_vte_1y","outcome",1005,438791,"Pulmonary congestion and hypostasis","Condition","SNOMED",446841
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,201826,"Type 2 diabetes mellitus","Condition","SNOMED",3123348
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,201820,"Diabetes mellitus","Condition","SNOMED",1337373
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,37016349,"Hyperglycemia due to type 2 diabetes mellitus","Condition","SNOMED",487982
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,443730,"Disorder of nervous system due to diabetes mellitus","Condition","SNOMED",436885
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,37018196,"Prediabetes","Condition","SNOMED",345369
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,43531578,"Chronic kidney disease due to type 2 diabetes mellitus","Condition","SNOMED",320465
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","target",93021,443767,"Disorder of eye due to diabetes mellitus","Condition","SNOMED",291258
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","outcome",93022,374338,"Nondiabetic proliferative retinopathy","Condition","SNOMED",7584
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","outcome",93022,4159742,"Diabetic foot ulcer","Condition","SNOMED",7108
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","outcome",93022,4048028,"Diabetic mononeuropathy","Condition","SNOMED",1775
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","outcome",93022,4033942,"Diabetic dermopathy","Condition","SNOMED",837
+"big6_mrgi_03_t1dm_to_dka_hospitalization_180d","outcome",93022,45763583,"Nonproliferative diabetic retinopathy due to type 1 diabetes mellitus","Condition","SNOMED",694
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,201820,"Diabetes mellitus","Condition","SNOMED",1337373
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,201254,"Type 1 diabetes mellitus","Condition","SNOMED",579631
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,443730,"Disorder of nervous system due to diabetes mellitus","Condition","SNOMED",436885
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,37018196,"Prediabetes","Condition","SNOMED",345369
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,321822,"Peripheral vascular disorder due to diabetes mellitus","Condition","SNOMED",233942
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,376112,"Polyneuropathy due to diabetes mellitus","Condition","SNOMED",191058
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","target",91957,195771,"Secondary diabetes mellitus","Condition","SNOMED",98900
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2213418,"Immunization administration (includes percutaneous, intradermal, subcutaneous, or intramuscular injections); 1 vaccine (single or combination vaccine/toxoid)","Procedure","CPT4",2450678
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2102912,"Arthrocentesis, aspiration and/or injection, major joint or bursa (eg, shoulder, hip, knee, subacromial bursa); without ultrasound guidance","Procedure","CPT4",1976328
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2314213,"Therapeutic, prophylactic, or diagnostic injection (specify substance or drug); subcutaneous or intramuscular","Procedure","CPT4",1778138
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2111015,"Extracapsular cataract removal with insertion of intraocular lens prosthesis (1 stage procedure), manual or mechanical technique (eg, irrigation and aspiration or phacoemulsification); without endoscopic cyclophotocoagulation","Procedure","CPT4",1696256
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,320420,"Vitreous degeneration","Condition","SNOMED",1232475
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2314215,"Therapeutic, prophylactic, or diagnostic injection (specify substance or drug); intravenous push, single or initial substance/drug","Procedure","CPT4",1156089
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,42739106,"Myocardial perfusion imaging; tomographic (SPECT), multiple studies, at rest and/or stress (exercise and/or pharmacologic) and redistribution and/or rest injection, with or without quantification (Deprecated)","Procedure","CPT4",1080256
+"big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y","outcome",93018,2211783,"Ultrasonic guidance for needle placement (eg, biopsy, aspiration, injection, localization device), imaging supervision and interpretation","Procedure","CPT4",1020656
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,37016349,"Hyperglycemia due to type 2 diabetes mellitus","Condition","SNOMED",487982
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,4214376,"Hyperglycemia","Condition","SNOMED",319871
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,24609,"Hypoglycemia","Condition","SNOMED",227789
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,45757363,"Hypoglycemia due to type 2 diabetes mellitus","Condition","SNOMED",68723
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,4042067,"Impaired glucose tolerance test","Condition","SNOMED",38713
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,37016348,"Hyperglycemia due to type 1 diabetes mellitus","Condition","SNOMED",25215
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,378164,"Impaired auditory discrimination","Condition","SNOMED",21741
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","target",93019,4147614,"Impaired intestinal carbohydrate absorption","Condition","SNOMED",11200
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,201820,"Diabetes mellitus","Condition","SNOMED",1337373
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,201254,"Type 1 diabetes mellitus","Condition","SNOMED",579631
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,443730,"Disorder of nervous system due to diabetes mellitus","Condition","SNOMED",436885
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,37018196,"Prediabetes","Condition","SNOMED",345369
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,321822,"Peripheral vascular disorder due to diabetes mellitus","Condition","SNOMED",233942
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,376112,"Polyneuropathy due to diabetes mellitus","Condition","SNOMED",191058
+"big6_mrgi_05_prediabetes_to_incident_t2dm_3y","outcome",91957,195771,"Secondary diabetes mellitus","Condition","SNOMED",98900
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2213418,"Immunization administration (includes percutaneous, intradermal, subcutaneous, or intramuscular injections); 1 vaccine (single or combination vaccine/toxoid)","Procedure","CPT4",2450678
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2101931,"Biopsy of skin, subcutaneous tissue and/or mucous membrane (including simple closure), unless otherwise listed; single lesion (Deprecated)","Procedure","CPT4",1679317
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2109196,"Colonoscopy, flexible; with biopsy, single or multiple","Procedure","CPT4",1193967
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2314215,"Therapeutic, prophylactic, or diagnostic injection (specify substance or drug); intravenous push, single or initial substance/drug","Procedure","CPT4",1156089
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,725068,"Radiologic examination, chest; single view","Procedure","CPT4",1009913
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2211741,"Ultrasound, abdominal, real time with image documentation; limited (eg, single organ, quadrant, follow-up)","Procedure","CPT4",893649
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2211506,"Radiologic examination, abdomen; single anteroposterior view (Deprecated)","Procedure","CPT4",853170
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","target",93046,2314047,"Noninvasive ear or pulse oximetry for oxygen saturation; single determination","Procedure","CPT4",837406
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,201820,"Diabetes mellitus","Condition","SNOMED",1337373
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,201254,"Type 1 diabetes mellitus","Condition","SNOMED",579631
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,443730,"Disorder of nervous system due to diabetes mellitus","Condition","SNOMED",436885
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,37018196,"Prediabetes","Condition","SNOMED",345369
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,321822,"Peripheral vascular disorder due to diabetes mellitus","Condition","SNOMED",233942
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,376112,"Polyneuropathy due to diabetes mellitus","Condition","SNOMED",191058
+"big6_mrgi_06_gdm_to_postpartum_t2dm_3y","outcome",91957,195771,"Secondary diabetes mellitus","Condition","SNOMED",98900
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,4163971,"Laparoscopic cholecystectomy","Procedure","SNOMED",183479
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,4243973,"Laparoscopic appendectomy","Procedure","SNOMED",24281
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,46270663,"Laparoscopic lysis of adhesion of peritoneum","Procedure","SNOMED",12026
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,2000839,"Laparoscopic robotic assisted procedure","Procedure","ICD9Proc",10426
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,4179797,"Laparoscopic-assisted right colectomy","Procedure","SNOMED",7743
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,4206400,"Laparoscopic partial nephrectomy","Procedure","SNOMED",5342
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,40488381,"Laparoscopic salpingo-oophorectomy","Procedure","SNOMED",4719
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","target",93020,2002643,"Laparoscopic procedures for creation of esophagogastric sphincteric competence","Procedure","ICD9Proc",4054
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,255573,"Chronic obstructive pulmonary disease","Condition","SNOMED",1902847
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,321596,"Peripheral venous insufficiency","Condition","SNOMED",603050
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,314666,"Old myocardial infarction","Condition","SNOMED",592806
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,261325,"Pulmonary emphysema","Condition","SNOMED",571672
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,4110192,"Cerebral infarction due to thrombosis of cerebral arteries","Condition","SNOMED",542381
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,315296,"Preinfarction syndrome","Condition","SNOMED",488347
+"big6_mrgi_07_bariatric_surgery_to_vte_30d","outcome",1005,438791,"Pulmonary congestion and hypostasis","Condition","SNOMED",446841
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,197320,"Acute kidney injury","Condition","SNOMED",1195431
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,40483287,"Disorder of kidney and/or ureter","Condition","SNOMED",1032849
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,46271022,"Chronic kidney disease","Condition","SNOMED",905342
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,443597,"Chronic kidney disease stage 3","Condition","SNOMED",891615
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,194686,"Acquired renal cystic disease","Condition","SNOMED",822999
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,2213284,"Level V - Surgical pathology, gross and microscopic examination Adrenal, resection Bone - biopsy/curettings Bone fragment(s), pathologic fracture Brain, biopsy Brain/meninges, tumor resection Breast, excision of lesion, requiring microscopic evaluation...","Procedure","CPT4",702833
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,201620,"Kidney stone","Condition","SNOMED",620641
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","target",91930,44782429,"Chronic kidney disease due to hypertension","Condition","SNOMED",550859
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514408,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. When using total time on the da...","Procedure","CPT4",3423730
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514406,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and high level of medical decision making. When using total time on the date of t...","Procedure","CPT4",3085651
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514409,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and high level of medical decision making. When using total time on the date o...","Procedure","CPT4",2631307
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514405,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. When using total time on the date...","Procedure","CPT4",2474399
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514413,"Hospital inpatient or observation discharge day management; 30 minutes or less on the date of the encounter","Procedure","CPT4",2265082
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514414,"Hospital inpatient or observation discharge day management; more than 30 minutes on the date of the encounter","Procedure","CPT4",2088274
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514407,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and straightforward or low level of medical decision making. When using total...","Procedure","CPT4",2046519
+"big6_mrgi_13_hemodialysis_to_major_bleeding_3y","outcome",93035,2514404,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and straightforward or low level medical decision making. When using total time o...","Procedure","CPT4",885916
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,194984,"Disease of liver","Condition","SNOMED",516036
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,4228361,"Asteatosis cutis","Condition","SNOMED",254957
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,201613,"Chronic nonalcoholic liver disease","Condition","SNOMED",192736
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,197676,"Large liver","Condition","SNOMED",111057
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,194990,"Inflammatory disease of liver","Condition","SNOMED",62681
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,4064161,"Cirrhosis of liver","Condition","SNOMED",52785
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,436231,"Abnormal findings diagnostic imaging of liver+biliary tract","Condition","SNOMED",50114
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","target",93011,4246127,"Malignant neoplasm of liver","Condition","SNOMED",33022
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,194984,"Disease of liver","Condition","SNOMED",516036
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,200528,"Ascites","Condition","SNOMED",236016
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,4059290,"Steatotic liver disease","Condition","SNOMED",213576
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,201613,"Chronic nonalcoholic liver disease","Condition","SNOMED",192736
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,197676,"Large liver","Condition","SNOMED",111057
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,194990,"Inflammatory disease of liver","Condition","SNOMED",62681
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,436231,"Abnormal findings diagnostic imaging of liver+biliary tract","Condition","SNOMED",50114
+"big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y","outcome",710,4246127,"Malignant neoplasm of liver","Condition","SNOMED",33022
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,73553,"Arthropathy","Condition","SNOMED",695471
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,4324765,"Arthropathy of knee joint","Condition","SNOMED",585943
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,442019,"Complication of procedure","Condition","SNOMED",258266
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,444206,"Arthropathy of pelvis","Condition","SNOMED",243162
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,43021974,"Complication associated with device","Condition","SNOMED",224367
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,75897,"Polyarthropathy","Condition","SNOMED",183259
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","target",775,43021250,"Complication associated with orthopedic device","Condition","SNOMED",147107
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,73553,"Arthropathy","Condition","SNOMED",695471
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,4324765,"Arthropathy of knee joint","Condition","SNOMED",585943
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,442793,"Complication due to diabetes mellitus","Condition","SNOMED",428825
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,442019,"Complication of procedure","Condition","SNOMED",258266
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,444206,"Arthropathy of pelvis","Condition","SNOMED",243162
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,43021974,"Complication associated with device","Condition","SNOMED",224367
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,75897,"Polyarthropathy","Condition","SNOMED",183259
+"big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y","outcome",93012,43021250,"Complication associated with orthopedic device","Condition","SNOMED",147107
+"big6_np_adhd_youth_to_sud_3y","target",93053,40482301,"Residual cognitive deficit as late effect of cerebrovascular accident","Condition","SNOMED",27174
+"big6_np_adhd_youth_to_sud_3y","target",93053,40481354,"Speech and language deficit as late effect of cerebrovascular accident","Condition","SNOMED",8796
+"big6_np_adhd_youth_to_sud_3y","target",93053,4328349,"Disturbance of attention","Condition","SNOMED",1819
+"big6_np_adhd_youth_to_sud_3y","target",93053,37309663,"Memory deficit due to and following cerebrovascular disease","Condition","SNOMED",893
+"big6_np_adhd_youth_to_sud_3y","target",93053,42539256,"Cognitive deficit due to and following cerebrovascular disease","Condition","SNOMED",689
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,3654548,"Nicotine dependence in remission","Condition","SNOMED",747831
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,437264,"Tobacco dependence syndrome","Condition","SNOMED",404797
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,4209423,"Nicotine dependence","Condition","SNOMED",298040
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,201613,"Chronic nonalcoholic liver disease","Condition","SNOMED",192736
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,46270151,"Dependence on respiratory device","Condition","SNOMED",99476
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,42873170,"Dependence on supplemental oxygen","Condition","SNOMED",98907
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,194692,"Cirrhosis - non-alcoholic","Condition","SNOMED",64268
+"big6_np_adhd_youth_to_sud_3y","outcome",93054,46273390,"Dependence on respirator","Condition","SNOMED",60919
+"big6_np_first_seizure_to_epilepsy_2y","target",93023,37167166,"Drug resistance to anti-seizure medication","Condition","SNOMED",18677
+"big6_np_first_seizure_to_epilepsy_2y","target",93023,374168,"Complex febrile seizure","Condition","SNOMED",1038
+"big6_np_first_seizure_to_epilepsy_2y","target",93023,377101,"Simple febrile seizure","Condition","SNOMED",664
+"big6_np_first_seizure_to_epilepsy_2y","outcome",1007,377091,"Seizure","Condition","SNOMED",351598
+"big6_np_first_seizure_to_epilepsy_2y","outcome",1007,37167166,"Drug resistance to anti-seizure medication","Condition","SNOMED",18677
+"big6_np_first_seizure_to_epilepsy_2y","outcome",1007,374168,"Complex febrile seizure","Condition","SNOMED",1038
+"big6_np_first_seizure_to_epilepsy_2y","outcome",1007,377101,"Simple febrile seizure","Condition","SNOMED",664
+"big6_np_mci_to_dementia_3y","target",93057,4023310,"Blindness AND/OR vision impairment level","Condition","SNOMED",122084
+"big6_np_mci_to_dementia_3y","target",93057,4297400,"Mild neurocognitive disorder","Condition","SNOMED",76548
+"big6_np_mci_to_dementia_3y","target",93057,37396726,"Cognitive communication disorder","Condition","SNOMED",66451
+"big6_np_mci_to_dementia_3y","target",93057,4030518,"Renal impairment","Condition","SNOMED",43770
+"big6_np_mci_to_dementia_3y","target",93057,4288370,"Severe visual impairment","Condition","SNOMED",36108
+"big6_np_mci_to_dementia_3y","target",93057,40482301,"Residual cognitive deficit as late effect of cerebrovascular accident","Condition","SNOMED",27174
+"big6_np_mci_to_dementia_3y","target",93057,4009705,"Age-related cognitive decline","Condition","SNOMED",23858
+"big6_np_mci_to_dementia_3y","target",93057,45757571,"Bilateral visual impairment","Condition","SNOMED",15794
+"big6_np_mci_to_dementia_3y","outcome",864,4187507,"Psychomotor agitation","Condition","SNOMED",22890
+"big6_np_mci_to_dementia_3y","outcome",864,4085332,"Physical aggression","Condition","SNOMED",6080
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,256439,"Allergic rhinitis caused by pollen","Condition","SNOMED",368502
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,46273463,"Upper respiratory tract infection caused by influenza virus","Condition","SNOMED",241591
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,4152351,"Distension of abdomen caused by intestinal gas","Condition","SNOMED",198940
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,4187218,"Pneumonitis caused by inhaled substance","Condition","SNOMED",177429
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,440320,"Infection caused by Escherichia coli","Condition","SNOMED",154977
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,4066733,"Contact dermatitis caused by plants","Condition","SNOMED",106751
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,440321,"Disease caused by Helicobacter","Condition","SNOMED",93309
+"big6_np_oud_moud_to_overdose_1y","outcome",92330,4110180,"Pneumonitis caused by inhalation of vomitus","Condition","SNOMED",91197
+"big6_np_pd_to_dementia_3y","target",93056,374013,"Secondary parkinsonism","Condition","SNOMED",25240
+"big6_np_pd_to_dementia_3y","target",93056,4140090,"Parkinsonism","Condition","SNOMED",16379
+"big6_np_pd_to_dementia_3y","target",93056,4046093,"Vascular parkinsonism","Condition","SNOMED",1783
+"big6_np_pd_to_dementia_3y","target",93056,4171569,"Parkinsonism caused by drug","Condition","SNOMED",1708
+"big6_np_pd_to_dementia_3y","target",93056,4248716,"Neuroleptic-induced parkinsonism","Condition","SNOMED",1157
+"big6_np_pd_to_dementia_3y","outcome",864,4187507,"Psychomotor agitation","Condition","SNOMED",22890
+"big6_np_pd_to_dementia_3y","outcome",864,4085332,"Physical aggression","Condition","SNOMED",6080
+"big6_np_pd_to_hip_fracture_2y","target",93056,374013,"Secondary parkinsonism","Condition","SNOMED",25240
+"big6_np_pd_to_hip_fracture_2y","target",93056,4140090,"Parkinsonism","Condition","SNOMED",16379
+"big6_np_pd_to_hip_fracture_2y","target",93056,4046093,"Vascular parkinsonism","Condition","SNOMED",1783
+"big6_np_pd_to_hip_fracture_2y","target",93056,4171569,"Parkinsonism caused by drug","Condition","SNOMED",1708
+"big6_np_pd_to_hip_fracture_2y","target",93056,4248716,"Neuroleptic-induced parkinsonism","Condition","SNOMED",1157
+"big6_np_pd_to_hip_fracture_2y","outcome",990,2514529,"Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/d...","Procedure","CPT4",2141840
+"big6_np_pd_to_hip_fracture_2y","outcome",990,2213284,"Level V - Surgical pathology, gross and microscopic examination Adrenal, resection Bone - biopsy/curettings Bone fragment(s), pathologic fracture Brain, biopsy Brain/meninges, tumor resection Breast, excision of lesion, requiring microscopic evaluation...","Procedure","CPT4",702833
+"big6_np_pd_to_hip_fracture_2y","outcome",990,196436,"Internal hemorrhoids","Condition","SNOMED",537544
+"big6_np_pd_to_hip_fracture_2y","outcome",990,2514522,"Initial comprehensive preventive medicine evaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diag...","Procedure","CPT4",225071
+"big6_np_pd_to_hip_fracture_2y","outcome",990,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft","Condition","SNOMED",115118
+"big6_np_pd_to_hip_fracture_2y","outcome",990,37016310,"Complicated internal hemorrhoid","Condition","SNOMED",102819
+"big6_np_pd_to_hip_fracture_2y","outcome",990,36715916,"Internal hemorrhoids grade I","Condition","SNOMED",94969
+"big6_np_pd_to_hip_fracture_2y","outcome",990,2104914,"Open treatment of femoral fracture, proximal end, neck, internal fixation or prosthetic replacement","Procedure","CPT4",91411
+"big6_np_tbi_to_pte_2y","target",93024,197320,"Acute kidney injury","Condition","SNOMED",1195431
+"big6_np_tbi_to_pte_2y","target",93024,375415,"Injury of head","Condition","SNOMED",892749
+"big6_np_tbi_to_pte_2y","target",93024,44784105,"Injury of free lower limb","Condition","SNOMED",495828
+"big6_np_tbi_to_pte_2y","target",93024,432795,"Traumatic or non-traumatic injury","Condition","SNOMED",424192
+"big6_np_tbi_to_pte_2y","target",93024,4130851,"Injury of upper extremity","Condition","SNOMED",349159
+"big6_np_tbi_to_pte_2y","target",93024,44783028,"Injury of shoulder and upper arm","Condition","SNOMED",240672
+"big6_np_tbi_to_pte_2y","target",93024,44783027,"Injury of face and neck","Condition","SNOMED",237178
+"big6_np_tbi_to_pte_2y","target",93024,4130852,"Injury of lower limb","Condition","SNOMED",215148
+"big6_np_tbi_to_pte_2y","outcome",1007,377091,"Seizure","Condition","SNOMED",351598
+"big6_np_tbi_to_pte_2y","outcome",1007,37167166,"Drug resistance to anti-seizure medication","Condition","SNOMED",18677
+"big6_np_tbi_to_pte_2y","outcome",1007,374168,"Complex febrile seizure","Condition","SNOMED",1038
+"big6_np_tbi_to_pte_2y","outcome",1007,377101,"Simple febrile seizure","Condition","SNOMED",664
+"big6_onc_aml_to_mortality_1y","target",93060,4061844,"Skin changes due to chronic exposure to non-ionizing radiation","Condition","SNOMED",412368
+"big6_onc_aml_to_mortality_1y","target",93060,140842,"Changes in skin texture","Condition","SNOMED",56063
+"big6_onc_aml_to_mortality_1y","target",93060,138379,"Chronic lymphoid leukemia, disease","Condition","SNOMED",45889
+"big6_onc_aml_to_mortality_1y","target",93060,317510,"Leukemia","Condition","SNOMED",30952
+"big6_onc_aml_to_mortality_1y","target",93060,4173824,"B-cell chronic lymphocytic leukemia variant","Condition","SNOMED",25449
+"big6_onc_aml_to_mortality_1y","target",93060,375550,"Senile corneal changes","Condition","SNOMED",24610
+"big6_onc_aml_to_mortality_1y","target",93060,132853,"Lymphoid leukemia","Condition","SNOMED",15649
+"big6_onc_aml_to_mortality_1y","target",93060,134603,"Chronic myeloid leukemia","Condition","SNOMED",14723
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,2514529,"Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/d...","Procedure","CPT4",2141840
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,2213284,"Level V - Surgical pathology, gross and microscopic examination Adrenal, resection Bone - biopsy/curettings Bone fragment(s), pathologic fracture Brain, biopsy Brain/meninges, tumor resection Breast, excision of lesion, requiring microscopic evaluation...","Procedure","CPT4",702833
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,196436,"Internal hemorrhoids","Condition","SNOMED",537544
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,2514522,"Initial comprehensive preventive medicine evaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diag...","Procedure","CPT4",225071
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft","Condition","SNOMED",115118
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,37016310,"Complicated internal hemorrhoid","Condition","SNOMED",102819
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,36715916,"Internal hemorrhoids grade I","Condition","SNOMED",94969
+"big6_onc_breast_ai_to_fracture_3y","outcome",990,2104914,"Open treatment of femoral fracture, proximal end, neck, internal fixation or prosthetic replacement","Procedure","CPT4",91411
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,4297894,"Greater trochanteric pain syndrome","Condition","SNOMED",172693
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,441699,"Closed fracture proximal humerus, greater tuberosity","Condition","SNOMED",30069
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,43530637,"Postprocedural fever","Condition","SNOMED",13556
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,4167914,"Closed fracture of femur, greater trochanter","Condition","SNOMED",10094
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,46257420,"Solid organ or hematolymphoid neoplasm or disorder, 51 or greater genes, genomic sequence analysis panel, interrogation for sequence variants and copy number variants or rearrangements, or isoform expression or mRNA expression levels, if performed; DNA...","Measurement","CPT4",6324
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,37116631,"Fracture of greater tuberosity of humerus","Condition","SNOMED",5595
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,3015163,"Rickettsia spotted fever group IgG Ab [Titer] in Serum by Immunofluorescence","Measurement","LOINC",4639
+"big6_onc_dlbcl_rchop_to_fn_180d","outcome",93029,440735,"Rheumatic fever without heart involvement","Condition","SNOMED",4413
+"big6_onc_hematochezia_to_crc_1y","target",93026,192671,"Gastrointestinal hemorrhage","Condition","SNOMED",678858
+"big6_onc_hematochezia_to_crc_1y","target",93026,378756,"Conjunctival hemorrhage","Condition","SNOMED",248089
+"big6_onc_hematochezia_to_crc_1y","target",93026,434303,"Benign neoplasm of rectum and anal canal","Condition","SNOMED",233634
+"big6_onc_hematochezia_to_crc_1y","target",93026,374025,"Retinal hemorrhage","Condition","SNOMED",123155
+"big6_onc_hematochezia_to_crc_1y","target",93026,195851,"Gastric ulcer without hemorrhage, without perforation AND without obstruction","Condition","SNOMED",106852
+"big6_onc_hematochezia_to_crc_1y","target",93026,376713,"Cerebral hemorrhage","Condition","SNOMED",94758
+"big6_onc_hematochezia_to_crc_1y","target",93026,40490888,"Herniation of rectum into vagina","Condition","SNOMED",81121
+"big6_onc_hematochezia_to_crc_1y","target",93026,315276,"Vitreous hemorrhage","Condition","SNOMED",80839
+"big6_onc_hematochezia_to_crc_1y","outcome",790,4286497,"Centriacinar emphysema","Condition","SNOMED",76317
+"big6_onc_hematochezia_to_crc_1y","outcome",790,4177944,"Panacinar emphysema","Condition","SNOMED",19572
+"big6_onc_hematochezia_to_crc_1y","outcome",790,4217648,"Gastric intestinal metaplasia","Condition","SNOMED",13531
+"big6_onc_hematochezia_to_crc_1y","outcome",790,37209512,"Atypical small acinar proliferation of prostate","Condition","SNOMED",4320
+"big6_onc_hematochezia_to_crc_1y","outcome",790,4161028,"Adenocarcinoma of prostate","Condition","SNOMED",1752
+"big6_onc_hematochezia_to_crc_1y","outcome",790,45763891,"Adenocarcinoma of pancreas","Condition","SNOMED",594
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,40321716,"Secondary thrombocytopenia","Condition","SNOMED",54820
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,4281109,"Autoimmune thyroiditis","Condition","SNOMED",52562
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,441264,"Primary thrombocytopenia","Condition","SNOMED",38386
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,440371,"Disorder of immune function","Condition","SNOMED",25527
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,434621,"Autoimmune disease","Condition","SNOMED",9943
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,441269,"Autoimmune hemolytic anemia","Condition","SNOMED",9194
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,432596,"Immune defect","Condition","SNOMED",8857
+"big6_onc_itp_to_severe_bleeding_1y","target",93034,200762,"Autoimmune hepatitis","Condition","SNOMED",7373
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514408,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. When using total time on the da...","Procedure","CPT4",3423730
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514406,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and high level of medical decision making. When using total time on the date of t...","Procedure","CPT4",3085651
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514409,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and high level of medical decision making. When using total time on the date o...","Procedure","CPT4",2631307
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514405,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and moderate level of medical decision making. When using total time on the date...","Procedure","CPT4",2474399
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514413,"Hospital inpatient or observation discharge day management; 30 minutes or less on the date of the encounter","Procedure","CPT4",2265082
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514414,"Hospital inpatient or observation discharge day management; more than 30 minutes on the date of the encounter","Procedure","CPT4",2088274
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514407,"Subsequent hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and straightforward or low level of medical decision making. When using total...","Procedure","CPT4",2046519
+"big6_onc_itp_to_severe_bleeding_1y","outcome",93035,2514404,"Initial hospital inpatient or observation care, per day, for the evaluation and management of a patient, which requires a medically appropriate history and/or examination and straightforward or low level medical decision making. When using total time o...","Procedure","CPT4",885916
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,200219,"Abdominal pain","Condition","SNOMED",2600974
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,197988,"Generalized abdominal pain","Condition","SNOMED",872288
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,198177,"Abdominal aortic aneurysm","Condition","SNOMED",300700
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,4188155,"Hernia of anterior abdominal wall","Condition","SNOMED",161678
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,4182562,"Lower abdominal pain","Condition","SNOMED",158419
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,4145825,"Anorectal disorder","Condition","SNOMED",151462
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,194997,"Prostatitis","Condition","SNOMED",127922
+"big6_onc_myeloma_to_serious_infection_1y","outcome",1074,321314,"Abdominal aortic aneurysm without rupture","Condition","SNOMED",114897
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,2514529,"Periodic comprehensive preventive medicine reevaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/d...","Procedure","CPT4",2141840
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,2213284,"Level V - Surgical pathology, gross and microscopic examination Adrenal, resection Bone - biopsy/curettings Bone fragment(s), pathologic fracture Brain, biopsy Brain/meninges, tumor resection Breast, excision of lesion, requiring microscopic evaluation...","Procedure","CPT4",702833
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,196436,"Internal hemorrhoids","Condition","SNOMED",537544
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,2514522,"Initial comprehensive preventive medicine evaluation and management of an individual including an age and gender appropriate history, examination, counseling/anticipatory guidance/risk factor reduction interventions, and the ordering of laboratory/diag...","Procedure","CPT4",225071
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft","Condition","SNOMED",115118
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,37016310,"Complicated internal hemorrhoid","Condition","SNOMED",102819
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,36715916,"Internal hemorrhoids grade I","Condition","SNOMED",94969
+"big6_onc_prostate_adt_to_fracture_3y","outcome",990,2104914,"Open treatment of femoral fracture, proximal end, neck, internal fixation or prosthetic replacement","Procedure","CPT4",91411
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,763093,"Carotid artery stenosis without infarction","Condition","SNOMED",1032811
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,314666,"Old myocardial infarction","Condition","SNOMED",592806
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,315296,"Preinfarction syndrome","Condition","SNOMED",488347
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,43530605,"Pulmonary embolism with pulmonary infarction","Condition","SNOMED",175206
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,4110961,"Generalized ischemic myocardial dysfunction","Condition","SNOMED",112140
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,40480461,"Infarction of lung due to iatrogenic pulmonary embolism","Condition","SNOMED",42308
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,44784623,"Acute coronary artery occlusion not resulting in myocardial infarction","Condition","SNOMED",30644
+"big6_onc_prostate_adt_to_mace_3y","outcome",965,4112026,"Sequelae of cerebral infarction","Condition","SNOMED",29309
+"big6_onc_scd_to_acute_chest_syndrome_1y","target",768,321414,"Hemoglobinuria","Condition","SNOMED",4535
+"big6_onc_scd_to_acute_chest_syndrome_1y","target",768,434616,"Hemoglobinuria due to hemolysis from external causes","Condition","SNOMED",1990
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,77670,"Chest pain","Condition","SNOMED",3781298
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,81175,"Contusion of chest","Condition","SNOMED",254220
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,75128,"Injury of chest wall","Condition","SNOMED",191036
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,77987,"Respiratory finding of chest","Condition","SNOMED",184916
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,4094683,"Chest injury","Condition","SNOMED",139487
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,46273370,"Abnormal chest sounds","Condition","SNOMED",115266
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,4168213,"Chest pain on breathing","Condition","SNOMED",33822
+"big6_onc_scd_to_acute_chest_syndrome_1y","outcome",93048,444195,"Open wound of chest wall","Condition","SNOMED",12940
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2211826,"Dual-energy X-ray absorptiometry (DXA), bone density study, 1 or more sites; axial skeleton (eg, hips, pelvis, spine)","Procedure","CPT4",1711737
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2211397,"Radiologic examination, spine, lumbosacral; 2 or 3 views","Procedure","CPT4",1574053
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,4004516,"Pre-surgery evaluation","Procedure","SNOMED",1529447
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2102593,"Destruction (eg, laser surgery, electrosurgery, cryosurgery, chemosurgery, surgical curettement), of benign lesions other than skin tags or cutaneous vascular proliferative lesions; up to 14 lesions","Procedure","CPT4",1194651
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2211414,"Magnetic resonance (eg, proton) imaging, spinal canal and contents, lumbar; without contrast material","Procedure","CPT4",1124708
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2211398,"Radiologic examination, spine, lumbosacral; minimum of 4 views","Procedure","CPT4",1036355
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,36713283,"CT cervical spine without contrast","Procedure","SNOMED",771844
+"big6_surg_lumbar_surg_to_ssi_90d","target",93036,2111004,"Discission of secondary membranous cataract (opacified posterior lens capsule and/or anterior hyaloid); laser surgery (eg, YAG laser) (1 or more stages)","Procedure","CPT4",739744
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,257011,"Acute upper respiratory infection","Condition","SNOMED",1727370
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",362883
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,46273463,"Upper respiratory tract infection caused by influenza virus","Condition","SNOMED",241591
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,43530621,"Acute postoperative pain","Condition","SNOMED",239723
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,4054063,"Open wound of finger","Condition","SNOMED",209814
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,4097962,"Open wound of lower limb","Condition","SNOMED",179136
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,440320,"Infection caused by Escherichia coli","Condition","SNOMED",154977
+"big6_surg_lumbar_surg_to_ssi_90d","outcome",93037,4051004,"Open wound of scalp","Condition","SNOMED",154720
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102166,"Repair, intermediate, wounds of scalp, axillae, trunk and/or extremities (excluding hands and feet); 2.6 cm to 7.5 cm","Procedure","CPT4",275998
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102140,"Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 2.5 cm or less","Procedure","CPT4",259900
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102232,"Repair, complex, forehead, cheeks, chin, mouth, neck, axillae, genitalia, hands and/or feet; 2.6 cm to 7.5 cm","Procedure","CPT4",245111
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102141,"Simple repair of superficial wounds of scalp, neck, axillae, external genitalia, trunk and/or extremities (including hands and feet); 2.6 cm to 7.5 cm","Procedure","CPT4",197334
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102219,"Repair, complex, scalp, arms, and/or legs; 2.6 cm to 7.5 cm","Procedure","CPT4",143765
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2102156,"Simple repair of superficial wounds of face, ears, eyelids, nose, lips and/or mucous membranes; 2.5 cm or less","Procedure","CPT4",134573
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,2109489,"Repair initial inguinal hernia, age 5 years or older; reducible","Procedure","CPT4",122282
+"big6_surg_ventral_hernia_to_ssi_30d","target",93045,4177797,"Complex surgical repair of eyelids, nose, ears and lips","Procedure","SNOMED",109247
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,257011,"Acute upper respiratory infection","Condition","SNOMED",1727370
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,443600,"Localized infection of skin AND/OR subcutaneous tissue","Condition","SNOMED",362883
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,46273463,"Upper respiratory tract infection caused by influenza virus","Condition","SNOMED",241591
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,43530621,"Acute postoperative pain","Condition","SNOMED",239723
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,4054063,"Open wound of finger","Condition","SNOMED",209814
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,4097962,"Open wound of lower limb","Condition","SNOMED",179136
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,440320,"Infection caused by Escherichia coli","Condition","SNOMED",154977
+"big6_surg_ventral_hernia_to_ssi_30d","outcome",93037,4051004,"Open wound of scalp","Condition","SNOMED",154720
