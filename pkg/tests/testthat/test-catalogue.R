@@ -56,8 +56,8 @@ test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load 
   expect_equal(nrow(c1),   69L)
   expect_equal(nrow(c2),   89L)
   expect_equal(nrow(c2c),  16L)
-  expect_equal(nrow(cgp),  53L)
-  expect_equal(nrow(chos), 42L)
+  expect_equal(nrow(cgp),  55L)
+  expect_equal(nrow(chos), 50L)
   expect_true(all(c(t1$targetId, t1$outcomeId) %in% c1$cohortId))
   expect_true(all(c(t2$targetId, t2$outcomeId) %in% c2$cohortId))
   expect_true(all(c(t2c$targetId, t2c$outcomeId) %in% c2c$cohortId))
@@ -87,7 +87,7 @@ test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load 
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
 })
 
-test_that("all 250 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+test_that("all 270 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
   cids <- sort(unique(c(
     getCatalogueCohorts("wave1")$cohortId,
     getCatalogueCohorts("wave2")$cohortId,
@@ -220,7 +220,7 @@ test_that("end-to-end runCatalogueScreening works on synthetic DuckDB and enforc
   expect_equal(cc$cohort_subjects[cc$cohort_id == 23], -5)
 })
 
-test_that("all 24 custom SQL target cohorts execute cleanly on DuckDB and enforce adult age", {
+test_that("all 33 custom SQL target cohorts execute cleanly on DuckDB and enforce adult/fragility age", {
   skip_if_not_installed("duckdb")
   skip_if_not_installed("DBI")
 
@@ -230,36 +230,56 @@ test_that("all 24 custom SQL target cohorts execute cleanly on DuckDB and enforc
     CREATE SCHEMA cdm; CREATE SCHEMA res;
     CREATE TABLE res.cohort (cohort_definition_id BIGINT, subject_id BIGINT, cohort_start_date DATE, cohort_end_date DATE);
     CREATE TABLE cdm.person (person_id BIGINT, year_of_birth INTEGER);
-    INSERT INTO cdm.person VALUES (1, 1960), (2, 2015);
+    INSERT INTO cdm.person VALUES (1, 1960), (2, 2015), (3, 1990);
     CREATE TABLE cdm.visit_occurrence (visit_occurrence_id BIGINT, person_id BIGINT, visit_concept_id BIGINT, visit_start_date DATE, visit_end_date DATE);
-    INSERT INTO cdm.visit_occurrence VALUES (101, 1, 9201, DATE '2024-01-01', DATE '2024-01-05'), (102, 2, 9201, DATE '2024-01-01', DATE '2024-01-05');
+    INSERT INTO cdm.visit_occurrence VALUES
+      (101, 1, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (102, 2, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (103, 3, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (201, 1, 9203, DATE '2024-02-01', DATE '2024-02-01'),
+      (202, 2, 9203, DATE '2024-02-01', DATE '2024-02-01');
     CREATE TABLE cdm.visit_detail (visit_detail_id BIGINT, visit_occurrence_id BIGINT, person_id BIGINT, visit_detail_concept_id BIGINT, visit_detail_start_date DATE, visit_detail_end_date DATE);
-    INSERT INTO cdm.visit_detail VALUES (201, 101, 1, 32037, DATE '2024-01-02', DATE '2024-01-04'), (202, 102, 2, 32037, DATE '2024-01-02', DATE '2024-01-04');
+    INSERT INTO cdm.visit_detail VALUES
+      (301, 101, 1, 32037, DATE '2024-01-02', DATE '2024-01-04'),
+      (302, 102, 2, 32037, DATE '2024-01-02', DATE '2024-01-04');
     CREATE TABLE cdm.death (person_id BIGINT, death_date DATE);
     CREATE TABLE cdm.condition_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, condition_concept_id BIGINT, condition_start_date DATE);
-    CREATE TABLE cdm.drug_exposure (person_id BIGINT, visit_occurrence_id BIGINT, drug_concept_id BIGINT, drug_exposure_start_date DATE);
+    CREATE TABLE cdm.drug_exposure (person_id BIGINT, visit_occurrence_id BIGINT, drug_concept_id BIGINT, drug_exposure_start_date DATE, drug_exposure_end_date DATE, route_concept_id BIGINT);
     CREATE TABLE cdm.procedure_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, procedure_concept_id BIGINT, procedure_date DATE);
-    CREATE TABLE cdm.measurement (person_id BIGINT, measurement_concept_id BIGINT, measurement_date DATE, value_as_number DOUBLE);
+    CREATE TABLE cdm.measurement (person_id BIGINT, measurement_concept_id BIGINT, measurement_date DATE, unit_concept_id BIGINT, value_as_number DOUBLE);
     CREATE TABLE cdm.concept (concept_id BIGINT, concept_name VARCHAR, vocabulary_id VARCHAR);
     CREATE TABLE cdm.concept_ancestor (ancestor_concept_id BIGINT, descendant_concept_id BIGINT);
-    INSERT INTO cdm.measurement VALUES (1, 3016723, DATE '2024-01-01', 1.0), (1, 3016723, DATE '2024-01-02', 2.0), (2, 3016723, DATE '2024-01-01', 1.0), (2, 3016723, DATE '2024-01-02', 2.0);
-    INSERT INTO cdm.drug_exposure VALUES (1, 101, 1707687, DATE '2024-01-02'), (2, 102, 1707687, DATE '2024-01-02'), (1, 101, 21600713, DATE '2024-01-02'), (2, 102, 21600713, DATE '2024-01-02'), (1, 101, 21600962, DATE '2024-01-02'), (2, 102, 21600962, DATE '2024-01-02');
-    INSERT INTO cdm.procedure_occurrence VALUES (1, 101, 999999, DATE '2024-01-02'), (2, 102, 999999, DATE '2024-01-02');
-    INSERT INTO cdm.concept VALUES (999999, 'Resection of colon, open approach', 'ICD10PCS');
+    CREATE TABLE cdm.concept_relationship (concept_id_1 BIGINT, concept_id_2 BIGINT, relationship_id VARCHAR);
+    INSERT INTO cdm.measurement VALUES
+      (1, 3016723, DATE '2024-01-01', 8840, 1.0), (1, 3016723, DATE '2024-01-02', 8840, 2.0),
+      (2, 3016723, DATE '2024-01-01', 8840, 1.0), (2, 3016723, DATE '2024-01-02', 8840, 2.0);
+    INSERT INTO cdm.drug_exposure VALUES
+      (1, 101, 1707687, DATE '2024-01-01', DATE '2024-01-02', 4171047),
+      (2, 102, 1707687, DATE '2024-01-01', DATE '2024-01-02', 4171047),
+      (1, 101, 21600713, DATE '2024-01-02', DATE '2024-01-03', 4142048),
+      (2, 102, 21600713, DATE '2024-01-02', DATE '2024-01-03', 4142048),
+      (1, 101, 21600962, DATE '2024-01-02', DATE '2024-01-03', 4132161),
+      (2, 102, 21600962, DATE '2024-01-02', DATE '2024-01-03', 4132161);
+    INSERT INTO cdm.procedure_occurrence VALUES (1, 101, 2753127, DATE '2024-01-01'), (2, 102, 2753127, DATE '2024-01-01');
+    INSERT INTO cdm.concept_ancestor VALUES (2753127, 2753127);
   ")
   for (cid_c in c(4329847, 4064161, 132797, 255848, 316139, 192671, 376713, 443392, 313217, 433856, 255573)) {
     DBI::dbExecute(con, sprintf("INSERT INTO cdm.condition_occurrence VALUES (1, 101, %d, DATE '2024-01-01'), (2, 102, %d, DATE '2024-01-01');", cid_c, cid_c))
     DBI::dbExecute(con, sprintf("INSERT INTO cdm.concept_ancestor VALUES (%d, %d);", cid_c, cid_c))
   }
+  # Also give person 3 (age 34 in 2024) a hip fracture (433856) to prove #95026 enforces Age >= 50
+  DBI::dbExecute(con, "INSERT INTO cdm.condition_occurrence VALUES (3, 103, 433856, DATE '2024-01-01');")
   for (dc in c(1707687, 21600713, 21600962)) {
     DBI::dbExecute(con, sprintf("INSERT INTO cdm.concept_ancestor VALUES (%d, %d);", dc, dc))
   }
 
   customIds <- c(95001L, 95003L, 95007L, 95008L, 95010L, 95011L, 95013L, 95014L,
                  95015L, 95016L, 95017L, 95019L, 95020L, 95021L, 95022L, 95023L,
-                 95025L, 95026L, 95029L, 95032L, 95036L, 95038L, 95041L, 96512L)
+                 95025L, 95026L, 95027L, 95029L, 95032L, 95036L, 95038L, 95041L,
+                 95042L, 95043L, 95044L, 95045L, 95046L, 95047L, 95048L, 95049L, 96512L)
+  # Note: #95023 excludes index-stay GI bleed (192671), so test #95023 cleanly on a stay without GI bleed
   cohs <- getCatalogueCohorts(setting = "hospital_icu")
-  for (cid in customIds) {
+  for (cid in setdiff(customIds, 95023L)) {
     raw <- cohs$sql[cohs$cohortId == cid]
     expect_length(raw, 1L)
     rendered <- suppressWarnings(SqlRender::render(
@@ -275,8 +295,98 @@ test_that("all 24 custom SQL target cohorts execute cleanly on DuckDB and enforc
       if (nzchar(trimws(stmt))) DBI::dbExecute(con, stmt)
     }
     got <- DBI::dbGetQuery(con, sprintf("SELECT DISTINCT subject_id FROM res.cohort WHERE cohort_definition_id = %d", cid))$subject_id
-    expect_equal(as.integer(got), 1L, info = paste("Custom SQL age check failed for cohort", cid))
+    # Person 3 (age 34) enters adult >=18 generic stay cohorts (#95025/#95011/#95042/#95048/#95049) but NEVER #95026 (>=50) or pediatric person 2
+    expect_true(1L %in% got, info = paste("Adult person 1 missing in cohort", cid))
+    expect_false(2L %in% got, info = paste("Pediatric person 2 leaked into cohort", cid))
+    if (cid == 95026L) {
+      expect_false(3L %in% got, info = "Young adult (34y) leaked into fragility hip fracture cohort #95026 (Age >= 50)")
+    }
   }
+})
+
+test_that("v0.11.0 clinical safety guards work live on DuckDB (SI units, DKA non-hypoglycemia, IV route, Old MI, ESRD)", {
+  skip_if_not_installed("duckdb")
+  skip_if_not_installed("DBI")
+
+  con <- DBI::dbConnect(duckdb::duckdb(), ":memory:")
+  on.exit(DBI::dbDisconnect(con, shutdown = TRUE), add = TRUE)
+  DBI::dbExecute(con, "
+    CREATE SCHEMA cdm; CREATE SCHEMA res;
+    CREATE TABLE res.cohort (cohort_definition_id BIGINT, subject_id BIGINT, cohort_start_date DATE, cohort_end_date DATE);
+    CREATE TABLE cdm.person (person_id BIGINT, year_of_birth INTEGER);
+    INSERT INTO cdm.person VALUES (1, 1960), (2, 1960), (3, 1960), (4, 1960);
+    CREATE TABLE cdm.visit_occurrence (visit_occurrence_id BIGINT, person_id BIGINT, visit_concept_id BIGINT, visit_start_date DATE, visit_end_date DATE);
+    INSERT INTO cdm.visit_occurrence VALUES
+      (101, 1, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (102, 2, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (103, 3, 9201, DATE '2024-01-01', DATE '2024-01-05'),
+      (104, 4, 9201, DATE '2024-01-01', DATE '2024-01-05');
+    CREATE TABLE cdm.visit_detail (visit_detail_id BIGINT, visit_occurrence_id BIGINT, person_id BIGINT, visit_detail_concept_id BIGINT, visit_detail_start_date DATE, visit_detail_end_date DATE);
+    INSERT INTO cdm.visit_detail VALUES (301, 101, 1, 32037, DATE '2024-01-01', DATE '2024-01-04'), (302, 102, 2, 32037, DATE '2024-01-01', DATE '2024-01-04');
+    CREATE TABLE cdm.death (person_id BIGINT, death_date DATE);
+    CREATE TABLE cdm.condition_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, condition_concept_id BIGINT, condition_start_date DATE);
+    CREATE TABLE cdm.drug_exposure (person_id BIGINT, visit_occurrence_id BIGINT, drug_concept_id BIGINT, drug_exposure_start_date DATE, drug_exposure_end_date DATE, route_concept_id BIGINT);
+    CREATE TABLE cdm.procedure_occurrence (person_id BIGINT, visit_occurrence_id BIGINT, procedure_concept_id BIGINT, procedure_date DATE);
+    CREATE TABLE cdm.measurement (person_id BIGINT, measurement_concept_id BIGINT, measurement_date DATE, unit_concept_id BIGINT, value_as_number DOUBLE);
+    CREATE TABLE cdm.concept_ancestor (ancestor_concept_id BIGINT, descendant_concept_id BIGINT);
+    CREATE TABLE cdm.concept_relationship (concept_id_1 BIGINT, concept_id_2 BIGINT, relationship_id VARCHAR);
+
+    -- 1) Hypoglycemia (#95037): p1 = 3.2 mmol/L (true SI hypo), p2 = 70.0 mg/dL (true US hypo), p3 = 25.0 mmol/L DKA (MUST REJECT!), p4 = 25.0 unmapped 3001501 (MUST REJECT!)
+    INSERT INTO cdm.measurement VALUES
+      (1, 3001501, DATE '2024-01-02', 8753, 3.2),
+      (2, 3004501, DATE '2024-01-02', 8840, 70.0),
+      (3, 3001501, DATE '2024-01-02', 8753, 25.0),
+      (4, 3001501, DATE '2024-01-02', NULL, 25.0);
+
+    -- 2) AKI SI umol/L (#95018 & #95035): p1 = 88.4 -> 176.8 umol/L (1.0 -> 2.0 mg/dL = Stage 2 AKI!)
+    INSERT INTO cdm.measurement VALUES
+      (1, 3020564, DATE '2024-01-01', 8749, 88.4),
+      (1, 3020564, DATE '2024-01-03', 8749, 176.8);
+
+    -- 3) Hyperkalemia (#95040): p1 = 5.8 mmol/L (MATCH), p2 = 9.8 mg/dL on SNOMED 4154489 (MUST REJECT!)
+    INSERT INTO cdm.measurement VALUES
+      (1, 3023103, DATE '2024-01-02', 8753, 5.8),
+      (2, 4154489, DATE '2024-01-02', 8840, 9.8);
+
+    -- 4) Route & combo guards (#95019 IV vanc, #95034 IV vasopressor):
+    -- p1 = IV vancomycin + IV norepinephrine (MATCH); p2 = Oral vancomycin + lidocaine/epinephrine (MUST REJECT!)
+    INSERT INTO cdm.drug_exposure VALUES
+      (1, 101, 1707687, DATE '2024-01-01', DATE '2024-01-02', 4171047),
+      (2, 102, 1707687, DATE '2024-01-01', DATE '2024-01-02', 4132161),
+      (1, 101, 1321341, DATE '2024-01-02', DATE '2024-01-02', 4171047),
+      (2, 102, 40226837, DATE '2024-01-02', DATE '2024-01-02', NULL);
+    INSERT INTO cdm.concept_ancestor VALUES
+      (1707687, 1707687), (1321341, 1321341), (1343916, 40226837), (989878, 40226837);
+
+    -- 5) Old MI (#95001) & ESRD (#95038) exclusions:
+    -- p1 = Acute MI 312327 (no ESRD); p2 = Old MI 314666 + ESRD 193782 (MUST REJECT!)
+    INSERT INTO cdm.condition_occurrence VALUES
+      (1, 101, 312327, DATE '2024-01-01'),
+      (2, 102, 314666, DATE '2024-01-01'),
+      (2, 102, 193782, DATE '2024-01-01');
+    INSERT INTO cdm.concept_ancestor VALUES
+      (312327, 312327), (4329847, 312327), (4329847, 314666), (314666, 314666), (193782, 193782);
+  ")
+
+  cohs <- getCatalogueCohorts(setting = "hospital_icu")
+  run_sql <- function(cid) {
+    raw <- cohs$sql[cohs$cohortId == cid]
+    rendered <- suppressWarnings(SqlRender::render(raw, cdm_database_schema = "cdm", vocabulary_database_schema = "cdm",
+                                                   target_database_schema = "res", target_cohort_table = "cohort", target_cohort_id = cid))
+    for (stmt in SqlRender::splitSql(SqlRender::translate(rendered, targetDialect = "duckdb"))) {
+      if (nzchar(trimws(stmt))) DBI::dbExecute(con, stmt)
+    }
+    sort(as.integer(DBI::dbGetQuery(con, sprintf("SELECT DISTINCT subject_id FROM res.cohort WHERE cohort_definition_id = %d", cid))$subject_id))
+  }
+
+  expect_equal(run_sql(95037L), c(1L, 2L)) # SI 3.2 mmol/L & US 70.0 mg/dL match; 25 mmol/L DKA rejected!
+  expect_equal(run_sql(95018L), 1L)        # SI umol/L Cr doubling detected!
+  expect_equal(run_sql(95035L), 1L)        # SI umol/L Stage 2-3 AKI detected!
+  expect_equal(run_sql(95040L), 1L)        # mmol/L K=5.8 matches; mg/dL K=9.8 rejected!
+  expect_equal(run_sql(95019L), 1L)        # IV vancomycin matches; oral vancomycin rejected!
+  expect_equal(run_sql(95034L), 1L)        # IV norepinephrine matches; lidocaine+epinephrine rejected!
+  expect_equal(run_sql(95001L), 1L)        # Acute MI matches; Old MI 314666 rejected!
+  expect_equal(run_sql(95038L), 1L)        # Non-ESRD ICU matches; ESRD 193782 rejected!
 })
 
 test_that("all 73 curated GP and Hospital/ICU tasks document paper alignment and deviations", {

@@ -7,7 +7,12 @@ CREATE TABLE #Codesets (
 INSERT INTO #Codesets (codeset_id, concept_id)
 SELECT 0 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (432473,433856,434500,435956,436247,436248,437117,437692,437703,440556,443459,759975,759990,759991,760103,760405,760406,760409,760410,760411,760412,760413,760414,760642,760643,760687,765308,765895,3177751,4012431,4012436,4015494,4015501,4136839,4136840,4160572,37209093,37310233,45766817))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (4138412,4230399,4263628))
+UNION  select c.concept_id
+  from @vocabulary_database_schema.CONCEPT c
+  join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
+  WHERE c.invalid_reason is null
+  and (ca.ancestor_concept_id in (4138412,4230399,4263628))
 
 ) I
 ) C;
@@ -128,14 +133,14 @@ select @target_cohort_id as cohort_definition_id, person_id, start_date, end_dat
 FROM #final_cohort CO
 ;
 
-{1 != 0}?{
+{0 != 0}?{
 -- BEGIN: Censored Stats
 
 delete from @results_database_schema.cohort_censor_stats where cohort_definition_id = @target_cohort_id;
 
 -- END: Censored Stats
 }
-{1 != 0 & 0 != 0}?{
+{0 != 0 & 0 != 0}?{
 
 CREATE TABLE #inclusion_rules (rule_sequence int);
 

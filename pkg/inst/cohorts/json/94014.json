@@ -19,18 +19,18 @@
   "ConceptSets": [
     {
       "id": 0,
-      "name": "Disorder of eye due to diabetes mellitus (SNOMED 443767 + descendants)",
+      "name": "Diabetic Retinopathy (SNOMED 4174977 + descendants)",
       "expression": {
         "items": [
           {
             "concept": {
-              "CONCEPT_ID": 443767,
-              "CONCEPT_NAME": "Disorder of eye due to diabetes mellitus",
+              "CONCEPT_ID": 4174977,
+              "CONCEPT_NAME": "Retinopathy due to diabetes mellitus",
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
+              "INVALID_REASON": null,
               "INVALID_REASON_CAPTION": "Valid",
-              "CONCEPT_CODE": "25093002",
+              "CONCEPT_CODE": "4855003",
               "DOMAIN_ID": "Condition",
               "VOCABULARY_ID": "SNOMED",
               "CONCEPT_CLASS_ID": "Disorder"

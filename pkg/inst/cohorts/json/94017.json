@@ -34,7 +34,7 @@
   },
   "InclusionRules": [
     {
-      "name": "aged 65 or over at entry",
+      "name": "Age 65-100 at entry",
       "expression": {
         "Type": "ALL",
         "CriteriaList": [],
@@ -42,7 +42,8 @@
           {
             "Age": {
               "Value": 65,
-              "Op": "gte"
+              "Extent": 100,
+              "Op": "bt"
             }
           }
         ],

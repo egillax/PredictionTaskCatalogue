@@ -71,7 +71,7 @@ FROM
 SELECT 0 as index_id, e.person_id, e.event_id
 FROM #qualified_events E
 JOIN @cdm_database_schema.PERSON P ON P.PERSON_ID = E.PERSON_ID
-WHERE YEAR(E.start_date) - P.year_of_birth >= 40 AND P.gender_concept_id in (8532)
+WHERE (YEAR(E.start_date) - P.year_of_birth >= 40 and YEAR(E.start_date) - P.year_of_birth <= 100) AND P.gender_concept_id in (8532)
 GROUP BY e.person_id, e.event_id
 -- End Demographic Criteria
 
@@ -151,14 +151,14 @@ select @target_cohort_id as cohort_definition_id, person_id, start_date, end_dat
 FROM #final_cohort CO
 ;
 
-{1 != 0}?{
+{0 != 0}?{
 -- BEGIN: Censored Stats
 
 delete from @results_database_schema.cohort_censor_stats where cohort_definition_id = @target_cohort_id;
 
 -- END: Censored Stats
 }
-{1 != 0 & 1 != 0}?{
+{0 != 0 & 1 != 0}?{
 
 -- Create a temp table of inclusion rule rows for joining in the inclusion rule impact analysis
 

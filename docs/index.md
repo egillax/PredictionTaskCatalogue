@@ -9,7 +9,7 @@ hide:
 # Prediction Task Catalogue
 
 <p class="ptc-lead">
-An OMOP CDM clinical prediction benchmark organized by care setting, with zero target look-ahead and self-contained demographic eligibility. Distributed as a standard-library Python package (<code>prediction_task_catalogue</code>) and a companion R package (<code>PredictionTaskCatalogue</code>) backed by 250 pre-compiled OHDSI Circe JSON and 8-dialect SQL cohorts.
+An OMOP CDM clinical prediction benchmark organized by care setting, with zero target look-ahead and self-contained demographic eligibility. Distributed as a standard-library Python package (<code>prediction_task_catalogue</code>) and a companion R package (<code>PredictionTaskCatalogue</code>) backed by 270 pre-compiled OHDSI Circe JSON and 8-dialect SQL cohorts.
 </p>
 
 <div class="ptc-actions">
@@ -93,7 +93,7 @@ See the [Care Settings Overview and Database Matrix](populations/index.md#valida
 
 1. **Zero target look-ahead:** Automated CI tests parse every target cohort across all 170 tasks and verify that no inclusion window extends past index Day 0.
 2. **Empirical screening on real OMOP data:** Tasks are evaluated with aggregate-only diagnostics ([`TaskDiagnosticsV3`](methodology.md)) covering index-code purity, orphan concepts, outcome timing, visit context, site and calendar-year confounding, censoring, and drug routes or lab units.
-3. **Shared cohort definitions across Python and R:** Both packages read the same 250 pre-compiled OHDSI Circe JSONs and 8-dialect-verified SQL templates (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`), without requiring `PhenotypeLibrary` or `CirceR` at runtime.
+3. **Shared cohort definitions across Python and R:** Both packages read the same 270 pre-compiled OHDSI Circe JSONs and 8-dialect-verified SQL templates (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`), without requiring `PhenotypeLibrary` or `CirceR` at runtime.
 4. **Self-contained eligibility and documented paper deviations:** Every target cohort encodes its described age and sex rules directly in JSON and SQL. All 73 General Practice and Hospital/ICU tasks also record the cited paper's exact study population alongside any OMOP adaptation and its rationale.
 
 </div>

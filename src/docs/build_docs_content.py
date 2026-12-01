@@ -7,9 +7,9 @@ from __future__ import annotations
 
 import csv
 import json
-from pathlib import Path
 import re
 import sys
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "python"))
@@ -31,7 +31,7 @@ def load_csv(rel: str) -> list[dict[str, str]]:
 def fmt_int(v) -> str:
     if v in ("", None, "NA"):
         return "—"
-    return f"{int(round(float(v))):,d}"
+    return f"{round(float(v)):,d}"
 
 
 def fmt_flt(v, d: int = 2) -> str:
@@ -331,11 +331,11 @@ def main() -> None:
         "|:---:|---|---|---:|---:|---:|---|",
     ]
     why_gp = {
-        "af_to_mortality_1y": "Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.565).",
-        "dementia_to_mortality_1y": "Unmodified Stock PL (`#864 → #25`), [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/); early-event ratio 0.26.",
-        "adults_to_incident_af_6m": "Stock PL `#1071` (+ Age 18–100) → Stock PL `#405`, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/); 6-month screening.",
-        "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) CVD benchmark; highest event power (84,479 events, 0.7% zero sites).",
-        "hf_to_mortality_1y": "[MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/); 7,764 events (17.3%), broadest site coverage (0.3% zero sites).",
+        "af_to_mortality_1y": "Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567).",
+        "dementia_to_mortality_1y": "Curated GP `#96864` (Age 65-100, neurodegenerative/vascular dementia) → `#25`, [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/); early-event ratio 0.29.",
+        "adults_to_incident_af_6m": "Curated GP `#96071` (2012-2030, Age 18-100) → Stock PL `#405`, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/); 6-month screening.",
+        "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 25,266 events, 0.2% zero sites).",
+        "hf_to_mortality_1y": "[MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/) incident HF (5,455 events, 16.9%; 0.9% zero sites).",
     }
     for t in gp_tasks[:5]:
         gp_lines.append(
@@ -390,6 +390,8 @@ def main() -> None:
     # 3. docs/populations/hospital-icu.md
     icu_tasks = ptc.get_tasks("hospital_icu")
     icu_cohorts = ptc.get_cohorts("hospital_icu")
+    icu_pure_n = sum(1 for t in icu_tasks if t.cohort_mode == "Pure Circe JSON")
+    icu_sql_n = len(icu_tasks) - icu_pure_n
     icu_lines = [
         "---",
         "hide:",
@@ -398,7 +400,7 @@ def main() -> None:
         "",
         f"# Hospital & ICU Acute Care ({len(icu_tasks)} Tasks)",
         "",
-        f"Inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission tasks with 100% [Grade A](../methodology.md#grades) external literature precedent, validated {len(icu_tasks)}/{len(icu_tasks)} [`PASS_V3`](../methodology.md#verdict) on MIMIC-IV v3.1 OMOP CDM (exact hospital/ICU timestamps, zero same-stay day-0 ICD leakage, all calendar-year confounding AUROCs 0.51–0.58) across {len(icu_cohorts)} pre-compiled OHDSI cohorts. Two of 38 tasks are Pure Circe JSON; 36 ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs for exact discharge timestamps and patient-relative KDIGO creatinine rises.",
+        f"Inpatient, emergency department, ICU organ-failure, mortality, and 30-day readmission tasks with 100% [Grade A](../methodology.md#grades) external literature precedent, live-verified on MIMIC-IV v3.1 OMOP CDM (exact hospital/ICU timestamps, SI-and-US unit-normalized laboratory rules, parenteral/IV route guards, zero same-stay day-0 ICD leakage, all calendar-year confounding AUROCs 0.51-0.60) across {len(icu_cohorts)} pre-compiled OHDSI cohorts. {icu_pure_n} of {len(icu_tasks)} tasks are Pure Circe JSON; {icu_sql_n} ship verified multi-dialect OHDSI SQL sidecars alongside Circe reference JSONs for exact visit/discharge timestamps, parenteral route guards, and unit-normalized KDIGO creatinine rises.",
         "",
         "=== \"Python\"",
         "",
@@ -577,7 +579,7 @@ def main() -> None:
         f"## Wave 2: 6-Database Screened Expansion Tasks ({w2_n_clean}/{len(w2_tasks)} Passing Initial Screening)",
         "",
         "!!! note \"Wave 2 Screening Status and Pending `wave2c` Confirmation\"",
-        "    All 53 Wave 2 tasks completed `TaskDiagnosticsV3` M1–M7 screening across 6 US databases (528/528 cohort generations, 0 SQL errors, 270/295 = 91.5% eligible cells [`PASS_V3`](../methodology.md#verdict)). Forty-five passed 100% of eligible databases immediately (43 unchanged and 2 refined after M1/M7 review: pure primary ITP `#93062` and oral-only benzodiazepines `#93063`). Of the remaining 8 tasks, 2 are kept as-is (diabetic retinopathy 5/6 with `HEALTHVERITY syAUC = 0.703`; ACEi angioedema 4/6 with clinically expected week-1 acute onset) and 6 were refined for cohort or TAR-start adjustments, giving 8 updated tasks queued for `wave2c` confirmation.",
+        "    All 53 Wave 2 tasks completed `TaskDiagnosticsV3` M1-M7 screening across 6 US databases (528/528 cohort generations, 0 SQL errors, 270/295 = 91.5% eligible cells [`PASS_V3`](../methodology.md#verdict)). Forty-five passed 100% of eligible databases immediately (43 unchanged and 2 refined after M1/M7 review: pure primary ITP `#93062` and oral-only benzodiazepines `#93063`). Of the remaining 8 tasks, 2 are kept as-is (diabetic retinopathy 5/6 with `HEALTHVERITY syAUC = 0.703`; ACEi angioedema 4/6 with clinically expected week-1 acute onset) and 6 were refined for cohort or TAR-start adjustments, giving 8 updated tasks queued for `wave2c` confirmation.",
         "",
         "    For the 8 rows marked `pending 6-DB confirmation` below, the **Cohorts** and **TAR (d)** columns show the updated bundled definitions, while numeric metrics (`PASS_V3 / Elig`, Events, Rate, ER, syAUC) reflect the initial screening results that motivated each fix.",
         "",

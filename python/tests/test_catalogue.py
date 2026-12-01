@@ -19,6 +19,14 @@ FORBIDDEN_DOC_JARGON = re.compile(
     re.IGNORECASE,
 )
 
+BANNED_CIRCULAR_DEVIATIONS = re.compile(
+    r"reuses stock|reuses generic|reusing a generic|reuses an expanded|harmonizes with|"
+    r"matches standardized adult|standard adult OMOP|standardized OMOP PLP|standardized PLP|"
+    r"standardized catalogue|increase event counts|for automated EHR execution|"
+    r"imported adult study cohort|imported study phenotype|solely to share|lazily",
+    re.IGNORECASE,
+)
+
 
 def _find_lookahead(obj, path: str = "") -> list[str]:
     found: list[str] = []
@@ -178,6 +186,11 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
                     self.assertTrue(
                         len(t.paper_deviations) >= 20,
                         f"Missing paper_deviations for {t.task_id}",
+                    )
+                    m_circ = BANNED_CIRCULAR_DEVIATIONS.search(t.paper_deviations)
+                    self.assertIsNone(
+                        m_circ,
+                        f"Circular rationale '{m_circ.group(0) if m_circ else ''}' in {t.task_id}",
                     )
 
     def test_consistent_errors_and_close_match_hints(self):

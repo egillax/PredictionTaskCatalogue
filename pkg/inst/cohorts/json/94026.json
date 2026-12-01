@@ -34,7 +34,7 @@
   },
   "InclusionRules": [
     {
-      "name": "female aged 40 or over at entry",
+      "name": "Female age 40-100 at entry",
       "expression": {
         "Type": "ALL",
         "CriteriaList": [],
@@ -42,14 +42,21 @@
           {
             "Age": {
               "Value": 40,
-              "Op": "gte"
+              "Extent": 100,
+              "Op": "bt"
             },
             "Gender": [
               {
                 "CONCEPT_ID": 8532,
                 "CONCEPT_NAME": "FEMALE",
+                "STANDARD_CONCEPT": null,
+                "STANDARD_CONCEPT_CAPTION": "Unknown",
+                "INVALID_REASON": null,
+                "INVALID_REASON_CAPTION": "Unknown",
+                "CONCEPT_CODE": "F",
                 "DOMAIN_ID": "Gender",
-                "VOCABULARY_ID": "Gender"
+                "VOCABULARY_ID": "Gender",
+                "CONCEPT_CLASS_ID": null
               }
             ]
           }

@@ -24,6 +24,126 @@ FROM
   FROM 
   (
   -- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2030, 1, 1) as start_date, DATEFROMPARTS(2030, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2029, 1, 1) as start_date, DATEFROMPARTS(2029, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2028, 1, 1) as start_date, DATEFROMPARTS(2028, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2027, 1, 1) as start_date, DATEFROMPARTS(2027, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2026, 1, 1) as start_date, DATEFROMPARTS(2026, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2025, 1, 1) as start_date, DATEFROMPARTS(2025, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2024, 1, 1) as start_date, DATEFROMPARTS(2024, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2023, 1, 1) as start_date, DATEFROMPARTS(2023, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
 select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2022, 1, 1) as start_date, DATEFROMPARTS(2022, 1, 1) as end_date,
        CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
 
@@ -211,6 +331,126 @@ FROM
   FROM 
   (
   -- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2030, 1, 1) as start_date, DATEFROMPARTS(2030, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2029, 1, 1) as start_date, DATEFROMPARTS(2029, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2028, 1, 1) as start_date, DATEFROMPARTS(2028, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2027, 1, 1) as start_date, DATEFROMPARTS(2027, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2026, 1, 1) as start_date, DATEFROMPARTS(2026, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2025, 1, 1) as start_date, DATEFROMPARTS(2025, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2024, 1, 1) as start_date, DATEFROMPARTS(2024, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2023, 1, 1) as start_date, DATEFROMPARTS(2023, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
 select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2022, 1, 1) as start_date, DATEFROMPARTS(2022, 1, 1) as end_date,
        CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
 
@@ -395,6 +635,126 @@ FROM
   FROM 
   (
   -- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2030, 1, 1) as start_date, DATEFROMPARTS(2030, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2030, 1, 1) and C.end_date >= DATEFROMPARTS(2030, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2029, 1, 1) as start_date, DATEFROMPARTS(2029, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2029, 1, 1) and C.end_date >= DATEFROMPARTS(2029, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2028, 1, 1) as start_date, DATEFROMPARTS(2028, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2028, 1, 1) and C.end_date >= DATEFROMPARTS(2028, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2027, 1, 1) as start_date, DATEFROMPARTS(2027, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2027, 1, 1) and C.end_date >= DATEFROMPARTS(2027, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2026, 1, 1) as start_date, DATEFROMPARTS(2026, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2026, 1, 1) and C.end_date >= DATEFROMPARTS(2026, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2025, 1, 1) as start_date, DATEFROMPARTS(2025, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2025, 1, 1) and C.end_date >= DATEFROMPARTS(2025, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2024, 1, 1) as start_date, DATEFROMPARTS(2024, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2024, 1, 1) and C.end_date >= DATEFROMPARTS(2024, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
+select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2023, 1, 1) as start_date, DATEFROMPARTS(2023, 1, 1) as end_date,
+       CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
+
+from 
+(
+  select op.person_id,op.observation_period_id,op.period_type_concept_id,op.observation_period_start_date as start_date, op.observation_period_end_date as end_date , row_number() over (PARTITION BY op.person_id ORDER BY op.observation_period_start_date) as ordinal
+  FROM @cdm_database_schema.OBSERVATION_PERIOD op
+) C
+
+WHERE C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+AND C.start_date <= DATEFROMPARTS(2023, 1, 1) and C.end_date >= DATEFROMPARTS(2023, 1, 1)
+-- End Observation Period Criteria
+
+UNION ALL
+-- Begin Observation Period Criteria
 select C.person_id, C.observation_period_id as event_id, DATEFROMPARTS(2022, 1, 1) as start_date, DATEFROMPARTS(2022, 1, 1) as end_date,
        CAST(NULL as bigint) as visit_occurrence_id, C.start_date as sort_date
 

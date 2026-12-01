@@ -13,7 +13,7 @@ SELECT 0 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ) C UNION ALL 
 SELECT 1 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (42869630))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (42869630,3005673))
 
 ) I
 ) C UNION ALL 
@@ -25,12 +25,12 @@ SELECT 2 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ) C UNION ALL 
 SELECT 3 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (44816332,45774435,1583722,40170911,44506754,793143,43526465,44785829,45774751,793293,1525215,1547504,43013884,40239216,40166035,1580747,1597756,1560171,21600713))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (21600713,21600749,21600765,21600775,21600779,21600783,1123618,1123627,21600788,779705))
 UNION  select c.concept_id
   from @vocabulary_database_schema.CONCEPT c
   join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
   WHERE c.invalid_reason is null
-  and (ca.ancestor_concept_id in (44816332,45774435,1583722,40170911,44506754,793143,43526465,44785829,45774751,793293,1525215,1547504,43013884,40239216,40166035,1580747,1597756,1560171,21600713))
+  and (ca.ancestor_concept_id in (21600713,21600749,21600765,21600775,21600779,21600783,1123618,1123627,21600788,779705))
 
 ) I
 ) C;
@@ -207,14 +207,14 @@ select @target_cohort_id as cohort_definition_id, person_id, start_date, end_dat
 FROM #final_cohort CO
 ;
 
-{1 != 0}?{
+{0 != 0}?{
 -- BEGIN: Censored Stats
 
 delete from @results_database_schema.cohort_censor_stats where cohort_definition_id = @target_cohort_id;
 
 -- END: Censored Stats
 }
-{1 != 0 & 0 != 0}?{
+{0 != 0 & 0 != 0}?{
 
 CREATE TABLE #inclusion_rules (rule_sequence int);
 

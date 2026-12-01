@@ -7,14 +7,25 @@ CREATE TABLE #Codesets (
 INSERT INTO #Codesets (codeset_id, concept_id)
 SELECT 0 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (433856,442560,4174520,4131595,4278672,442619))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (442560,4174520,4131595,4278672,442619))
 UNION  select c.concept_id
   from @vocabulary_database_schema.CONCEPT c
   join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
   WHERE c.invalid_reason is null
-  and (ca.ancestor_concept_id in (433856,442560,4174520,4131595,4278672,442619))
+  and (ca.ancestor_concept_id in (442560,4174520,4131595,4278672,442619))
 
 ) I
+LEFT JOIN
+(
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (4129393,440825,4135749,4138299,4182555))
+UNION  select c.concept_id
+  from @vocabulary_database_schema.CONCEPT c
+  join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
+  WHERE c.invalid_reason is null
+  and (ca.ancestor_concept_id in (4129393,440825,4135749,4138299,4182555))
+
+) E ON I.concept_id = E.concept_id
+WHERE E.concept_id is null
 ) C;
 
 UPDATE STATISTICS #Codesets;
@@ -112,7 +123,7 @@ SELECT event_id, person_id, end_date from #strategy_ends
 ) FE;
 
 
-select person_id, min(start_date) as start_date, DATEADD(day,-1 * 0, max(end_date)) as end_date
+select person_id, min(start_date) as start_date, DATEADD(day,-1 * 90, max(end_date)) as end_date
 into #final_cohort
 from (
   select person_id, start_date, end_date, sum(is_start) over (partition by person_id order by start_date, is_start desc rows unbounded preceding) group_idx
@@ -120,7 +131,7 @@ from (
     select person_id, start_date, end_date, 
       case when max(end_date) over (partition by person_id order by start_date rows between unbounded preceding and 1 preceding) >= start_date then 0 else 1 end is_start
     from (
-      select person_id, start_date, DATEADD(day,0,end_date) as end_date
+      select person_id, start_date, DATEADD(day,90,end_date) as end_date
       from #cohort_rows
     ) CR
   ) ST
@@ -133,14 +144,14 @@ select @target_cohort_id as cohort_definition_id, person_id, start_date, end_dat
 FROM #final_cohort CO
 ;
 
-{1 != 0}?{
+{0 != 0}?{
 -- BEGIN: Censored Stats
 
 delete from @results_database_schema.cohort_censor_stats where cohort_definition_id = @target_cohort_id;
 
 -- END: Censored Stats
 }
-{1 != 0 & 0 != 0}?{
+{0 != 0 & 0 != 0}?{
 
 CREATE TABLE #inclusion_rules (rule_sequence int);
 

@@ -124,7 +124,7 @@
   },
   "InclusionRules": [
     {
-      "name": "Prior eGFR < 60 at least 90 days before index (KDIGO chronicity)",
+      "name": "Prior eGFR < 60 between 90 and 730 days before confirming index (KDIGO chronicity)",
       "expression": {
         "Type": "ALL",
         "CriteriaList": [
@@ -141,6 +141,7 @@
             },
             "StartWindow": {
               "Start": {
+                "Days": 730,
                 "Coeff": -1
               },
               "End": {
@@ -153,6 +154,47 @@
             "Occurrence": {
               "Type": 2,
               "Count": 1
+            }
+          }
+        ],
+        "DemographicCriteriaList": [],
+        "Groups": []
+      }
+    },
+    {
+      "name": "No recovery eGFR >= 60 during the 89 days preceding confirming index",
+      "expression": {
+        "Type": "ALL",
+        "CriteriaList": [
+          {
+            "Criteria": {
+              "Measurement": {
+                "CodesetId": 0,
+                "ValueAsNumber": {
+                  "Value": 60,
+                  "Extent": 200,
+                  "Op": "bt"
+                }
+              }
+            },
+            "StartWindow": {
+              "Start": {
+                "Days": 89,
+                "Coeff": -1
+              },
+              "End": {
+                "Days": 1,
+                "Coeff": -1
+              },
+              "UseIndexEnd": false,
+              "UseEventEnd": false
+            },
+            "RestrictVisit": false,
+            "IgnoreObservationPeriod": true,
+            "Occurrence": {
+              "Type": 0,
+              "Count": 0,
+              "IsDistinct": false
             }
           }
         ],

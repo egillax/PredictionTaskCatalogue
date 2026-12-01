@@ -19,7 +19,7 @@
   "ConceptSets": [
     {
       "id": 0,
-      "name": "Acute Renal Replacement Therapy / Dialysis (4120120 HD, 37018292 CRRT, 4267880, 4289454, 4032243)",
+      "name": "Acute Renal Replacement Therapy / Hemodialysis / CRRT (excl. Peritoneal Dialysis)",
       "expression": {
         "items": [
           {
@@ -28,7 +28,7 @@
               "CONCEPT_NAME": "Hemodialysis",
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
+              "INVALID_REASON": null,
               "INVALID_REASON_CAPTION": "Valid",
               "CONCEPT_CODE": "302497006",
               "DOMAIN_ID": "Procedure",
@@ -36,7 +36,7 @@
               "CONCEPT_CLASS_ID": "Procedure"
             },
             "isExcluded": false,
-            "includeDescendants": false,
+            "includeDescendants": true,
             "includeMapped": false
           },
           {
@@ -45,7 +45,7 @@
               "CONCEPT_NAME": "Continuous renal replacement therapy",
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
+              "INVALID_REASON": null,
               "INVALID_REASON_CAPTION": "Valid",
               "CONCEPT_CODE": "714749008",
               "DOMAIN_ID": "Procedure",
@@ -53,41 +53,7 @@
               "CONCEPT_CLASS_ID": "Procedure"
             },
             "isExcluded": false,
-            "includeDescendants": false,
-            "includeMapped": false
-          },
-          {
-            "concept": {
-              "CONCEPT_ID": 4267880,
-              "CONCEPT_NAME": "Insertion of cannula for hemodialysis, vein to vein",
-              "STANDARD_CONCEPT": "S",
-              "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
-              "INVALID_REASON_CAPTION": "Valid",
-              "CONCEPT_CODE": "61740001",
-              "DOMAIN_ID": "Procedure",
-              "VOCABULARY_ID": "SNOMED",
-              "CONCEPT_CLASS_ID": "Procedure"
-            },
-            "isExcluded": false,
-            "includeDescendants": false,
-            "includeMapped": false
-          },
-          {
-            "concept": {
-              "CONCEPT_ID": 4289454,
-              "CONCEPT_NAME": "Venous catheterization for renal dialysis",
-              "STANDARD_CONCEPT": "S",
-              "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
-              "INVALID_REASON_CAPTION": "Valid",
-              "CONCEPT_CODE": "69380006",
-              "DOMAIN_ID": "Procedure",
-              "VOCABULARY_ID": "SNOMED",
-              "CONCEPT_CLASS_ID": "Procedure"
-            },
-            "isExcluded": false,
-            "includeDescendants": false,
+            "includeDescendants": true,
             "includeMapped": false
           },
           {
@@ -96,7 +62,7 @@
               "CONCEPT_NAME": "Dialysis procedure",
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
-              "INVALID_REASON": "V",
+              "INVALID_REASON": null,
               "INVALID_REASON_CAPTION": "Valid",
               "CONCEPT_CODE": "108241001",
               "DOMAIN_ID": "Procedure",
@@ -104,7 +70,58 @@
               "CONCEPT_CLASS_ID": "Procedure"
             },
             "isExcluded": false,
-            "includeDescendants": false,
+            "includeDescendants": true,
+            "includeMapped": false
+          },
+          {
+            "concept": {
+              "CONCEPT_ID": 4267880,
+              "CONCEPT_NAME": "Insertion of cannula for hemodialysis, vein to vein",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": null,
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "61740001",
+              "DOMAIN_ID": "Procedure",
+              "VOCABULARY_ID": "SNOMED",
+              "CONCEPT_CLASS_ID": "Procedure"
+            },
+            "isExcluded": false,
+            "includeDescendants": true,
+            "includeMapped": false
+          },
+          {
+            "concept": {
+              "CONCEPT_ID": 4289454,
+              "CONCEPT_NAME": "Venous catheterization for renal dialysis",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": null,
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "69380006",
+              "DOMAIN_ID": "Procedure",
+              "VOCABULARY_ID": "SNOMED",
+              "CONCEPT_CLASS_ID": "Procedure"
+            },
+            "isExcluded": false,
+            "includeDescendants": true,
+            "includeMapped": false
+          },
+          {
+            "concept": {
+              "CONCEPT_ID": 4324124,
+              "CONCEPT_NAME": "Peritoneal dialysis",
+              "STANDARD_CONCEPT": "S",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "INVALID_REASON": null,
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_CODE": "71192002",
+              "DOMAIN_ID": "Procedure",
+              "VOCABULARY_ID": "SNOMED",
+              "CONCEPT_CLASS_ID": "Procedure"
+            },
+            "isExcluded": true,
+            "includeDescendants": true,
             "includeMapped": false
           }
         ]

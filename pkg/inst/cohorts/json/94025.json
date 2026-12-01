@@ -34,7 +34,7 @@
   },
   "InclusionRules": [
     {
-      "name": "male aged 50 or over at entry",
+      "name": "Male age 50-100 at entry",
       "expression": {
         "Type": "ALL",
         "CriteriaList": [],
@@ -42,14 +42,21 @@
           {
             "Age": {
               "Value": 50,
-              "Op": "gte"
+              "Extent": 100,
+              "Op": "bt"
             },
             "Gender": [
               {
                 "CONCEPT_ID": 8507,
                 "CONCEPT_NAME": "MALE",
+                "STANDARD_CONCEPT": null,
+                "STANDARD_CONCEPT_CAPTION": "Unknown",
+                "INVALID_REASON": null,
+                "INVALID_REASON_CAPTION": "Unknown",
+                "CONCEPT_CODE": "M",
                 "DOMAIN_ID": "Gender",
-                "VOCABULARY_ID": "Gender"
+                "VOCABULARY_ID": "Gender",
+                "CONCEPT_CLASS_ID": null
               }
             ]
           }

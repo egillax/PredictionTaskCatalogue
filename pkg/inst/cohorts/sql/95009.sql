@@ -255,7 +255,7 @@ SELECT event_id, person_id, end_date from #strategy_ends
 ) FE;
 
 
-select person_id, min(start_date) as start_date, DATEADD(day,-1 * 0, max(end_date)) as end_date
+select person_id, min(start_date) as start_date, DATEADD(day,-1 * 30, max(end_date)) as end_date
 into #final_cohort
 from (
   select person_id, start_date, end_date, sum(is_start) over (partition by person_id order by start_date, is_start desc rows unbounded preceding) group_idx
@@ -263,7 +263,7 @@ from (
     select person_id, start_date, end_date, 
       case when max(end_date) over (partition by person_id order by start_date rows between unbounded preceding and 1 preceding) >= start_date then 0 else 1 end is_start
     from (
-      select person_id, start_date, DATEADD(day,0,end_date) as end_date
+      select person_id, start_date, DATEADD(day,30,end_date) as end_date
       from #cohort_rows
     ) CR
   ) ST

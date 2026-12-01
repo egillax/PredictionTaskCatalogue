@@ -7,28 +7,44 @@ CREATE TABLE #Codesets (
 INSERT INTO #Codesets (codeset_id, concept_id)
 SELECT 0 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
 ( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (312327,319039,434376,436706,438170,438438,438447,441579,444406,604425,604427,604429,604430,761736,3654465,3654466,3654467,3655133,3661502,3661503,3661504,3661520,3661524,3661547,3661641,3661642,3661643,3661644,3661645,3661646,4051874,4108669,4119456,4119457,4119943,4119944,4119945,4119946,4119947,4119948,4121464,4121465,4121466,4124684,4124685,4126801,4145721,4151046,4178129,4243372,4267568,4270024,4275436,4296653,4303359,4324413,35610091,35610093,35611570,35611571,43020460,44782712,44782769,45766075,45766076,45766115,45766116,45766150,45766151,45771322,46270158,46270159,46270160,46270161,46270162,46270163,46270164,46273495,46274044))
-
-) I
-) C UNION ALL 
-SELECT 1 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
-( 
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (381316,443454))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (312327,4329847))
 UNION  select c.concept_id
   from @vocabulary_database_schema.CONCEPT c
   join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
   WHERE c.invalid_reason is null
-  and (ca.ancestor_concept_id in (381316,443454))
+  and (ca.ancestor_concept_id in (312327,4329847))
 
 ) I
 LEFT JOIN
 (
-  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (379778,377254,443864))
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (314666))
 UNION  select c.concept_id
   from @vocabulary_database_schema.CONCEPT c
   join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
   WHERE c.invalid_reason is null
-  and (ca.ancestor_concept_id in (379778,377254,443864))
+  and (ca.ancestor_concept_id in (314666))
+
+) E ON I.concept_id = E.concept_id
+WHERE E.concept_id is null
+) C UNION ALL 
+SELECT 1 as codeset_id, c.concept_id FROM (select distinct I.concept_id FROM
+( 
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (381316,443454,43530727,4148906,43530674,42535425,376713,439847,432923))
+UNION  select c.concept_id
+  from @vocabulary_database_schema.CONCEPT c
+  join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
+  WHERE c.invalid_reason is null
+  and (ca.ancestor_concept_id in (381316,443454,43530727,4148906,43530674,42535425))
+
+) I
+LEFT JOIN
+(
+  select concept_id from @vocabulary_database_schema.CONCEPT where (concept_id in (377254,4132546))
+UNION  select c.concept_id
+  from @vocabulary_database_schema.CONCEPT c
+  join @vocabulary_database_schema.CONCEPT_ANCESTOR ca on c.concept_id = ca.descendant_concept_id
+  WHERE c.invalid_reason is null
+  and (ca.ancestor_concept_id in (377254,4132546))
 
 ) E ON I.concept_id = E.concept_id
 WHERE E.concept_id is null
@@ -158,7 +174,7 @@ SELECT event_id, person_id, end_date from #strategy_ends
 ) FE;
 
 
-select person_id, min(start_date) as start_date, DATEADD(day,-1 * 0, max(end_date)) as end_date
+select person_id, min(start_date) as start_date, DATEADD(day,-1 * 30, max(end_date)) as end_date
 into #final_cohort
 from (
   select person_id, start_date, end_date, sum(is_start) over (partition by person_id order by start_date, is_start desc rows unbounded preceding) group_idx
@@ -166,7 +182,7 @@ from (
     select person_id, start_date, end_date, 
       case when max(end_date) over (partition by person_id order by start_date rows between unbounded preceding and 1 preceding) >= start_date then 0 else 1 end is_start
     from (
-      select person_id, start_date, DATEADD(day,0,end_date) as end_date
+      select person_id, start_date, DATEADD(day,30,end_date) as end_date
       from #cohort_rows
     ) CR
   ) ST
@@ -179,14 +195,14 @@ select @target_cohort_id as cohort_definition_id, person_id, start_date, end_dat
 FROM #final_cohort CO
 ;
 
-{1 != 0}?{
+{0 != 0}?{
 -- BEGIN: Censored Stats
 
 delete from @results_database_schema.cohort_censor_stats where cohort_definition_id = @target_cohort_id;
 
 -- END: Censored Stats
 }
-{1 != 0 & 0 != 0}?{
+{0 != 0 & 0 != 0}?{
 
 CREATE TABLE #inclusion_rules (rule_sequence int);
 
