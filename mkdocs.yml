@@ -118,6 +118,7 @@ nav:
   - Guides:
       - OHDSI & PatientLevelPrediction: guides/ohdsi-plp.md
       - Python Pipelines (Polars / prognos): guides/python-pipelines.md
+      - Classic OHDSI Studies: classic-studies.md
   - Reference:
       - Python API: api/python.md
       - CLI Reference: api/cli.md

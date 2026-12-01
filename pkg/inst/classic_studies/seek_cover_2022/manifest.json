@@ -1,0 +1,333 @@
+{
+  "study_id": "seek_cover_2022",
+  "title": "Seek COVER: Disease-Proxy COVID-19 Risk Scores (Williams et al., 2022)",
+  "short_title": "Williams et al. (2022) — Seek COVER",
+  "citation": "Williams RD, Markus AF, Yang C, et al. Seek COVER: using a disease proxy to rapidly develop and validate a personalized risk calculator for COVID-19 outcomes in an international network. BMC Med Res Methodol. 2022;22:35.",
+  "year": 2022,
+  "pmid": "35094685",
+  "pmcid": "PMC8801189",
+  "doi": "10.1186/s12874-022-01505-z",
+  "repo_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/tree/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels",
+  "repo_sha": "af65b1fc84c04c14956acbbf5541e6d29e571ec5",
+  "license": "Apache-2.0",
+  "fidelity": "verbatim_published",
+  "fidelity_notes": "Verbatim upstream Circe JSONs from ohdsi-studies/Covid19PredictionStudies/CovidSimpleModels/inst/cohorts/ (UTF-8 normalized for the degree sign in fever concept set labels).",
+  "pattern": "disease_proxy_clinical_score",
+  "has_lookahead": false,
+  "lookahead_summary": "No post-index target look-ahead. Target symptom/diagnosis criteria are bounded to the index outpatient visit end date (EndWindow.UseIndexEnd=true, Days=0). Outcome 'icu_or_death' checks mortality within 30 days of pneumonia hospitalization.",
+  "cohorts": [
+    {
+      "key": "flu_proxy",
+      "role": "target",
+      "cohort_id": 1001,
+      "published_id": 15208,
+      "cohort_name": "Influenza or flu-like outpatient visit",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/flu or covid or symp outpatient visit.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/flu%20or%20covid%20or%20symp%20outpatient%20visit.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        91072
+      ]
+    },
+    {
+      "key": "covid_outpatient",
+      "role": "target",
+      "cohort_id": 1003,
+      "published_id": 15208,
+      "cohort_name": "COVID-19 outpatient visit",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/covid outpatient visit.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/covid%20outpatient%20visit.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "hosp_pneumonia",
+      "role": "outcome",
+      "cohort_id": 2001,
+      "published_id": 15202,
+      "cohort_name": "Hospitalization with pneumonia",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/hospitalization with pneumonia.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/hospitalization%20with%20pneumonia.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        92262
+      ]
+    },
+    {
+      "key": "icu_or_death",
+      "role": "outcome",
+      "cohort_id": 3001,
+      "published_id": 15204,
+      "cohort_name": "Hospitalization with pneumonia and intensive care or death",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/hosp with broad pneumonia and intensive care or death.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/hosp%20with%20broad%20pneumonia%20and%20intensive%20care%20or%20death.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": true,
+      "lookahead_findings": [
+        "/InclusionRules[0]/expression/CriteriaList[5]/StartWindow.End:+30d"
+      ],
+      "lookahead_note": "Outcome cohort includes death occurring within 0..+30d of the pneumonia hospitalization.",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "death",
+      "role": "outcome",
+      "cohort_id": 4001,
+      "published_id": 15205,
+      "cohort_name": "Death",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/death.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/death.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        25
+      ]
+    },
+    {
+      "key": "hypertension",
+      "role": "predictor",
+      "cohort_id": 5,
+      "published_id": 15039,
+      "cohort_name": "Hypertension",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[COVID v1] Persons with hypertension.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCOVID%20v1%5D%20Persons%20with%20hypertension.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        770
+      ]
+    },
+    {
+      "key": "heart_disease",
+      "role": "predictor",
+      "cohort_id": 6,
+      "published_id": 15040,
+      "cohort_name": "Heart disease",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[Covid v1] Persons with heart disease.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCovid%20v1%5D%20Persons%20with%20heart%20disease.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "kidney_disease",
+      "role": "predictor",
+      "cohort_id": 7,
+      "published_id": 15041,
+      "cohort_name": "Kidney disease",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[covid v1] Persons with kidney disease.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5Bcovid%20v1%5D%20Persons%20with%20kidney%20disease.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        91924
+      ]
+    },
+    {
+      "key": "diabetes",
+      "role": "predictor",
+      "cohort_id": 8,
+      "published_id": 15042,
+      "cohort_name": "Diabetes",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[Covid v1] Persons with diabetes.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCovid%20v1%5D%20Persons%20with%20diabetes.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        91957
+      ]
+    },
+    {
+      "key": "hyperlipidemia",
+      "role": "predictor",
+      "cohort_id": 9,
+      "published_id": 15043,
+      "cohort_name": "Hyperlipidemia",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[Covid v1] Persons with hyperlipidemia.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCovid%20v1%5D%20Persons%20with%20hyperlipidemia.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "copd",
+      "role": "predictor",
+      "cohort_id": 10,
+      "published_id": 15044,
+      "cohort_name": "COPD",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[Covid v1] Persons with COPD.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCovid%20v1%5D%20Persons%20with%20COPD.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        94005,
+        93040
+      ]
+    },
+    {
+      "key": "cancer",
+      "role": "predictor",
+      "cohort_id": 11,
+      "published_id": 15045,
+      "cohort_name": "Cancer",
+      "upstream_file": "CovidSimpleModels/inst/cohorts/[Covid v1] persons with cancer.json",
+      "source_url": "https://github.com/ohdsi-studies/Covid19PredictionStudies/blob/af65b1fc84c04c14956acbbf5541e6d29e571ec5/CovidSimpleModels/inst/cohorts/%5BCovid%20v1%5D%20persons%20with%20cancer.json",
+      "predictor_group": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        95021
+      ]
+    }
+  ],
+  "predictor_groups": [
+    {
+      "name": "comorbidities",
+      "window_start": null,
+      "window_end": -1,
+      "cohort_keys": [
+        "hypertension",
+        "heart_disease",
+        "kidney_disease",
+        "diabetes",
+        "hyperlipidemia",
+        "copd",
+        "cancer"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "cover_h_flu_proxy",
+      "target_key": "flu_proxy",
+      "outcome_key": "hosp_pneumonia",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": null,
+      "end_date": "2019-12-31",
+      "notes": "COVER-H pre-pandemic influenza/flu-like proxy development task (30-day hospitalization with pneumonia)."
+    },
+    {
+      "task_id": "cover_i_flu_proxy",
+      "target_key": "flu_proxy",
+      "outcome_key": "icu_or_death",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": null,
+      "end_date": "2019-12-31",
+      "notes": "COVER-I pre-pandemic influenza/flu-like proxy development task (30-day ICU or death with pneumonia)."
+    },
+    {
+      "task_id": "cover_f_flu_proxy",
+      "target_key": "flu_proxy",
+      "outcome_key": "death",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": null,
+      "end_date": "2019-12-31",
+      "notes": "COVER-F pre-pandemic influenza/flu-like proxy development task (30-day fatality)."
+    },
+    {
+      "task_id": "cover_h_covid_validation",
+      "target_key": "covid_outpatient",
+      "outcome_key": "hosp_pneumonia",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": "2020-01-01",
+      "end_date": null,
+      "notes": "COVER-H external validation task on 2020+ COVID-19 outpatient visits."
+    },
+    {
+      "task_id": "cover_i_covid_validation",
+      "target_key": "covid_outpatient",
+      "outcome_key": "icu_or_death",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": "2020-01-01",
+      "end_date": null,
+      "notes": "COVER-I external validation task on 2020+ COVID-19 outpatient visits."
+    },
+    {
+      "task_id": "cover_f_covid_validation",
+      "target_key": "covid_outpatient",
+      "outcome_key": "death",
+      "risk_window_start": 0,
+      "risk_window_end": 30,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": "2020-01-01",
+      "end_date": null,
+      "notes": "COVER-F external validation task on 2020+ COVID-19 outpatient visits."
+    }
+  ]
+}

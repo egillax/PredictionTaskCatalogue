@@ -19,6 +19,9 @@ from typing import TYPE_CHECKING, Any, Literal, TypedDict
 if TYPE_CHECKING:
     import pandas as pd
     import polars as pl
+    import prognos as pg
+
+_UNSET: Any = object()
 
 CareSetting = Literal["general_practice", "hospital_icu", "claims", "hospital_ehr"]
 PrecedentGrade = Literal["A", "B"]
@@ -216,6 +219,28 @@ class CohortDef:
     def json(self) -> dict[str, Any]:
         """Return the parsed OHDSI Circe JSON expression as a Python `dict`."""
         return json.loads(self.json_str)
+
+    def to_prognos(
+        self,
+        *,
+        id: int | None = _UNSET,
+        name: str | None = None,
+    ) -> pg.Cohort:
+        """Convert this cohort definition into a `prognos.Cohort` with Circe JSON attached.
+
+        Lazily imports `prognos` (zero install-time dependency). Defaults `id` to
+        `self.cohort_id`; pass `id=None` to let `prognos` assign a content-hash ID.
+        """
+        try:
+            import prognos as pg  # type: ignore[import-not-found]
+        except ImportError as exc:
+            raise ImportError(
+                "prognos is required for CohortDef.to_prognos(). Install prognos or use "
+                "cohort.json_str / cohort.json_path directly."
+            ) from exc
+        resolved_id = self.cohort_id if id is _UNSET else id
+        resolved_name = self.cohort_name if name is None else name
+        return pg.Cohort(id=resolved_id, name=resolved_name, definition=self.json_str)
 
     def to_dict(self, *, parse_json: bool = False) -> dict[str, Any]:
         """Serialize this cohort definition to a plain Python dictionary."""

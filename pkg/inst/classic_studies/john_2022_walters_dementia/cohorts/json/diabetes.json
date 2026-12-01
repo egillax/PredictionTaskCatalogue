@@ -1,0 +1,91 @@
+{
+  "ExpressionLimit": {
+    "Type": "All"
+  },
+  "CollapseSettings": {
+    "CollapseType": "ERA",
+    "EraPad": 0
+  },
+  "CensorWindow": {},
+  "ConceptSets": [
+    {
+      "expression": {
+        "items": [
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 4058709,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "161445009",
+              "VOCABULARY_ID": "SNOMED",
+              "CONCEPT_NAME": "H/O: diabetes mellitus",
+              "DOMAIN_ID": "Observation",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Context-dependent",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          }
+        ]
+      },
+      "name": "[HJ] Walters - History of diabetes [OBS]",
+      "id": 3
+    },
+    {
+      "expression": {
+        "items": [
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 201820,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "73211009",
+              "VOCABULARY_ID": "SNOMED",
+              "CONCEPT_NAME": "Diabetes mellitus",
+              "DOMAIN_ID": "Condition",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Clinical Finding",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          }
+        ]
+      },
+      "name": "[HJ] Walters - History of diabetes [CON]",
+      "id": 4
+    }
+  ],
+  "cdmVersionRange": ">=5.0.0",
+  "CensoringCriteria": [],
+  "QualifiedLimit": {
+    "Type": "First"
+  },
+  "InclusionRules": [],
+  "PrimaryCriteria": {
+    "CriteriaList": [
+      {
+        "ConditionOccurrence": {
+          "ConditionTypeExclude": false,
+          "CodesetId": 4
+        }
+      },
+      {
+        "Observation": {
+          "ObservationTypeExclude": false,
+          "CodesetId": 3
+        }
+      }
+    ],
+    "PrimaryCriteriaLimit": {
+      "Type": "All"
+    },
+    "ObservationWindow": {
+      "PriorDays": 0,
+      "PostDays": 0
+    }
+  }
+}

@@ -251,6 +251,146 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
         self.assertIn("error:", err.getvalue())
         self.assertIn("af_to_mortality_1y", err.getvalue())
 
+        # Classic studies CLI
+        buf_cl = io.StringIO()
+        with redirect_stdout(buf_cl):
+            self.assertEqual(cli_main(["classic", "list", "--json"]), 0)
+        cl_parsed = json.loads(buf_cl.getvalue())
+        self.assertEqual(len(cl_parsed), 5)
+
+        buf_show = io.StringIO()
+        with redirect_stdout(buf_show):
+            self.assertEqual(cli_main(["classic", "show", "seek_cover_2022"]), 0)
+        self.assertIn("flu_proxy", buf_show.getvalue())
+        self.assertIn("hypertension", buf_show.getvalue())
+
+        with tempfile.TemporaryDirectory() as td:
+            buf_exp = io.StringIO()
+            with redirect_stdout(buf_exp):
+                self.assertEqual(
+                    cli_main(["classic", "export", "john_2022_walters_dementia", "--out", td]), 0
+                )
+            self.assertTrue((Path(td) / "CohortsToCreate.csv").is_file())
+            self.assertTrue((Path(td) / "manifest.json").is_file())
+
+    def test_classic_studies_isolation_structure_and_lookahead_audit(self):
+        cs = ptc.classic_studies
+
+        # Classic studies NEVER leak into canonical 170-task zero-lookahead API
+        self.assertEqual(len(ptc.get_tasks()), 170)
+        self.assertEqual(len(ptc.list_settings()), 4)
+        self.assertNotIn("classic_studies", {w.wave for w in ptc.list_waves()})
+
+        studies = cs.list_studies()
+        self.assertEqual(len(studies), 5)
+        by_id = {s.study_id: s for s in studies}
+        expected_counts = {
+            "reps_2018_depression": (1, 21, 0, 21, True),
+            "seek_cover_2022": (2, 3, 7, 6, False),
+            "reps_2020_afib_stroke": (2, 1, 0, 2, True),
+            "reps_2021_ltfu_nausea": (1, 1, 0, 1, True),
+            "john_2022_walters_dementia": (1, 1, 9, 1, False),
+        }
+        self.assertEqual(set(by_id.keys()), set(expected_counts.keys()))
+
+        for sid, (nt, no, np_, ntasks, has_la) in expected_counts.items():
+            info = by_id[sid]
+            self.assertEqual(
+                (info.n_targets, info.n_outcomes, info.n_predictors, info.n_tasks, info.has_lookahead),
+                (nt, no, np_, ntasks, has_la),
+                f"Mismatch in study summary for {sid}",
+            )
+            st = cs.get_study(sid)
+            self.assertEqual(len(st.targets), nt)
+            self.assertEqual(len(st.outcomes), no)
+            self.assertEqual(len(st.predictors), np_)
+            self.assertEqual(len(st.tasks), ntasks)
+            self.assertEqual(st.has_lookahead, has_la)
+            self.assertLess(len(repr(info)), 220)
+            self.assertLess(len(repr(st)), 220)
+
+            # Exact AST look-ahead audit enforcement on EVERY cohort
+            for c in st.all_cohorts():
+                self.assertIn("PrimaryCriteria", c.json)
+                self.assertTrue(len(c.sql) > 50)
+                self.assertLess(len(repr(c)), 240)
+                actual_la = cs.find_lookahead(c.json)
+                self.assertEqual(
+                    actual_la,
+                    list(c.lookahead_findings),
+                    f"Look-ahead findings drift in {sid}/{c.key}",
+                )
+                self.assertEqual(bool(actual_la), c.has_lookahead)
+                if c.has_lookahead:
+                    self.assertGreaterEqual(
+                        len(c.lookahead_note),
+                        20,
+                        f"Missing lookahead_note for {sid}/{c.key}",
+                    )
+            self.assertEqual(
+                st.has_lookahead,
+                any(t.has_lookahead for t in st.targets.values()),
+            )
+
+        # Aliases & single-target / multi-target convenience properties
+        cover = cs.get_study("seek_cover")
+        self.assertEqual(cover.study_id, "seek_cover_2022")
+        with self.assertRaises(ValueError):
+            _ = cover.target
+        self.assertEqual(list(cover.predictor_groups.keys()), ["comorbidities"])
+        cg = cover.predictor_groups["comorbidities"]
+        self.assertEqual((cg.window_start, cg.window_end), (None, -1))
+        self.assertEqual(
+            [c.cohort_name for c in cg.cohorts],
+            [
+                "Hypertension",
+                "Heart disease",
+                "Kidney disease",
+                "Diabetes",
+                "Hyperlipidemia",
+                "COPD",
+                "Cancer",
+            ],
+        )
+
+        walters = cs.get_study("walters")
+        self.assertEqual(walters.study_id, "john_2022_walters_dementia")
+        self.assertEqual(walters.target.cohort_id, 18210)
+        self.assertEqual(walters.outcome.cohort_id, 7414)
+        self.assertEqual(
+            list(walters.predictor_groups.keys()),
+            ["history_any", "history_1y", "smoking_5y"],
+        )
+        self.assertEqual(
+            [(g.name, g.window_start, g.window_end, len(g.cohorts)) for g in walters.predictor_groups.values()],
+            [
+                ("history_any", None, 0, 4),
+                ("history_1y", -365, 0, 3),
+                ("smoking_5y", -1825, 0, 2),
+            ],
+        )
+        self.assertEqual(walters.cohort(18208).key, "alcohol_problems")
+        self.assertEqual(walters.cohort("smoking_current").cohort_id, 18206)
+
+        # Shared Reps 2018 & 2021 depression + nausea JSONs stay byte-identical
+        r18 = cs.get_study("reps_2018_depression")
+        r21 = cs.get_study("reps_2021_ltfu_nausea")
+        self.assertEqual(r18.target.json_str, r21.target.json_str)
+        self.assertEqual(r18.outcomes["nausea"].json_str, r21.outcome.json_str)
+
+        # Export & error hints
+        with tempfile.TemporaryDirectory() as td:
+            exp = cs.export_study("seek_cover_2022", td, role="predictor")
+            self.assertEqual(len(exp["json_files"]), 7)
+            self.assertEqual(len(exp["sql_files"]), 7)
+            self.assertIsNone(exp["tasks_file"])
+            self.assertTrue(exp["cohorts_file"].is_file())
+            self.assertTrue(exp["manifest_file"].is_file())
+
+        with self.assertRaises(KeyError) as cm:
+            cs.get_study("seek_covr_2022")
+        self.assertIn("seek_cover_2022", str(cm.exception))
+
     def test_docs_have_zero_leaked_internal_jargon(self):
         repo_root = Path(__file__).resolve().parents[2]
         docs_dir = repo_root / "docs"

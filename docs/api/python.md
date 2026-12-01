@@ -105,3 +105,57 @@
     options:
       heading_level: 3
       show_root_heading: true
+
+## Classic OHDSI Studies (`prediction_task_catalogue.classic_studies`)
+
+Isolated namespace for verbatim landmark published OHDSI studies (kept separate from the 170-task zero-lookahead benchmark).
+
+::: prediction_task_catalogue.classic_studies.list_studies
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.get_study
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.get_study_cohorts
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.export_study
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.find_lookahead
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.ClassicStudy
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.ClassicStudyInfo
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.StudyCohortDef
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.PredictorGroup
+    options:
+      heading_level: 3
+      show_root_heading: true
+
+::: prediction_task_catalogue.classic_studies.ClassicTaskSpec
+    options:
+      heading_level: 3
+      show_root_heading: true

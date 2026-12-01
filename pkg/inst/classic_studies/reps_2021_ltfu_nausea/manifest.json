@@ -1,0 +1,76 @@
+{
+  "study_id": "reps_2021_ltfu_nausea",
+  "title": "Loss to Follow-Up: Binary vs. Cox Benchmark (Reps et al., 2021)",
+  "short_title": "Reps et al. (2021) — Loss to Follow-Up",
+  "citation": "Reps JM, Rijnbeek P, Cuthbert A, Ryan PB, Pratt N, Schuemie M. An empirical analysis of dealing with patients who are lost to follow-up when developing prognostic models using a cohort design. BMC Med Inform Decis Mak. 2021;21:43.",
+  "year": 2021,
+  "pmid": "33549087",
+  "pmcid": "PMC7866757",
+  "doi": "10.1186/s12911-021-01408-x",
+  "repo_url": "https://github.com/OHDSI/StudyProtocolSandbox/tree/334a8a3b5a40a95ed9efbbf8f036f5fa5be96d01/DepressionModels",
+  "repo_sha": "334a8a3b5a40a95ed9efbbf8f036f5fa5be96d01",
+  "license": "Apache-2.0",
+  "fidelity": "verbatim_published",
+  "fidelity_notes": "Shares the verbatim PTD depression target (#2788) and Nausea outcome (#2823) Circe JSONs from OHDSI/StudyProtocolSandbox/DepressionModels/inst/circe/ evaluated over a 3-year TAR (1..1095d).",
+  "pattern": "loss_to_followup_binary_vs_cox",
+  "has_lookahead": true,
+  "lookahead_summary": "Target cohort 'depression' (PTD #2788) contains verbatim published post-index look-ahead (ObservationWindow.PostDays=+30d and 0..+30d MDD/antidepressant AdditionalCriteria), identical to Reps et al. (2018). Preserved verbatim for historical replication.",
+  "cohorts": [
+    {
+      "key": "depression",
+      "role": "target",
+      "cohort_id": 2788,
+      "published_id": 2788,
+      "cohort_name": "Pharmaceutically treated depression",
+      "upstream_file": "DepressionModels/inst/circe/PTD.json",
+      "source_url": "https://github.com/OHDSI/StudyProtocolSandbox/blob/334a8a3b5a40a95ed9efbbf8f036f5fa5be96d01/DepressionModels/inst/circe/PTD.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": true,
+      "lookahead_findings": [
+        "/PrimaryCriteria/ObservationWindow.PostDays:+30d",
+        "/AdditionalCriteria/CriteriaList[0]/StartWindow.End:+30d",
+        "/AdditionalCriteria/CriteriaList[1]/StartWindow.End:+30d"
+      ],
+      "lookahead_note": "Published Reps et al. (2018/2021) PTD target cohort requires >=30 days of post-index observation (ObservationWindow.PostDays=30) and allows paired MDD diagnosis or antidepressant exposure in days 0..+30 post-index.",
+      "related_canonical_cohorts": [
+        94047,
+        92020
+      ]
+    },
+    {
+      "key": "nausea",
+      "role": "outcome",
+      "cohort_id": 2823,
+      "published_id": 2823,
+      "cohort_name": "Nausea",
+      "upstream_file": "DepressionModels/inst/circe/Nausea.json",
+      "source_url": "https://github.com/OHDSI/StudyProtocolSandbox/blob/334a8a3b5a40a95ed9efbbf8f036f5fa5be96d01/DepressionModels/inst/circe/Nausea.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    }
+  ],
+  "predictor_groups": [],
+  "tasks": [
+    {
+      "task_id": "reps_2021_nausea_3y",
+      "target_key": "depression",
+      "outcome_key": "nausea",
+      "risk_window_start": 1,
+      "risk_window_end": 1095,
+      "washout_days": 365,
+      "first_entry_only": true,
+      "remove_prior_outcome": true,
+      "incomplete_follow_up": "keep",
+      "start_date": null,
+      "end_date": null,
+      "notes": "3-year nausea benchmark comparing binary keep / drop / drop_non_outcomes vs Cox survival."
+    }
+  ]
+}

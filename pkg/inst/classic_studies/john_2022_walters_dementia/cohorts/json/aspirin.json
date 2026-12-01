@@ -1,0 +1,59 @@
+{
+  "ExpressionLimit": {
+    "Type": "All"
+  },
+  "CollapseSettings": {
+    "CollapseType": "ERA",
+    "EraPad": 0
+  },
+  "CensorWindow": {},
+  "ConceptSets": [
+    {
+      "expression": {
+        "items": [
+          {
+            "isExcluded": false,
+            "concept": {
+              "INVALID_REASON_CAPTION": "Valid",
+              "CONCEPT_ID": 1112807,
+              "STANDARD_CONCEPT": "S",
+              "CONCEPT_CODE": "1191",
+              "VOCABULARY_ID": "RxNorm",
+              "CONCEPT_NAME": "aspirin",
+              "DOMAIN_ID": "Drug",
+              "STANDARD_CONCEPT_CAPTION": "Standard",
+              "CONCEPT_CLASS_ID": "Ingredient",
+              "INVALID_REASON": "V"
+            },
+            "includeMapped": false,
+            "includeDescendants": true
+          }
+        ]
+      },
+      "name": "[HJ] Walters - Aspirin",
+      "id": 0
+    }
+  ],
+  "cdmVersionRange": ">=5.0.0",
+  "CensoringCriteria": [],
+  "QualifiedLimit": {
+    "Type": "First"
+  },
+  "InclusionRules": [],
+  "PrimaryCriteria": {
+    "CriteriaList": [
+      {
+        "DrugEra": {
+          "CodesetId": 0
+        }
+      }
+    ],
+    "PrimaryCriteriaLimit": {
+      "Type": "All"
+    },
+    "ObservationWindow": {
+      "PriorDays": 0,
+      "PostDays": 0
+    }
+  }
+}

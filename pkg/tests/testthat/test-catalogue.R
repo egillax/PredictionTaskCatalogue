@@ -398,3 +398,66 @@ test_that("all 73 curated GP and Hospital/ICU tasks document paper alignment and
     expect_true(all(nchar(tasks$paperDeviations) >= 20L))
   }
 })
+
+test_that("classic_studies collection stays isolated, loads predictor groups, and translates across all 8 OHDSI SQL dialects", {
+  studies <- listClassicStudies()
+  expect_true(is.data.frame(studies))
+  expect_equal(nrow(studies), 5L)
+  expect_equal(
+    studies$studyId,
+    c("reps_2018_depression", "seek_cover_2022", "reps_2020_afib_stroke",
+      "reps_2021_ltfu_nausea", "john_2022_walters_dementia")
+  )
+  expect_equal(studies$hasLookahead, c(TRUE, FALSE, TRUE, TRUE, FALSE))
+  expect_false("classic_studies" %in% listCatalogueWaves()$wave)
+
+  cover <- getClassicStudy("seek_cover")
+  expect_equal(cover$study$studyId, "seek_cover_2022")
+  expect_equal(nrow(cover$cohorts), 12L)
+  expect_equal(nrow(cover$predictorGroups), 1L)
+  expect_equal(cover$predictorGroups$name, "comorbidities")
+  expect_equal(nrow(getClassicStudyCohorts("seek_cover_2022", role = "predictor")), 7L)
+
+  walters <- getClassicStudy("walters")
+  expect_equal(walters$study$studyId, "john_2022_walters_dementia")
+  expect_equal(nrow(walters$cohorts), 11L)
+  expect_equal(walters$predictorGroups$name, c("history_any", "history_1y", "smoking_5y"))
+
+  expDir <- tempfile("ptc_classic_export_")
+  on.exit(unlink(expDir, recursive = TRUE), add = TRUE)
+  resExp <- exportClassicStudyCohorts("john_2022_walters_dementia", expDir)
+  expect_true(file.exists(resExp$cohortsFile))
+  expect_true(file.exists(resExp$tasksFile))
+  expect_true(file.exists(resExp$manifestFile))
+  expect_equal(length(resExp$jsonFiles), 11L)
+  expect_equal(length(resExp$sqlFiles), 11L)
+
+  dialects <- c("spark", "postgresql", "redshift", "snowflake", "bigquery", "sql server", "oracle", "duckdb")
+  totalCohorts <- 0L
+  for (sid in studies$studyId) {
+    cohs <- getClassicStudyCohorts(sid)
+    totalCohorts <- totalCohorts + nrow(cohs)
+    expect_true(all(nzchar(cohs$json)))
+    expect_true(all(nzchar(cohs$sql)))
+    for (i in seq_len(nrow(cohs))) {
+      rendered <- SqlRender::render(
+        cohs$sql[i],
+        cdm_database_schema = "cdm",
+        vocabulary_database_schema = "cdm",
+        target_database_schema = "scratch",
+        results_database_schema = "scratch",
+        target_cohort_table = "ptc_classic_test",
+        target_cohort_id = cohs$cohortId[i],
+        warnOnMissingParameters = FALSE
+      )
+      for (d in dialects) {
+        tr <- SqlRender::translate(rendered, targetDialect = d, tempEmulationSchema = "scratch")
+        expect_true(nzchar(tr))
+      }
+    }
+  }
+  expect_equal(totalCohorts, 50L)
+
+  expect_error(getClassicStudy("nonexistent_study"), "Unknown classic study")
+  expect_error(getClassicStudyCohorts("seek_cover_2022", role = "bogus"), "Unknown role")
+})

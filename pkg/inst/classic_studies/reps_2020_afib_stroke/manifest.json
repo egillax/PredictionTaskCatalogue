@@ -1,0 +1,114 @@
+{
+  "study_id": "reps_2020_afib_stroke",
+  "title": "Stroke Risk Score External Validation in Female AFib (Reps et al., 2020)",
+  "short_title": "Reps et al. (2020) — Stroke in AFib",
+  "citation": "Reps JM, Williams RD, You SC, et al. Feasibility and evaluation of a large-scale external validation approach for patient-level prediction in an international data network: validation of models predicting stroke in female patients newly diagnosed with atrial fibrillation. BMC Med Res Methodol. 2020;20:102.",
+  "year": 2020,
+  "pmid": "32375693",
+  "pmcid": "PMC7201646",
+  "doi": "10.1186/s12874-020-00991-3",
+  "repo_url": "https://github.com/ohdsi-studies/ExistingStrokeRiskExternalValidation/tree/8857f63843f733744f2344149b56f4b53f91dd34",
+  "repo_sha": "8857f63843f733744f2344149b56f4b53f91dd34",
+  "license": "Apache-2.0",
+  "fidelity": "verbatim_published",
+  "fidelity_notes": "Verbatim published Circe JSONs from ohdsi-studies/ExistingStrokeRiskExternalValidation/inst/cohorts/.",
+  "pattern": "risk_score_external_validation",
+  "has_lookahead": true,
+  "lookahead_summary": "Both published AFib target cohorts (#7540 and #7996) contain an AdditionalCriteria.Type='ANY' branch allowing confirmation via a 2nd AFib code at days +1..+Inf post-index (post-index future-confirmation look-ahead). Preserved verbatim for historical replication; for zero-lookahead AFib cohorts see canonical #96405.",
+  "cohorts": [
+    {
+      "key": "female_afib",
+      "role": "target",
+      "cohort_id": 7540,
+      "published_id": 7540,
+      "cohort_name": "Newly diagnosed atrial fibrillation (female)",
+      "upstream_file": "inst/cohorts/Stroke_Study_T3_Atrial_Fibrillation_Female.json",
+      "source_url": "https://github.com/ohdsi-studies/ExistingStrokeRiskExternalValidation/blob/8857f63843f733744f2344149b56f4b53f91dd34/inst/cohorts/Stroke_Study_T3_Atrial_Fibrillation_Female.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": true,
+      "lookahead_findings": [
+        "/AdditionalCriteria/CriteriaList[0]/StartWindow.End:+Infd"
+      ],
+      "lookahead_note": "Published target #7540 allows confirmation via a second AFib condition occurrence at days +1..+Inf post-index (AdditionalCriteria/CriteriaList[0]).",
+      "related_canonical_cohorts": [
+        96405,
+        405
+      ]
+    },
+    {
+      "key": "female_afib_65plus",
+      "role": "target",
+      "cohort_id": 7996,
+      "published_id": 7996,
+      "cohort_name": "Newly diagnosed atrial fibrillation (female, aged 65+)",
+      "upstream_file": "inst/cohorts/Stroke_Study_T_Atrial_Fibrillation_Female_65plus.json",
+      "source_url": "https://github.com/ohdsi-studies/ExistingStrokeRiskExternalValidation/blob/8857f63843f733744f2344149b56f4b53f91dd34/inst/cohorts/Stroke_Study_T_Atrial_Fibrillation_Female_65plus.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": true,
+      "lookahead_findings": [
+        "/AdditionalCriteria/CriteriaList[0]/StartWindow.End:+Infd"
+      ],
+      "lookahead_note": "Published target #7996 allows confirmation via a second AFib condition occurrence at days +1..+Inf post-index (AdditionalCriteria/CriteriaList[0]).",
+      "related_canonical_cohorts": [
+        96405,
+        405
+      ]
+    },
+    {
+      "key": "stroke",
+      "role": "outcome",
+      "cohort_id": 7464,
+      "published_id": 7464,
+      "cohort_name": "Ischemic or hemorrhagic stroke",
+      "upstream_file": "inst/cohorts/LEGEND_HTN_Stroke_ischemic_or_hemorrhagic_events.json",
+      "source_url": "https://github.com/ohdsi-studies/ExistingStrokeRiskExternalValidation/blob/8857f63843f733744f2344149b56f4b53f91dd34/inst/cohorts/LEGEND_HTN_Stroke_ischemic_or_hemorrhagic_events.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": true,
+      "lookahead_findings": [
+        "/AdditionalCriteria/CriteriaList[0]/StartWindow.End:+1d"
+      ],
+      "lookahead_note": "Outcome cohort checks inpatient/ER visit overlap within -1..+1d of stroke onset.",
+      "related_canonical_cohorts": [
+        982,
+        94015
+      ]
+    }
+  ],
+  "predictor_groups": [],
+  "tasks": [
+    {
+      "task_id": "afib_female_stroke_1y",
+      "target_key": "female_afib",
+      "outcome_key": "stroke",
+      "risk_window_start": 1,
+      "risk_window_end": 365,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": true,
+      "incomplete_follow_up": "drop_non_outcomes",
+      "start_date": null,
+      "end_date": null,
+      "notes": "Primary external validation of CHADS2 / CHA2DS2-VASc in newly diagnosed female AFib (#7540 -> #7464)."
+    },
+    {
+      "task_id": "afib_female_65plus_stroke_1y",
+      "target_key": "female_afib_65plus",
+      "outcome_key": "stroke",
+      "risk_window_start": 1,
+      "risk_window_end": 365,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": true,
+      "incomplete_follow_up": "drop_non_outcomes",
+      "start_date": null,
+      "end_date": null,
+      "notes": "Sensitivity/subgroup target cohort of female AFib patients aged >=65 (#7996 -> #7464)."
+    }
+  ]
+}

@@ -7,7 +7,7 @@ import json
 import sys
 from collections.abc import Sequence
 
-from . import __version__
+from . import __version__, classic_studies
 from .catalogue import (
     export_cohorts,
     get_task,
@@ -80,6 +80,29 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Optional subset of task IDs (searched across all settings when --setting/--wave omitted)",
     )
     p_exp.add_argument("--out", required=True, help="Destination directory")
+
+    p_classic = sub.add_parser(
+        "classic",
+        help="Browse and export verbatim landmark OHDSI PLP studies (separate from zero-lookahead catalogue)",
+    )
+    classic_sub = p_classic.add_subparsers(dest="classic_cmd", required=True)
+
+    p_cl_list = classic_sub.add_parser("list", help="List bundled classic OHDSI studies")
+    p_cl_list.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
+
+    p_cl_show = classic_sub.add_parser("show", help="Show cohorts, predictor groups, and look-ahead audit for one classic study")
+    p_cl_show.add_argument("study_id", help="Classic study identifier (e.g. seek_cover_2022)")
+    p_cl_show.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output")
+
+    p_cl_exp = classic_sub.add_parser("export", help="Export JSON/SQL files and manifests for a classic study")
+    p_cl_exp.add_argument("study_id", help="Classic study identifier (e.g. seek_cover_2022)")
+    p_cl_exp.add_argument(
+        "--role",
+        choices=("target", "outcome", "predictor"),
+        default=None,
+        help="Optional cohort role filter",
+    )
+    p_cl_exp.add_argument("--out", required=True, help="Destination directory")
 
     args = parser.parse_args(argv)
 
@@ -162,6 +185,54 @@ def main(argv: Sequence[str] | None = None) -> int:
                 f"(manifest: {res['tasks_file']})"
             )
             return 0
+
+        if args.cmd == "classic":
+            if args.classic_cmd == "list":
+                studies = classic_studies.list_studies()
+                if args.as_json:
+                    print(json.dumps([s.to_dict() for s in studies], indent=2))
+                    return 0
+                for s in studies:
+                    la_tag = " [TARGET LOOK-AHEAD]" if s.has_lookahead else ""
+                    print(
+                        f"{s.study_id:28s} | T={s.n_targets} O={s.n_outcomes:2d} P={s.n_predictors:2d} "
+                        f"| {s.short_title}{la_tag}"
+                    )
+                return 0
+
+            if args.classic_cmd == "show":
+                st = classic_studies.get_study(args.study_id)
+                if args.as_json:
+                    print(json.dumps(st.to_dict(), indent=2))
+                    return 0
+                la_flag = "YES (verbatim published)" if st.has_lookahead else "NO"
+                print(f"{st.title} [{st.study_id}]")
+                print(f"Citation : {st.citation}")
+                print(f"PMID/DOI : PMID {st.pmid} | DOI {st.doi} | License: {st.license}")
+                print(f"Lookahead: {la_flag} — {st.lookahead_summary}")
+                print(
+                    f"Cohorts  : {len(st.targets)} target(s), {len(st.outcomes)} outcome(s), "
+                    f"{len(st.predictors)} predictor(s) in {len(st.predictor_groups)} group(s)"
+                )
+                for c in st.all_cohorts():
+                    la_c = " [look-ahead]" if c.has_lookahead else ""
+                    grp = f" ({c.predictor_group})" if c.predictor_group else ""
+                    print(
+                        f"  [{c.role:9s}] {c.key:46s} | id={c.cohort_id:5d} | {c.cohort_name}{grp}{la_c}"
+                    )
+                return 0
+
+            if args.classic_cmd == "export":
+                res = classic_studies.export_study(
+                    study_id=args.study_id,
+                    out_dir=args.out,
+                    role=args.role,
+                )
+                print(
+                    f"Exported {len(res['json_files'])} classic-study cohorts -> {res['out_dir']} "
+                    f"(cohorts: {res['cohorts_file']})"
+                )
+                return 0
     except (KeyError, ValueError, FileNotFoundError) as exc:
         msg = exc.args[0] if isinstance(exc, KeyError) and exc.args else str(exc)
         print(f"error: {msg}", file=sys.stderr)

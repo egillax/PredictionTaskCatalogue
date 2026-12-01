@@ -33,15 +33,20 @@ import prediction_task_catalogue as ptc
 task = ptc.get_task("af_to_mortality_1y")
 target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
 
-# Option A: Pass parsed Circe dicts directly in memory
+# Option A: Pass directly into prognos (lazy import, zero install-time dependency)
+# pg_target, pg_outcome = target.to_prognos(), outcome.to_prognos()
+
+# Option B: Pass parsed Circe dicts directly in memory
 target_circe = target.json
 outcome_circe = outcome.json
 
-# Option B: Export files on disk for CLI or batch pipelines
+# Option C: Export files on disk for CLI or batch pipelines
 exported = ptc.export_cohorts("./work/af_mortality", only_tasks=["af_to_mortality_1y"])
 print("Target JSON:", exported["json_files"][0])
 print("Manifest:", exported["tasks_file"])
 ```
+
+For verbatim published OHDSI `PatientLevelPrediction` studies (including multi-outcome studies and predictor/covariate cohort bundles such as Seek COVER and Walters Dementia), see the isolated [Classic OHDSI Studies](../classic-studies.md) collection (`prediction_task_catalogue.classic_studies`).
 
 !!! info "Pure Circe JSON vs. Multi-Dialect OHDSI SQL"
     - 34/35 General Practice tasks, 2/38 Hospital & ICU tasks, and 97/97 Claims & EHR tasks are Pure Circe JSON (`task.cohort_mode == "Pure Circe JSON"`).

@@ -57,3 +57,19 @@ Convenience helper reading standard `DATABASE_SERVER`, `DATABASE_PATH`, `DATABAS
 
 ### `assertNoSmallCells(files, minCellCount = 5L)`
 Scans one or more aggregate CSV files and aborts with an informative error if any patient-count column contains an uncensored integer strictly between `0` and `minCellCount`.
+
+## Classic OHDSI Studies (Verbatim Historical Replication)
+
+Isolated from the 170-task zero-lookahead benchmark; preserves verbatim upstream definitions (with explicit `hasLookahead` audit columns) plus predictor cohorts grouped by lookback window.
+
+### `listClassicStudies()`
+Returns a `data.frame` of all bundled classic OHDSI studies (`studyId`, `shortTitle`, `year`, `pmid`, `doi`, `hasLookahead`, `nTargets`, `nOutcomes`, `nPredictors`, `nTasks`, `repoUrl`, `license`, `lookaheadSummary`).
+
+### `getClassicStudy(studyId)`
+Loads study metadata (`$study`), published protocol task rows (`$tasks`), predictor window groups (`$predictorGroups`), and a `CohortGenerator`-ready `cohortDefinitionSet` (`$cohorts`) for a classic study (accepts canonical IDs or aliases such as `"seek_cover"`, `"walters"`, `"reps_2018"`).
+
+### `getClassicStudyCohorts(studyId, role = NULL)`
+Returns the `CohortGenerator`-ready `data.frame` (`cohortId`, `cohortName`, `json`, `sql`, plus `key`, `role`, `publishedId`, `predictorGroup`, `windowStart`, `windowEnd`, `hasLookahead`), optionally filtered by `role` (`"target"`, `"outcome"`, `"predictor"`).
+
+### `exportClassicStudyCohorts(studyId, outDir, role = NULL, overwrite = TRUE)`
+Exports `json/<key>.json`, `sql/<key>.sql`, `CohortsToCreate.csv`, `tasks_<studyId>.csv`, and `manifest.json` into `outDir`.

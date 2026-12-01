@@ -20,7 +20,7 @@ class BuildPyWithCatalogueData(_build_py):
         if not src_inst.is_dir():
             return
         dst_data = Path(self.build_lib) / "prediction_task_catalogue" / "_data"
-        for sub in ("tasks", "cohorts"):
+        for sub in ("tasks", "cohorts", "classic_studies"):
             src = src_inst / sub
             dst = dst_data / sub
             if src.is_dir():

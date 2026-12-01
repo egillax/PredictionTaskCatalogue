@@ -7,6 +7,7 @@ Waves 1-2), together with 270 pre-compiled OHDSI Circe JSONs and multi-dialect
 SQL definitions.
 """
 
+from . import classic_studies
 from .catalogue import (
     CareSetting,
     CohortDef,
@@ -30,7 +31,7 @@ from .catalogue import (
     render_sql,
 )
 
-__version__ = "0.11.0"
+__version__ = "0.12.0"
 
 __all__ = [
     "CareSetting",
@@ -42,6 +43,7 @@ __all__ = [
     "TaskSpec",
     "WaveInfo",
     "__version__",
+    "classic_studies",
     "data_dir",
     "export_cohorts",
     "get_cohort",

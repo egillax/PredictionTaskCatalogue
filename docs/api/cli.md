@@ -77,3 +77,18 @@ ptc export --tasks af_to_mortality_1y mimic_admit_to_mort_30d --out ./exported
 ```
 
 Invalid task IDs, settings, or waves print a concise `error: ...` message with close-match suggestions to `stderr` and exit with status code `2`.
+
+### `ptc classic`
+Browse and export verbatim landmark OHDSI PLP studies (kept separate from the 170-task zero-lookahead catalogue).
+
+| Subcommand | Description |
+|---|---|
+| `ptc classic list [--json]` | List all bundled classic OHDSI studies with target/outcome/predictor counts and look-ahead audit flag |
+| `ptc classic show <study_id> [--json]` | Print citation, look-ahead audit summary, cohorts, and predictor window groups |
+| `ptc classic export <study_id> --out DIR [--role ROLE]` | Export `json/<key>.json`, `sql/<key>.sql`, `CohortsToCreate.csv`, `tasks_<study>.csv`, and `manifest.json` |
+
+```bash
+ptc classic list
+ptc classic show seek_cover_2022
+ptc classic export john_2022_walters_dementia --out ./walters_cohorts
+```

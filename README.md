@@ -6,6 +6,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 - **General Practice (`35` primary tasks):** `35/35` validated on IPCI version S, ranked `#1` to `#35`
 - **Hospital & ICU (`38` tasks):** `38/38` validated on MIMIC-IV v3.1 OMOP CDM, 100% Grade A external precedent
 - **Claims & Hospital EHR (`97` tasks):** `44/44` Wave 1 verified + `53` Wave 2 screened across 6 US databases (`45/53` clean on initial screening, `8` queued for polish confirmation)
+- **Classic OHDSI Studies (`classic_studies`):** Separate, explicitly look-ahead-audited collection of 5 landmark published OHDSI PLP studies (`50` Circe JSON & 8-dialect SQL cohorts, including predictor cohorts for Seek COVER and Walters Dementia) with lazy `.to_prognos()` adapters
 - **Documentation & Interactive Task Explorer:** [egillax.github.io/PredictionTaskCatalogue](https://egillax.github.io/PredictionTaskCatalogue/)
 
 ## Installation
