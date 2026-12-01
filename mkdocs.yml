@@ -1,13 +1,12 @@
 site_name: PredictionTaskCatalogue
 site_description: >-
-  Curated, zero-lookahead OMOP CDM clinical prediction task catalogue across
-  General Practice, Hospital/ICU, Claims, and Hospital EHR — Python-first API
-  with companion R package and pre-compiled OHDSI cohorts.
+  Standardized OMOP CDM clinical prediction tasks with zero target look-ahead
+  across General Practice, Hospital/ICU, Claims, and Hospital EHR, shipped as a
+  Python package and companion R package with 250 pre-compiled OHDSI cohorts.
 site_url: https://egillax.github.io/PredictionTaskCatalogue/
 dev_addr: 127.0.0.1:8001
 repo_url: https://github.com/egillax/PredictionTaskCatalogue
-repo_name: egillax/PredictionTaskCatalogue
-edit_uri: edit/main/docs/
+repo_name: GitHub
 
 theme:
   name: material
@@ -15,20 +14,20 @@ theme:
   logo: assets/logo.svg
   favicon: assets/logo.svg
   font:
-    text: Inter
-    code: JetBrains Mono
+    text: IBM Plex Sans
+    code: IBM Plex Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -51,7 +50,6 @@ theme:
     - content.code.copy
     - content.code.annotate
     - content.tabs.link
-    - content.action.edit
   icon:
     repo: fontawesome/brands/github
 
@@ -112,14 +110,14 @@ nav:
   - Getting Started: getting-started.md
   - Task Explorer: explorer.md
   - Populations:
-      - populations/index.md
+      - Overview & Database Matrix: populations/index.md
       - General Practice: populations/general-practice.md
       - Hospital & ICU: populations/hospital-icu.md
       - Claims & Hospital EHR: populations/claims-and-ehr.md
+  - Methodology: methodology.md
   - Guides:
       - OHDSI & PatientLevelPrediction: guides/ohdsi-plp.md
       - Python Pipelines (Polars / prognos): guides/python-pipelines.md
-      - Methodology & Quality Assurance: methodology.md
   - Reference:
       - Python API: api/python.md
       - CLI Reference: api/cli.md

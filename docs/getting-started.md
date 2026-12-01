@@ -1,14 +1,17 @@
+---
+hide:
+  - navigation
+---
+
 # Getting Started
 
-`PredictionTaskCatalogue` ships as a **zero-dependency Python package** (`prediction_task_catalogue`) with a **companion pure-R package** (`PredictionTaskCatalogue`), both powered by the same pre-compiled OHDSI cohort definitions.
-
----
+`PredictionTaskCatalogue` ships as a standard-library Python package (`prediction_task_catalogue`) and a companion R package (`PredictionTaskCatalogue`), both reading the same 250 pre-compiled OHDSI cohort definitions.
 
 ## Installation
 
 === "Python (`uv` / `pip`)"
 
-    Requires **Python 3.9+**. Core API uses the Python standard library only.
+    Requires Python 3.9 or newer. The core API uses only the Python standard library.
 
     ```bash
     # With uv (recommended)
@@ -31,19 +34,17 @@
 
 === "R (`CohortGenerator` / `PatientLevelPrediction`)"
 
-    Requires only lightweight OHDSI packages (`CohortGenerator`, `DatabaseConnector`, `SqlRender`, `jsonlite`, `zip`). Requires **no** `PhenotypeLibrary`, `CirceR`, `Cyclops`, or Python at runtime.
+    Requires `CohortGenerator`, `DatabaseConnector`, `SqlRender`, `jsonlite`, and `zip`. Neither `PhenotypeLibrary`, `CirceR`, `Cyclops`, nor Python is needed at runtime.
 
     ```r
-    # From a local checkout (repository root)
-    install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
-
-    # Or directly from GitHub
+    # Directly from GitHub
     remotes::install_github("egillax/PredictionTaskCatalogue", subdir = "pkg")
+
+    # Or from a local checkout (repository root)
+    install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
     ```
 
----
-
-## First Steps: Discovering Care Settings & Tasks
+## Listing Care Settings and Tasks
 
 === "Python"
 
@@ -63,7 +64,7 @@
     hospital_ehr       | 96 primary | validated: OPTUM_EHR
     ```
 
-    Filter orthogonally by clinical domain, precedent grade, horizon, or empirically validated database:
+    Filter by clinical domain, precedent grade, horizon, or validated database:
 
     ```python
     # Grade-A cardiovascular tasks in General Practice
@@ -89,11 +90,11 @@
     Expected output (`T`/`O` = Target/Outcome cohort IDs; `TAR` = Time-at-Risk window in days):
 
     ```text
-      1. af_to_mortality_1y                           | T=96405 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
-      2. dementia_to_mortality_1y                     | T=  864 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
-      3. adults_to_incident_af_6m                     | T=96071 -> O=  405 | TAR=1..180d [Tier 1: Flagship Start-Here]
-      4. adults40_to_ascvd_mace_5y                    | T=94029 -> O=94028 | TAR=1..1825d [Tier 1: Flagship Start-Here]
-      5. hf_to_mortality_1y                           | T=94002 -> O=   25 | TAR=1..365d [Tier 1: Flagship Start-Here]
+      1. af_to_mortality_1y                           | T=96405 -> O=   25 | TAR=1..365d
+      2. dementia_to_mortality_1y                     | T=  864 -> O=   25 | TAR=1..365d
+      3. adults_to_incident_af_6m                     | T=96071 -> O=  405 | TAR=1..180d
+      4. adults40_to_ascvd_mace_5y                    | T=94029 -> O=94028 | TAR=1..1825d
+      5. hf_to_mortality_1y                           | T=94002 -> O=   25 | TAR=1..365d
     ```
 
 === "R"
@@ -106,19 +107,16 @@
     icu   <- getCatalogueTasks(setting = "hospital_icu")
     ```
 
-!!! note "Care settings vs. waves (and aliases)"
-    Use **`setting=`** (default) to pick tasks for your clinical environment (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`). Use **`wave=`** when pinning a specific release batch (such as `wave="wave1"` for the 44-task fully verified Claims & EHR core, or `wave="wave2"` for the 53-task expansion). Friendly aliases `"primary_care"`, `"gp"`, and `"ipci"` map to `"general_practice"`, while `"icu"` and `"mimic"` map to `"hospital_icu"`.
+Use `setting=` (default) to pick tasks for your clinical environment (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`). Use `wave=` when pinning a specific release batch (such as `wave="wave1"` for the 44-task verified Claims & EHR core, or `wave="wave2"` for the 53-task expansion). Aliases `"primary_care"`, `"gp"`, and `"ipci"` map to `"general_practice"`, while `"icu"` and `"mimic"` map to `"hospital_icu"`.
 
----
-
-## Fetching Cohorts & Exporting Files
+## Fetching Cohorts and Exporting Files
 
 === "Python"
 
     ```python
     import prediction_task_catalogue as ptc
 
-    # 1. Inspect target & outcome cohorts in memory (concise REPL repr!)
+    # Inspect target and outcome cohorts in memory
     target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
     print(target)
     # CohortDef(cohort_id=96405, cohort_name='Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)',
@@ -134,13 +132,13 @@
         target_cohort_id=target.cohort_id,
     )
 
-    # 2. Export standalone .json / .sql files + CSV manifests for any task(s)
+    # Export standalone .json / .sql files and CSV manifests for any task(s)
     res = ptc.export_cohorts("./exported_tasks", only_tasks=["af_to_mortality_1y", "mimic_admit_to_mort_30d"])
     print(res["tasks_file"], len(res["json_files"]))
     ```
 
     !!! warning "SQL Dialect Note for `render_sql()`"
-        Bundled `.sql` files are **OHDSI SQL Server (T-SQL) templates** (using `#Codesets` temp tables and `DATEADD`). `render_sql()` performs `@parameter` substitution only. When running against PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle, translate the template using OHDSI `SqlRender` or a Circe-to-SQL engine (see [Python Pipelines Guide](guides/python-pipelines.md)).
+        Bundled `.sql` files are OHDSI SQL Server (T-SQL) templates using `#Codesets` temporary tables and `DATEADD`. `render_sql()` performs `@parameter` substitution only. When running against PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle, translate the template with OHDSI `SqlRender` or a Circe-to-SQL engine (see [Python Pipelines Guide](guides/python-pipelines.md)).
 
 === "R"
 
@@ -151,26 +149,10 @@
     exportCatalogueCohorts("./exported_tasks", onlyTasks = c("af_to_mortality_1y", "mimic_admit_to_mort_30d"))
     ```
 
----
-
 ## Next Steps
 
-<div class="grid cards" markdown>
-
--   :material-table-search:{ .lg .middle } **Explore All 170 Tasks**
-
-    Filter by care setting, domain, horizon, and provenance in the [Interactive Task Explorer](explorer.md).
-
--   :material-language-python:{ .lg .middle } **Python Pipelines Guide**
-
-    Integrate cohorts into Polars, pandas, DuckDB, MEDS, or Python Circe compilers (`prognos`) in [Python Pipelines](guides/python-pipelines.md).
-
--   :material-language-r:{ .lg .middle } **OHDSI & PLP Guide**
-
-    Wire tasks directly into `CohortGenerator` and `PatientLevelPrediction` in [OHDSI & PLP](guides/ohdsi-plp.md).
-
--   :material-shield-check:{ .lg .middle } **Quality Methodology**
-
-    Read how zero look-ahead, Precedent Grades, and `TaskDiagnosticsV3` work in [Methodology & QA](methodology.md).
-
-</div>
+- **[Task Explorer](explorer.md):** Filter all 170 tasks by care setting, domain, horizon, and provenance, and inspect documented paper deviations.
+- **[Care Settings & Database Matrix](populations/index.md):** Match your OMOP CDM database to the appropriate task battery.
+- **[Python Pipelines Guide](guides/python-pipelines.md):** Integrate cohorts with Polars, pandas, DuckDB, MEDS, or Python Circe compilers (`prognos`).
+- **[OHDSI & PatientLevelPrediction Guide](guides/ohdsi-plp.md):** Run tasks with `CohortGenerator` and `PatientLevelPrediction`.
+- **[Methodology & Quality Assurance](methodology.md):** Review zero-lookahead enforcement, precedent grades, and the seven-module `TaskDiagnosticsV3` screening suite.

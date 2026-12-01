@@ -7,8 +7,6 @@ ptc --version
 ptc --help
 ```
 
----
-
 ## Subcommands
 
 ### `ptc settings`
@@ -29,16 +27,12 @@ claims             |  97 primary ( 97 total) | 143 cohorts | aliases: us_claims
 hospital_ehr       |  96 primary ( 96 total) | 141 cohorts | aliases: ehr, idn_ehr
 ```
 
----
-
 ### `ptc waves`
 List all versioned catalogue waves.
 
 | Option | Description |
 |---|---|
 | `--json` | Emit machine-readable JSON array |
-
----
 
 ### `ptc tasks`
 Browse and filter tasks by care setting, wave, domain, precedent grade, horizon, or validated database.
@@ -60,16 +54,12 @@ Browse and filter tasks by care setting, wave, domain, precedent grade, horizon,
 ptc tasks --setting general_practice --domain cardiovascular --grade A --top 5
 ```
 
----
-
 ### `ptc show <task_id>`
 Print full JSON metadata plus target and outcome cohort IDs, names, and provenance for a single task.
 
 ```bash
 ptc show af_to_mortality_1y
 ```
-
----
 
 ### `ptc export`
 Write Circe JSONs (`json/<id>.json`), OHDSI SQL templates (`sql/<id>.sql`), `CohortsToCreate.csv`, and `tasks_<label>.csv` to a destination directory.

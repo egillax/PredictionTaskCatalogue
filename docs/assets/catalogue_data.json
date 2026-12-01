@@ -4610,7 +4610,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 0/6 eligible PASS_V3 \u00b7 total events=1,999, median rate=0.23%, median Site+Yr AUC=0.733 \u00b7 Note: Refined to true SCD >=2016 (#93065, excl. generic hemoglobinopathy); pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_scd_voc_to_readmission_30d",
@@ -4842,7 +4842,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/6 eligible PASS_V3 \u00b7 total events=1,109,303, median rate=21.45%, median Site+Yr AUC=0.543 \u00b7 Note: TAR updated to 30..1095d; pending 6-DB confirmation"
     },
     {
       "task_id": "big6_cv_cabg_discharge_to_readmit_30d",
@@ -4955,7 +4955,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) + TAR 15..365d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 3/6 eligible PASS_V3 \u00b7 total events=81,451, median rate=10.79%, median Site+Yr AUC=0.541 \u00b7 Note: Refined to major AKA/BKA amputation (#93064) and TAR 15..365d; pending 6-DB confirmation"
     },
     {
       "task_id": "big6_cv_dvt_to_post_thrombotic_syndrome_2y",
@@ -5626,7 +5626,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 5/6 eligible PASS_V3 \u00b7 total events=100,071, median rate=3.21%, median Site+Yr AUC=0.550 \u00b7 Note: TAR updated to 30..730d; pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_breast_ai_to_fracture_3y",
@@ -5779,7 +5779,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 1/6 eligible PASS_V3 \u00b7 total events=98,997, median rate=1.29%, median Site+Yr AUC=0.534 \u00b7 Note: TAR updated to 30..365d; pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_ici_to_thyroid_dysfunction_1y",
@@ -5852,7 +5852,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=143,017, median rate=6.61%, median Site+Yr AUC=0.533 \u00b7 Note: Refined to pure primary ITP (#93062, excl. pancytopenia/aplastic); pending 6-DB confirmation"
     },
     {
       "task_id": "big6_onc_myeloma_to_serious_infection_1y",
@@ -6045,7 +6045,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 2/5 eligible PASS_V3 \u00b7 total events=4,492, median rate=0.88%, median Site+Yr AUC=0.599 \u00b7 Note: TAR updated to 30..730d; pending 6-DB confirmation"
     },
     {
       "task_id": "big6_mrgi_13_hemodialysis_to_major_bleeding_3y",
@@ -6198,7 +6198,7 @@
       "paper_alignment": "",
       "paper_population": "",
       "paper_deviations": "",
-      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam) \u2014 pending 6-DB confirmation"
+      "validation_summary": "Pre-polish Pass-1 (US Claims & EHR): 6/6 eligible PASS_V3 \u00b7 total events=494,055, median rate=0.99%, median Site+Yr AUC=0.577 \u00b7 Note: Refined to oral benzodiazepines (#93063, excl. IV midazolam); pending 6-DB confirmation"
     },
     {
       "task_id": "big6_np_oud_moud_to_overdose_1y",

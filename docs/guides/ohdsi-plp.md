@@ -1,8 +1,6 @@
-# OHDSI & PatientLevelPrediction Guide
+# OHDSI and PatientLevelPrediction Guide
 
-This guide shows how to materialize cohorts with **`CohortGenerator`** and run a clinical prediction model with **`PatientLevelPrediction` (PLP)** using any task from `PredictionTaskCatalogue` — with zero dependency on `PhenotypeLibrary` or `CirceR`.
-
----
+This guide shows how to materialize cohorts with `CohortGenerator` and fit a clinical prediction model with `PatientLevelPrediction` (PLP) using any task from `PredictionTaskCatalogue`, without depending on `PhenotypeLibrary` or `CirceR`.
 
 ## 1. Materialize Cohorts with `CohortGenerator`
 
@@ -29,8 +27,6 @@ generateCohortSet(
 )
 ```
 
----
-
 ## 2. Map Task Columns to `PatientLevelPrediction`
 
 Every row returned by `getCatalogueTasks()` maps 1-to-1 onto `PatientLevelPrediction::createStudyPopulationSettings()`:
@@ -49,15 +45,15 @@ library(PatientLevelPrediction)
 library(FeatureExtraction)
 
 databaseDetails <- createDatabaseDetails(
-  connectionDetails    = connectionDetails,
-  cdmDatabaseSchema    = cdmDatabaseSchema,
-  cohortDatabaseSchema = cohortDatabaseSchema,
-  cohortTable          = tblNames$cohortTable,
+  connectionDetails     = connectionDetails,
+  cdmDatabaseSchema     = cdmDatabaseSchema,
+  cohortDatabaseSchema  = cohortDatabaseSchema,
+  cohortTable           = tblNames$cohortTable,
   outcomeDatabaseSchema = cohortDatabaseSchema,
-  outcomeTable         = tblNames$cohortTable,
-  targetId             = task$targetId[1],
-  outcomeIds           = task$outcomeId[1],
-  cdmDatabaseName      = "MY_OMOP_CDM"
+  outcomeTable          = tblNames$cohortTable,
+  targetId              = task$targetId[1],
+  outcomeIds            = task$outcomeId[1],
+  cdmDatabaseName       = "MY_OMOP_CDM"
 )
 
 populationSettings <- createStudyPopulationSettings(
@@ -86,11 +82,9 @@ results <- runPlp(
 )
 ```
 
----
-
 ## 3. Running Aggregate-Only Site Diagnostics (`TaskDiagnosticsV3`)
 
-Before fitting models on a new database, you can screen an entire care setting or wave (aggregate-only, `minCellCount = 5` enforced automatically before zipping):
+Before fitting models on a new database, you can screen an entire care setting or wave (aggregate-only, with `minCellCount = 5` enforced automatically before zipping):
 
 ```r
 zipPath <- runCatalogueScreening(

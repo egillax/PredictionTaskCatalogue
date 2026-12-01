@@ -1,15 +1,13 @@
 # R API Reference (`PredictionTaskCatalogue`)
 
-The companion R package lives under `pkg/` and reads the exact same single-source-of-truth cohorts and task registries as the Python package. It installs cleanly without C++ compilation, `PhenotypeLibrary`, `CirceR`, or Python.
+The companion R package lives under `pkg/` and reads the same bundled cohort definitions and task registries as the Python package. It installs without C++ compilation, `PhenotypeLibrary`, `CirceR`, or Python.
 
 ```r
-install.packages("pkg", repos = NULL, type = "source", INSTALL_opts = "--no-multiarch")
+remotes::install_github("egillax/PredictionTaskCatalogue", subdir = "pkg")
 library(PredictionTaskCatalogue)
 ```
 
----
-
-## Catalogue & Cohort Discovery
+## Catalogue and Cohort Discovery
 
 ### `listCatalogueSettings()`
 Returns a `data.frame` describing the canonical clinical care settings (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`), accepted aliases, validated databases, and task/cohort counts.
@@ -25,9 +23,9 @@ Returns a `data.frame` of all bundled versioned waves (`general_practice`, `hosp
 | `onlyTasks` | `character` or `NULL` | Optional subset of `taskId` values. |
 | `setting` | `character(1)` or `NULL` | Care setting from `listCatalogueSettings()`. |
 | `domain` | `character(1)` or `NULL` | Optional clinical domain filter (case-insensitive). |
-| `grade` | `character` or `NULL` | Optional precedent grade filter (`"A"`, `"B"`). |
+| `grade` | `character(1)` or `NULL` | Optional precedent grade filter (`"A"`, `"B"`). |
 
-**Returns:** `data.frame` of task definitions (`taskId`, `targetId`, `outcomeId`, `riskWindowStart`, `riskWindowEnd`, `removePriorOutcome`, plus care-setting metadata).
+**Returns:** `data.frame` of task definitions (`taskId`, `targetId`, `outcomeId`, `riskWindowStart`, `riskWindowEnd`, `removePriorOutcome`, plus demographic and paper-alignment metadata).
 
 ### `getCatalogueCohorts(wave = NULL, cohortIds = NULL, onlyTasks = NULL, setting = NULL)`
 
@@ -44,9 +42,7 @@ Writes `json/<id>.json`, `sql/<id>.sql`, `CohortsToCreate.csv`, and `tasks_<labe
 
 **Returns:** Invisibly returns a named `list` (`outDir`, `tasksFile`, `cohortsFile`, `jsonFiles`, `sqlFiles`).
 
----
-
-## Site Screening & Privacy Enforcement
+## Site Screening and Privacy Enforcement
 
 ### `runCatalogueScreening(connectionDetails, cdmDatabaseSchema, cohortDatabaseSchema, databaseName, outputFolder, wave = "wave1", ...)`
 Materializes cohorts via `CohortGenerator`, records censored cohort counts, executes 7-module `TaskDiagnosticsV3`, enforces `assertNoSmallCells(..., minCellCount = 5L)`, and writes a single aggregate-only `.zip` archive safe to share from production sites.

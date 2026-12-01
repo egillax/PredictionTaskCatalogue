@@ -1,10 +1,8 @@
 # Python Pipelines Guide (`Polars`, `pandas`, `prognos`, `MEDS`)
 
-`prediction_task_catalogue` is built for Python-first clinical ML workflows with zero heavy runtime dependencies.
+`prediction_task_catalogue` supports Python clinical ML workflows using only the Python standard library.
 
----
-
-## 1. Browsing & Selecting Tasks with Polars or pandas
+## 1. Browsing and Selecting Tasks with Polars or pandas
 
 ```python
 import prediction_task_catalogue as ptc
@@ -19,13 +17,11 @@ short_med = df.filter(
 print(short_med.select(["recommended_rank", "task_id", "target_id", "outcome_id", "risk_window_end"]))
 ```
 
-Prefer `pandas`? Pass `backend="pandas"` (the default of `get_tasks_df`):
+For `pandas`, pass `backend="pandas"` (the default of `get_tasks_df`):
 
 ```python
 pdf = ptc.get_tasks_df("hospital_icu", max_horizon_days=30)
 ```
-
----
 
 ## 2. Passing Circe JSONs into Python Cohort Engines (`prognos`, MEDS, or ATLAS)
 
@@ -41,21 +37,19 @@ target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")
 target_circe = target.json
 outcome_circe = outcome.json
 
-# Option B: Export clean files on disk for CLI / batch pipelines
+# Option B: Export files on disk for CLI or batch pipelines
 exported = ptc.export_cohorts("./work/af_mortality", only_tasks=["af_to_mortality_1y"])
 print("Target JSON:", exported["json_files"][0])
 print("Manifest:", exported["tasks_file"])
 ```
 
 !!! info "Pure Circe JSON vs. Multi-Dialect OHDSI SQL"
-    - **`34 / 35` General Practice tasks**, **`2 / 38` Hospital & ICU tasks**, and **`97 / 97` Claims & EHR tasks** are **Pure Circe JSON** (`task.cohort_mode == "Pure Circe JSON"`).
-    - **`36 / 38` Hospital & ICU tasks** (requiring exact hospital/ICU discharge timestamps or patient-relative KDIGO creatinine rises) and **`1 / 35` General Practice task** (`lab_ckd3_to_ckd_progression_3y`, requiring a patient-relative `>=40%` eGFR decline) provide both a Circe reference JSON and a verified multi-dialect OHDSI SQL template (`cohort.sql`).
-
----
+    - 34/35 General Practice tasks, 2/38 Hospital & ICU tasks, and 97/97 Claims & EHR tasks are Pure Circe JSON (`task.cohort_mode == "Pure Circe JSON"`).
+    - 36/38 Hospital & ICU tasks (requiring exact hospital/ICU discharge timestamps or patient-relative KDIGO creatinine rises) and 1/35 General Practice task (`lab_ckd3_to_ckd_progression_3y`, requiring a patient-relative >=40% eGFR decline) provide both a Circe reference JSON and a verified multi-dialect OHDSI SQL template (`cohort.sql`).
 
 ## 3. Working with Pre-Compiled OHDSI SQL Templates
 
-Bundled `.sql` files are **OHDSI SQL Server (T-SQL) templates** using standard `@parameter` placeholders (`@cdm_database_schema`, `@vocabulary_database_schema`, `@target_database_schema`, `@results_database_schema`, `@target_cohort_table`, `@target_cohort_id`).
+Bundled `.sql` files are OHDSI SQL Server (T-SQL) templates using standard `@parameter` placeholders (`@cdm_database_schema`, `@vocabulary_database_schema`, `@target_database_schema`, `@results_database_schema`, `@target_cohort_table`, `@target_cohort_id`).
 
 ```python
 import prediction_task_catalogue as ptc
@@ -71,14 +65,12 @@ rendered_tsql = ptc.render_sql(
 ```
 
 !!! warning "Translating to Non-SQL-Server Dialects"
-    `render_sql()` substitutes `@parameter` tokens only — it does **not** translate T-SQL constructs (`#Codesets` temp tables, `DATEADD`, `UPDATE STATISTICS`) to PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle.
+    `render_sql()` substitutes `@parameter` tokens only. It does not translate T-SQL constructs (`#Codesets` temp tables, `DATEADD`, `UPDATE STATISTICS`) to PostgreSQL, DuckDB, Databricks/Spark, Snowflake, BigQuery, Redshift, or Oracle.
 
     To execute bundled `.sql` templates against another DBMS:
 
     - **In Python:** Pass `cohort.json` into a Python Circe compiler (such as `prognos`), or translate `rendered_tsql` with OHDSI `SqlRender`.
     - **In R:** Pass `getCatalogueCohorts()` directly to `CohortGenerator::generateCohortSet()`, which renders and translates across all 8 OHDSI dialects automatically.
-
----
 
 ## 4. Batch-Iterating Over a Care Setting
 
