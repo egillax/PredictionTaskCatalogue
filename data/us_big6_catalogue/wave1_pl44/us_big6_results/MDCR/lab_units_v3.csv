@@ -1,0 +1,3 @@
+task_id,role,cohort_id,concept_id,concept_name,unit_concept_id,unit_name,n_rows,n_persons,mean_val
+big6_idrs_hiv_art_mace_5y,target,91036,4276586,Finding of HIV status,0,NO_UNIT,-10,-10,NA
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,40484946,High alcohol level in blood,0,NO_UNIT,66,50,NA

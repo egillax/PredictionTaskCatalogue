@@ -1,0 +1,44 @@
+task_id,database,outcome_kind,risk_window_start,risk_window_end,horizon_days,population,events,event_rate_pct,mean_age,pct_female,early_d1_7_pct,early_ratio,pct_complete_noncase,pct_admin_censored,pct_true_ltfu,pct_competing_death,post_obs_deaths_in_tar,auroc_site_plus_year,auroc_year_only,pct_zero_event_sites,top_target_code,top_outcome_code,n_orphan_candidates,v3_flags,v3_verdict
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,ipci,acute,30,1095,1066,49634,258,0.52,73,45.5,2.3,2.52,48.8,20.2,18.3,12.2,246,0.7844,0.5446,71,Atrial fibrillation (94%),Inpatient Visit (86%),1,site-year-auroc>=0.70; zero-sites>25%; orphans(1),CONFOUNDING_FLAG
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,ipci,acute,30,1095,1066,44835,109,0.243,66.3,41.6,1.8,2.13,56,18.1,19.3,6.3,68,0.7347,0.513,81.94,Acute myocardial infarction (34%),Inpatient Visit (86%),8,site-year-auroc>=0.70; zero-sites>25%; orphans(8),CONFOUNDING_FLAG
+big6_cv_htn_to_ischemic_stroke_3y,ipci,acute,30,1095,1066,156853,61,0.039,62.7,53.8,3.3,3.96,60.2,17.8,18.7,3.3,139,0.6934,0.5817,87.45,Essential hypertension (100%),Cerebral infarction (98%),13,zero-sites>25%; orphans(13),LOW_EVENTS
+big6_cv_post_stroke_no_af_to_incident_af_2y,ipci,chronic,1,730,730,1014,70,6.903,71.4,45.7,28.6,22.66,61.4,10.2,11.5,10,-10,0.5047,0.5351,38.07,Cerebral infarction (96%),Atrial fibrillation (99%),7,zero-sites>25%; early-events-spike; orphans(7),LOW_EVENTS
+big6_idrs_cap_outpt_hosp_30d,ipci,acute,1,30,30,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,0,,LOW_EVENTS
+big6_idrs_hiv_art_mace_5y,ipci,acute,1,1825,1825,953,-10,NA,45.3,20.3,NA,NA,NA,NA,NA,NA,-10,NA,NA,NA,Human immunodeficiency virus infect (81%),,12,orphans(12),LOW_EVENTS
+big6_idrs_influenza_pneumonia_hosp_30d,ipci,acute,1,30,30,74513,0,0,43.4,55.9,NA,NA,98.7,0.5,0.7,0.2,0,NA,NA,100,Influenza (84%),,8,orphans(8),LOW_EVENTS
+big6_idrs_peds_febrile_seizure_recur_2y,ipci,acute,7,730,724,2510,408,16.255,3.3,42.6,0,0,54.5,14.1,14.9,0.2,0,0.6477,0.5409,36.57,Febrile convulsion (97%),Febrile convulsion (97%),0,zero-sites>25%,CONFOUNDING_FLAG
+big6_idrs_sepsis_survivor_readmit_1y,ipci,acute,1,365,365,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,1,orphans(1),LOW_EVENTS
+big6_idrs_uti_outpt_hosp_30d,ipci,acute,1,30,30,310164,2291,0.739,50.3,80.3,50.1,NA,97.9,0.5,0.7,0.3,0,0.8577,0.5282,53.25,Urinary tract infectious disease (59%),Inpatient Visit (99%),8,site-year-auroc>=0.70; zero-sites>25%; orphans(8),CONFOUNDING_FLAG
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,ipci,acute,1,1095,1095,37417,0,0,61.2,43.8,NA,NA,62.6,16.5,16.3,4.6,37,NA,NA,100,Type 2 diabetes mellitus (99%),,6,orphans(6),LOW_EVENTS
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,ipci,acute,1,365,365,37417,66,0.176,61.2,43.8,4.5,2.23,87.3,5.4,5.4,1.8,-10,0.4422,0.5008,76.56,Type 2 diabetes mellitus (99%),Hypoglycemia (100%),13,zero-sites>25%; orphans(13),LOW_EVENTS
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,ipci,chronic,1,365,365,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,14,orphans(14),LOW_EVENTS
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,ipci,acute,1,365,365,23502,0,0,67.9,49.2,NA,NA,97.5,1.9,0.3,0.3,0,NA,NA,100,Chronic kidney disease stage 1 (51%),,11,orphans(11),LOW_EVENTS
+big6_mrgi_12_ckd_to_ascvd_mace_3y,ipci,acute,1,1095,1095,23461,26,0.111,67.9,49.2,3.8,5.27,63.7,29.9,3.8,2.5,12,0.8584,0.5506,79.32,Chronic kidney disease stage 1 (51%),Acute myocardial infarction (73%),9,site-year-auroc>=0.70; early-events-spike; orphans(9),LOW_EVENTS
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,ipci,death,1,365,365,-10,-10,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,,,8,orphans(8),LOW_EVENTS
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,ipci,acute,30,730,701,443,0,0,57.9,44.9,NA,NA,60.3,20.3,12.9,6.5,-10,NA,NA,100,Inpatient Visit (83%),,1,orphans(1),LOW_EVENTS
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,ipci,death,0,30,31,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,1,orphans(1),LOW_EVENTS
+big6_np_aud_to_alcoholic_cirrhosis_3y,ipci,chronic,1,1095,1095,26907,0,0,47.4,32.9,NA,NA,53,19.9,22.9,4.2,39,NA,NA,100,Persistent alcohol abuse (45%),,9,orphans(9),LOW_EVENTS
+big6_np_bipolar_lithium_to_ckd_3y,ipci,chronic,1,1095,1095,2980,25,0.839,50.7,56.9,0,0,56.8,15.7,22.9,3.7,-10,0.8618,0.7855,93.99,Bipolar disorder (78%),Chronic kidney disease stage 1 (68%),5,site-year-auroc>=0.70; orphans(5),LOW_EVENTS
+big6_np_epilepsy_asm_to_dre_2y,ipci,chronic,1,730,730,10812,1784,16.5,46.4,45.9,16.1,11.34,50.4,11.6,14.6,6.9,31,0.5828,0.55,7.68,Epilepsy (100%),Levetiracetam 500 MG Delayed Releas (49%),5,early-events-spike; orphans(5),REVIEW_FLAG
+big6_np_ich_to_late_seizure_2y,ipci,chronic,8,730,723,466,17,3.648,68.5,51.1,5.9,3.39,39.7,15.5,15.9,25.3,-10,NA,NA,85.19,Cerebral hemorrhage (63%),Epilepsy (100%),8,orphans(8),LOW_EVENTS
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,ipci,acute,15,365,351,931,0,0,71.7,46.5,NA,NA,81,5.4,7.3,6.4,-10,NA,NA,100,Cerebral infarction (100%),,14,orphans(14),LOW_EVENTS
+big6_np_mdd_antidepressant_to_trd_1y,ipci,chronic,1,365,365,51401,1990,3.872,43.3,60.2,5.1,2.37,80.6,4.9,9.2,1.4,-10,0.6178,0.5415,7.35,Depressive disorder (89%),quetiapine 25 MG Delayed Release Or (30%),7,orphans(7),PASS_V3
+big6_np_mg_to_myasthenic_crisis_1y,ipci,acute,1,365,365,381,0,0,64,49.9,NA,NA,83.2,6.3,6,4.5,-10,NA,NA,100,Myasthenia gravis (78%),,9,orphans(9),LOW_EVENTS
+big6_np_mh_outpatient_to_suicide_attempt_90d,ipci,acute,1,90,90,345477,500,0.145,43.4,58.1,21,2.63,94.6,1.8,2.3,1.2,13,0.5829,0.5016,36.21,Acute panic state due to acute stre (20%),Suicide attempt (90%),12,zero-sites>25%; orphans(12),CONFOUNDING_FLAG
+big6_np_ms_dmt_to_serious_infection_1y,ipci,acute,1,365,365,1336,0,0,43.5,68.7,NA,NA,84.4,5.8,9,0.8,0,NA,NA,100,Multiple sclerosis (100%),,16,orphans(16),LOW_EVENTS
+big6_np_psych_discharge_to_readmission_30d,ipci,acute,1,30,30,345477,1432,0.414,43.4,58.1,42,NA,97.9,0.5,0.7,0.5,0,0.8395,0.5296,54.03,Acute panic state due to acute stre (20%),Inpatient Visit (99%),4,site-year-auroc>=0.70; zero-sites>25%; orphans(4),CONFOUNDING_FLAG
+big6_np_schizophrenia_to_relapse_hosp_1y,ipci,acute,1,365,365,3090,108,3.495,47.3,36.6,8.3,3.87,79.8,4.1,11.2,1.4,-10,0.6986,0.5278,75.92,Schizophrenia (87%),Inpatient Visit (100%),0,zero-sites>25%,CONFOUNDING_FLAG
+big6_np_stimulant_ud_to_overdose_1y,ipci,acute,1,365,365,1672,20,1.196,36.5,19.9,15,6.79,74.1,11.5,12.7,0.5,0,0.547,0.4639,92.28,Cocaine dependence (59%),Alcohol intoxication (100%),15,early-events-spike; orphans(15),LOW_EVENTS
+big6_onc_crc_resection_to_distant_met_3y,ipci,chronic,31,1095,1065,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,1,orphans(1),LOW_EVENTS
+big6_onc_glioma_to_vte_1y,ipci,acute,1,365,365,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,6,orphans(6),LOW_EVENTS
+big6_surg_abdom_surg_to_vte_30d,ipci,acute,1,30,30,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,6,orphans(6),LOW_EVENTS
+big6_surg_asbo_to_recurrent_sbo_2y,ipci,acute,30,730,701,3910,0,0,68.5,52.3,NA,NA,55.6,11.4,13.2,19.8,24,NA,NA,100,Intestinal obstruction (100%),,4,orphans(4),LOW_EVENTS
+big6_surg_cabg_to_poaf_30d,ipci,acute,1,30,30,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,1,orphans(1),LOW_EVENTS
+big6_surg_cardiac_to_mortality_30d,ipci,death,0,30,31,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,0,,LOW_EVENTS
+big6_surg_cea_to_stroke_30d,ipci,acute,1,30,30,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,5,orphans(5),LOW_EVENTS
+big6_surg_htn_adults_to_injurious_fall_1y,ipci,acute,1,365,365,158573,0,0,62.7,53.8,NA,NA,85.8,6.4,6.7,1.2,30,NA,NA,100,Essential hypertension (100%),,7,orphans(7),LOW_EVENTS
+big6_surg_mncs_to_resp_failure_30d,ipci,acute,1,30,30,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,,,8,orphans(8),LOW_EVENTS
+big6_surg_psa_to_mace_3y,ipci,acute,1,1095,1095,1093,-10,NA,55,50.4,NA,NA,NA,NA,NA,NA,-10,NA,NA,NA,Psoriatic arthritis (59%),,12,orphans(12),LOW_EVENTS
+big6_surg_ra_bdmard_to_serious_inf_1y,ipci,acute,1,365,365,1121,-10,NA,54.6,67.2,NA,NA,NA,NA,NA,NA,0,NA,NA,NA,1 ML Etanercept 50 MG/ML Injectable (20%),,8,orphans(8),LOW_EVENTS
+big6_surg_ra_to_ild_3y,ipci,chronic,1,1095,1095,10979,0,0,58.8,62.3,NA,NA,58.1,16.3,21.7,3.9,18,NA,NA,100,Rheumatoid arthritis (100%),,8,orphans(8),LOW_EVENTS
+big6_surg_sentinel_fx_to_imminent_mof_2y,ipci,acute,90,730,641,173569,20170,11.621,44.7,54,1,0.69,61.4,12.2,12.5,2.3,176,0.7261,0.5457,0.56,Fracture of radius (13%),Fracture of radius (11%),0,site-year-auroc>=0.70,CONFOUNDING_FLAG

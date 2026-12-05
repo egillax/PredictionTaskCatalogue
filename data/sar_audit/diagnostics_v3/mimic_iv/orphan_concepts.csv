@@ -1,0 +1,410 @@
+task_id,role,cohort_id,concept_id,concept_name,domain_id,vocabulary_id,person_count
+N19,outcome,101005,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+N19,outcome,101005,314666,Old myocardial infarction,Condition,SNOMED,14046
+N19,outcome,101005,4270024,Acute non-ST segment elevation myocardial infarction,Condition,SNOMED,4826
+N19,outcome,101005,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+N19,outcome,101005,444406,Acute subendocardial infarction,Condition,SNOMED,4115
+N19,outcome,101005,443454,Cerebral infarction,Condition,SNOMED,3554
+N21,target,200011,201820,Diabetes mellitus,Condition,SNOMED,7966
+N21,target,200011,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+N21,target,200011,37016349,Hyperglycemia due to type 2 diabetes mellitus,Condition,SNOMED,7116
+N21,target,200011,201254,Type 1 diabetes mellitus,Condition,SNOMED,5473
+N21,target,200011,376112,Polyneuropathy due to diabetes mellitus,Condition,SNOMED,3806
+N21,target,200011,443730,Disorder of nervous system due to diabetes mellitus,Condition,SNOMED,3683
+N21,outcome,200055,4186463,Exocrine pancreatic insufficiency,Condition,SNOMED,438
+N24,target,200014,46269816,Ascites due to alcoholic cirrhosis,Condition,SNOMED,1527
+N24,target,200014,4001171,Liver cell carcinoma,Condition,SNOMED,639
+N24,target,200014,4001664,Intrahepatic bile duct carcinoma,Condition,SNOMED,305
+N24,target,200014,81250,Carcinoma in situ of breast,Condition,SNOMED,249
+N24,outcome,200058,4001664,Intrahepatic bile duct carcinoma,Condition,SNOMED,305
+N24,outcome,200058,81250,Carcinoma in situ of breast,Condition,SNOMED,249
+N26b,outcome,200059,78273,Closed fracture of multiple ribs,Condition,SNOMED,2722
+N26b,outcome,200059,374919,Multiple sclerosis,Condition,SNOMED,1521
+N26b,outcome,200059,44806682,Infection resistant to multiple antibiotics,Condition,SNOMED,680
+N26b,outcome,200059,78517,Pain of multiple joints,Condition,SNOMED,432
+N26b,outcome,200059,37167234,Pain in multiple muscles,Condition,SNOMED,426
+N26b,outcome,200059,433071,Contusion of multiple sites,Condition,SNOMED,365
+N27,target,200016,42872441,Verification of organ donation status,Procedure,SNOMED,858
+N27,target,200016,2000148,Ventricular shunt to abdominal cavity and organs,Procedure,ICD9Proc,252
+N29,outcome,101005,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+N29,outcome,101005,314666,Old myocardial infarction,Condition,SNOMED,14046
+N29,outcome,101005,4270024,Acute non-ST segment elevation myocardial infarction,Condition,SNOMED,4826
+N29,outcome,101005,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+N29,outcome,101005,444406,Acute subendocardial infarction,Condition,SNOMED,4115
+N29,outcome,101005,443454,Cerebral infarction,Condition,SNOMED,3554
+N30,outcome,200062,46271022,Chronic kidney disease,Condition,SNOMED,17733
+N30,outcome,200062,443597,Chronic kidney disease stage 3,Condition,SNOMED,11001
+N30,outcome,200062,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+N30,outcome,200062,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+N30,outcome,200062,375415,Injury of head,Condition,SNOMED,6880
+N30,outcome,200062,45768812,Anemia in chronic kidney disease,Condition,SNOMED,6361
+N40,target,200024,195856,Cholangitis,Condition,SNOMED,2718
+N40,target,200024,46269831,Cholangitis due to bile duct calculus with obstruction,Condition,SNOMED,300
+N40,outcome,200068,4245975,Hepatic failure,Condition,SNOMED,3250
+N40,outcome,200068,4337543,Hepatic necrosis,Condition,SNOMED,1572
+N40,outcome,200068,198683,Viral hepatitis B without hepatic coma,Condition,SNOMED,1483
+N40,outcome,200068,4340386,Alcoholic hepatic failure,Condition,SNOMED,676
+N40,outcome,200068,4001664,Intrahepatic bile duct carcinoma,Condition,SNOMED,305
+N40,outcome,200068,40486896,Primary malignant neoplasm of extrahepatic bile duct,Condition,SNOMED,296
+N43,target,200027,320128,Essential hypertension,Condition,SNOMED,100754
+N43,target,200027,312648,Benign essential hypertension,Condition,SNOMED,3131
+N43,target,200027,43531003,Essential tremor,Condition,SNOMED,572
+N43,target,200027,317898,Malignant essential hypertension,Condition,SNOMED,366
+N43,outcome,200071,321596,Peripheral venous insufficiency,Condition,SNOMED,3364
+N43,outcome,200071,4231363,Thrombosis,Condition,SNOMED,1500
+N43,outcome,200071,199837,Portal vein thrombosis,Condition,SNOMED,1492
+N43,outcome,200071,44782760,Acute thrombosis of superficial vein of upper extremity,Condition,SNOMED,1050
+N43,outcome,200071,312349,Venous varices,Condition,SNOMED,821
+N43,outcome,200071,4149606,Infection of intravenous catheter,Condition,SNOMED,644
+N44,target,200028,42535481,Hemiplegia of left nondominant side,Condition,SNOMED,1540
+N44,target,200028,42535482,Hemiplegia of right dominant side,Condition,SNOMED,1451
+N44,target,200028,40443308,Polycystic ovary syndrome,Condition,SNOMED,604
+N44,target,200028,4149353,"Attention deficit hyperactivity disorder, predominantly inattentive type",Condition,SNOMED,504
+N44,target,200028,36683296,Polycystic ovary,Condition,SNOMED,386
+N44,target,200028,40482237,Hemiplegia of dominant side,Condition,SNOMED,307
+N44,outcome,200072,197320,Acute kidney injury,Condition,SNOMED,40668
+N44,outcome,200072,4055258,Humidification therapy,Procedure,SNOMED,32503
+N44,outcome,200072,46271022,Chronic kidney disease,Condition,SNOMED,17733
+N44,outcome,200072,443597,Chronic kidney disease stage 3,Condition,SNOMED,11001
+N44,outcome,200072,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+N44,outcome,200072,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+N45,outcome,200073,4173824,B-cell chronic lymphocytic leukemia variant,Condition,SNOMED,486
+N45,outcome,200073,138379,"Chronic lymphoid leukemia, disease",Condition,SNOMED,421
+N45,outcome,200073,134603,Chronic myeloid leukemia,Condition,SNOMED,247
+N45,outcome,200073,138708,Acute leukemia,Condition,SNOMED,226
+N47,target,200030,197320,Acute kidney injury,Condition,SNOMED,40668
+N47,target,200030,46271022,Chronic kidney disease,Condition,SNOMED,17733
+N47,target,200030,443597,Chronic kidney disease stage 3,Condition,SNOMED,11001
+N47,target,200030,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+N47,target,200030,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+N47,target,200030,45768812,Anemia in chronic kidney disease,Condition,SNOMED,6361
+N47,outcome,200072,197320,Acute kidney injury,Condition,SNOMED,40668
+N47,outcome,200072,46271022,Chronic kidney disease,Condition,SNOMED,17733
+N47,outcome,200072,443597,Chronic kidney disease stage 3,Condition,SNOMED,11001
+N47,outcome,200072,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+N47,outcome,200072,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+N47,outcome,200072,45768812,Anemia in chronic kidney disease,Condition,SNOMED,6361
+SAR-189r,outcome,100208,43530637,Postprocedural fever,Condition,SNOMED,1758
+SAR-189r,outcome,100208,441699,"Closed fracture proximal humerus, greater tuberosity",Condition,SNOMED,272
+SAR-225,target,100769,764123,Atherosclerosis of coronary artery without angina pectoris,Condition,SNOMED,21066
+SAR-225,target,100769,317576,Coronary arteriosclerosis,Condition,SNOMED,18828
+SAR-225,target,100769,40481919,Coronary atherosclerosis,Condition,SNOMED,8214
+SAR-225,target,100769,315558,Atherosclerosis of arteries of the extremities,Condition,SNOMED,3361
+SAR-225,target,100769,36712983,Angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2891
+SAR-225,target,100769,36712982,Unstable angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2138
+SAR-225,outcome,100747,320128,Essential hypertension,Condition,SNOMED,100754
+SAR-225,outcome,100747,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+SAR-225,outcome,100747,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+SAR-225,outcome,100747,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+SAR-225,outcome,100747,192680,Portal hypertension,Condition,SNOMED,4196
+SAR-225,outcome,100747,44782690,Chronic kidney disease stage 5 due to hypertension,Condition,SNOMED,4152
+SAR-248,outcome,101005,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+SAR-248,outcome,101005,314666,Old myocardial infarction,Condition,SNOMED,14046
+SAR-248,outcome,101005,4270024,Acute non-ST segment elevation myocardial infarction,Condition,SNOMED,4826
+SAR-248,outcome,101005,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+SAR-248,outcome,101005,444406,Acute subendocardial infarction,Condition,SNOMED,4115
+SAR-248,outcome,101005,443454,Cerebral infarction,Condition,SNOMED,3554
+N01,outcome,200050,4336384,Opioid withdrawal,Condition,SNOMED,658
+N01,outcome,200050,606805,Poisoning caused by opioid receptor agonist,Condition,SNOMED,258
+N01,outcome,200050,4299094,Intoxication caused by opioid,Condition,SNOMED,250
+N02,target,101106,4233420,Single internal mammary-coronary artery bypass,Procedure,SNOMED,3075
+N02,target,101106,2724740,"Bypass Coronary Artery, One Artery from Left Internal Mammary, Open Approach",Procedure,ICD10PCS,2988
+N02,target,101106,4234990,Aortocoronary bypass of two coronary arteries,Procedure,SNOMED,1171
+N02,target,101106,4031996,Aortocoronary bypass of three coronary arteries,Procedure,SNOMED,1069
+N02,target,101106,2725227,"Bypass Coronary Artery, Two Arteries from Aorta with Autologous Venous Tissue, Open Approach",Procedure,ICD10PCS,1044
+N02,target,101106,2741580,"Bypass Trachea to Cutaneous with Tracheostomy Device, Percutaneous Approach",Procedure,ICD10PCS,758
+N04,target,200002,4021169,Total parenteral nutrition,Procedure,SNOMED,2527
+N04,target,200002,37018292,Continuous renal replacement therapy,Procedure,SNOMED,2095
+N04,target,200002,2001449,Open and other replacement of aortic valve with tissue graft,Procedure,ICD9Proc,1294
+N04,target,200002,2726864,"Replacement of Aortic Valve with Zooplastic Tissue, Open Approach",Procedure,ICD10PCS,1067
+N04,target,200002,4203771,Total replacement of hip,Procedure,SNOMED,973
+N04,target,200002,2726870,"Replacement of Aortic Valve with Zooplastic Tissue, Percutaneous Approach",Procedure,ICD10PCS,924
+N04,outcome,101005,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+N04,outcome,101005,314666,Old myocardial infarction,Condition,SNOMED,14046
+N04,outcome,101005,4270024,Acute non-ST segment elevation myocardial infarction,Condition,SNOMED,4826
+N04,outcome,101005,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+N04,outcome,101005,444406,Acute subendocardial infarction,Condition,SNOMED,4115
+N04,outcome,101005,443454,Cerebral infarction,Condition,SNOMED,3554
+N05,outcome,200084,440383,Depressive disorder,Condition,SNOMED,23982
+N07,outcome,100944,764123,Atherosclerosis of coronary artery without angina pectoris,Condition,SNOMED,21066
+N07,outcome,100944,376690,Cerebral edema,Condition,SNOMED,4849
+N07,outcome,100944,440417,Pulmonary embolism,Condition,SNOMED,3178
+N07,outcome,100944,43530605,Pulmonary embolism with pulmonary infarction,Condition,SNOMED,2201
+N07,outcome,100944,763093,Carotid artery stenosis without infarction,Condition,SNOMED,2132
+N07,outcome,100944,4029497,Aneurysm of cerebral artery,Condition,SNOMED,2101
+N08,outcome,100888,4017107,Traumatic subdural intracranial hemorrhage,Condition,SNOMED,3222
+N08,outcome,100888,197925,Hemorrhage of rectum and anus,Condition,SNOMED,2775
+N08,outcome,100888,4134162,Subarachnoid hemorrhage due to traumatic injury,Condition,SNOMED,2636
+N08,outcome,100888,74719,Ulcer of foot,Condition,SNOMED,2205
+N08,outcome,100888,4181965,Chronic ulcer of foot,Condition,SNOMED,2115
+N08,outcome,100888,376713,Cerebral hemorrhage,Condition,SNOMED,1912
+N17b,outcome,200090,4041280,Postpartum finding,Condition,SNOMED,7084
+N17b,outcome,200090,443929,Postpartum hemorrhage,Condition,SNOMED,922
+N17b,outcome,200090,196488,Atonic postpartum hemorrhage,Condition,SNOMED,528
+N17b,outcome,200090,194109,Delayed AND/OR secondary postpartum hemorrhage,Condition,SNOMED,264
+N51,target,200032,443586,Transient organic mental disorder,Condition,SNOMED,217
+N51,target,200032,437306,Transient global amnesia,Condition,SNOMED,203
+N51,outcome,100944,764123,Atherosclerosis of coronary artery without angina pectoris,Condition,SNOMED,21066
+N51,outcome,100944,376690,Cerebral edema,Condition,SNOMED,4849
+N51,outcome,100944,440417,Pulmonary embolism,Condition,SNOMED,3178
+N51,outcome,100944,43530605,Pulmonary embolism with pulmonary infarction,Condition,SNOMED,2201
+N51,outcome,100944,763093,Carotid artery stenosis without infarction,Condition,SNOMED,2132
+N51,outcome,100944,4029497,Aneurysm of cerebral artery,Condition,SNOMED,2101
+N52,outcome,200075,37167166,Drug resistance to anti-seizure medication,Condition,SNOMED,377
+N53,outcome,200076,438120,Opioid dependence,Condition,SNOMED,3068
+N53,outcome,200076,438130,Harmful pattern of use of opioid,Condition,SNOMED,3026
+N53,outcome,200076,1448830,Opioid use disorder,Condition,SNOMED,1064
+N53,outcome,200076,440693,Continuous opioid dependence,Condition,SNOMED,1009
+N53,outcome,200076,4336384,Opioid withdrawal,Condition,SNOMED,658
+N53,outcome,200076,432301,Opioid dependence in remission,Condition,SNOMED,482
+N54,outcome,200077,374009,Organic mental disorder,Condition,SNOMED,2851
+N54,outcome,200077,435220,Severe recurrent major depression without psychotic features,Condition,SNOMED,1283
+N54,outcome,200077,4264766,Organic mental disorder caused by cocaine,Condition,SNOMED,1064
+N54,outcome,200077,438406,"Severe major depression, single episode, with psychotic features",Condition,SNOMED,483
+N54,outcome,200077,441534,"Severe major depression, single episode, without psychotic features",Condition,SNOMED,392
+N54,outcome,200077,443586,Transient organic mental disorder,Condition,SNOMED,217
+N57,target,200014,46269816,Ascites due to alcoholic cirrhosis,Condition,SNOMED,1527
+N57,target,200014,134159,Precordial pain,Condition,SNOMED,803
+N57,outcome,200068,4245975,Hepatic failure,Condition,SNOMED,3250
+N57,outcome,200068,4337543,Hepatic necrosis,Condition,SNOMED,1572
+N57,outcome,200068,198683,Viral hepatitis B without hepatic coma,Condition,SNOMED,1483
+N57,outcome,200068,4340386,Alcoholic hepatic failure,Condition,SNOMED,676
+N57,outcome,200068,4001664,Intrahepatic bile duct carcinoma,Condition,SNOMED,305
+N57,outcome,200068,40486896,Primary malignant neoplasm of extrahepatic bile duct,Condition,SNOMED,296
+N60,outcome,200079,4256640,Body mass index 40+ - severely obese,Condition,SNOMED,8603
+N60,outcome,200079,4233565,Severe protein-calorie malnutrition (Gomez: less than 60 percent of standard weight),Condition,SNOMED,5933
+N60,outcome,200079,37394658,Severe sepsis,Condition,SNOMED,4761
+N60,outcome,200079,46270376,Acute exacerbation of chronic obstructive bronchitis,Condition,SNOMED,2226
+N60,outcome,200079,257004,Acute exacerbation of chronic obstructive pulmonary disease,Condition,SNOMED,2211
+N60,outcome,200079,435220,Severe recurrent major depression without psychotic features,Condition,SNOMED,1283
+N61,target,200038,194686,Acquired renal cystic disease,Condition,SNOMED,1158
+N61,target,200038,253797,Post-inflammatory pulmonary fibrosis,Condition,SNOMED,1042
+N61,target,200038,40443308,Polycystic ovary syndrome,Condition,SNOMED,604
+N61,target,200038,4197819,Fibrosis of lung,Condition,SNOMED,481
+N61,target,200038,36683296,Polycystic ovary,Condition,SNOMED,386
+N61,target,200038,136497,Scar conditions and fibrosis of skin,Condition,SNOMED,285
+N61,outcome,200080,46270376,Acute exacerbation of chronic obstructive bronchitis,Condition,SNOMED,2226
+N61,outcome,200080,257004,Acute exacerbation of chronic obstructive pulmonary disease,Condition,SNOMED,2211
+N61,outcome,200080,43530693,Acute exacerbation of chronic obstructive pulmonary disease with asthma,Condition,SNOMED,772
+N61,outcome,200080,43531561,Myasthenia gravis without exacerbation,Condition,SNOMED,331
+N62b,target,200039,4153845,"Delayed allogeneic transplantation, cadaver donor",Procedure,SNOMED,427
+N62b,target,200039,2003588,Closed [percutaneous] [needle] biopsy of kidney,Procedure,ICD9Proc,377
+N62b,target,200039,37154552,Stem cell transplant,Procedure,SNOMED,302
+N62b,target,200039,2777160,"Drainage of Left Kidney with Drainage Device, Percutaneous Approach",Procedure,ICD10PCS,272
+N62b,target,200039,2750764,"Transplantation of Liver, Allogeneic, Open Approach",Procedure,ICD10PCS,270
+N62b,target,200039,2776958,"Drainage of Right Kidney with Drainage Device, Percutaneous Approach",Procedure,ICD10PCS,258
+N62b,outcome,200091,4153845,"Delayed allogeneic transplantation, cadaver donor",Procedure,SNOMED,427
+N62b,outcome,200091,37154552,Stem cell transplant,Procedure,SNOMED,302
+N62b,outcome,200091,2750764,"Transplantation of Liver, Allogeneic, Open Approach",Procedure,ICD10PCS,270
+N62b,outcome,200091,2774517,"Transplantation of Right Kidney, Allogeneic, Open Approach",Procedure,ICD10PCS,236
+N64b,target,200003,4021169,Total parenteral nutrition,Procedure,SNOMED,2527
+N64b,target,200003,4073199,Total thyroidectomy,Procedure,SNOMED,607
+N64b,target,200003,40488851,Total laparoscopic excision of uterus by abdominal approach,Procedure,SNOMED,581
+N64b,target,200003,4021531,Total abdominal hysterectomy,Procedure,SNOMED,566
+N64b,target,200003,2001996,"Implantation or replacement of automatic cardioverter/defibrillator, total system [AICD]",Procedure,ICD9Proc,491
+N64b,target,200003,2002251,Endovascular (total) embolization or occlusion of head and neck vessels,Procedure,ICD9Proc,439
+N64b,outcome,200092,440320,Infection caused by Escherichia coli,Condition,SNOMED,8853
+N64b,outcome,200092,78232,Shoulder joint pain,Condition,SNOMED,5656
+N64b,outcome,200092,257011,Acute upper respiratory infection,Condition,SNOMED,4854
+N64b,outcome,200092,40481816,Infection by methicillin sensitive Staphylococcus aureus,Condition,SNOMED,4027
+N64b,outcome,200092,437474,Postoperative infection,Condition,SNOMED,3434
+N64b,outcome,200092,193688,Clostridioides difficile infection,Condition,SNOMED,3429
+N65,target,200040,321596,Peripheral venous insufficiency,Condition,SNOMED,3364
+N65,target,200040,4239381,Harmful pattern of use of psychoactive substance,Condition,SNOMED,1382
+N65,target,200040,312349,Venous varices,Condition,SNOMED,821
+N65,target,200040,4149606,Infection of intravenous catheter,Condition,SNOMED,644
+N65,target,200040,37206607,Overactive urinary bladder,Condition,SNOMED,580
+N65,target,200040,37162280,Disorder caused by psychoactive substance,Condition,SNOMED,424
+N65,outcome,200083,321596,Peripheral venous insufficiency,Condition,SNOMED,3364
+N65,outcome,200083,4282316,Recurrent major depression,Condition,SNOMED,1516
+N65,outcome,200083,435220,Severe recurrent major depression without psychotic features,Condition,SNOMED,1283
+N65,outcome,200083,312349,Venous varices,Condition,SNOMED,821
+N65,outcome,200083,4149606,Infection of intravenous catheter,Condition,SNOMED,644
+N65,outcome,200083,434911,"Recurrent major depressive episodes, severe, with psychosis",Condition,SNOMED,345
+SAR-043r,target,200047,197320,Acute kidney injury,Condition,SNOMED,40668
+SAR-043r,target,200047,46271022,Chronic kidney disease,Condition,SNOMED,17733
+SAR-043r,target,200047,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+SAR-043r,target,200047,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+SAR-043r,target,200047,45768812,Anemia in chronic kidney disease,Condition,SNOMED,6361
+SAR-043r,target,200047,44782690,Chronic kidney disease stage 5 due to hypertension,Condition,SNOMED,4152
+SAR-043r,outcome,200086,4055258,Humidification therapy,Procedure,SNOMED,32503
+SAR-043r,outcome,200086,4238738,Physical therapy procedure,Procedure,SNOMED,6065
+SAR-043r,outcome,200086,4141759,Long-term drug therapy,Procedure,SNOMED,3296
+SAR-043r,outcome,200086,1988717,Continuous renal replacement therapy mode Renal replacement therapy circuit,Measurement,LOINC,2657
+SAR-043r,outcome,200086,37018292,Continuous renal replacement therapy,Procedure,SNOMED,2095
+SAR-043r,outcome,200086,4244369,Infusion chemotherapy for malignant neoplasm,Procedure,SNOMED,1987
+SAR-065r,outcome,101074,200219,Abdominal pain,Condition,SNOMED,20436
+SAR-065r,outcome,101074,197988,Generalized abdominal pain,Condition,SNOMED,1871
+SAR-065r,outcome,101074,4182562,Lower abdominal pain,Condition,SNOMED,1624
+SAR-065r,outcome,101074,4131422,Neoplasm of intra-abdominal lymph nodes,Condition,SNOMED,1624
+SAR-065r,outcome,101074,321314,Abdominal aortic aneurysm without rupture,Condition,SNOMED,1536
+SAR-065r,outcome,101074,198177,Abdominal aortic aneurysm,Condition,SNOMED,1403
+SAR-264,target,100872,4249893,Colonoscopy,Procedure,SNOMED,1890
+SAR-264,target,100872,2735488,"Excision of Left Saphenous Vein, Percutaneous Endoscopic Approach",Procedure,ICD10PCS,1733
+SAR-264,target,100872,4198057,Endoscopic biopsy of large intestine,Procedure,SNOMED,1566
+SAR-264,target,100872,2746773,"Excision of Stomach, Via Natural or Artificial Opening Endoscopic, Diagnostic",Procedure,ICD10PCS,1418
+SAR-264,target,100872,2001549,"Excision or destruction of other lesion or tissue of heart, endovascular approach",Procedure,ICD9Proc,1209
+SAR-264,target,100872,2005138,"Excision of bone for graft, other bones",Procedure,ICD9Proc,1205
+SAR-264,outcome,100852,440320,Infection caused by Escherichia coli,Condition,SNOMED,8853
+SAR-264,outcome,100852,257011,Acute upper respiratory infection,Condition,SNOMED,4854
+SAR-264,outcome,100852,40481816,Infection by methicillin sensitive Staphylococcus aureus,Condition,SNOMED,4027
+SAR-264,outcome,100852,437474,Postoperative infection,Condition,SNOMED,3434
+SAR-264,outcome,100852,193688,Clostridioides difficile infection,Condition,SNOMED,3429
+SAR-264,outcome,100852,436339,Bacterial infection caused by Klebsiella pneumoniae,Condition,SNOMED,3385
+SAR-265,target,100872,4249893,Colonoscopy,Procedure,SNOMED,1890
+SAR-265,target,100872,2735488,"Excision of Left Saphenous Vein, Percutaneous Endoscopic Approach",Procedure,ICD10PCS,1733
+SAR-265,target,100872,4198057,Endoscopic biopsy of large intestine,Procedure,SNOMED,1566
+SAR-265,target,100872,2746773,"Excision of Stomach, Via Natural or Artificial Opening Endoscopic, Diagnostic",Procedure,ICD10PCS,1418
+SAR-265,target,100872,2001549,"Excision or destruction of other lesion or tissue of heart, endovascular approach",Procedure,ICD9Proc,1209
+SAR-265,target,100872,2005138,"Excision of bone for graft, other bones",Procedure,ICD9Proc,1205
+SAR-265,outcome,100362,319835,Congestive heart failure,Condition,SNOMED,27894
+SAR-265,outcome,100362,44784439,Benign hypertensive renal disease with renal failure,Condition,SNOMED,11648
+SAR-265,outcome,100362,46271075,Acute hypoxemic respiratory failure,Condition,SNOMED,11354
+SAR-265,outcome,100362,40479576,Chronic diastolic heart failure,Condition,SNOMED,9487
+SAR-265,outcome,100362,444101,Hypertensive heart failure,Condition,SNOMED,9001
+SAR-265,outcome,100362,319049,Acute respiratory failure,Condition,SNOMED,8335
+N09,target,200007,40488439,Abnormality of systemic vein,Condition,SNOMED,582
+N09,target,200007,36712860,Non-infectious systemic inflammatory response syndrome without acute organ failure,Condition,SNOMED,462
+N09,target,200007,134442,Systemic sclerosis,Condition,SNOMED,274
+N09,outcome,200053,198199,Pyelonephritis,Condition,SNOMED,1434
+N09,outcome,200053,257628,Systemic lupus erythematosus,Condition,SNOMED,1203
+N09,outcome,200053,4177206,Tubulointerstitial nephritis,Condition,SNOMED,1153
+N09,outcome,200053,4280571,Acute pyelonephritis,Condition,SNOMED,1006
+N09,outcome,200053,196735,Acute pyelonephritis without medullary necrosis,Condition,SNOMED,630
+N09,outcome,200053,435308,Acute glomerulonephritis,Condition,SNOMED,263
+N22,target,200012,42539544,Functional neurological disorder,Condition,SNOMED,377
+N22,target,200012,74723,Arthropathy associated with a neurological disorder,Condition,SNOMED,284
+N22,target,200012,4345461,Neurological varicella,Condition,SNOMED,213
+N22,outcome,200056,81902,Urinary tract infectious disease,Condition,SNOMED,29796
+N22,outcome,200056,197672,Urinary incontinence,Condition,SNOMED,5213
+N22,outcome,200056,4043371,Inflammatory disorder of digestive tract,Condition,SNOMED,4933
+N22,outcome,200056,4000609,Disorder of upper gastrointestinal tract,Condition,SNOMED,2761
+N22,outcome,200056,46273463,Upper respiratory tract infection caused by influenza virus,Condition,SNOMED,2642
+N22,outcome,200056,197917,Disorder of biliary tract,Condition,SNOMED,2281
+N23,target,200013,192671,Gastrointestinal hemorrhage,Condition,SNOMED,6576
+N23,target,200013,198263,Right upper quadrant pain,Condition,SNOMED,4863
+N23,target,200013,257011,Acute upper respiratory infection,Condition,SNOMED,4854
+N23,target,200013,4178810,Gastrointestinal complication of procedure,Condition,SNOMED,3019
+N23,target,200013,4000609,Disorder of upper gastrointestinal tract,Condition,SNOMED,2761
+N23,target,200013,46273463,Upper respiratory tract infection caused by influenza virus,Condition,SNOMED,2642
+N23,outcome,200057,4144111,Gastroesophageal reflux disease without esophagitis,Condition,SNOMED,30455
+N23,outcome,200057,318800,Gastroesophageal reflux disease,Condition,SNOMED,25366
+N23,outcome,200057,197381,Epigastric pain,Condition,SNOMED,7499
+N23,outcome,200057,4248429,Gastric ulcer without hemorrhage AND without perforation,Condition,SNOMED,772
+N23,outcome,200057,195851,"Gastric ulcer without hemorrhage, without perforation AND without obstruction",Condition,SNOMED,629
+N23,outcome,200057,4211001,Chronic gastric ulcer with hemorrhage,Condition,SNOMED,595
+N31,target,200020,4204127,Insertion of tissue expander into breast,Procedure,SNOMED,222
+N33b,outcome,200089,4307029,Brain natriuretic peptide measurement,Measurement,SNOMED,4462
+N33b,outcome,200089,36770544,Metastasis to liver,Measurement,Cancer Modifier,4102
+N33b,outcome,200089,36769301,Metastasis to bone,Measurement,Cancer Modifier,3963
+N33b,outcome,200089,36769180,Metastasis,Measurement,Cancer Modifier,2834
+N33b,outcome,200089,36770283,Metastasis to lung,Measurement,Cancer Modifier,2552
+N33b,outcome,200089,35226180,Metastasis to intrahepatic bile ducts,Measurement,Cancer Modifier,2192
+N42,target,200026,194686,Acquired renal cystic disease,Condition,SNOMED,1158
+N42,target,200026,253797,Post-inflammatory pulmonary fibrosis,Condition,SNOMED,1042
+N42,target,200026,40443308,Polycystic ovary syndrome,Condition,SNOMED,604
+N42,target,200026,4197819,Fibrosis of lung,Condition,SNOMED,481
+N42,target,200026,36683296,Polycystic ovary,Condition,SNOMED,386
+N42,target,200026,136497,Scar conditions and fibrosis of skin,Condition,SNOMED,285
+N42,outcome,200070,255573,Chronic obstructive pulmonary disease,Condition,SNOMED,17502
+N42,outcome,200070,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+N42,outcome,200070,440417,Pulmonary embolism,Condition,SNOMED,3178
+N42,outcome,200070,261325,Pulmonary emphysema,Condition,SNOMED,3027
+N42,outcome,200070,46270376,Acute exacerbation of chronic obstructive bronchitis,Condition,SNOMED,2226
+N42,outcome,200070,257004,Acute exacerbation of chronic obstructive pulmonary disease,Condition,SNOMED,2211
+N48,outcome,200074,440320,Infection caused by Escherichia coli,Condition,SNOMED,8853
+N48,outcome,200074,257011,Acute upper respiratory infection,Condition,SNOMED,4854
+N48,outcome,200074,40481816,Infection by methicillin sensitive Staphylococcus aureus,Condition,SNOMED,4027
+N48,outcome,200074,437474,Postoperative infection,Condition,SNOMED,3434
+N48,outcome,200074,193688,Clostridioides difficile infection,Condition,SNOMED,3429
+N48,outcome,200074,436339,Bacterial infection caused by Klebsiella pneumoniae,Condition,SNOMED,3385
+N59,target,200036,440320,Infection caused by Escherichia coli,Condition,SNOMED,8853
+N59,target,200036,257011,Acute upper respiratory infection,Condition,SNOMED,4854
+N59,target,200036,40481816,Infection by methicillin sensitive Staphylococcus aureus,Condition,SNOMED,4027
+N59,target,200036,437474,Postoperative infection,Condition,SNOMED,3434
+N59,target,200036,436339,Bacterial infection caused by Klebsiella pneumoniae,Condition,SNOMED,3385
+N59,target,200036,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft",Condition,SNOMED,3206
+SAR-013r,target,100770,44784439,Benign hypertensive renal disease with renal failure,Condition,SNOMED,11648
+SAR-013r,target,100770,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+SAR-013r,target,100770,444101,Hypertensive heart failure,Condition,SNOMED,9001
+SAR-013r,target,100770,439696,Hypertensive heart and renal disease with (congestive) heart failure,Condition,SNOMED,6217
+SAR-013r,target,100770,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+SAR-013r,target,100770,192680,Portal hypertension,Condition,SNOMED,4196
+SAR-013r,outcome,200093,192671,Gastrointestinal hemorrhage,Condition,SNOMED,6576
+SAR-013r,outcome,200093,4017107,Traumatic subdural intracranial hemorrhage,Condition,SNOMED,3222
+SAR-013r,outcome,200093,197925,Hemorrhage of rectum and anus,Condition,SNOMED,2775
+SAR-013r,outcome,200093,4169954,Genitourinary tract hemorrhage,Condition,SNOMED,1289
+SAR-013r,outcome,200093,443929,Postpartum hemorrhage,Condition,SNOMED,922
+SAR-013r,outcome,200093,439040,Subdural intracranial hemorrhage,Condition,SNOMED,785
+SAR-015,target,100770,44784439,Benign hypertensive renal disease with renal failure,Condition,SNOMED,11648
+SAR-015,target,100770,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+SAR-015,target,100770,444101,Hypertensive heart failure,Condition,SNOMED,9001
+SAR-015,target,100770,439696,Hypertensive heart and renal disease with (congestive) heart failure,Condition,SNOMED,6217
+SAR-015,target,100770,4322024,Pulmonary hypertension,Condition,SNOMED,4247
+SAR-015,target,100770,192680,Portal hypertension,Condition,SNOMED,4196
+SAR-015,outcome,100405,4289309,Atrial septal defect,Condition,SNOMED,1129
+SAR-015,outcome,100405,437894,Ventricular fibrillation,Condition,SNOMED,1107
+SAR-015,outcome,100405,434467,Ostium secundum type atrial septal defect,Condition,SNOMED,908
+SAR-015,outcome,100405,4115173,Atrial premature complex,Condition,SNOMED,320
+SAR-045r,target,200047,197320,Acute kidney injury,Condition,SNOMED,40668
+SAR-045r,target,200047,46271022,Chronic kidney disease,Condition,SNOMED,17733
+SAR-045r,target,200047,44782429,Chronic kidney disease due to hypertension,Condition,SNOMED,10057
+SAR-045r,target,200047,43531578,Chronic kidney disease due to type 2 diabetes mellitus,Condition,SNOMED,7829
+SAR-045r,target,200047,45768812,Anemia in chronic kidney disease,Condition,SNOMED,6361
+SAR-045r,target,200047,44782690,Chronic kidney disease stage 5 due to hypertension,Condition,SNOMED,4152
+SAR-045r,outcome,100940,3005456,Potassium [Moles/volume] in Blood,Measurement,LOINC,82236
+SAR-045r,outcome,100940,4153000,Hemoglobin level estimation,Measurement,SNOMED,63653
+SAR-045r,outcome,100940,4191837,Calculated LDL cholesterol level,Measurement,SNOMED,5883
+SAR-045r,outcome,100940,436238,Elevated level of transaminase and lactic acid dehydrogenase,Measurement,SNOMED,4521
+SAR-045r,outcome,100940,4201034,Borrelia burgdorferi IgG level,Measurement,SNOMED,3069
+SAR-045r,outcome,100940,4047093,Borrelia burgdorferi IgM level,Measurement,SNOMED,3069
+SAR-071,target,100775,442019,Complication of procedure,Condition,SNOMED,18385
+SAR-071,target,100775,434547,Complication of surgical procedure,Condition,SNOMED,16485
+SAR-071,target,100775,434814,Late effect of medical and surgical care complication,Condition,SNOMED,12676
+SAR-071,target,100775,435149,Complication of internal device,Condition,SNOMED,6062
+SAR-071,target,100775,435875,"Complication of pregnancy, childbirth and/or puerperium",Condition,SNOMED,5093
+SAR-071,target,100775,43021974,Complication associated with device,Condition,SNOMED,4839
+SAR-071,outcome,101296,4249893,Colonoscopy,Procedure,SNOMED,1890
+SAR-071,outcome,101296,2735488,"Excision of Left Saphenous Vein, Percutaneous Endoscopic Approach",Procedure,ICD10PCS,1733
+SAR-071,outcome,101296,4198057,Endoscopic biopsy of large intestine,Procedure,SNOMED,1566
+SAR-071,outcome,101296,2746773,"Excision of Stomach, Via Natural or Artificial Opening Endoscopic, Diagnostic",Procedure,ICD10PCS,1418
+SAR-071,outcome,101296,2001549,"Excision or destruction of other lesion or tissue of heart, endovascular approach",Procedure,ICD9Proc,1209
+SAR-071,outcome,101296,2005138,"Excision of bone for graft, other bones",Procedure,ICD9Proc,1205
+SAR-081r,outcome,2007,78273,Closed fracture of multiple ribs,Condition,SNOMED,2722
+SAR-081r,outcome,2007,435082,Closed fracture of nasal bones,Condition,SNOMED,1712
+SAR-081r,outcome,2007,4013596,Closed fracture thoracic vertebra,Condition,SNOMED,1573
+SAR-081r,outcome,2007,136834,Closed intertrochanteric fracture,Condition,SNOMED,1570
+SAR-081r,outcome,2007,437116,Closed fracture of distal end of radius,Condition,SNOMED,1545
+SAR-081r,outcome,2007,75941,Closed fracture of one rib,Condition,SNOMED,1435
+SAR-091,outcome,100095,4182210,Dementia,Condition,SNOMED,6826
+SAR-091,outcome,100095,374888,Dementia associated with another disease,Condition,SNOMED,4214
+SAR-091,outcome,100095,43530666,Dementia with behavioral disturbance,Condition,SNOMED,1523
+SAR-091,outcome,100095,37109056,Vascular dementia without behavioral disturbance,Condition,SNOMED,811
+SAR-091,outcome,100095,377254,"Multi-infarct dementia, uncomplicated",Condition,SNOMED,610
+SAR-091,outcome,100095,375791,Uncomplicated senile dementia,Condition,SNOMED,591
+SAR-108r,outcome,100888,4017107,Traumatic subdural intracranial hemorrhage,Condition,SNOMED,3222
+SAR-108r,outcome,100888,197925,Hemorrhage of rectum and anus,Condition,SNOMED,2775
+SAR-108r,outcome,100888,4134162,Subarachnoid hemorrhage due to traumatic injury,Condition,SNOMED,2636
+SAR-108r,outcome,100888,74719,Ulcer of foot,Condition,SNOMED,2205
+SAR-108r,outcome,100888,4181965,Chronic ulcer of foot,Condition,SNOMED,2115
+SAR-108r,outcome,100888,376713,Cerebral hemorrhage,Condition,SNOMED,1912
+SAR-193r,outcome,100208,43530637,Postprocedural fever,Condition,SNOMED,1758
+SAR-193r,outcome,100208,441699,"Closed fracture proximal humerus, greater tuberosity",Condition,SNOMED,272
+SAR-214r,target,200046,42544073,"1 ML rabies immune globulin, human 300 UNT/ML Injection [HyperRAB]",Drug,RxNorm,236
+SAR-226,target,100769,764123,Atherosclerosis of coronary artery without angina pectoris,Condition,SNOMED,21066
+SAR-226,target,100769,317576,Coronary arteriosclerosis,Condition,SNOMED,18828
+SAR-226,target,100769,40481919,Coronary atherosclerosis,Condition,SNOMED,8214
+SAR-226,target,100769,315558,Atherosclerosis of arteries of the extremities,Condition,SNOMED,3361
+SAR-226,target,100769,36712983,Angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2891
+SAR-226,target,100769,36712982,Unstable angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2138
+SAR-226,outcome,101272,4177206,Tubulointerstitial nephritis,Condition,SNOMED,1153
+SAR-231,target,100780,4108371,Peripheral gangrene,Condition,SNOMED,712
+SAR-231,target,100780,4222876,Gangrene due to type 2 diabetes mellitus,Condition,SNOMED,682
+SAR-231,target,100780,36717279,Gangrene of right lower limb due to atherosclerosis,Condition,SNOMED,233
+SAR-231,target,100780,36712963,Gangrene of left lower limb due to atherosclerosis,Condition,SNOMED,210
+SAR-231,outcome,100769,764123,Atherosclerosis of coronary artery without angina pectoris,Condition,SNOMED,21066
+SAR-231,outcome,100769,317576,Coronary arteriosclerosis,Condition,SNOMED,18828
+SAR-231,outcome,100769,40481919,Coronary atherosclerosis,Condition,SNOMED,8214
+SAR-231,outcome,100769,315558,Atherosclerosis of arteries of the extremities,Condition,SNOMED,3361
+SAR-231,outcome,100769,36712983,Angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2891
+SAR-231,outcome,100769,36712982,Unstable angina co-occurrent and due to coronary arteriosclerosis,Condition,SNOMED,2138

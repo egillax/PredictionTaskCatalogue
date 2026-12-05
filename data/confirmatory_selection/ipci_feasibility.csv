@@ -1,0 +1,44 @@
+task_id,slate_group,target_cid,outcome_cid,target_status,outcome_status,phenotype_tested,tar_start,tar_end,sample_cap,raw_target_persons,eligible_pop,events_in_tar,events_after_cap,est_heldout_pos,event_rate_pct,competing_death_pct,censored_noncase_pct,pct_zero_event_sites,n_sites_with_ev,n_sites_total,year_rate_ratio,active_years,ipci_verdict
+cap_to_mortality_30d,primary,5025,25,OK,OK,IpciBench Pneumonia JSON -> PL#25 Death (note PL#1261=0 in IPCI),1,30,0,148578,118716,1880,1880,188,1.584,0,1.55,7.36,441,550,2.13,2008-2024,PASS_SECONDARY
+adults_to_incident_af_6m,primary,1071,405,OK,OK,PL#1071 GP-visit -> PL#405 AF,1,180,0,2101173,2081577,3764,3764,376,0.181,0.3,4.27,1.15,479,489,1.36,2012-2022,PASS_PRIMARY
+af_to_mortality_1y,primary,405,25,OK,OK,PL#405 AF -> PL#25 Death,1,365,0,69942,50997,3424,3424,342,6.714,0.1,16.7,2.62,476,547,1.16,2009-2024,PASS_PRIMARY
+hf_to_mortality_1y,primary,5005,25,OK,OK,SAS 1005 HF -> PL#25 Death,1,365,0,44925,44918,7764,7764,776,17.285,0.2,18.85,0.35,524,549,1.09,2009-2024,PASS_PRIMARY
+adults_to_t2dm_1y,primary,5001,5010,OK,OK,SAS 1001 Adults (400k cap) -> SAS 2010 T2DM,1,365,4e+05,2030954,1967495,14257,2899,290,0.725,0.7,14.06,0.73,548,552,1.95,2007-2024,PASS_PRIMARY
+dementia_to_mortality_1y,primary,864,25,OK,OK,PL#864 Dementia -> PL#25 Death,1,365,0,36318,27311,2483,2483,248,9.092,0.5,28.21,2.93,468,545,1.12,2010-2024,PASS_PRIMARY
+cvd_betablocker_to_mdd_1y,primary,5031,199,OK,OK,SAS_scr 200004 CVD+BB -> PL#199 MDD,1,365,0,65453,41800,357,357,36,0.854,4.45,18.93,41.47,216,547,1.31,2009-2024,CONFOUNDING_FLAG
+copd_to_mortality_1y,primary,5003,25,OK,OK,SAS 1003 COPD -> PL#25 Death,1,365,0,54688,54687,2739,2739,274,5.009,0.1,11.54,3.69,475,546,1.24,2008-2024,PASS_PRIMARY
+af_oac_to_gi_bleed_3y,primary,5032,417,OK,OK,SAS_scr 200042 AF+OAC -> PL#417 Acute GI bleed (v=0),1,1095,0,26734,22844,921,921,92,4.032,9.67,54.01,12.7,300,490,1.23,2015-2024,UNDERPOWERED
+incident_htn_to_hf_3y,primary,5021,5022,OK,OK,IpciBench Incident HTN -> HF,1,1095,0,282015,276109,6072,6072,607,2.199,3.3,36.26,2.45,477,549,1.29,2007-2024,PASS_PRIMARY
+incident_t2dm_to_mi_3y,primary,5008,5009,OK,OK,SAS 1008 T2DM -> SAS 2009 MI,1,1095,0,117539,112542,2144,2144,214,1.905,6.5,38.93,8.37,397,550,1.34,2007-2024,PASS_PRIMARY
+osteoporosis_to_hip_fracture_3y,primary,1221,5007,OK,OK,PL#1221 Osteoporosis -> SAS 2007 Hip fracture,1,1095,0,41223,27442,307,307,31,1.119,7.01,46.46,41.74,185,546,1.41,2009-2024,CONFOUNDING_FLAG
+adults_to_copd_3y,primary,5001,5004,OK,OK,SAS 1001 Adults (400k cap) -> SAS 2004 COPD,1,1095,4e+05,2030954,2004911,20342,4058,406,1.015,1.8,36.18,1.05,545,552,1.75,2007-2024,PASS_PRIMARY
+incident_t2dm_to_hf_5y,primary,5023,5022,OK,OK,IpciBench Incident T2DM -> HF,1,1825,0,117624,113149,5101,5101,510,4.508,7.6,56.25,3.38,458,548,1.44,2007-2024,PASS_PRIMARY
+copd_to_acute_exacerbation_180d,primary,5003,9006,OK,OK_SQL,SAS 1003 COPD -> Oral-only ATC H02AB [14..193d blanked],14,193,0,54688,54688,10071,10071,1007,18.415,2.1,7.83,0.23,536,546,1.14,2008-2024,PASS_PRIMARY
+older_adults65_to_mortality_1y,primary,9001,25,OK_SQL,OK,SAS 1001 age>=65 (400k cap) -> PL#25 Death,1,365,4e+05,412089,411701,12133,11788,1179,2.947,0,11.45,1.02,547,552,1.12,2007-2024,PASS_PRIMARY
+ckd_or_raasi_to_hyperkalemia_lab_1y,primary,9007,9008,OK_SQL,OK_SQL,RAASi/CKD -> Lab K+(3005456)>=5.5 mmol/L (also check PL#940),1,365,0,479358,127021,598,598,60,0.471,1.25,15.52,32.71,247,550,1.76,2008-2024,CONFOUNDING_FLAG
+asthma_to_severe_exacerbation_1y,primary,334,9006,OK,OK_SQL,Dx Asthma (SNOMED 317009) -> Oral-only ATC H02AB [14..378d blanked],14,378,0,207155,48208,4944,4944,494,10.256,0.5,15.04,1.17,536,549,1.33,2008-2024,PASS_PRIMARY
+women40_to_breast_cancer_5y,primary,9002,991,OK_SQL,OK,SAS 1001 Women>=40 (400k cap) -> PL#991 Breast cancer,1,1825,4e+05,641989,641985,7763,4837,484,1.209,4.5,49.72,3.5,529,552,1.41,2007-2024,PASS_PRIMARY
+adults40_to_ascvd_mace_5y,primary,9004,9005,OK_SQL,OK_SQL,SAS 1001 Adults>=40 (400k cap) -> GP MACE (MI+Stroke+443454-VascDem+Death),1,1825,4e+05,1244027,1211426,84479,27894,2789,6.974,0.2,47.66,0.69,549,552,1.26,2007-2024,PASS_PRIMARY
+t2dm_metformin_to_glycemic_failure_1y,primary,9009,9010,OK_SQL,OK_SQL,T2DM+Metformin -> HbA1c>=64/8.0% (+LOINC 3004410) or SAS 3002 [91..455d blanked],91,455,0,92330,35885,5862,5862,586,16.336,2.5,17.15,1.06,530,542,1.35,2009-2024,PASS_PRIMARY
+lab_ckd3_to_ckd_progression_3y,primary,9011,9012,OK_SQL,OK_SQL,Lab eGFR 30-59.9 (5 LOINCs) -> >=40% drop / <15 / PL#930,1,1095,0,230087,108782,2667,2667,267,2.452,10.1,46.99,4.23,440,549,1.43,2009-2024,PASS_PRIMARY
+t2dm_egfr60_to_lab_ckd_5y,primary,9013,9014,OK_SQL,OK_SQL,T2DM+eGFR>=60 (5 LOINCs) -> Sustained 2x eGFR<60 (>=90d),1,1825,0,78935,78589,4696,4696,470,5.975,5.9,57.33,6.9,406,544,1.6,2009-2024,PASS_PRIMARY
+women_uti_to_recurrent_uti_180d,primary,9015,1301,OK_SQL,OK,PL#1301 Female UTI -> Recurrent PL#1301 [29..180d],29,180,0,349490,249208,30836,30836,3084,12.374,1,9.49,0.16,537,549,1.29,2007-2024,PASS_PRIMARY
+herpes_zoster_to_phn_180d,primary,9016,9017,OK,OK,SNOMED 443943 Zoster -> SNOMED 4071164 PHN,1,180,0,164471,64757,1228,1228,123,1.896,0.88,9.05,19.49,337,548,1.17,2009-2024,PASS_SECONDARY
+anemia_to_colorectal_cancer_1y,backup,5013,5014,OK,OK,SAS 3003 Anemia -> SAS 3004 CRC,1,365,0,95871,78734,807,807,81,1.025,5.08,22.26,18.84,322,550,1.22,2009-2024,UNDERPOWERED
+adults_to_hip_fracture_3y,primary,5001,5007,OK,OK,SAS 1001 Adults (uncapped) -> SAS 2007 Hip fracture,1,1095,0,2030954,2029388,3805,3805,380,0.187,1.98,36.04,5.07,516,552,1.27,2007-2024,PASS_PRIMARY
+incident_t2dm_to_af_5y,primary,5023,5024,OK,OK,IpciBench Incident T2DM -> AF,1,1825,0,117624,112106,4733,4733,473,4.222,8.67,57.02,3.51,455,550,1.46,2007-2024,PASS_PRIMARY
+t2dm_to_stroke_5y,primary,5008,1422,OK,OK,SAS 1008 T2DM -> Fixed Acute Stroke (+443454 -VascDem),1,1825,0,117539,113647,3943,3943,394,3.47,8.84,56.7,5.16,444,550,1.38,2007-2024,PASS_PRIMARY
+haematuria_to_urinary_tract_cancer_1y,backup,5033,9018,OK,OK_SQL,SAS_scr 200012 Haematuria -> PL#989+#1003,1,365,0,0,0,0,0,0,0,0,0,100,0,0,NA,,PHENOTYPE_EMPTY
+first_vte_to_recurrent_vte_3y,hold_confounded,9020,1005,OK_SQL,OK,PL#1005 VTE +90d -> PL#1005 (V3 syAUC=0.714; strict DVT+PE syAUC=0.807 -> swapped out),1,1095,0,48351,37310,5957,5957,596,15.966,7.94,51.13,4.12,457,546,1.17,2009-2024,CONFOUNDING_FLAG
+men50_to_prostate_cancer_5y,primary,9003,1030,OK_SQL,OK,SAS 1001 Men>=50 (400k cap) -> PL#1030 Prostate cancer,1,1825,4e+05,424343,419498,7803,7440,744,1.86,6.7,51.47,2.43,535,552,1.21,2007-2024,PASS_PRIMARY
+mental_disorder_to_psychosis_2y,backup,5034,5035,MISSING,OK,SAS_scr 200035 Non-psychotic MH -> SAS_scr 200077 Psychosis,1,730,0,0,0,0,0,0,0,0,0,100,0,0,NA,,PHENOTYPE_EMPTY
+depression_antidepressant_to_trd_1y,primary,1020,1009,OK,OK,PL#1020 MDD -> PL#1009 TRD,1,365,0,64719,51413,1990,1990,199,3.871,1.4,16.2,7.35,422,548,1.44,2009-2024,PASS_SECONDARY
+systemic_steroids_to_bone_fracture_3y,primary,5036,990,OK,OK,1st oral ATC H02AB (no topical/injectable) -> PL#990 Bone fracture [1..1095d],1,1095,0,1204937,128094,5056,5056,506,3.947,10.4,41.52,2.04,528,552,1.13,2007-2024,PASS_PRIMARY
+pad_to_mace_3y,primary,5037,9005,OK,OK_SQL,PAD/PVD (321052 + 442774 Claudication) -> GP MACE (MI+Stroke+443454-VascDem+Death) [1..1095d],1,1095,0,30695,30467,4549,4549,455,14.931,0.3,41.97,1.45,453,536,1.16,2010-2024,PASS_PRIMARY
+adults_routine_labs_to_cirrhosis_5y,primary,9021,710,OK,OK,"Adults>=18 at 1st Serum Creatinine (40762887, >=365d obs) -> PL#710 Cirrhosis [30..1825d blanked]",30,1825,0,1420944,1060743,1368,1368,137,0.129,4.18,56.23,16.7,450,552,1.61,2007-2024,PASS_SECONDARY
+t2dm_to_diabetic_retinopathy_5y,primary,5008,9019,OK,OK_SQL,SAS 1008 T2DM -> SNOMED 443767 Diabetic eye (vs SAS 2005=0),1,1825,0,117539,112695,3499,3499,350,3.105,9.6,57.32,5.77,436,550,1.28,2007-2024,PASS_PRIMARY
+adults50_to_major_osteoporotic_fracture_5y,primary,,,OK,OK,SAS 1001 Age>=50 -> FRAX MOF (Hip+Vert+Radius/Forearm+Humerus),1,1825,0,,879991,29375,29375,2938,3.338,,,0.85,,,,,PASS_PRIMARY
+adults50_to_colorectal_cancer_5y,primary,,,OK,OK,BONUS: SAS 1001 Age>=50 -> CRC (QCancer-Colorectal) 5y,1,1825,0,,884832,8911,8911,891,1.007,,,2.22,,,,,PASS_PRIMARY
+oac_new_user_to_gi_bleed_3y,primary,,,OK,OK,1st OAC (VKA 21600962 + FXa 43534760 + Dabigatran 40228152) -> PL#417 Acute GI Bleed [1..1095d],1,1095,0,,63148,2269,2269,227,3.593,,,5.69,,,,,PASS_PRIMARY
+lab_ckd3_to_hyperkalemia_lab_3y,primary,,,OK,OK,RESCUE: Lab CKD3 (eGFR 30-59.9) -> Lab K+>=5.5 mmol/L 3y,1,1095,0,,131002,2445,2445,244,1.866,,,7.36,,,,,PASS_PRIMARY
+t2dm_to_diabetic_neuropathy_5y,primary,,,OK,OK,BONUS: SAS 1008 T2DM -> Diabetic neuropathy 4044391 (RECODe) 5y,1,1825,0,,116349,1947,1947,195,1.673,,,11.86,,,,,PASS_SECONDARY

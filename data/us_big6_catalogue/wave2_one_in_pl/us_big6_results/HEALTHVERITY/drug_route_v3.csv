@@ -1,0 +1,133 @@
+task_id,role,cohort_id,concept_id,clinical_drug_form,n_persons,pct_of_sample
+big6_idrs_acei_angioedema_1y,target,93016,40000499,lisinopril Oral Tablet,18990,75.96
+big6_idrs_acei_angioedema_1y,target,93016,40044817,hydrochlorothiazide / lisinopril Oral Tablet,2978,11.91
+big6_idrs_acei_angioedema_1y,target,93016,40008942,amlodipine / benazepril Oral Capsule,746,2.98
+big6_idrs_acei_angioedema_1y,target,93016,40042337,enalapril Oral Tablet,708,2.83
+big6_idrs_acei_angioedema_1y,target,93016,40096446,benazepril Oral Tablet,671,2.68
+big6_idrs_acei_angioedema_1y,target,93016,40083794,ramipril Oral Capsule,478,1.91
+big6_idrs_acei_angioedema_1y,target,93016,40096153,benazepril / hydrochlorothiazide Oral Tablet,118,0.47
+big6_idrs_acei_angioedema_1y,target,93016,40098150,quinapril Oral Tablet,116,0.46
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40054158,ibuprofen Oral Tablet,10156,40.62
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40048828,ketorolac Injectable Solution,5566,22.26
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40064724,naproxen Oral Tablet,3355,13.42
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40055251,meloxicam Oral Tablet,3211,12.84
+big6_idrs_nsaid_aki_hosp_90d,target,93013,46287318,ketorolac Injection,1664,6.66
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40032109,diclofenac Delayed Release Oral Tablet,1085,4.34
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40092942,celecoxib Oral Capsule,642,2.57
+big6_idrs_nsaid_aki_hosp_90d,target,93013,40048836,ketorolac Oral Tablet,523,2.09
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40054158,ibuprofen Oral Tablet,10156,40.62
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40048828,ketorolac Injectable Solution,5566,22.26
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40064724,naproxen Oral Tablet,3355,13.42
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40055251,meloxicam Oral Tablet,3211,12.84
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,46287318,ketorolac Injection,1664,6.66
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40032109,diclofenac Delayed Release Oral Tablet,1085,4.34
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40092942,celecoxib Oral Capsule,642,2.57
+big6_idrs_nsaid_upper_gi_bleed_180d,target,93013,40048836,ketorolac Oral Tablet,523,2.09
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,1356108,albuterol Inhalation Solution,2006,40.12
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,40142703,albuterol Metered Dose Inhaler,1214,24.28
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,1356140,budesonide Inhalation Suspension,285,5.7
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,40144037,fluticasone Metered Dose Inhaler,261,5.22
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,1356123,albuterol / ipratropium Inhalation Solution,155,3.1
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,1356213,ipratropium Inhalation Solution,76,1.52
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,40142784,beclomethasone Metered Dose Inhaler,49,0.98
+big6_idrs_peds_wheeze_eczema_asthma_5y,outcome,334,40142910,budesonide / formoterol Metered Dose Inhaler,17,0.34
+big6_idrs_ppi_cdi_180d,target,93014,40069718,omeprazole Delayed Release Oral Capsule,14290,57.16
+big6_idrs_ppi_cdi_180d,target,93014,40098064,pantoprazole Delayed Release Oral Tablet,7611,30.44
+big6_idrs_ppi_cdi_180d,target,93014,35604331,pantoprazole Injection,1066,4.26
+big6_idrs_ppi_cdi_180d,target,93014,40128068,esomeprazole Delayed Release Oral Capsule,873,3.49
+big6_idrs_ppi_cdi_180d,target,93014,36886582,pantoprazole Injectable Solution,825,3.3
+big6_idrs_ppi_cdi_180d,target,93014,40058168,lansoprazole Delayed Release Oral Capsule,548,2.19
+big6_idrs_ppi_cdi_180d,target,93014,40069721,omeprazole Delayed Release Oral Tablet,396,1.58
+big6_idrs_ppi_cdi_180d,target,93014,40157151,dexlansoprazole Delayed Release Oral Capsule,136,0.54
+big6_idrs_sga_vte_1y,target,93015,40098114,quetiapine Oral Tablet,8853,35.41
+big6_idrs_sga_vte_1y,target,93015,40094887,aripiprazole Oral Tablet,6769,27.08
+big6_idrs_sga_vte_1y,target,93015,40101922,olanzapine Oral Tablet,2984,11.94
+big6_idrs_sga_vte_1y,target,93015,40080296,risperidone Oral Tablet,2384,9.54
+big6_idrs_sga_vte_1y,target,93015,40230762,lurasidone Oral Tablet,878,3.51
+big6_idrs_sga_vte_1y,target,93015,35603279,cariprazine Oral Capsule,771,3.08
+big6_idrs_sga_vte_1y,target,93015,46275302,brexpiprazole Oral Tablet,474,1.9
+big6_idrs_sga_vte_1y,target,93015,40140902,quetiapine Extended Release Oral Tablet,429,1.72
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40064205,midazolam Injectable Solution,12460,49.84
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40006093,alprazolam Oral Tablet,3267,13.07
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40035924,diazepam Oral Tablet,2881,11.52
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40000862,lorazepam Oral Tablet,2706,10.82
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,46287617,midazolam Injection,2154,8.62
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40026128,clonazepam Oral Tablet,1249,5
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40000858,lorazepam Injectable Solution,1134,4.54
+big6_np_bzd_new_user_to_injurious_fall_180d,target,93043,40085924,triazolam Oral Tablet,437,1.75
+big6_np_oud_moud_to_overdose_1y,target,93044,37498350,buprenorphine / naloxone Sublingual Film,9958,39.83
+big6_np_oud_moud_to_overdose_1y,target,93044,40015149,buprenorphine / naloxone Sublingual Tablet,4865,19.46
+big6_np_oud_moud_to_overdose_1y,target,93044,40063517,naltrexone Oral Tablet,3252,13.01
+big6_np_oud_moud_to_overdose_1y,target,93044,40015181,buprenorphine Sublingual Tablet,1942,7.77
+big6_np_oud_moud_to_overdose_1y,target,93044,40064071,methadone Oral Tablet,1379,5.52
+big6_np_oud_moud_to_overdose_1y,target,93044,40221142,buprenorphine Transdermal System,1150,4.6
+big6_np_oud_moud_to_overdose_1y,target,93044,35605493,naltrexone Injection,1012,4.05
+big6_np_oud_moud_to_overdose_1y,target,93044,40064067,methadone Oral Solution,600,2.4
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40080296,risperidone Oral Tablet,4839,19.36
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40098114,quetiapine Oral Tablet,4358,17.43
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40101922,olanzapine Oral Tablet,3943,15.77
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40094887,aripiprazole Oral Tablet,3647,14.59
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,35603237,haloperidol Injection,2149,8.6
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40046616,haloperidol Oral Tablet,1338,5.35
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40165674,paliperidone Prefilled Syringe,864,3.46
+big6_np_schizophrenia_to_clozapine_trs_2y,target,93038,40230762,lurasidone Oral Tablet,772,3.09
+big6_np_schizophrenia_to_clozapine_trs_2y,outcome,93039,40027334,clozapine Oral Tablet,1773,90.88
+big6_np_schizophrenia_to_clozapine_trs_2y,outcome,93039,40027332,clozapine Disintegrating Oral Tablet,NA,NA
+big6_np_schizophrenia_to_clozapine_trs_2y,outcome,93039,43013569,clozapine Oral Suspension,-10,NA
+big6_onc_breast_ai_to_fracture_3y,target,93025,40094444,anastrozole Oral Tablet,16275,65.1
+big6_onc_breast_ai_to_fracture_3y,target,93025,40058597,letrozole Oral Tablet,7524,30.1
+big6_onc_breast_ai_to_fracture_3y,target,93025,40054617,exemestane Oral Tablet,1204,4.82
+big6_onc_breast_ai_to_fracture_3y,target,93025,1592921,ribociclib Oral Tablet,13,0.05
+big6_onc_breast_trastuzumab_to_hf_1y,target,93027,1594431,trastuzumab Injection,14529,58.12
+big6_onc_breast_trastuzumab_to_hf_1y,target,93027,46276273,pertuzumab Injection,12723,50.89
+big6_onc_breast_trastuzumab_to_hf_1y,target,93027,40099452,trastuzumab Injectable Solution,10705,42.82
+big6_onc_breast_trastuzumab_to_hf_1y,target,93027,1146566,hyaluronidase / pertuzumab / trastuzumab Injection,1206,4.82
+big6_onc_breast_trastuzumab_to_hf_1y,target,93027,1366686,hyaluronidase / trastuzumab Injection,96,0.38
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,40022178,carboplatin Injectable Solution,4054,16.22
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,40068931,paclitaxel Injectable Solution,2637,10.55
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,42628972,fluorouracil Injection,2414,9.66
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,35606511,cyclophosphamide Injection,2246,8.98
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,40032338,doxorubicin Injectable Solution,1884,7.54
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,35603923,oxaliplatin Injection,1835,7.34
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,40057906,docetaxel Injectable Solution,1792,7.17
+big6_onc_cancer_systemic_to_mortality_180d,target,93061,46275982,bevacizumab Injection,1777,7.11
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,46275076,rituximab Injection,22135,88.54
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,35606511,cyclophosphamide Injection,15770,63.08
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,40032338,doxorubicin Injectable Solution,15650,62.6
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,1592861,vincristine Injection,15007,60.03
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,42629343,doxorubicin Injection,2259,9.04
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,40028476,cyclophosphamide Injectable Solution,1786,7.14
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,1593151,hyaluronidase / rituximab Injection,206,0.82
+big6_onc_dlbcl_rchop_to_fn_180d,target,93028,43560512,cyclophosphamide Oral Capsule,46,0.18
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,46276408,pembrolizumab Injection,13167,52.67
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,46276082,nivolumab Injection,5638,22.55
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,1594037,durvalumab Injection,2770,11.08
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,42629081,atezolizumab Injection,2331,9.32
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,46275954,ipilimumab Injection,1812,7.25
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,35200786,cemiplimab Injection,496,1.98
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,741854,tremelimumab Injection,186,0.74
+big6_onc_ici_to_thyroid_dysfunction_1y,target,93032,1536793,dostarlimab Injection,179,0.72
+big6_onc_myeloma_to_serious_infection_1y,target,93031,40129549,lenalidomide Oral Capsule,11709,46.84
+big6_onc_myeloma_to_serious_infection_1y,target,93031,40220991,bortezomib Injection,11698,46.79
+big6_onc_myeloma_to_serious_infection_1y,target,93031,44043163,bortezomib Injectable Solution,11556,46.22
+big6_onc_myeloma_to_serious_infection_1y,target,93031,1146177,daratumumab / hyaluronidase Injection,3715,14.86
+big6_onc_myeloma_to_serious_infection_1y,target,93031,35605746,daratumumab Injection,615,2.46
+big6_onc_myeloma_to_serious_infection_1y,target,93031,40221275,carfilzomib Injection,559,2.24
+big6_onc_myeloma_to_serious_infection_1y,target,93031,43014254,pomalidomide Oral Capsule,201,0.8
+big6_onc_myeloma_to_serious_infection_1y,target,93031,35606229,ixazomib Oral Capsule,166,0.66
+big6_onc_prostate_adt_to_fracture_3y,target,93030,1525346,leuprolide Injection,18088,72.35
+big6_onc_prostate_adt_to_fracture_3y,target,93030,40141913,leuprolide Prefilled Syringe,9595,38.38
+big6_onc_prostate_adt_to_fracture_3y,target,93030,1718074,degarelix Injection,2774,11.1
+big6_onc_prostate_adt_to_fracture_3y,target,93030,739475,relugolix Oral Tablet,1783,7.13
+big6_onc_prostate_adt_to_fracture_3y,target,93030,44120601,degarelix Injectable Solution,1497,5.99
+big6_onc_prostate_adt_to_fracture_3y,target,93030,1593019,triptorelin Injection,828,3.31
+big6_onc_prostate_adt_to_fracture_3y,target,93030,40047620,goserelin Drug Implant,217,0.87
+big6_onc_prostate_adt_to_fracture_3y,target,93030,40128014,histrelin Drug Implant,30,0.12
+big6_onc_prostate_adt_to_mace_3y,target,93030,1525346,leuprolide Injection,18109,72.44
+big6_onc_prostate_adt_to_mace_3y,target,93030,40141913,leuprolide Prefilled Syringe,9456,37.82
+big6_onc_prostate_adt_to_mace_3y,target,93030,1718074,degarelix Injection,2788,11.15
+big6_onc_prostate_adt_to_mace_3y,target,93030,739475,relugolix Oral Tablet,1747,6.99
+big6_onc_prostate_adt_to_mace_3y,target,93030,44120601,degarelix Injectable Solution,1453,5.81
+big6_onc_prostate_adt_to_mace_3y,target,93030,1593019,triptorelin Injection,830,3.32
+big6_onc_prostate_adt_to_mace_3y,target,93030,40047620,goserelin Drug Implant,224,0.9
+big6_onc_prostate_adt_to_mace_3y,target,93030,40128014,histrelin Drug Implant,31,0.12

@@ -1,0 +1,46 @@
+task_id,slate_group,target_cid,outcome_cid,target_status,outcome_status,phenotype_tested,timing_audit,tar_start,tar_end,first_stay_persons,first_stay_events,est_heldout_first_stay,event_rate_first_pct,all_stays,all_stays_events,est_heldout_all_stays,event_rate_all_pct,mimic_verdict
+mimic_acs_discharge_to_readmit_30d,primary,,,OK,OK,Discharge-alive Inpatient ACS/AMI SQL (SNOMED 4329847/312327/4270 -> Inpatient Readmission SQL (visit_concept_id I,CLEAN_TIMESTAMP,1,30,20159,3042,304,15.09,38295,7352,735,19.198,PASS_PRIMARY
+mimic_cirrhosis_discharge_to_readmit_30d,primary,,,OK,OK,Discharge-alive Inpatient Cirrhosis SQL (SNOMED 4064161/196463/46 -> Inpatient Readmission SQL (visit_concept_id I,CLEAN_TIMESTAMP,1,30,6760,1467,147,21.701,19240,5790,579,30.094,PASS_PRIMARY
+mimic_admit_to_mort_30d,primary,,,OK,OK,Inpatient 9201/262 -> PL#25 Death [0..30d],CLEAN_TIMESTAMP,0,30,184743,7784,778,4.213,419179,19870,1987,4.74,PASS_PRIMARY
+mimic_ed_to_mort_30d,primary,,,OK,OK,"MIMIC-IV ED Presentation Circe JSON (visit_concept_id IN 9203, 26 -> Direct cdm.death OHDSI SQL (captures all 38,3",CLEAN_TIMESTAMP,0,30,311982,7066,707,2.265,666791,16874,1687,2.531,PASS_PRIMARY
+mimic_sepsis_discharge_to_readmit_30d,primary,,,OK,OK,Sepsis PL#411 discharge alive -> Readmit 9201/262 [1..30d],CLEAN_TIMESTAMP,1,30,14663,2936,294,20.023,18607,4187,419,22.502,PASS_PRIMARY
+mimic_pneumonia_discharge_to_readmit_30d,primary,,,OK,OK,Discharge-alive Inpatient Pneumonia SQL (SNOMED 255848 excl. VAP  -> Inpatient Readmission SQL (visit_concept_id I,CLEAN_TIMESTAMP,1,30,20391,3644,364,17.871,27727,5722,572,20.637,PASS_PRIMARY
+mimic_stroke_to_mort_90d,primary,,,OK,OK,PL#75 Inpatient Ischemic Stroke -> PL#25 Death [0..90d],CLEAN_TIMESTAMP,0,90,9134,1818,182,19.904,10261,2050,205,19.979,PASS_PRIMARY
+mimic_acs_to_mort_1y,primary,,,OK,OK,ACS Discharge Alive (SQL) -> Direct cdm.death [1..365d],CLEAN_TIMESTAMP,1,365,20159,3405,340,16.891,38295,7886,789,20.593,PASS_PRIMARY
+mimic_hf_to_mort_1y,primary,,,OK,OK,Inpatient HF PL#938 discharge -> PL#25 Death [1..365d],CLEAN_TIMESTAMP,1,365,29750,6411,641,21.55,72379,18977,1898,26.219,PASS_PRIMARY
+mimic_admit_to_icu_transfer_7d,primary,,,OK,OK,Ward admit (no day-0 ICU) -> visit_detail 32037 ICU [1..7d],CLEAN_TIMESTAMP,1,7,164256,17223,1722,10.485,367831,31491,3149,8.561,PASS_PRIMARY
+mimic_gi_bleed_to_mort_30d,primary,,,OK,OK,"Inpt GI Bleed & Melena (192671, 4103703) -> Direct cdm.death [0..30d]",CLEAN_TIMESTAMP,0,30,13002,1545,154,11.883,17637,1929,193,10.937,PASS_PRIMARY
+mimic_icu_to_mort_30d,primary,,,OK,OK,ICU visit_detail 32037 -> PL#25 Death [0..30d],CLEAN_TIMESTAMP,0,30,64951,9260,926,14.257,104119,17006,1701,16.333,PASS_PRIMARY
+mimic_pneumonia_to_mort_30d,primary,,,OK,OK,Pneumonia (excl VAP 259992) -> Direct cdm.death [0..30d],CLEAN_TIMESTAMP,0,30,23030,3407,341,14.794,31206,4604,460,14.754,PASS_PRIMARY
+mimic_sepsis_to_mort_30d,primary,,,OK,OK,"Inpatient Sepsis Admission SQL (SNOMED 132797 Sepsis, 196236 Sept -> Direct cdm.death OHDSI SQL",CLEAN_TIMESTAMP,0,30,18448,4219,422,22.87,23118,5114,511,22.121,PASS_PRIMARY
+mimic_ich_to_mort_30d,primary,,,OK,OK,Inpatient Spontaneous Cerebral Hemorrhage SQL (SNOMED 376713 + de -> Direct cdm.death OHDSI SQL,CLEAN_TIMESTAMP,0,30,7267,1511,151,20.793,7783,1630,163,20.943,PASS_PRIMARY
+mimic_major_surgery_to_aki_30d,primary,,,OK,OK,PL#1106 Major Non-Cardiac Surg -> Lab KDIGO AKI [1..30d],CLEAN_TIMESTAMP,1,30,40011,9794,979,24.478,50166,12195,1220,24.309,PASS_PRIMARY
+mimic_nephrotoxin_to_aki_30d,primary,,,OK,OK,1st Inpt Vanc/Pip-Tazo per stay (SQL) -> KDIGO Cr (+3051825) AKI [1..30d],CLEAN_TIMESTAMP,1,30,60947,22727,2273,37.29,100145,39270,3927,39.213,PASS_PRIMARY
+mimic_cirrhosis_to_mort_90d,primary,,,OK,OK,Inpatient Cirrhosis PL#710 -> PL#25 Death [0..90d],CLEAN_TIMESTAMP,0,90,7580,1608,161,21.214,20744,3899,390,18.796,PASS_PRIMARY
+mimic_cancer_discharge_to_mort_180d,primary,,,OK,OK,Discharge-alive Inpatient Malignant Neoplasm SQL (SNOMED 443392 + -> Direct cdm.death OHDSI SQL,CLEAN_TIMESTAMP,1,180,28442,5794,579,20.371,65457,16847,1685,25.738,PASS_PRIMARY
+mimic_af_to_mort_1y,primary,,,OK,OK,AF Discharge Alive (SQL) -> Direct cdm.death [1..365d],CLEAN_TIMESTAMP,1,365,31059,5986,599,19.273,68172,16450,1645,24.13,PASS_PRIMARY
+mimic_anticoag_to_gi_bleed_1y,primary,,,OK,OK,"OAC Discharge Alive (SQL) -> Inpt GI Bleed/Melena (+4103703, excl 90d prior) [14..365d]",CLEAN_TIMESTAMP,14,365,30257,741,74,2.449,62903,2573,257,4.09,PASS_PRIMARY
+mimic_discharge_to_mort_1y,primary,,,OK,OK,Inpatient discharge alive -> PL#25 Death [1..365d],CLEAN_TIMESTAMP,1,365,179217,15774,1577,8.802,407254,57695,5770,14.167,PASS_PRIMARY
+mimic_hip_fracture_to_mort_1y,primary,,,OK,OK,Inpatient Hip/Femur Fracture SQL (SNOMED 433856/4230399/442560 +  -> Direct cdm.death OHDSI SQL,CLEAN_TIMESTAMP,0,365,6404,1344,134,20.987,7020,1541,154,21.952,PASS_PRIMARY
+mimic_hf_to_readmit_30d,primary,,,OK,OK,Inpatient HF PL#938 discharge -> Readmit [1..30d],CLEAN_TIMESTAMP,1,30,29750,5001,500,16.81,72379,16274,1627,22.484,PASS_PRIMARY
+mimic_discharge_to_readmit_30d,primary,,,OK,OK,Inpatient discharge alive -> next Inpatient 9201/262 [1..30d],CLEAN_TIMESTAMP,1,30,179217,21108,2111,11.778,407254,73454,7345,18.036,PASS_PRIMARY
+mimic_ed_to_revisit_or_admit_30d,primary,,,OK,OK,ED visit 9203 -> ED/Inpatient return [1..30d],CLEAN_TIMESTAMP,1,30,220416,18852,1885,8.553,407140,54331,5433,13.345,PASS_PRIMARY
+mimic_copd_to_mort_or_readmit_90d,primary,,,OK,OK,Inpatient COPD PL#1271 discharge -> Death or Readmit [1..90d],CLEAN_TIMESTAMP,1,90,19063,5956,596,31.244,41627,16674,1667,40.056,PASS_PRIMARY
+mimic_admit_to_prolonged_los_7d,primary,,,OK,OK,Inpatient 9201/262 -> LOS > 7 days,CLEAN_TIMESTAMP,0,7,184749,37576,3758,20.339,419190,90204,9020,21.519,PASS_PRIMARY
+mimic_icu_discharge_to_icu_readmit_7d,primary,,,OK,OK,"ICU Discharge Alive SQL (visit_detail_concept_id = 32037, visit_d -> ICU Stay Start SQL (visit_detail_concept_id =",CLEAN_TIMESTAMP,1,7,60934,5179,518,8.499,104347,10094,1009,9.673,PASS_PRIMARY
+mimic_icu_to_mech_vent_7d,primary,,,OK,OK,"ICU Stay -> Invasive Mech Vent (+2007912, excl [-1..0d] vent) [1..7d]",CLEAN_TIMESTAMP,1,7,41446,3982,398,9.608,70489,6914,691,9.809,PASS_PRIMARY
+mimic_icu_to_vasopressor_7d,primary,,,OK,OK,ICU entry (no day-0 vaso) -> Vasopressor start [1..7d],CLEAN_TIMESTAMP,1,7,42435,5789,579,13.642,68201,9571,957,14.034,PASS_PRIMARY
+mimic_icu_to_aki_stage23_7d,primary,,,OK,OK,ICU Stay -> KDIGO Stage 2/3 Cr (+3051825) AKI [1..7d],CLEAN_TIMESTAMP,1,7,64954,5870,587,9.037,104138,11715,1172,11.249,PASS_PRIMARY
+mimic_admit_to_hypoglycemia_14d,primary,,,OK,OK,"1st Inpt Insulin per stay (SQL, 0% look-ahead) -> Lab Glucose<70 mg/dL (prior [-1..0d] excl) [1..14d]",CLEAN_TIMESTAMP,1,14,66085,6319,632,9.562,132517,15772,1577,11.902,PASS_PRIMARY
+mimic_admit_to_aki_14d,primary,,,OK,OK,Inpatient admit -> Lab KDIGO AKI [1..14d],CLEAN_TIMESTAMP,1,14,184147,29670,2967,16.112,411822,81674,8167,19.832,PASS_PRIMARY
+mimic_icu_to_rrt_14d,primary,,,OK,OK,Non-ESRD ICU Admission SQL (visit_detail 32037 excluding prior RR -> Acute RRT / Dialysis Procedure Circe JSON (41,CLEAN_TIMESTAMP,1,14,61955,1265,126,2.042,94394,2053,205,2.175,PASS_PRIMARY
+mimic_major_surgery_to_mort_30d,primary,,,OK,OK,Major Non-Obstetric Inpatient Surgery SQL (1st major ICD10PCS/ICD -> Direct cdm.death OHDSI SQL,CLEAN_TIMESTAMP,1,30,42464,1266,127,2.981,53566,1596,160,2.98,PASS_PRIMARY
+mimic_admit_to_hyperkalemia_30d,primary,,,OK,OK,Inpt Admit (Circe Offset=0) -> Lab K+>=5.5 (prior [-1..0d] excl) [1..30d],CLEAN_TIMESTAMP,1,30,174295,10671,1067,6.122,389372,29819,2982,7.658,PASS_PRIMARY
+mimic_lab_aki_to_mort_90d,primary,,,OK,OK,Lab KDIGO AKI onset SQL (1st inpatient KDIGO Cr rise across LOINC -> Direct cdm.death OHDSI SQL,CLEAN_TIMESTAMP,1,90,48642,8886,889,18.268,83745,15552,1555,18.571,PASS_PRIMARY
+mimic_ed_to_mort_2d,backup,,,OK,OK,ED visit 9203 -> PL#25 Death [0..2d],CLEAN_TIMESTAMP,1,2,220416,515,52,0.234,,,71,,UNDERPOWERED
+mimic_admit_to_vte_90d,backup,,,OK,OK,Inpatient admit -> PL#1005 VTE [1..90d] (post-admit/return),DAY0_ICD_CAUTION,1,90,184751,1657,166,0.897,,,542,,PASS_TIMING_CHECK
+mimic_admit_to_rbc_transfusion_14d,backup,,,OK,OK,Inpatient admit -> RBC transfusion or Hb<7 [1..14d],CLEAN_TIMESTAMP,1,14,184751,9951,995,5.386,,,2938,,PASS_PRIMARY
+mimic_major_surgery_to_mace_30d,backup,,,OK,OK,PlpBench 3010 MACEMNCS -> 3011 MACE [1..30d] (also check PL#1106),DAY0_ICD_CAUTION,1,30,3920,14,1,0.357,,,1,,TIMING_OR_LOW
+mimic_icu_to_delirium_30d,backup,,,OK,OK,ICU entry -> PL#95 Delirium [1..30d] (check day-0 ICD stamp!),DAY0_ICD_CAUTION,1,30,64954,227,23,0.349,,,50,,TIMING_OR_LOW
+mimic_admit_to_sepsis_14d,backup,,,OK,OK,Admit w/o day-0 sepsis -> PL#411 Sepsis [1..14d] (check day-0 ICD!),DAY0_ICD_CAUTION,1,14,178681,370,37,0.207,,,143,,TIMING_OR_LOW
+mimic_older_admit_to_delirium_30d,backup,,,OK,OK,Inpatient age>=65 -> PL#95 Delirium [1..30d],DAY0_ICD_CAUTION,1,30,82859,378,38,0.456,,,131,,TIMING_OR_LOW

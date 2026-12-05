@@ -1,0 +1,69 @@
+cid,label,status,err,n_rows,n_persons
+25,PL#25 All cause mortality,OK,,116768,116768
+199,PL#199 Major Depressive Disorder,OK,,168538,118156
+334,PL#334 Asthma,OK,,1009129,207155
+405,PL#405 Atrial Fibrillation or Flutter,OK,,270177,69942
+417,PL#417 Acute gastrointestinal bleeding events,OK,,113919,82622
+710,PL#710 Cirrhosis of liver or its sequela,OK,,3924,3924
+864,PL#864 Earliest event of Dementia,OK,,36318,36318
+923,PL#923 Persons with chronic kidney disease,OK,,27434,27434
+930,PL#930 Persons with end stage renal disease,OK,,-10,-10
+940,PL#940 Hyperkalemia events,OK,,565,552
+989,PL#989 Bladder Cancer,OK,,6153,6153
+990,PL#990 Bone Fracture,OK,,287072,224028
+991,PL#991 Breast cancer Malignant tumor of breast,OK,,13568,13568
+1003,PL#1003 Renal Cancer,OK,,0,0
+1005,PL#1005 Venous thromboembolism,OK,,66218,48351
+1009,PL#1009 Earliest event of Treatment resistant depression (TRD),OK,,8333,8333
+1020,"PL#1020 Earliest event of Major depressive disorder, with NO occurrence of certain psychiatric disorder",OK,,64719,64719
+1030,"PL#1030 Earliest event of Prostate cancer, among adult males",OK,,17523,17523
+1071,PL#1071 persons at risk at start of year 2012-2022 with 365d prior observation,OK,,10502612,2101173
+1221,PL#1221 Osteoporosis,OK,,41223,41223
+1261,PL#1261 Acute Typical Pneumonia,OK,,0,0
+1301,PL#1301 Acute Urinary tract infections UTI,OK,,1406979,426934
+1422,PL#1422 [P] Stroke events,OK,,137073,45301
+5001,SAS 1001 Adults general,OK,,2030954,2030954
+5003,SAS 1003 COPD,OK,,54688,54688
+5004,SAS 2004 COPD outcome,OK,,737276,62369
+5005,SAS 1005 Heart Failure,OK,,44925,44925
+5007,SAS 2007 Hip fracture,OK,,41838,11467
+5008,SAS 1008 T2DM,OK,,117539,117539
+5009,SAS 2009 MI (GP-compatible),OK,,365966,40420
+5010,SAS 2010 T2DM outcome,OK,,3329104,130957
+5011,SAS 2005 Diabetic retinopathy,OK,,0,0
+5012,SAS 3002 T2DM 2nd-line/insulin,OK,,6030,6030
+5013,SAS 3003 Anemia (PlpBench),OK,,95871,95871
+5014,SAS 3004 Colorectal cancer (PlpBench),OK,,10665,10665
+5021,IpciBench Incident HTN target,OK,,282015,282015
+5022,IpciBench HF outcome,OK,,51782,51782
+5023,IpciBench Incident T2DM target,OK,,117624,117624
+5024,IpciBench AF outcome,OK,,66757,66757
+5025,IpciBench Pneumonia (GP),OK,,148578,148578
+5031,SAS_scr 200004 CVD+beta-blocker,OK,,65453,65453
+5032,SAS_scr 200042 AF+OAC starter,OK,,26734,26734
+5033,SAS_scr 200012 Haematuria,OK,,0,0
+5034,SAS_scr 200035 Non-psychotic MH,MISSING,SignalAdaptiveStudy/inst/cohorts/200035.json,0,0
+5035,SAS_scr 200077 Psychotic disorder,OK,,24883,24883
+5036,SAS 101181 Systemic steroids,OK,,3156743,1204937
+5037,SAS 101157 PAD/PVD,OK,,30695,30695
+9001,Adults >=65 (from SAS 1001),OK_SQL,,412089,412089
+9002,Women >=40 (from SAS 1001),OK_SQL,,641989,641989
+9003,Men >=50 (from SAS 1001),OK_SQL,,424343,424343
+9004,Adults >=40 (from SAS 1001),OK_SQL,,1244027,1244027
+9005,GP MACE (MI 2009 + Stroke #1422 + Death #25),OK_SQL,,619807,180200
+9006,GP Systemic Corticosteroid Rx (ATC H02AB),OK_SQL,,3407405,601975
+9007,RAASi new users (ACEi/ARB) or CKD #923,OK_SQL,,479358,479358
+9008,Lab Hyperkalemia (K+ 3005456 >= 5.5 mmol/L),OK_SQL,,57108,34574
+9009,T2DM first Metformin initiator,OK_SQL,,92330,92330
+9010,Glycemic failure (HbA1c>=64/8% or 2nd-line),OK_SQL,,858014,109278
+9011,Lab CKD Stage 3 (first eGFR 30-59.9),OK_SQL,,230087,230087
+9012,Lab CKD progression (>=40% eGFR drop / <15),OK_SQL,,90178,23327
+9013,T2DM with baseline eGFR >= 60,OK_SQL,,78935,78935
+9014,Sustained Lab eGFR < 60 (2 vals >=90d apart),OK_SQL,,160188,160188
+9015,Women Acute UTI (PL #1301 female),OK_SQL,,349490,349490
+9016,Herpes zoster (SNOMED 443943 desc),OK_SQL,,164471,164471
+9017,Postherpetic neuralgia (SNOMED 4071164 desc),OK_SQL,,15077,6045
+9018,Urinary tract cancer (PL #989 + #1003),OK_SQL,,6153,6153
+9019,Diabetic eye disorder (SNOMED 443767 desc),OK_SQL,,48059,18589
+9020,First VTE + 90d landmark (PL #1005),OK_SQL,,48351,48351
+9021,Adults w/ routine lab (SAS 1001 + Cr),OK_SQL,,1420944,1420944

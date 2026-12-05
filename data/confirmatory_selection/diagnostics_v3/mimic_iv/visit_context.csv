@@ -1,0 +1,180 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+mimic_acs_discharge_to_readmit_30d,Emergency Room and Inpatient Visit,2185,71.8,100.0
+mimic_acs_discharge_to_readmit_30d,Inpatient Visit,859,28.2,99.9
+mimic_acs_discharge_to_readmit_30d,Laboratory Visit,277,9.1,100.0
+mimic_acs_discharge_to_readmit_30d,Observation Room,-10,NA,NA
+mimic_acs_discharge_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_cirrhosis_discharge_to_readmit_30d,Emergency Room and Inpatient Visit,1089,74.2,100.0
+mimic_cirrhosis_discharge_to_readmit_30d,Inpatient Visit,378,25.8,100.0
+mimic_cirrhosis_discharge_to_readmit_30d,Laboratory Visit,NA,NA,NA
+mimic_cirrhosis_discharge_to_readmit_30d,Observation Room,-10,NA,NA
+mimic_cirrhosis_discharge_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_admit_to_mort_30d,Emergency Room and Inpatient Visit,2618,52.4,6.0
+mimic_admit_to_mort_30d,Out_of_Hospital_or_Post_Discharge,1320,26.4,0.0
+mimic_admit_to_mort_30d,Inpatient Visit,1057,21.1,6.0
+mimic_admit_to_mort_30d,Laboratory Visit,32,0.6,100.0
+mimic_admit_to_mort_30d,Emergency Room Visit,13,0.3,92.3
+mimic_ed_to_mort_30d,Emergency Room and Inpatient Visit,3113,62.3,6.0
+mimic_ed_to_mort_30d,Out_of_Hospital_or_Post_Discharge,1517,30.3,0.0
+mimic_ed_to_mort_30d,Emergency Room Visit,270,5.4,94.4
+mimic_ed_to_mort_30d,Inpatient Visit,114,2.3,15.8
+mimic_ed_to_mort_30d,Laboratory Visit,32,0.6,100.0
+mimic_sepsis_discharge_to_readmit_30d,Emergency Room and Inpatient Visit,2316,78.9,99.9
+mimic_sepsis_discharge_to_readmit_30d,Inpatient Visit,623,21.2,99.8
+mimic_sepsis_discharge_to_readmit_30d,Laboratory Visit,323,11.0,100.0
+mimic_sepsis_discharge_to_readmit_30d,Observation Room,-10,NA,NA
+mimic_sepsis_discharge_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_pneumonia_discharge_to_readmit_30d,Emergency Room and Inpatient Visit,2767,75.9,100.0
+mimic_pneumonia_discharge_to_readmit_30d,Inpatient Visit,877,24.1,100.0
+mimic_pneumonia_discharge_to_readmit_30d,Laboratory Visit,490,13.4,100.0
+mimic_pneumonia_discharge_to_readmit_30d,Observation Room,NA,NA,NA
+mimic_pneumonia_discharge_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_stroke_to_mort_90d,Emergency Room and Inpatient Visit,815,44.8,1.7
+mimic_stroke_to_mort_90d,Out_of_Hospital_or_Post_Discharge,752,41.4,0.0
+mimic_stroke_to_mort_90d,Inpatient Visit,250,13.8,4.4
+mimic_stroke_to_mort_90d,Emergency Room Visit,-10,NA,NA
+mimic_stroke_to_mort_90d,Laboratory Visit,-10,NA,NA
+mimic_acs_to_mort_1y,Out_of_Hospital_or_Post_Discharge,2748,80.7,0.0
+mimic_acs_to_mort_1y,Emergency Room and Inpatient Visit,450,13.2,5.1
+mimic_acs_to_mort_1y,Inpatient Visit,178,5.2,1.7
+mimic_acs_to_mort_1y,Emergency Room Visit,23,0.7,87.0
+mimic_acs_to_mort_1y,Laboratory Visit,14,0.4,100.0
+mimic_hf_to_mort_1y,Out_of_Hospital_or_Post_Discharge,4049,81.0,0.0
+mimic_hf_to_mort_1y,Emergency Room and Inpatient Visit,655,13.1,4.0
+mimic_hf_to_mort_1y,Inpatient Visit,246,4.9,2.8
+mimic_hf_to_mort_1y,Emergency Room Visit,35,0.7,94.3
+mimic_hf_to_mort_1y,Laboratory Visit,15,0.3,100.0
+mimic_admit_to_icu_transfer_7d,Emergency Room and Inpatient Visit,3104,62.1,1.7
+mimic_admit_to_icu_transfer_7d,Inpatient Visit,NA,NA,NA
+mimic_admit_to_icu_transfer_7d,Laboratory Visit,-10,NA,NA
+mimic_admit_to_icu_transfer_7d,Emergency Room Visit,-10,NA,NA
+mimic_gi_bleed_to_mort_30d,Emergency Room and Inpatient Visit,812,52.6,3.9
+mimic_gi_bleed_to_mort_30d,Out_of_Hospital_or_Post_Discharge,384,24.9,0.0
+mimic_gi_bleed_to_mort_30d,Inpatient Visit,NA,NA,NA
+mimic_gi_bleed_to_mort_30d,Laboratory Visit,-10,NA,NA
+mimic_gi_bleed_to_mort_30d,Observation Room,-10,NA,NA
+mimic_icu_to_mort_30d,Emergency Room and Inpatient Visit,2904,58.1,5.3
+mimic_icu_to_mort_30d,Inpatient Visit,1174,23.5,5.1
+mimic_icu_to_mort_30d,Out_of_Hospital_or_Post_Discharge,904,18.1,0.0
+mimic_icu_to_mort_30d,Laboratory Visit,37,0.7,100.0
+mimic_icu_to_mort_30d,Observation Room,29,0.6,24.1
+mimic_pneumonia_to_mort_30d,Emergency Room and Inpatient Visit,1840,54.0,2.4
+mimic_pneumonia_to_mort_30d,Out_of_Hospital_or_Post_Discharge,828,24.3,0.0
+mimic_pneumonia_to_mort_30d,Inpatient Visit,740,21.7,2.8
+mimic_pneumonia_to_mort_30d,Laboratory Visit,NA,NA,NA
+mimic_pneumonia_to_mort_30d,Emergency Room Visit,-10,NA,NA
+mimic_sepsis_to_mort_30d,Emergency Room and Inpatient Visit,2492,59.1,3.2
+mimic_sepsis_to_mort_30d,Inpatient Visit,1075,25.5,3.4
+mimic_sepsis_to_mort_30d,Out_of_Hospital_or_Post_Discharge,657,15.6,0.0
+mimic_sepsis_to_mort_30d,Laboratory Visit,NA,NA,NA
+mimic_sepsis_to_mort_30d,Emergency Room Visit,-10,NA,NA
+mimic_ich_to_mort_30d,Emergency Room and Inpatient Visit,1103,73.0,7.1
+mimic_ich_to_mort_30d,Out_of_Hospital_or_Post_Discharge,273,18.1,0.0
+mimic_ich_to_mort_30d,Inpatient Visit,140,9.3,4.3
+mimic_ich_to_mort_30d,Laboratory Visit,NA,NA,NA
+mimic_ich_to_mort_30d,Emergency Room Visit,-10,NA,NA
+mimic_major_surgery_to_aki_30d,Inpatient Visit,2909,58.2,0.6
+mimic_major_surgery_to_aki_30d,Emergency Room and Inpatient Visit,2007,40.1,5.0
+mimic_major_surgery_to_aki_30d,Outpatient Visit,33,0.7,100.0
+mimic_major_surgery_to_aki_30d,Laboratory Visit,29,0.6,100.0
+mimic_major_surgery_to_aki_30d,Observation Room,22,0.4,68.2
+mimic_nephrotoxin_to_aki_30d,Emergency Room and Inpatient Visit,3057,61.1,2.8
+mimic_nephrotoxin_to_aki_30d,Inpatient Visit,1853,37.1,0.8
+mimic_nephrotoxin_to_aki_30d,Outpatient Visit,49,1.0,100.0
+mimic_nephrotoxin_to_aki_30d,Laboratory Visit,37,0.7,100.0
+mimic_nephrotoxin_to_aki_30d,Observation Room,15,0.3,60.0
+mimic_cirrhosis_to_mort_90d,Emergency Room and Inpatient Visit,628,39.1,2.7
+mimic_cirrhosis_to_mort_90d,Out_of_Hospital_or_Post_Discharge,567,35.3,0.0
+mimic_cirrhosis_to_mort_90d,Inpatient Visit,413,25.7,4.1
+mimic_cirrhosis_to_mort_90d,Laboratory Visit,-10,NA,NA
+mimic_cirrhosis_to_mort_90d,Emergency Room Visit,-10,NA,NA
+mimic_cancer_discharge_to_mort_180d,Out_of_Hospital_or_Post_Discharge,4004,80.1,0.0
+mimic_cancer_discharge_to_mort_180d,Emergency Room and Inpatient Visit,681,13.6,2.5
+mimic_cancer_discharge_to_mort_180d,Inpatient Visit,285,5.7,3.2
+mimic_cancer_discharge_to_mort_180d,Emergency Room Visit,20,0.4,85.0
+mimic_cancer_discharge_to_mort_180d,Observation Room,10,0.2,30.0
+mimic_af_to_mort_1y,Out_of_Hospital_or_Post_Discharge,4115,82.3,0.0
+mimic_af_to_mort_1y,Emergency Room and Inpatient Visit,622,12.4,6.1
+mimic_af_to_mort_1y,Inpatient Visit,222,4.4,4.1
+mimic_af_to_mort_1y,Emergency Room Visit,28,0.6,85.7
+mimic_af_to_mort_1y,Laboratory Visit,13,0.3,100.0
+mimic_anticoag_to_gi_bleed_1y,Emergency Room and Inpatient Visit,624,84.2,99.8
+mimic_anticoag_to_gi_bleed_1y,Inpatient Visit,118,15.9,100.0
+mimic_anticoag_to_gi_bleed_1y,Laboratory Visit,NA,NA,NA
+mimic_anticoag_to_gi_bleed_1y,Emergency Room Visit,-10,NA,NA
+mimic_discharge_to_mort_1y,Out_of_Hospital_or_Post_Discharge,4102,82.0,0.0
+mimic_discharge_to_mort_1y,Emergency Room and Inpatient Visit,602,12.0,2.5
+mimic_discharge_to_mort_1y,Inpatient Visit,249,5.0,4.0
+mimic_discharge_to_mort_1y,Emergency Room Visit,39,0.8,92.3
+mimic_discharge_to_mort_1y,Laboratory Visit,13,0.3,100.0
+mimic_hip_fracture_to_mort_1y,Out_of_Hospital_or_Post_Discharge,994,74.0,0.0
+mimic_hip_fracture_to_mort_1y,Emergency Room and Inpatient Visit,293,21.8,5.1
+mimic_hip_fracture_to_mort_1y,Inpatient Visit,NA,NA,NA
+mimic_hip_fracture_to_mort_1y,Emergency Room Visit,-10,NA,NA
+mimic_hip_fracture_to_mort_1y,Observation Room,-10,NA,NA
+mimic_hf_to_readmit_30d,Emergency Room and Inpatient Visit,3622,72.4,100.0
+mimic_hf_to_readmit_30d,Inpatient Visit,1379,27.6,100.0
+mimic_hf_to_readmit_30d,Laboratory Visit,NA,NA,NA
+mimic_hf_to_readmit_30d,Observation Room,-10,NA,NA
+mimic_hf_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_discharge_to_readmit_30d,Emergency Room and Inpatient Visit,3130,62.6,99.9
+mimic_discharge_to_readmit_30d,Inpatient Visit,1872,37.4,100.0
+mimic_discharge_to_readmit_30d,Laboratory Visit,641,12.8,100.0
+mimic_discharge_to_readmit_30d,Observation Room,NA,NA,NA
+mimic_discharge_to_readmit_30d,Emergency Room Visit,-10,NA,NA
+mimic_ed_to_revisit_or_admit_30d,Emergency Room Visit,3165,63.3,99.0
+mimic_ed_to_revisit_or_admit_30d,Emergency Room and Inpatient Visit,1171,23.4,99.8
+mimic_ed_to_revisit_or_admit_30d,Inpatient Visit,704,14.1,99.9
+mimic_ed_to_revisit_or_admit_30d,Laboratory Visit,310,6.2,100.0
+mimic_ed_to_revisit_or_admit_30d,Observation Room,56,1.1,28.6
+mimic_copd_to_mort_or_readmit_90d,Emergency Room and Inpatient Visit,2820,56.4,100.0
+mimic_copd_to_mort_or_readmit_90d,Inpatient Visit,1240,24.8,98.0
+mimic_copd_to_mort_or_readmit_90d,Out_of_Hospital_or_Post_Discharge,928,18.6,0.0
+mimic_copd_to_mort_or_readmit_90d,Laboratory Visit,364,7.3,100.0
+mimic_copd_to_mort_or_readmit_90d,Observation Room,16,0.3,6.3
+mimic_admit_to_prolonged_los_7d,Emergency Room and Inpatient Visit,3284,65.7,0.0
+mimic_admit_to_prolonged_los_7d,Inpatient Visit,1716,34.3,0.0
+mimic_icu_discharge_to_icu_readmit_7d,Emergency Room and Inpatient Visit,3174,63.5,6.4
+mimic_icu_discharge_to_icu_readmit_7d,Inpatient Visit,1828,36.6,2.7
+mimic_icu_discharge_to_icu_readmit_7d,Laboratory Visit,-10,NA,NA
+mimic_icu_discharge_to_icu_readmit_7d,Observation Room,-10,NA,NA
+mimic_icu_to_mech_vent_7d,Emergency Room and Inpatient Visit,2419,60.7,0.8
+mimic_icu_to_mech_vent_7d,Inpatient Visit,NA,NA,NA
+mimic_icu_to_mech_vent_7d,Laboratory Visit,-10,NA,NA
+mimic_icu_to_vasopressor_7d,Emergency Room and Inpatient Visit,3141,62.8,0.4
+mimic_icu_to_vasopressor_7d,Inpatient Visit,NA,NA,NA
+mimic_icu_to_vasopressor_7d,Observation Room,-10,NA,NA
+mimic_icu_to_vasopressor_7d,Emergency Room Visit,-10,NA,NA
+mimic_icu_to_vasopressor_7d,Out_of_Hospital_or_Post_Discharge,-10,NA,NA
+mimic_icu_to_aki_stage23_7d,Emergency Room and Inpatient Visit,2883,57.7,0.6
+mimic_icu_to_aki_stage23_7d,Inpatient Visit,NA,NA,NA
+mimic_icu_to_aki_stage23_7d,Observation Room,-10,NA,NA
+mimic_icu_to_aki_stage23_7d,Outpatient Visit,-10,NA,NA
+mimic_icu_to_aki_stage23_7d,Laboratory Visit,-10,NA,NA
+mimic_admit_to_hypoglycemia_14d,Emergency Room and Inpatient Visit,2833,56.7,0.9
+mimic_admit_to_hypoglycemia_14d,Inpatient Visit,2120,42.4,0.6
+mimic_admit_to_hypoglycemia_14d,Laboratory Visit,26,0.5,100.0
+mimic_admit_to_hypoglycemia_14d,Outpatient Visit,11,0.2,100.0
+mimic_admit_to_hypoglycemia_14d,Observation Room,10,0.2,40.0
+mimic_admit_to_aki_14d,Emergency Room and Inpatient Visit,3072,61.4,3.2
+mimic_admit_to_aki_14d,Inpatient Visit,1841,36.8,1.0
+mimic_admit_to_aki_14d,Outpatient Visit,35,0.7,100.0
+mimic_admit_to_aki_14d,Laboratory Visit,32,0.6,100.0
+mimic_admit_to_aki_14d,Observation Room,20,0.4,70.0
+mimic_icu_to_rrt_14d,Emergency Room and Inpatient Visit,647,51.1,0.2
+mimic_icu_to_rrt_14d,Inpatient Visit,618,48.9,0.0
+mimic_major_surgery_to_mort_30d,Emergency Room and Inpatient Visit,639,50.5,0.0
+mimic_major_surgery_to_mort_30d,Inpatient Visit,363,28.7,0.8
+mimic_major_surgery_to_mort_30d,Out_of_Hospital_or_Post_Discharge,NA,NA,NA
+mimic_major_surgery_to_mort_30d,Laboratory Visit,-10,NA,NA
+mimic_major_surgery_to_mort_30d,Emergency Room Visit,-10,NA,NA
+mimic_admit_to_hyperkalemia_30d,Emergency Room and Inpatient Visit,2647,52.9,14.2
+mimic_admit_to_hyperkalemia_30d,Inpatient Visit,1937,38.7,5.9
+mimic_admit_to_hyperkalemia_30d,Laboratory Visit,199,4.0,100.0
+mimic_admit_to_hyperkalemia_30d,Outpatient Visit,126,2.5,100.0
+mimic_admit_to_hyperkalemia_30d,Emergency Room Visit,106,2.1,96.2
+mimic_lab_aki_to_mort_90d,Emergency Room and Inpatient Visit,2058,41.2,0.6
+mimic_lab_aki_to_mort_90d,Out_of_Hospital_or_Post_Discharge,1919,38.4,0.0
+mimic_lab_aki_to_mort_90d,Inpatient Visit,1014,20.3,2.1
+mimic_lab_aki_to_mort_90d,Laboratory Visit,21,0.4,100.0
+mimic_lab_aki_to_mort_90d,Emergency Room Visit,14,0.3,85.7

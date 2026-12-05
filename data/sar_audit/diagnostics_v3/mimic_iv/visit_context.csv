@@ -1,0 +1,224 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+N19,Emergency Room and Inpatient Visit,168,51.1,100.0
+N19,Inpatient Visit,155,47.1,99.4
+N19,Laboratory Visit,NA,NA,NA
+N19,Observation Room,-10,NA,NA
+N19,Emergency Room Visit,-10,NA,NA
+N21,Emergency Room and Inpatient Visit,88,53.3,98.9
+N21,Inpatient Visit,62,37.6,100.0
+N21,Laboratory Visit,31,18.8,100.0
+N21,Observation Room,NA,NA,NA
+N21,Emergency Room Visit,-10,NA,NA
+N24,Emergency Room and Inpatient Visit,73,51.4,100.0
+N24,Inpatient Visit,53,37.3,100.0
+N24,Laboratory Visit,42,29.6,100.0
+N24,Observation Room,NA,NA,NA
+N24,Emergency Room Visit,-10,NA,NA
+N26b,Emergency Room and Inpatient Visit,14,41.2,100.0
+N26b,Inpatient Visit,12,35.3,100.0
+N26b,Laboratory Visit,-10,NA,NA
+N26b,Observation Room,-10,NA,NA
+N26b,Emergency Room Visit,-10,NA,NA
+N29,Laboratory Visit,10,66.7,100.0
+N29,Emergency Room and Inpatient Visit,-10,NA,NA
+N29,Inpatient Visit,-10,NA,NA
+N30,Emergency Room and Inpatient Visit,12,66.7,100.0
+N30,Laboratory Visit,-10,NA,NA
+N30,Inpatient Visit,-10,NA,NA
+N30,Observation Room,-10,NA,NA
+N35,Emergency Room and Inpatient Visit,-10,NA,NA
+N35,Emergency Room Visit,-10,NA,NA
+N35,Laboratory Visit,-10,NA,NA
+N35,Inpatient Visit,-10,NA,NA
+N40,Emergency Room and Inpatient Visit,-10,NA,NA
+N40,Inpatient Visit,-10,NA,NA
+N40,Laboratory Visit,-10,NA,NA
+N43,Emergency Room and Inpatient Visit,66,68.0,100.0
+N43,Inpatient Visit,22,22.7,100.0
+N43,Laboratory Visit,NA,NA,NA
+N43,Observation Room,-10,NA,NA
+N43,Emergency Room Visit,-10,NA,NA
+N44,Inpatient Visit,-10,NA,NA
+N44,Emergency Room and Inpatient Visit,-10,NA,NA
+N44,Observation Room,-10,NA,NA
+N45,Laboratory Visit,26,50.0,100.0
+N45,Inpatient Visit,26,50.0,100.0
+N45,Emergency Room and Inpatient Visit,NA,NA,NA
+N45,Observation Room,-10,NA,NA
+N45,Emergency Room Visit,-10,NA,NA
+N47,Emergency Room and Inpatient Visit,-10,NA,NA
+N47,Inpatient Visit,-10,NA,NA
+N47,Observation Room,-10,NA,NA
+N47,Laboratory Visit,-10,NA,NA
+SAR-189r,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-189r,Laboratory Visit,-10,NA,NA
+SAR-189r,Inpatient Visit,-10,NA,NA
+SAR-189r,Emergency Room Visit,-10,NA,NA
+SAR-248,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-248,Inpatient Visit,-10,NA,NA
+SAR-248,Observation Room,-10,NA,NA
+N01,Emergency Room and Inpatient Visit,416,56.8,93.5
+N01,Inpatient Visit,185,25.3,99.5
+N01,Observation Room,180,24.6,82.8
+N01,Laboratory Visit,44,6.0,100.0
+N01,Emergency Room Visit,26,3.6,92.3
+N04,Emergency Room and Inpatient Visit,-10,NA,NA
+N04,Inpatient Visit,-10,NA,NA
+N05,Emergency Room and Inpatient Visit,338,63.1,98.5
+N05,Inpatient Visit,163,30.4,99.4
+N05,Observation Room,49,9.1,87.8
+N05,Laboratory Visit,NA,NA,NA
+N05,Emergency Room Visit,-10,NA,NA
+N08,Emergency Room and Inpatient Visit,824,85.2,99.8
+N08,Inpatient Visit,137,14.2,97.8
+N08,Laboratory Visit,87,9.0,100.0
+N08,Emergency Room Visit,NA,NA,NA
+N08,Observation Room,-10,NA,NA
+N13,Emergency Room and Inpatient Visit,3244,64.9,91.8
+N13,Inpatient Visit,2050,41.0,98.6
+N13,Laboratory Visit,603,12.1,100.0
+N13,Observation Room,NA,NA,NA
+N13,Emergency Room Visit,-10,NA,NA
+N17b,Observation Room,48,53.3,100.0
+N17b,Emergency Room and Inpatient Visit,28,31.1,100.0
+N17b,Inpatient Visit,NA,NA,NA
+N17b,Laboratory Visit,-10,NA,NA
+N17b,Emergency Room Visit,-10,NA,NA
+N51,Emergency Room and Inpatient Visit,NA,NA,NA
+N51,Inpatient Visit,-10,NA,NA
+N51,Emergency Room Visit,-10,NA,NA
+N51,Laboratory Visit,-10,NA,NA
+N52,Emergency Room and Inpatient Visit,126,78.3,92.1
+N52,Inpatient Visit,20,12.4,85.0
+N52,Laboratory Visit,NA,NA,NA
+N52,Observation Room,12,7.5,100.0
+N52,Emergency Room Visit,-10,NA,NA
+N53,Emergency Room and Inpatient Visit,NA,NA,NA
+N53,Observation Room,-10,NA,NA
+N53,Emergency Room Visit,-10,NA,NA
+N53,Laboratory Visit,-10,NA,NA
+N54,Observation Room,616,54.3,74.5
+N54,Emergency Room and Inpatient Visit,545,48.0,90.1
+N54,Inpatient Visit,208,18.3,99.5
+N54,Laboratory Visit,37,3.3,100.0
+N54,Emergency Room Visit,31,2.7,96.8
+N57,Emergency Room and Inpatient Visit,573,71.2,99.8
+N57,Inpatient Visit,187,23.2,100.0
+N57,Laboratory Visit,91,11.3,100.0
+N57,Observation Room,NA,NA,NA
+N57,Emergency Room Visit,-10,NA,NA
+N60,Emergency Room and Inpatient Visit,391,58.3,99.5
+N60,Inpatient Visit,238,35.5,100.0
+N60,Observation Room,148,22.1,5.4
+N60,Emergency Room Visit,47,7.0,95.7
+N60,Laboratory Visit,40,6.0,100.0
+N61,Emergency Room and Inpatient Visit,NA,NA,NA
+N61,Inpatient Visit,-10,NA,NA
+N61,Laboratory Visit,-10,NA,NA
+N62b,Emergency Room and Inpatient Visit,21,56.8,28.6
+N62b,Inpatient Visit,NA,NA,NA
+N62b,Laboratory Visit,-10,NA,NA
+N62b,Observation Room,-10,NA,NA
+N64b,Emergency Room and Inpatient Visit,47,57.3,97.9
+N64b,Inpatient Visit,35,42.7,100.0
+N64b,Laboratory Visit,NA,NA,NA
+N64b,Observation Room,-10,NA,NA
+N65,Emergency Room and Inpatient Visit,376,74.9,99.7
+N65,Inpatient Visit,88,17.5,100.0
+N65,Emergency Room Visit,39,7.8,100.0
+N65,Laboratory Visit,NA,NA,NA
+N65,Observation Room,-10,NA,NA
+SAR-043r,Emergency Room and Inpatient Visit,335,56.4,31.3
+SAR-043r,Inpatient Visit,236,39.7,33.5
+SAR-043r,Laboratory Visit,25,4.2,100.0
+SAR-043r,Observation Room,NA,NA,NA
+SAR-043r,Emergency Room Visit,-10,NA,NA
+SAR-065r,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-065r,Inpatient Visit,-10,NA,NA
+SAR-065r,Laboratory Visit,-10,NA,NA
+SAR-264,Emergency Room and Inpatient Visit,-10,NA,NA
+SAR-264,Laboratory Visit,-10,NA,NA
+SAR-264,Inpatient Visit,-10,NA,NA
+SAR-265,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-265,Inpatient Visit,-10,NA,NA
+SAR-265,Laboratory Visit,-10,NA,NA
+SAR-265,Observation Room,-10,NA,NA
+N09,Emergency Room and Inpatient Visit,NA,NA,NA
+N09,Inpatient Visit,-10,NA,NA
+N09,Observation Room,-10,NA,NA
+N09,Emergency Room Visit,-10,NA,NA
+N09,Laboratory Visit,-10,NA,NA
+N22,Inpatient Visit,NA,NA,NA
+N22,Emergency Room and Inpatient Visit,19,44.2,100.0
+N22,Laboratory Visit,-10,NA,NA
+N22,Observation Room,-10,NA,NA
+N22,Emergency Room Visit,-10,NA,NA
+N23,Inpatient Visit,NA,NA,NA
+N23,Emergency Room and Inpatient Visit,-10,NA,NA
+N23,Observation Room,-10,NA,NA
+N28,Inpatient Visit,-10,NA,NA
+N28,Emergency Room and Inpatient Visit,-10,NA,NA
+N28,Laboratory Visit,-10,NA,NA
+N28,Observation Room,-10,NA,NA
+N31,Observation Room,-10,NA,NA
+N31,Emergency Room and Inpatient Visit,-10,NA,NA
+N31,Inpatient Visit,-10,NA,NA
+N32,Emergency Room and Inpatient Visit,75,58.6,22.7
+N32,Inpatient Visit,NA,NA,NA
+N32,Laboratory Visit,-10,NA,NA
+N32,Emergency Room Visit,-10,NA,NA
+N32,Outpatient Visit,-10,NA,NA
+N33b,Emergency Room and Inpatient Visit,39,75.0,100.0
+N33b,Inpatient Visit,NA,NA,NA
+N33b,Laboratory Visit,12,23.1,100.0
+N33b,Observation Room,-10,NA,NA
+N48,Inpatient Visit,-10,NA,NA
+N48,Laboratory Visit,-10,NA,NA
+N48,Emergency Room and Inpatient Visit,-10,NA,NA
+N59,Emergency Room and Inpatient Visit,421,73.3,99.8
+N59,Inpatient Visit,127,22.1,99.2
+N59,Laboratory Visit,95,16.6,100.0
+N59,Observation Room,NA,NA,NA
+N59,Emergency Room Visit,-10,NA,NA
+SAR-013r,Emergency Room and Inpatient Visit,289,84.3,99.7
+SAR-013r,Inpatient Visit,47,13.7,100.0
+SAR-013r,Laboratory Visit,NA,NA,NA
+SAR-013r,Emergency Room Visit,-10,NA,NA
+SAR-013r,Observation Room,-10,NA,NA
+SAR-015,Emergency Room and Inpatient Visit,1073,57.9,99.7
+SAR-015,Inpatient Visit,618,33.3,99.5
+SAR-015,Laboratory Visit,188,10.1,100.0
+SAR-015,Observation Room,133,7.2,98.5
+SAR-015,Emergency Room Visit,40,2.2,97.5
+SAR-045r,Emergency Room and Inpatient Visit,485,77.8,100.0
+SAR-045r,Inpatient Visit,99,15.9,98.0
+SAR-045r,Laboratory Visit,79,12.7,100.0
+SAR-045r,Observation Room,29,4.7,100.0
+SAR-045r,Emergency Room Visit,13,2.1,92.3
+SAR-071,Inpatient Visit,183,57.2,63.4
+SAR-071,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-071,Laboratory Visit,-10,NA,NA
+SAR-071,Emergency Room Visit,-10,NA,NA
+SAR-081r,Emergency Room and Inpatient Visit,NA,NA,NA
+SAR-081r,Inpatient Visit,-10,NA,NA
+SAR-081r,Laboratory Visit,-10,NA,NA
+SAR-081r,Emergency Room Visit,-10,NA,NA
+SAR-091,Emergency Room and Inpatient Visit,347,87.2,98.3
+SAR-091,Inpatient Visit,43,10.8,97.7
+SAR-091,Observation Room,17,4.3,88.2
+SAR-091,Laboratory Visit,NA,NA,NA
+SAR-091,Emergency Room Visit,-10,NA,NA
+SAR-108r,Emergency Room and Inpatient Visit,346,83.2,100.0
+SAR-108r,Inpatient Visit,70,16.8,98.6
+SAR-108r,Laboratory Visit,NA,NA,NA
+SAR-108r,Emergency Room Visit,-10,NA,NA
+SAR-108r,Observation Room,-10,NA,NA
+SAR-193r,Emergency Room and Inpatient Visit,-10,NA,NA
+SAR-193r,Laboratory Visit,-10,NA,NA
+SAR-193r,Inpatient Visit,-10,NA,NA
+SAR-226,Inpatient Visit,-10,NA,NA
+SAR-226,Observation Room,-10,NA,NA
+SAR-226,Emergency Room Visit,-10,NA,NA
+SAR-231,Emergency Room and Inpatient Visit,-10,NA,NA
+SAR-231,Inpatient Visit,-10,NA,NA
+SAR-231,Observation Room,-10,NA,NA

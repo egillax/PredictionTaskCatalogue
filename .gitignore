@@ -1,0 +1,37 @@
+# Private inputs from the SAR project: never commit
+HANDOFF.md
+inputs/
+
+# Local site settings & screening outputs: never commit
+pkg/extras/localSettings.R
+extras/localSettings.R
+PredictionTaskCatalogue_screening/
+pkg/PredictionTaskCatalogue_screening/
+output/
+pkg/output/
+
+# R build / check artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+*.tar.gz
+
+# Python & Docs build artifacts
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+site/
+*.egg-info/
+python/*.egg-info/
+
+# Large or regenerable caches & diagnostic zips/rds caches
+data/cache/
+data/**/tasks/*.rds
+data/**/*.zip
+data/us_big6_catalogue/wave1_pl44/**/cohorts_*.rds
+
+# Internal recall check against private SAR inputs: never commit
+data/recall/

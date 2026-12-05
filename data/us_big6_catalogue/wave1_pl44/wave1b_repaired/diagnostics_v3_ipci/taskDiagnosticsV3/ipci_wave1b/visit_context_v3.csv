@@ -1,0 +1,58 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+big6_cv_post_stroke_no_af_to_incident_af_2y,No_Visit_On_Day,26,43.3,0
+big6_cv_post_stroke_no_af_to_incident_af_2y,Outpatient Visit,NA,NA,NA
+big6_cv_post_stroke_no_af_to_incident_af_2y,Inpatient Visit,-10,NA,NA
+big6_cv_post_stroke_no_af_to_incident_af_2y,Home Visit,-10,NA,NA
+big6_cv_post_stroke_no_af_to_incident_af_2y,Telehealth,-10,NA,NA
+big6_idrs_peds_febrile_seizure_recur_2y,No_Visit_On_Day,209,52.2,0
+big6_idrs_peds_febrile_seizure_recur_2y,Outpatient Visit,116,29,100
+big6_idrs_peds_febrile_seizure_recur_2y,Telehealth,77,19.2,100
+big6_idrs_peds_febrile_seizure_recur_2y,Home Visit,NA,NA,NA
+big6_idrs_peds_febrile_seizure_recur_2y,Emergency Room Visit,-10,NA,NA
+big6_idrs_peds_febrile_seizure_recur_2y,Inpatient Visit,-10,NA,NA
+big6_idrs_postpartum_vte_42d,Outpatient Visit,64,53.3,100
+big6_idrs_postpartum_vte_42d,No_Visit_On_Day,29,24.2,0
+big6_idrs_postpartum_vte_42d,Telehealth,24,20,100
+big6_idrs_postpartum_vte_42d,Home Visit,NA,NA,NA
+big6_idrs_postpartum_vte_42d,Emergency Room Visit,-10,NA,NA
+big6_idrs_postpartum_vte_42d,Inpatient Visit,-10,NA,NA
+big6_idrs_uti_outpt_hosp_30d,Inpatient Visit,2237,99.3,100
+big6_idrs_uti_outpt_hosp_30d,Emergency Room Visit,789,35,100
+big6_idrs_uti_outpt_hosp_30d,Outpatient Visit,514,22.8,100
+big6_idrs_uti_outpt_hosp_30d,Home Visit,366,16.3,100
+big6_idrs_uti_outpt_hosp_30d,Telehealth,176,7.8,100
+big6_idrs_uti_outpt_hosp_30d,Emergency Room and Inpatient Visit,20,0.9,100
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Inpatient Visit,40,97.6,40
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Outpatient Visit,NA,NA,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Telehealth,-10,NA,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Home Visit,-10,NA,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Emergency Room Visit,-10,NA,NA
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,No_Visit_On_Day,12,100,0
+big6_np_bipolar_lithium_to_ckd_3y,Outpatient Visit,-10,NA,NA
+big6_np_epilepsy_asm_to_dre_2y,No_Visit_On_Day,446,86.1,0
+big6_np_epilepsy_asm_to_dre_2y,Outpatient Visit,42,8.1,100
+big6_np_epilepsy_asm_to_dre_2y,Telehealth,NA,NA,NA
+big6_np_epilepsy_asm_to_dre_2y,Home Visit,-10,NA,NA
+big6_np_epilepsy_asm_to_dre_2y,Inpatient Visit,-10,NA,NA
+big6_np_mdd_antidepressant_to_trd_1y,No_Visit_On_Day,596,60.4,0
+big6_np_mdd_antidepressant_to_trd_1y,Outpatient Visit,276,28,100
+big6_np_mdd_antidepressant_to_trd_1y,Telehealth,122,12.4,100
+big6_np_mdd_antidepressant_to_trd_1y,Home Visit,NA,NA,NA
+big6_np_mdd_antidepressant_to_trd_1y,Inpatient Visit,-10,NA,NA
+big6_np_mdd_antidepressant_to_trd_1y,Emergency Room and Inpatient Visit,-10,NA,NA
+big6_np_mh_outpatient_to_suicide_attempt_90d,Inpatient Visit,26,66.7,53.8
+big6_np_mh_outpatient_to_suicide_attempt_90d,Emergency Room Visit,15,38.5,100
+big6_np_mh_outpatient_to_suicide_attempt_90d,Outpatient Visit,10,25.6,100
+big6_np_mh_outpatient_to_suicide_attempt_90d,Telehealth,-10,NA,NA
+big6_np_mh_outpatient_to_suicide_attempt_90d,Home Visit,-10,NA,NA
+big6_np_psych_discharge_to_readmission_30d,Inpatient Visit,226,99.6,100
+big6_np_psych_discharge_to_readmission_30d,Emergency Room Visit,57,25.1,100
+big6_np_psych_discharge_to_readmission_30d,Outpatient Visit,26,11.5,100
+big6_np_psych_discharge_to_readmission_30d,Telehealth,16,7,100
+big6_np_psych_discharge_to_readmission_30d,Home Visit,NA,NA,NA
+big6_np_psych_discharge_to_readmission_30d,Emergency Room and Inpatient Visit,-10,NA,NA
+big6_surg_asbo_to_recurrent_sbo_2y,Emergency Room Visit,21,70,100
+big6_surg_asbo_to_recurrent_sbo_2y,Inpatient Visit,20,66.7,90
+big6_surg_asbo_to_recurrent_sbo_2y,Home Visit,12,40,100
+big6_surg_asbo_to_recurrent_sbo_2y,Outpatient Visit,NA,NA,NA
+big6_surg_asbo_to_recurrent_sbo_2y,Emergency Room and Inpatient Visit,-10,NA,NA

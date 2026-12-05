@@ -1,0 +1,5 @@
+"task_id","role","cohort_id","concept_id","clinical_drug_form","n_persons","pct_of_sample"
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000560,"lithium carbonate Oral Capsule",13343,53.37
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000556,"lithium carbonate Extended Release Oral Tablet",8963,35.85
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40000564,"lithium carbonate Oral Tablet",2839,11.36
+"big6_np_bipolar_lithium_to_ckd_3y","target",91576,40058989,"lithium citrate Oral Solution",49,0.2

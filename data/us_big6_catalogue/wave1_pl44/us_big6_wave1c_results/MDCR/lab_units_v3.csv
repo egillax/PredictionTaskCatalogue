@@ -1,0 +1,11 @@
+task_id,role,cohort_id,concept_id,concept_name,unit_concept_id,unit_name,n_rows,n_persons,mean_val
+big6_idrs_hiv_art_mace_5y,target,91036,4276586,Finding of HIV status,0,NO_UNIT,-10,-10,NA
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,40484946,High alcohol level in blood,0,NO_UNIT,63,47,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,36770544,Metastasis to liver,0,NO_UNIT,2030,1742,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,36769180,Metastasis,0,NO_UNIT,981,884,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,36770283,Metastasis to lung,0,NO_UNIT,852,718,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,35225543,Metastasis to large intestine,0,NO_UNIT,574,509,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,35226253,Metastasis to peritoneum,0,NO_UNIT,625,499,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,35226284,Metastasis to retroperitoneum,0,NO_UNIT,620,494,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,36769301,Metastasis to bone,0,NO_UNIT,477,427,NA
+big6_onc_crc_resection_to_distant_met_3y,outcome,91854,35226074,Metastasis to bone marrow,0,NO_UNIT,403,362,NA

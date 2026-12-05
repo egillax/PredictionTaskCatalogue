@@ -1,0 +1,143 @@
+task_id,role,cohort_id,concept_id,concept_name,vocabulary_id,domain_id,n_persons,pct_of_sample
+big6_cv_post_stroke_no_af_to_incident_af_2y,target,91075,9201,Inpatient Visit,Visit,Visit,58,5.5
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,313217,Atrial fibrillation,SNOMED,Condition,NA,NA
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,314665,Atrial flutter,SNOMED,Condition,-10,NA
+big6_idrs_hiv_art_mace_5y,target,91036,439727,Human immunodeficiency virus infection,SNOMED,Condition,769,80.69
+big6_idrs_hiv_art_mace_5y,target,91036,4241530,Asymptomatic human immunodeficiency virus infection,SNOMED,Condition,128,13.43
+big6_idrs_hiv_art_mace_5y,target,91036,43531586,Symptomatic human immunodeficiency virus infection,SNOMED,Condition,64,6.72
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,4266367,Influenza,SNOMED,Condition,25000,100
+big6_idrs_peds_febrile_seizure_recur_2y,target,91054,444413,Febrile convulsion,SNOMED,Condition,2510,100
+big6_idrs_peds_febrile_seizure_recur_2y,outcome,91054,444413,Febrile convulsion,SNOMED,Condition,400,100
+big6_idrs_postpartum_vte_42d,target,92433,441641,Delivery normal,SNOMED,Condition,21473,85.89
+big6_idrs_postpartum_vte_42d,target,92433,4015701,Cesarean section,SNOMED,Procedure,2659,10.64
+big6_idrs_postpartum_vte_42d,target,92433,45757174,Vacuum assisted vaginal delivery,SNOMED,Condition,495,1.98
+big6_idrs_postpartum_vte_42d,target,92433,443213,Stillbirth,SNOMED,Condition,408,1.63
+big6_idrs_postpartum_vte_42d,target,92433,4272248,Premature birth of newborn,SNOMED,Condition,NA,NA
+big6_idrs_postpartum_vte_42d,target,92433,435022,Forceps delivery - delivered,SNOMED,Condition,-10,NA
+big6_idrs_postpartum_vte_42d,outcome,1005,444247,Venous thrombosis,SNOMED,Condition,44,36.67
+big6_idrs_postpartum_vte_42d,outcome,1005,4085025,Superficial thrombophlebitis,SNOMED,Condition,29,24.17
+big6_idrs_postpartum_vte_42d,outcome,1005,443537,Deep venous thrombosis of lower extremity,SNOMED,Condition,25,20.83
+big6_idrs_postpartum_vte_42d,outcome,1005,440417,Pulmonary embolism,SNOMED,Condition,24,20
+big6_idrs_postpartum_vte_42d,outcome,1005,254662,Pulmonary infarction,SNOMED,Condition,10,8.33
+big6_idrs_uti_outpt_hosp_30d,target,92301,81902,Urinary tract infectious disease,SNOMED,Condition,14799,59.2
+big6_idrs_uti_outpt_hosp_30d,target,92301,195588,Cystitis,SNOMED,Condition,10165,40.66
+big6_idrs_uti_outpt_hosp_30d,target,92301,4280571,Acute pyelonephritis,SNOMED,Condition,NA,NA
+big6_idrs_uti_outpt_hosp_30d,target,92301,77340,Genitourinary tract infection in pregnancy,SNOMED,Condition,-10,NA
+big6_idrs_uti_outpt_hosp_30d,outcome,23,9201,Inpatient Visit,Visit,Visit,2237,99.33
+big6_idrs_uti_outpt_hosp_30d,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,20,0.89
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,201826,Type 2 diabetes mellitus,SNOMED,Condition,24533,98.13
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,4174977,Retinopathy due to diabetes mellitus,SNOMED,Condition,467,1.87
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,35626087,Disorder of right macula due to diabetes mellitus,SNOMED,Condition,-10,NA
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,35626088,Disorder of left macula due to diabetes mellitus,SNOMED,Condition,-10,NA
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,201826,Type 2 diabetes mellitus,SNOMED,Condition,24533,98.13
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,4174977,Retinopathy due to diabetes mellitus,SNOMED,Condition,467,1.87
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,35626087,Disorder of right macula due to diabetes mellitus,SNOMED,Condition,-10,NA
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,35626088,Disorder of left macula due to diabetes mellitus,SNOMED,Condition,-10,NA
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443614,Chronic kidney disease stage 1,SNOMED,Condition,12028,48.11
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,8765,35.06
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,2282,9.13
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,195314,Nephrotic syndrome,SNOMED,Condition,971,3.88
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,4263367,Glomerulonephritis,SNOMED,Condition,971,3.88
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,45763855,Chronic kidney disease stage 3B,SNOMED,Condition,841,3.36
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443612,Chronic kidney disease stage 4,SNOMED,Condition,159,0.64
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443611,Chronic kidney disease stage 5,SNOMED,Condition,23,0.09
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443614,Chronic kidney disease stage 1,SNOMED,Condition,12033,48.13
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,8776,35.1
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,2273,9.09
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,195314,Nephrotic syndrome,SNOMED,Condition,970,3.88
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,4263367,Glomerulonephritis,SNOMED,Condition,970,3.88
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,45763855,Chronic kidney disease stage 3B,SNOMED,Condition,837,3.35
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443612,Chronic kidney disease stage 4,SNOMED,Condition,157,0.63
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443611,Chronic kidney disease stage 5,SNOMED,Condition,23,0.09
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,312327,Acute myocardial infarction,SNOMED,Condition,NA,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,443454,Cerebral infarction,SNOMED,Condition,-10,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,376713,Cerebral hemorrhage,SNOMED,Condition,-10,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,432923,Subarachnoid hemorrhage,SNOMED,Condition,-10,NA
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,443611,Chronic kidney disease stage 5,SNOMED,Condition,63,100
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,target,91730,9201,Inpatient Visit,Visit,Visit,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751284,lithium carbonate 400 MG Extended Release Oral Tablet,RxNorm,Drug,134,33.84
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,21151810,Lithium Carbonate 400 MG Extended Release Oral Tablet [Priadel],RxNorm Extension,Drug,99,25
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751283,lithium carbonate 400 MG Oral Tablet,RxNorm,Drug,67,16.92
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,21063478,Lithium Carbonate 400 MG Extended Release Oral Tablet [Camcolit],RxNorm Extension,Drug,52,13.13
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,35830979,lithium carbonate 200 MG Oral Tablet,RxNorm Extension,Drug,46,11.62
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,19019111,lithium carbonate 300 MG Oral Tablet,RxNorm,Drug,NA,NA
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,35133704,Lithium Carbonate 100 MG Oral Tablet,RxNorm Extension,Drug,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751291,lithium carbonate 400 MG Oral Capsule,RxNorm,Drug,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751247,lithium carbonate 300 MG Oral Capsule,RxNorm,Drug,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751282,lithium carbonate 250 MG Oral Tablet,RxNorm,Drug,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,-10,NA
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,443614,Chronic kidney disease stage 1,SNOMED,Condition,-10,NA
+big6_np_epilepsy_asm_to_dre_2y,target,92007,36884986,Levetiracetam 500 MG Delayed Release Oral Tablet,RxNorm Extension,Drug,1407,39.8
+big6_np_epilepsy_asm_to_dre_2y,target,92007,43185118,Levetiracetam 250 MG Delayed Release Oral Tablet,RxNorm Extension,Drug,436,12.33
+big6_np_epilepsy_asm_to_dre_2y,target,92007,40238256,divalproex sodium 500 MG Extended Release Oral Tablet,RxNorm,Drug,249,7.04
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19102504,levetiracetam 100 MG/ML Oral Solution,RxNorm,Drug,168,4.75
+big6_np_epilepsy_asm_to_dre_2y,target,92007,43138997,Valproate 500 MG Extended Release Oral Tablet [DEPAKINE],RxNorm Extension,Drug,124,3.51
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19020051,lamotrigine 25 MG Disintegrating Oral Tablet,RxNorm,Drug,108,3.06
+big6_np_epilepsy_asm_to_dre_2y,target,92007,36887099,Levetiracetam 500 MG Delayed Release Oral Tablet [Keppra],RxNorm Extension,Drug,81,2.29
+big6_np_epilepsy_asm_to_dre_2y,target,92007,740302,carbamazepine 200 MG Extended Release Oral Tablet,RxNorm,Drug,69,1.95
+big6_np_epilepsy_asm_to_dre_2y,target,92007,40238254,divalproex sodium 500 MG Delayed Release Oral Tablet,RxNorm,Drug,64,1.81
+big6_np_epilepsy_asm_to_dre_2y,target,92007,40238015,valproic acid 40 MG/ML Oral Solution,RxNorm,Drug,63,1.78
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,36884986,Levetiracetam 500 MG Delayed Release Oral Tablet,RxNorm Extension,Drug,91,17.57
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19020051,lamotrigine 25 MG Disintegrating Oral Tablet,RxNorm,Drug,57,11
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,40238256,divalproex sodium 500 MG Extended Release Oral Tablet,RxNorm,Drug,52,10.04
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19021852,clobazam 10 MG Oral Tablet,RxNorm,Drug,47,9.07
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,43185118,Levetiracetam 250 MG Delayed Release Oral Tablet,RxNorm Extension,Drug,38,7.34
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,705157,lamotrigine 50 MG Disintegrating Oral Tablet,RxNorm,Drug,29,5.6
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19102504,levetiracetam 100 MG/ML Oral Solution,RxNorm,Drug,21,4.05
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19003128,lamotrigine 100 MG Disintegrating Oral Tablet,RxNorm,Drug,20,3.86
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19132859,lacosamide 50 MG Oral Tablet,RxNorm,Drug,19,3.67
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,740302,carbamazepine 200 MG Extended Release Oral Tablet,RxNorm,Drug,18,3.47
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19023636,citalopram 20 MG Oral Tablet,RxNorm,Drug,2550,13.7
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,797632,citalopram 10 MG Oral Tablet,RxNorm,Drug,2493,13.39
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,739209,sertraline 50 MG Oral Tablet,RxNorm,Drug,2479,13.32
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,725178,mirtazapine 15 MG Oral Tablet,RxNorm,Drug,1712,9.2
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,715940,escitalopram 10 MG Oral Tablet,RxNorm,Drug,910,4.89
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,40162672,amitriptyline hydrochloride 10 MG Oral Tablet,RxNorm,Drug,833,4.47
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,35604576,paroxetine hydrochloride 20 MG Oral Tablet,RxNorm,Drug,829,4.45
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,42480676,Fluoxetine 20 MG Disintegrating Oral Tablet,RxNorm Extension,Drug,583,3.13
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19134632,venlafaxine 37.5 MG Extended Release Oral Capsule,RxNorm,Drug,509,2.73
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19077463,fluoxetine 20 MG Oral Capsule,RxNorm,Drug,388,2.08
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,36789238,quetiapine 25 MG Delayed Release Oral Tablet,RxNorm Extension,Drug,349,35.4
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,739209,sertraline 50 MG Oral Tablet,RxNorm,Drug,76,7.71
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,42970165,quetiapine 12.5 MG Oral Tablet,RxNorm Extension,Drug,69,7
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,725178,mirtazapine 15 MG Oral Tablet,RxNorm,Drug,59,5.98
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19079154,olanzapine 5 MG Oral Tablet,RxNorm,Drug,49,4.97
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19023636,citalopram 20 MG Oral Tablet,RxNorm,Drug,48,4.87
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19022782,olanzapine 2.5 MG Oral Tablet,RxNorm,Drug,47,4.77
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19134632,venlafaxine 37.5 MG Extended Release Oral Capsule,RxNorm,Drug,40,4.06
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19133729,quetiapine 50 MG Extended Release Oral Tablet,RxNorm,Drug,39,3.96
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,736021,risperidone 0.5 MG Oral Tablet,RxNorm,Drug,34,3.45
+big6_np_mg_to_myasthenic_crisis_1y,target,92021,76685,Myasthenia gravis,SNOMED,Condition,399,100
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,4099956,Acute panic state due to acute stress reaction,SNOMED,Condition,6005,24.02
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,4238682,Physical AND emotional exhaustion state,SNOMED,Condition,5663,22.65
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,440383,Depressive disorder,SNOMED,Condition,4425,17.7
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,442077,Anxiety disorder,SNOMED,Condition,3498,13.99
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,436676,Posttraumatic stress disorder,SNOMED,Condition,1051,4.2
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,432586,Mental disorder,SNOMED,Condition,704,2.82
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,441838,Personality disorder,SNOMED,Condition,592,2.37
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,436073,Psychotic disorder,SNOMED,Condition,342,1.37
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,444243,Neurosis,SNOMED,Condition,296,1.18
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,441545,Somatization disorder,SNOMED,Condition,286,1.14
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4219484,Suicide attempt,SNOMED,Observation,NA,NA
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,440925,Suicide,SNOMED,Observation,-10,NA
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,43526427,dimethyl fumarate 120 MG Delayed Release Oral Capsule [Tecfidera],RxNorm,Drug,66,13.25
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,43526431,dimethyl fumarate 240 MG Delayed Release Oral Capsule [Tecfidera],RxNorm,Drug,53,10.64
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,43526430,dimethyl fumarate 240 MG Delayed Release Oral Capsule,RxNorm,Drug,50,10.04
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,35785561,0.5 ML Interferon beta-1a 12000000 UNT/ML Injection [Avonex],RxNorm Extension,Drug,26,5.22
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,42900587,teriflunomide 14 MG Oral Tablet [Aubagio],RxNorm,Drug,25,5.02
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,35785438,0.5 ML Interferon beta-1a 12000000 UNT/ML Injectable Solution,RxNorm Extension,Drug,24,4.82
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,42900586,teriflunomide 14 MG Oral Tablet,RxNorm,Drug,22,4.42
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,35777671,1 ML Glatiramer 40 MG/ML Injectable Solution,RxNorm Extension,Drug,21,4.22
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,36959650,1 ML glatiramer 20 MG/ML Injectable Solution [Copaxone],RxNorm Extension,Drug,18,3.61
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,40226582,fingolimod 0.5 MG Oral Capsule [Gilenya],RxNorm,Drug,18,3.61
+big6_np_psych_discharge_to_readmission_30d,target,91351,9201,Inpatient Visit,Visit,Visit,NA,NA
+big6_np_psych_discharge_to_readmission_30d,target,91351,262,Emergency Room and Inpatient Visit,Visit,Visit,-10,NA
+big6_np_psych_discharge_to_readmission_30d,outcome,23,9201,Inpatient Visit,Visit,Visit,NA,NA
+big6_np_psych_discharge_to_readmission_30d,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,-10,NA
+big6_np_stimulant_ud_to_overdose_1y,target,1367,436389,Cocaine dependence,SNOMED,Condition,981,58.67
+big6_np_stimulant_ud_to_overdose_1y,target,1367,443274,Psychostimulant dependence,SNOMED,Condition,471,28.17
+big6_np_stimulant_ud_to_overdose_1y,target,1367,432303,Cocaine abuse,SNOMED,Condition,333,19.92
+big6_surg_asbo_to_recurrent_sbo_2y,target,91805,9201,Inpatient Visit,Visit,Visit,16,2.29
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,193518,Intestinal obstruction,SNOMED,Condition,30,100
+big6_surg_htn_adults_to_injurious_fall_1y,target,770,320128,Essential hypertension,SNOMED,Condition,25000,100
+big6_surg_psa_to_mace_3y,target,91748,40319772,Psoriatic arthritis,SNOMED,Condition,678,100

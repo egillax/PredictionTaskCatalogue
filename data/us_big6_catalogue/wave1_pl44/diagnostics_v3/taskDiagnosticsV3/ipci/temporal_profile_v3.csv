@@ -1,0 +1,211 @@
+task_id,domain,concept_id,concept_name,pct_m365_m31,pct_m30_m1,pct_day0,pct_p1_p30,any_n
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,316139,Heart failure,27.5,25.6,58.9,48.8,232
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,442310,Acute heart failure,1.2,1.9,9.7,6.2,41
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,4215802,Cardiac asthma,1.2,1.9,9.7,6.2,41
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,312437,Dyspnea,11.6,5.8,5.8,3.9,61
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,4145057,Cardiac chest pain,8.5,3.5,2.7,1.6,39
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,255848,Pneumonia,13.6,3.5,1.6,2.7,47
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,255573,Chronic obstructive pulmonary disease,7.8,2.7,1.6,0.4,23
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Condition,313217,Atrial fibrillation,53.5,6.2,0.8,5.4,147
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21601517,"Sulfonamides, plain",62.4,40.7,4.7,53.9,222
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21601682,"Beta blocking agents, selective",64.3,32.6,1.2,33.7,191
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600815,Vitamin D and analogues,29.8,11.6,1.2,9.7,82
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600095,Proton pump inhibitors,62,28.3,0.8,26.7,171
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,40.3,18.2,0.8,16.7,112
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600962,Vitamin K antagonists,39.5,12.8,0.8,10.9,107
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,316139,Heart failure,22,17.4,60.6,39.4,95
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,442310,Acute heart failure,0.9,0.9,11,11.9,20
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,4215802,Cardiac asthma,0.9,0.9,11,11.9,20
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,312437,Dyspnea,12.8,3.7,8.3,4.6,26
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,4145057,Cardiac chest pain,11.9,4.6,4.6,2.8,22
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,255848,Pneumonia,10.1,4.6,2.8,0.9,17
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,315296,Preinfarction syndrome,NA,NA,NA,NA,-10
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Condition,312327,Acute myocardial infarction,31.2,3.7,0.9,6.4,38
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21601517,"Sulfonamides, plain",50.5,31.2,7.3,51.4,86
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600652,Corticosteroids acting locally,22.9,6.4,1.8,11,30
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21602728,Glucocorticoids,18.3,6.4,1.8,8.3,23
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600095,Proton pump inhibitors,75.2,33.9,0.9,38.5,86
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21601682,"Beta blocking agents, selective",63.3,29.4,0.9,34.9,78
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,63.3,24.8,0.9,23.9,73
+big6_cv_htn_to_ischemic_stroke_3y,Condition,443454,Cerebral infarction,14.8,0,98.4,32.8,61
+big6_cv_htn_to_ischemic_stroke_3y,Condition,381316,Cerebrovascular accident,1.6,11.5,14.8,6.6,19
+big6_cv_htn_to_ischemic_stroke_3y,Condition,373503,Transient cerebral ischemia,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Condition,439383,Vertigo,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Condition,378253,Headache,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Condition,79908,Muscle weakness,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Condition,4145057,Cardiac chest pain,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Condition,318736,Migraine,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,21600095,Proton pump inhibitors,39.3,11.5,6.6,27.9,31
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,21601746,Dihydropyridine derivatives,36.1,8.2,6.6,14.8,26
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,31.1,16.4,4.9,47.5,38
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,21601682,"Beta blocking agents, selective",32.8,13.1,4.9,16.4,21
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,43534760,Direct factor Xa inhibitors,NA,NA,NA,NA,-10
+big6_cv_htn_to_ischemic_stroke_3y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,36.1,11.5,3.3,41,39
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,313217,Atrial fibrillation,0,0,98.6,11.4,69
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,443454,Cerebral infarction,34.3,51.4,4.3,7.1,55
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,381316,Cerebrovascular accident,10,7.1,2.9,0,14
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,320128,Essential hypertension,10,2.9,2.9,1.4,10
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,4008552,Obstipation,NA,NA,NA,NA,-10
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,255848,Pneumonia,NA,NA,NA,NA,-10
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,312437,Dyspnea,NA,NA,NA,NA,-10
+big6_cv_post_stroke_no_af_to_incident_af_2y,Condition,4134607,Diarrheal disorder,NA,NA,NA,NA,-10
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,21601019,Direct thrombin inhibitors,5.7,8.6,10,14.3,17
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,21601682,"Beta blocking agents, selective",38.6,20,5.7,22.9,34
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,43534760,Direct factor Xa inhibitors,5.7,12.9,5.7,25.7,25
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,21600095,Proton pump inhibitors,62.9,27.1,4.3,27.1,47
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,60,25.7,2.9,31.4,50
+big6_cv_post_stroke_no_af_to_incident_af_2y,Drug_ATC4,21601784,"ACE inhibitors, plain",25.7,15.7,2.9,17.1,21
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,444413,Febrile convulsion,67.2,14.7,96.6,27.2,408
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,377091,Seizure,10,2,6.1,1.7,64
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,437663,Fever,33.6,9.1,4.7,10,187
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,4150372,Acute otitis media,17.2,2.7,1.5,4.2,81
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,257011,Acute upper respiratory infection,31.9,4.7,1.2,4.2,152
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,0,No matching concept,9.1,2.5,1,2,42
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,254761,Cough,14.7,2.5,0.7,2,73
+big6_idrs_peds_febrile_seizure_recur_2y,Condition,4211852,Gastroenteritis presumed infectious,8.6,1.5,0.5,0.5,44
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21604565,Benzodiazepine derivatives,15,2.7,10.5,5.9,119
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21604635,Benzodiazepine derivatives,3.4,2,2.7,2,36
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21602819,Penicillins with extended spectrum,29.7,3.7,1.2,5.1,142
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21603255,Selective beta-2-adrenoreceptor agonists,10.3,0.5,0.7,1.5,48
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21604416,Carboxamide derivatives,NA,NA,NA,NA,-10
+big6_idrs_peds_febrile_seizure_recur_2y,Drug_ATC4,21603553,Antibiotics,7.6,0.5,0.2,1,34
+big6_idrs_uti_outpt_hosp_30d,Condition,81902,Urinary tract infectious disease,0,63.1,4.9,5.2,1478
+big6_idrs_uti_outpt_hosp_30d,Condition,4280571,Acute pyelonephritis,0,12,4.1,3.1,318
+big6_idrs_uti_outpt_hosp_30d,Condition,4139915,Acute pyelitis,0,8.1,2.8,1.6,219
+big6_idrs_uti_outpt_hosp_30d,Condition,4010024,Localized abdominal pain,3.3,4.3,2.2,1,210
+big6_idrs_uti_outpt_hosp_30d,Condition,437663,Fever,2.3,3.6,2.2,1.2,184
+big6_idrs_uti_outpt_hosp_30d,Condition,195588,Cystitis,0,31.9,1.9,2.4,766
+big6_idrs_uti_outpt_hosp_30d,Condition,373995,Delirium,0.7,1.7,1.6,1.3,90
+big6_idrs_uti_outpt_hosp_30d,Condition,255848,Pneumonia,4.4,1.9,1.4,1.8,189
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21600095,Proton pump inhibitors,47.2,18.7,1.1,21.2,1264
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21602861,"Combinations of penicillins, incl. beta-lactamase inhibitors",7.6,15.1,0.7,5.5,579
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,32.6,11,0.6,11.6,785
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21603007,Fluoroquinolones,6.8,22.4,0.6,9.3,770
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21601682,"Beta blocking agents, selective",26.8,9.9,0.6,11,673
+big6_idrs_uti_outpt_hosp_30d,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,27.4,9.3,0.5,10.7,672
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,24609,Hypoglycemia,3,0,100,21.2,66
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,201826,Type 2 diabetes mellitus,78.8,36.4,9.1,21.2,64
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,201820,Diabetes mellitus,21.2,12.1,1.5,10.6,19
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,201254,Type 1 diabetes mellitus,13.6,10.6,1.5,12.1,14
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,0,No matching concept,15.2,7.6,1.5,13.6,12
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,255848,Pneumonia,NA,NA,NA,NA,-10
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,4185503,Finding of region of thorax,NA,NA,NA,NA,-10
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Condition,380094,Carpal tunnel syndrome,NA,NA,NA,NA,-10
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,37.9,21.2,6.1,16.7,29
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21600095,Proton pump inhibitors,39.4,25.8,4.5,24.2,34
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21600745,Biguanides,56.1,28.8,3,24.2,41
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21600749,Sulfonylureas,27.3,13.6,3,16.7,23
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21601682,"Beta blocking agents, selective",28.8,15.2,3,15.2,20
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Drug_ATC4,21600815,Vitamin D and analogues,21.2,9.1,3,10.6,14
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,312327,Acute myocardial infarction,0,7.7,73.1,26.9,19
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,4145057,Cardiac chest pain,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,376713,Cerebral hemorrhage,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,443454,Cerebral infarction,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,4185503,Finding of region of thorax,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,381316,Cerebrovascular accident,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,313217,Atrial fibrillation,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Condition,377574,Presbycusis,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,11.5,3.8,7.7,61.5,18
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21600095,Proton pump inhibitors,42.3,7.7,3.8,61.5,20
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21604304,Salicylic acid and derivatives,11.5,3.8,3.8,53.8,17
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21600316,Organic nitrates,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21601625,Muscle relaxants,NA,NA,NA,NA,-10
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Drug_ATC4,21604140,Preparations with no effect on uric acid metabolism,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,37311845,Grade A1 albuminuria,0,0,88,0,22
+big6_np_bipolar_lithium_to_ckd_3y,Condition,443614,Chronic kidney disease stage 1,0,0,68,0,17
+big6_np_bipolar_lithium_to_ckd_3y,Condition,4214579,10g monofilament sensation R foot normal,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,4215145,10g monofilament sensation L foot normal,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,443601,Chronic kidney disease stage 2,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,45763854,Chronic kidney disease stage 3A,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,201826,Type 2 diabetes mellitus,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Condition,4145417,Pin prick sensation of right foot normal,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,60,36,8,24,16
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21600095,Proton pump inhibitors,52,32,4,16,13
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21604555,Lithium,48,32,4,20,12
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21600745,Biguanides,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,NA,NA,NA,NA,-10
+big6_np_bipolar_lithium_to_ckd_3y,Drug_ATC4,21603274,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics",NA,NA,NA,NA,-10
+big6_np_epilepsy_asm_to_dre_2y,Condition,380378,Epilepsy,59,49.6,31.6,24.9,1731
+big6_np_epilepsy_asm_to_dre_2y,Condition,0,No matching concept,18.2,7.8,6,8.8,366
+big6_np_epilepsy_asm_to_dre_2y,Condition,381316,Cerebrovascular accident,7.8,3.9,1.2,1.8,179
+big6_np_epilepsy_asm_to_dre_2y,Condition,320128,Essential hypertension,11.8,2.1,1.1,2.9,225
+big6_np_epilepsy_asm_to_dre_2y,Condition,377091,Seizure,4.2,2,0.8,0.7,106
+big6_np_epilepsy_asm_to_dre_2y,Condition,201826,Type 2 diabetes mellitus,6.4,2.6,0.7,2.5,121
+big6_np_epilepsy_asm_to_dre_2y,Condition,373432,Benign neoplasm of nervous system,2,1.7,0.7,1.6,59
+big6_np_epilepsy_asm_to_dre_2y,Condition,37018641,Malignant glioma of central nervous system,1.4,1.5,0.6,1.5,43
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21604428,Other antiepileptics,4,1.3,69.3,39.2,1323
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21604421,Fatty acid derivatives,2.4,0.8,15.5,9.4,344
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21604635,Benzodiazepine derivatives,13.1,6.1,11.1,7,510
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21600095,Proton pump inhibitors,30.3,8.5,6.8,11.8,645
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,25.8,7,6.2,7.9,504
+big6_np_epilepsy_asm_to_dre_2y,Drug_ATC4,21600985,Platelet aggregation inhibitors excl. heparin,18.4,6,5.8,7.1,393
+big6_np_mdd_antidepressant_to_trd_1y,Condition,440383,Depressive disorder,68.4,28.7,13.1,15.8,1663
+big6_np_mdd_antidepressant_to_trd_1y,Condition,0,No matching concept,16.4,8.8,9,11.1,347
+big6_np_mdd_antidepressant_to_trd_1y,Condition,435524,Sleep disorder,11.7,2.5,1.6,1.9,274
+big6_np_mdd_antidepressant_to_trd_1y,Condition,442077,Anxiety disorder,10.6,2.9,1.5,2.3,242
+big6_np_mdd_antidepressant_to_trd_1y,Condition,436676,Posttraumatic stress disorder,6.9,1.6,0.7,1.3,164
+big6_np_mdd_antidepressant_to_trd_1y,Condition,4099956,Acute panic state due to acute stress reaction,7.7,1.7,0.6,0.6,170
+big6_np_mdd_antidepressant_to_trd_1y,Condition,441542,Anxiety,1.6,0.6,0.5,0.5,43
+big6_np_mdd_antidepressant_to_trd_1y,Condition,4238682,Physical AND emotional exhaustion state,7.4,1.3,0.5,0.7,157
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604540,"Diazepines, oxazepines, thiazepines and oxepines",14.2,1.7,58.2,33.9,1236
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604709,Selective serotonin reuptake inhibitors,59.2,28.6,32.1,31.5,1524
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604729,Other antidepressants,35.8,15.8,24.1,21,1060
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604565,Benzodiazepine derivatives,53.2,26.6,15.3,23.5,1254
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604687,Non-selective monoamine reuptake inhibitors,18.9,5.6,12.7,11.1,600
+big6_np_mdd_antidepressant_to_trd_1y,Drug_ATC4,21604557,Other antipsychotics,3.3,0.2,9.2,5.3,218
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,440383,Depressive disorder,17.6,23.6,5,11.6,202
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,4099956,Acute panic state due to acute stress reaction,6.4,10.8,3.2,3,88
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,0,No matching concept,19,8,2.4,9,110
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,438028,Poisoning by drug AND/OR medicinal substance,1.6,3.4,2.2,2.4,37
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,4238682,Physical AND emotional exhaustion state,4.2,6.6,1.2,1.2,42
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,435524,Sleep disorder,6.6,3,0.6,2.2,48
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,436676,Posttraumatic stress disorder,2,2.8,0.6,1.4,26
+big6_np_mh_outpatient_to_suicide_attempt_90d,Condition,442077,Anxiety disorder,5,6.4,0.4,3.4,59
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21604565,Benzodiazepine derivatives,30,28.8,5,18.4,233
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21604635,Benzodiazepine derivatives,14.8,12.6,2.6,5.8,126
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21604540,"Diazepines, oxazepines, thiazepines and oxepines",5.8,5.6,2.2,7,68
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21604709,Selective serotonin reuptake inhibitors,15,13,2,8.2,114
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21600095,Proton pump inhibitors,23.6,7.4,1.4,8.2,136
+big6_np_mh_outpatient_to_suicide_attempt_90d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,12.4,3.8,0.8,3.2,64
+big6_np_psych_discharge_to_readmission_30d,Condition,373995,Delirium,0,23,4.7,4.1,353
+big6_np_psych_discharge_to_readmission_30d,Condition,312437,Dyspnea,4.7,2.2,1.3,1.5,121
+big6_np_psych_discharge_to_readmission_30d,Condition,4145057,Cardiac chest pain,3.5,1.6,1.3,0.7,91
+big6_np_psych_discharge_to_readmission_30d,Condition,255848,Pneumonia,3.7,2.6,1.2,2,116
+big6_np_psych_discharge_to_readmission_30d,Condition,381316,Cerebrovascular accident,2.5,1.6,1,2,84
+big6_np_psych_discharge_to_readmission_30d,Condition,440921,Traumatic injury,4.2,1.9,0.9,0.3,100
+big6_np_psych_discharge_to_readmission_30d,Condition,255573,Chronic obstructive pulmonary disease,4.7,1,0.9,1.5,83
+big6_np_psych_discharge_to_readmission_30d,Condition,436073,Psychotic disorder,0,6.2,0.8,1,100
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21604565,Benzodiazepine derivatives,18.3,21.4,0.9,13.5,487
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21600095,Proton pump inhibitors,45.1,20.5,0.8,22.3,770
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21604255,Natural opium alkaloids,9.4,5.7,0.8,6.8,224
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21601682,"Beta blocking agents, selective",26.5,11.2,0.6,11.4,426
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,29.8,11.5,0.6,11.6,471
+big6_np_psych_discharge_to_readmission_30d,Drug_ATC4,21601517,"Sulfonamides, plain",14.9,8.8,0.4,8.2,284
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,255573,Chronic obstructive pulmonary disease,11.1,3.7,2.8,3.7,12
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,255848,Pneumonia,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,257011,Acute upper respiratory infection,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,435783,Schizophrenia,64.8,23.1,0.9,12,90
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,436073,Psychotic disorder,13.9,6.5,0.9,5.6,22
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,435237,Reactive psychoses,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,197988,Generalized abdominal pain,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Condition,1340255,Exacerbation of asthma,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21604565,Benzodiazepine derivatives,33.3,19.4,0.9,11.1,41
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21604635,Benzodiazepine derivatives,13,6.5,0.9,9.3,18
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21601333,Influenza vaccines,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21600095,Proton pump inhibitors,33.3,13.9,0,12,41
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21604540,"Diazepines, oxazepines, thiazepines and oxepines",29.6,14.8,0,14.8,36
+big6_np_schizophrenia_to_relapse_hosp_1y,Drug_ATC4,21604557,Other antipsychotics,15.7,8.3,0,4.6,23
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,4131595,Fracture of radius,9.5,0,10.8,3.4,653
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,442619,Fracture of humerus,8.4,0,9.8,2.9,543
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,436209,Fracture of fibula,7.6,0,8.7,2.7,481
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,4174520,Fracture of vertebral column,6,0,7.6,2.7,415
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,75053,Fracture of bone,6.7,0,7.3,1.9,495
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,442560,Fracture of femur,6.1,0,6.8,2.4,392
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,433856,Fracture of neck of femur,5.6,0,6.6,2.6,370
+big6_surg_sentinel_fx_to_imminent_mof_2y,Condition,440543,Fracture of tibia,4.8,0,5.2,1.8,302
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21600095,Proton pump inhibitors,26.7,5.9,1.8,5.7,1442
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21603940,Acetic acid derivatives and related substances,13.4,1.6,1.4,2.5,784
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21604148,Bisphosphonates,5.5,1.5,1.1,1.9,360
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21603966,Propionic acid derivatives,6.7,1,1,1.3,419
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21604343,Anilides,5.7,1,0.8,1.5,356
+big6_surg_sentinel_fx_to_imminent_mof_2y,Drug_ATC4,21604255,Natural opium alkaloids,7.3,1.3,0.8,2.5,461

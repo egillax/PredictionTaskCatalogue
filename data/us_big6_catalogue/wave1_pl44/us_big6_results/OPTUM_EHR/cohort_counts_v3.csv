@@ -1,0 +1,63 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"OPTUM_EHR","wave1",23,"Inpatient Hospitalization (1Pe, 0Era)",86129177,29214350
+"OPTUM_EHR","wave1",25,"All cause mortality",693194,693194
+"OPTUM_EHR","wave1",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",515449,316445
+"OPTUM_EHR","wave1",75,"Ischemic stroke with inpatient admission",1764835,1062123
+"OPTUM_EHR","wave1",249,"Ischemic (Non-hemorrhagic) Stroke In Inpatient",971038,889373
+"OPTUM_EHR","wave1",333,"Alcohol Use Disorder",6196462,4558304
+"OPTUM_EHR","wave1",403,"Acute Respiratory Failure in inpatient or Emergency room",2294771,2294771
+"OPTUM_EHR","wave1",405,"Atrial Fibrillation or Flutter",35552307,6416301
+"OPTUM_EHR","wave1",571,"Schizophrenia",4799761,664019
+"OPTUM_EHR","wave1",770,"Essential Hypertension",38927429,38927429
+"OPTUM_EHR","wave1",789,"Glioblastoma multiforme (GBM)",14346,14346
+"OPTUM_EHR","wave1",854,"Distant metastasis following colorectal cancer (medium)",0,0
+"OPTUM_EHR","wave1",858,"Earliest event of Rheumatoid Arthritis",1974829,1974829
+"OPTUM_EHR","wave1",865,"Major Non Cardiac Surgery, adults, inpt stay, no ED",220418,220418
+"OPTUM_EHR","wave1",868,"Carotid Endarterectomy, adults, inpt stay, no ED",3496,3496
+"OPTUM_EHR","wave1",875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED",40904,40904
+"OPTUM_EHR","wave1",938,"Hospitalization with heart failure events",7063149,2720061
+"OPTUM_EHR","wave1",965,"3-point MACE",3051098,2613208
+"OPTUM_EHR","wave1",982,"Stroke (ischemic or hemorrhagic) in inpatient",1467277,1283076
+"OPTUM_EHR","wave1",986,"Acute pancreatitis2",564603,421992
+"OPTUM_EHR","wave1",990,"Bone Fracture",17337904,13117334
+"OPTUM_EHR","wave1",999,"Lower extremity amputation",209619,159507
+"OPTUM_EHR","wave1",1005,"Venous thromboembolism",3974611,2717868
+"OPTUM_EHR","wave1",1007,"Earliest event of Epilepsy",2018940,2018940
+"OPTUM_EHR","wave1",1009,"Earliest event of Treatment resistant depression (TRD)",2457518,2457518
+"OPTUM_EHR","wave1",1031,"Earliest event of Coronary artery disease (CAD)",13110360,13110360
+"OPTUM_EHR","wave1",1066,"New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis",283756,283756
+"OPTUM_EHR","wave1",1074,"Serious Infection",8889685,6790571
+"OPTUM_EHR","wave1",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",555124,470543
+"OPTUM_EHR","wave1",1334,"Liver cirrhosis from alcohol",320855,320855
+"OPTUM_EHR","wave1",1367,"[P] Stimulant Use Disorder",1824303,1486493
+"OPTUM_EHR","wave1",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",421225,421225
+"OPTUM_EHR","wave1",91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)",264890,170913
+"OPTUM_EHR","wave1",91072,"[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72)",6609871,5083844
+"OPTUM_EHR","wave1",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",2211958,1023914
+"OPTUM_EHR","wave1",91123,"[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123)",492321,417793
+"OPTUM_EHR","wave1",91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)",2755626,2755626
+"OPTUM_EHR","wave1",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",2325435,1366890
+"OPTUM_EHR","wave1",91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)",74990589,45825303
+"OPTUM_EHR","wave1",91351,"[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350)",26772898,9461150
+"OPTUM_EHR","wave1",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",7129298,2716406
+"OPTUM_EHR","wave1",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",5015757,1979817
+"OPTUM_EHR","wave1",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",241787,241787
+"OPTUM_EHR","wave1",91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)",377565,327957
+"OPTUM_EHR","wave1",91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)",404950,404950
+"OPTUM_EHR","wave1",91805,"[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805)",832982,603272
+"OPTUM_EHR","wave1",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",86376,86376
+"OPTUM_EHR","wave1",91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)",10249614,10249614
+"OPTUM_EHR","wave1",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",1352302,1352302
+"OPTUM_EHR","wave1",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",5998581,4942999
+"OPTUM_EHR","wave1",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",18913346,18913346
+"OPTUM_EHR","wave1",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",672923,542879
+"OPTUM_EHR","wave1",92007,"[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM)",802887,802887
+"OPTUM_EHR","wave1",92020,"[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009)",7707108,7707108
+"OPTUM_EHR","wave1",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",101999,101999
+"OPTUM_EHR","wave1",92026,"[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026)",149060,149060
+"OPTUM_EHR","wave1",92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)",1818764,1520129
+"OPTUM_EHR","wave1",92262,"[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261)",910616,813735
+"OPTUM_EHR","wave1",92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)",38289259,15038795
+"OPTUM_EHR","wave1",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",565055,451655
+"OPTUM_EHR","wave1",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",6305819,4638058
+"OPTUM_EHR","wave1",92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)",776188,614880

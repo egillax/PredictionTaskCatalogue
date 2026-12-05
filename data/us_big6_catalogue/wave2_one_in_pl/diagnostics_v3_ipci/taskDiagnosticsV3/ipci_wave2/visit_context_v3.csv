@@ -1,0 +1,125 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Inpatient Visit,48,72.7,56.2
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Emergency Room Visit,28,42.4,100
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Outpatient Visit,26,39.4,100
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Home Visit,NA,NA,NA
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Telehealth,-10,NA,NA
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Outpatient Visit,42,55.3,100
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,No_Visit_On_Day,23,30.3,0
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Home Visit,-10,NA,NA
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Telehealth,-10,NA,NA
+big6_cv_hf_discharge_to_mortality_1y,No_Visit_On_Day,911,97,0
+big6_cv_hf_discharge_to_mortality_1y,Outpatient Visit,15,1.6,100
+big6_cv_hf_discharge_to_mortality_1y,Home Visit,-10,NA,NA
+big6_cv_hf_discharge_to_mortality_1y,Inpatient Visit,-10,NA,NA
+big6_cv_hf_discharge_to_mortality_1y,Telehealth,-10,NA,NA
+big6_cv_hf_outpatient_to_hf_hosp_1y,Inpatient Visit,189,84.4,100
+big6_cv_hf_outpatient_to_hf_hosp_1y,Emergency Room Visit,92,41.1,100
+big6_cv_hf_outpatient_to_hf_hosp_1y,Outpatient Visit,72,32.1,100
+big6_cv_hf_outpatient_to_hf_hosp_1y,Home Visit,55,24.6,100
+big6_cv_hf_outpatient_to_hf_hosp_1y,Telehealth,NA,NA,NA
+big6_cv_hf_outpatient_to_hf_hosp_1y,Emergency Room and Inpatient Visit,-10,NA,NA
+big6_cv_pe_acute_to_mortality_30d,No_Visit_On_Day,NA,NA,NA
+big6_cv_pe_acute_to_mortality_30d,Home Visit,-10,NA,NA
+big6_cv_pe_acute_to_mortality_30d,Inpatient Visit,-10,NA,NA
+big6_idrs_acei_angioedema_1y,Emergency Room Visit,-10,NA,NA
+big6_idrs_acei_angioedema_1y,Outpatient Visit,-10,NA,NA
+big6_idrs_acei_angioedema_1y,Inpatient Visit,-10,NA,NA
+big6_idrs_copd_severe_exac_1y,Inpatient Visit,46,86.8,78.3
+big6_idrs_copd_severe_exac_1y,Emergency Room Visit,22,41.5,100
+big6_idrs_copd_severe_exac_1y,Home Visit,16,30.2,100
+big6_idrs_copd_severe_exac_1y,Outpatient Visit,16,30.2,100
+big6_idrs_nsaid_upper_gi_bleed_180d,Inpatient Visit,NA,NA,NA
+big6_idrs_nsaid_upper_gi_bleed_180d,Emergency Room Visit,-10,NA,NA
+big6_idrs_nsaid_upper_gi_bleed_180d,Outpatient Visit,-10,NA,NA
+big6_idrs_nsaid_upper_gi_bleed_180d,Home Visit,-10,NA,NA
+big6_idrs_nsaid_upper_gi_bleed_180d,Telehealth,-10,NA,NA
+big6_idrs_peds_wheeze_eczema_asthma_5y,Outpatient Visit,504,52.4,100
+big6_idrs_peds_wheeze_eczema_asthma_5y,No_Visit_On_Day,388,40.3,0
+big6_idrs_peds_wheeze_eczema_asthma_5y,Telehealth,85,8.8,100
+big6_idrs_peds_wheeze_eczema_asthma_5y,Inpatient Visit,-10,NA,NA
+big6_idrs_peds_wheeze_eczema_asthma_5y,Emergency Room Visit,-10,NA,NA
+big6_idrs_peds_wheeze_eczema_asthma_5y,Home Visit,-10,NA,NA
+big6_idrs_sga_vte_1y,Outpatient Visit,81,44.5,100
+big6_idrs_sga_vte_1y,No_Visit_On_Day,50,27.5,0
+big6_idrs_sga_vte_1y,Telehealth,36,19.8,100
+big6_idrs_sga_vte_1y,Home Visit,21,11.5,100
+big6_idrs_sga_vte_1y,Emergency Room Visit,NA,NA,NA
+big6_idrs_sga_vte_1y,Inpatient Visit,-10,NA,NA
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Outpatient Visit,1226,63.9,100
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,No_Visit_On_Day,427,22.2,0
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Telehealth,290,15.1,100
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Home Visit,NA,NA,NA
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Inpatient Visit,-10,NA,NA
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Emergency Room Visit,-10,NA,NA
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Outpatient Visit,19,42.2,100
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,No_Visit_On_Day,NA,NA,NA
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Telehealth,-10,NA,NA
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,No_Visit_On_Day,16,50,0
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Outpatient Visit,-10,NA,NA
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Telehealth,-10,NA,NA
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Home Visit,-10,NA,NA
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Inpatient Visit,-10,NA,NA
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Inpatient Visit,44,81.5,56.8
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Emergency Room Visit,23,42.6,100
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Outpatient Visit,NA,NA,NA
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Home Visit,-10,NA,NA
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Telehealth,-10,NA,NA
+big6_np_adhd_youth_to_sud_3y,No_Visit_On_Day,156,84.3,0
+big6_np_adhd_youth_to_sud_3y,Outpatient Visit,NA,NA,NA
+big6_np_adhd_youth_to_sud_3y,Telehealth,-10,NA,NA
+big6_np_adhd_youth_to_sud_3y,Home Visit,-10,NA,NA
+big6_np_first_seizure_to_epilepsy_2y,No_Visit_On_Day,39,56.5,0
+big6_np_first_seizure_to_epilepsy_2y,Outpatient Visit,NA,NA,NA
+big6_np_first_seizure_to_epilepsy_2y,Telehealth,14,20.3,100
+big6_np_first_seizure_to_epilepsy_2y,Home Visit,-10,NA,NA
+big6_np_first_seizure_to_epilepsy_2y,Emergency Room Visit,-10,NA,NA
+big6_np_first_seizure_to_epilepsy_2y,Inpatient Visit,-10,NA,NA
+big6_np_pd_to_dementia_3y,No_Visit_On_Day,35,38.9,0
+big6_np_pd_to_dementia_3y,Outpatient Visit,28,31.1,100
+big6_np_pd_to_dementia_3y,Telehealth,18,20,100
+big6_np_pd_to_dementia_3y,Home Visit,NA,NA,NA
+big6_np_pd_to_dementia_3y,Inpatient Visit,-10,NA,NA
+big6_np_pd_to_hip_fracture_2y,No_Visit_On_Day,36,31.9,0
+big6_np_pd_to_hip_fracture_2y,Home Visit,27,23.9,100
+big6_np_pd_to_hip_fracture_2y,Outpatient Visit,26,23,100
+big6_np_pd_to_hip_fracture_2y,Telehealth,26,23,100
+big6_np_pd_to_hip_fracture_2y,Inpatient Visit,NA,NA,NA
+big6_np_pd_to_hip_fracture_2y,Emergency Room Visit,-10,NA,NA
+big6_np_schizophrenia_to_clozapine_trs_2y,No_Visit_On_Day,11,100,0
+big6_np_tbi_to_pte_2y,No_Visit_On_Day,-10,NA,NA
+big6_np_tbi_to_pte_2y,Outpatient Visit,-10,NA,NA
+big6_np_tbi_to_pte_2y,Inpatient Visit,-10,NA,NA
+big6_np_tbi_to_pte_2y,Emergency Room Visit,-10,NA,NA
+big6_np_tbi_to_pte_2y,Home Visit,-10,NA,NA
+big6_np_tbi_to_pte_2y,Telehealth,-10,NA,NA
+big6_onc_aml_to_mortality_1y,No_Visit_On_Day,NA,NA,NA
+big6_onc_aml_to_mortality_1y,Home Visit,-10,NA,NA
+big6_onc_aml_to_mortality_1y,Outpatient Visit,-10,NA,NA
+big6_onc_aml_to_mortality_1y,Telehealth,-10,NA,NA
+big6_onc_aml_to_mortality_1y,Inpatient Visit,-10,NA,NA
+big6_onc_breast_ai_to_fracture_3y,No_Visit_On_Day,116,38.3,0
+big6_onc_breast_ai_to_fracture_3y,Outpatient Visit,100,33,100
+big6_onc_breast_ai_to_fracture_3y,Telehealth,48,15.8,100
+big6_onc_breast_ai_to_fracture_3y,Home Visit,40,13.2,100
+big6_onc_breast_ai_to_fracture_3y,Emergency Room Visit,23,7.6,100
+big6_onc_breast_ai_to_fracture_3y,Inpatient Visit,16,5.3,75
+big6_onc_cancer_systemic_to_mortality_180d,No_Visit_On_Day,662,96.1,0
+big6_onc_cancer_systemic_to_mortality_180d,Home Visit,15,2.2,100
+big6_onc_cancer_systemic_to_mortality_180d,Telehealth,-10,NA,NA
+big6_onc_cancer_systemic_to_mortality_180d,Outpatient Visit,-10,NA,NA
+big6_onc_cancer_systemic_to_mortality_180d,Inpatient Visit,-10,NA,NA
+big6_onc_ici_to_thyroid_dysfunction_1y,No_Visit_On_Day,-10,NA,NA
+big6_onc_myeloma_to_serious_infection_1y,Inpatient Visit,-10,NA,NA
+big6_onc_myeloma_to_serious_infection_1y,Outpatient Visit,-10,NA,NA
+big6_onc_prostate_adt_to_fracture_3y,Outpatient Visit,45,38.8,100
+big6_onc_prostate_adt_to_fracture_3y,No_Visit_On_Day,43,37.1,0
+big6_onc_prostate_adt_to_fracture_3y,Telehealth,22,19,100
+big6_onc_prostate_adt_to_fracture_3y,Home Visit,NA,NA,NA
+big6_onc_prostate_adt_to_fracture_3y,Inpatient Visit,-10,NA,NA
+big6_onc_prostate_adt_to_fracture_3y,Emergency Room Visit,-10,NA,NA
+big6_onc_prostate_adt_to_mace_3y,Inpatient Visit,-10,NA,NA
+big6_onc_prostate_adt_to_mace_3y,Outpatient Visit,-10,NA,NA
+big6_onc_prostate_adt_to_mace_3y,Emergency Room Visit,-10,NA,NA
+big6_onc_prostate_adt_to_mace_3y,Telehealth,-10,NA,NA
+big6_onc_prostate_adt_to_mace_3y,Home Visit,-10,NA,NA

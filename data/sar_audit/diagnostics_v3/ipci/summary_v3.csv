@@ -1,0 +1,61 @@
+task_id,priority,database,outcome_kind,tar_start,tar_end,raw_target_persons,population,events,event_rate_pct,median_age,pct_female,early_d1_7_pct,early_ratio,pct_complete_noncase,pct_admin_censored,pct_true_ltfu,pct_competing_death,auroc_site_plus_year,pct_zero_event_sites,top_target_code,top_outcome_code,n_orphan_candidates,v3_flags,v3_verdict
+N19,"2 Cancer or rare, validated model",ipci,acute,1,180,10246,8692,202,2.324,68,54.9,5.9,1.38,80.5,3.5,4.2,9.5,0.5058,49.93,celecoxib 100 MG Oral Capsule (18%),Pulmonary embolism (47%),6,zero-sites>25%; orphans(6),CONFOUNDING_FLAG
+N21,"2 Cancer or rare, validated model",ipci,chronic,1,1095,120452,58616,301,0.514,65,45.4,3.7,4.45,57.7,18,17.9,6,0.4977,41.53,Type 2 diabetes mellitus (100%),Malignant tumor of pancreas (100%),12,zero-sites>25%; orphans(12),CONFOUNDING_FLAG
+N24,"2 Cancer or rare, validated model",ipci,chronic,1,1095,3897,2924,0,0,63,48.4,NA,NA,42.9,18.6,18.1,20.5,NA,100,Cirrhosis of liver (100%),,8,zero-events-in-ipci; orphans(8),ZERO_OR_LOW
+N26b,"2 Cancer or rare, validated model",ipci,chronic,1,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+N27,"2 Cancer or rare, validated model",ipci,chronic,1,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,7,zero-events-in-ipci; orphans(7),ZERO_OR_LOW
+N29,"2 Cancer or rare, validated model",ipci,acute,1,180,411,336,11,3.274,71,42,0,0,82.1,3.9,4.2,6.5,NA,92.86,Melphalan 2 MG Delayed Release O (19%),Pulmonary embolism (73%),6,low-events(<100); orphans(6),ZERO_OR_LOW
+N30,"2 Cancer or rare, validated model",ipci,acute,1,14,157,137,0,0,65,39.4,NA,NA,98.5,0,0.7,0.7,NA,100,Cisplatin Intravenous Solution (42%),,9,zero-events-in-ipci; orphans(9),ZERO_OR_LOW
+N35,"2 Cancer or rare, validated model",ipci,acute,1,30,10246,7051,106,1.503,68,55.4,25.5,NA,96.7,0.5,0.6,0.8,0.7558,80.14,celecoxib 100 MG Oral Capsule (17%),Inpatient Visit (75%),0,site-year-auroc>=0.70; zero-sites>25%,CONFOUNDING_FLAG
+N40,"2 Cancer or rare, validated model",ipci,chronic,1,1095,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,1,zero-events-in-ipci; orphans(1),ZERO_OR_LOW
+N43,"2 Cancer or rare, validated model",ipci,acute,1,730,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+N44,"2 Cancer or rare, validated model",ipci,chronic,1,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,8,zero-events-in-ipci; orphans(8),ZERO_OR_LOW
+N45,"2 Cancer or rare, validated model",ipci,chronic,1,730,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,4,zero-events-in-ipci; orphans(4),ZERO_OR_LOW
+N47,"2 Cancer or rare, validated model",ipci,chronic,1,1095,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,12,zero-events-in-ipci; orphans(12),ZERO_OR_LOW
+SAR-189r,"2 Cancer or rare, validated model",ipci,acute,1,90,1635,1519,0,0,63,98.8,NA,NA,92.9,2,1.8,3.5,NA,100,celecoxib 100 MG Oral Capsule (21%),,1,zero-events-in-ipci; orphans(1),ZERO_OR_LOW
+SAR-225,"2 Cancer or rare, validated model",ipci,chronic,1,365,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,12,zero-events-in-ipci; orphans(12),ZERO_OR_LOW
+SAR-248,"2 Cancer or rare, validated model",ipci,acute,1,365,801,611,11,1.8,52,71.8,9.1,4.4,85.9,4.1,7.9,0.3,NA,92.8,Discoid lupus erythematosus (85%),Pulmonary embolism (36%),6,low-events(<100); orphans(6),ZERO_OR_LOW
+N01,"3 Other, validated model",ipci,chronic,1,365,431939,301565,24,0.008,59,56.8,0,0,77.4,6.3,7.6,8.7,0.4541,93.38,tramadol hydrochloride 50 MG Ora (37%),Opioid dependence (88%),0,low-events(<100),ZERO_OR_LOW
+N02,"3 Other, validated model",ipci,acute,90,180,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,0,zero-events-in-ipci,ZERO_OR_LOW
+N04,"3 Other, validated model",ipci,acute,1,90,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,7,zero-events-in-ipci; orphans(7),ZERO_OR_LOW
+N05,"3 Other, validated model",ipci,chronic,1,365,65453,43837,60,0.137,70,40.5,1.7,0.78,80.9,7.2,7.2,4.5,0.6246,83.36,metoprolol succinate 50 MG Exten (37%),"Moderate major depression, singl (37%)",1,low-events(<100); orphans(1),ZERO_OR_LOW
+N07,"3 Other, validated model",ipci,acute,1,730,4587,3666,-10,NA,62,63.9,NA,NA,NA,NA,NA,NA,NA,NA,methotrexate 2.5 MG Oral Tablet (77%),,6,low-events(<100); orphans(6),ZERO_OR_LOW
+N08,"3 Other, validated model",ipci,acute,1,365,153480,72365,16,0.022,61,51.7,0,0,85.1,7.3,6.6,1,NA,96.27,amlodipine 5 MG Oral Tablet (17%),Rectal hemorrhage (50%),6,low-events(<100); orphans(6),ZERO_OR_LOW
+N13,"3 Other, validated model",ipci,acute,1,30,137721,110996,9764,8.797,65,53.4,42.6,NA,88.9,0.5,0.6,1.3,0.5947,2.62,Inpatient Visit (99%),Inpatient Visit (99%),0,,PASS_V3
+N17b,"3 Other, validated model",ipci,chronic,1,365,9795,6759,137,2.027,33,100,1.5,0.69,81.5,5.9,10.5,0,0.5033,58.16,Cesarean section (100%),Depressive disorder (50%),2,zero-sites>25%; orphans(2),CONFOUNDING_FLAG
+N51,"3 Other, validated model",ipci,acute,1,90,36038,26315,12,0.046,73,51.4,50,6.25,94.2,1.8,2.2,1.7,NA,96.89,Transient cerebral ischemia (100%),Cerebral infarction (100%),8,low-events(<100); early-events-spike; orphans(8),ZERO_OR_LOW
+N52,"3 Other, validated model",ipci,chronic,8,365,1137,968,-10,NA,73.5,45.8,NA,NA,NA,NA,NA,NA,NA,NA,Cerebral infarction (96%),,2,low-events(<100); orphans(2),ZERO_OR_LOW
+N53,"3 Other, validated model",ipci,acute,1,90,380361,256099,0,0,57,57.7,NA,NA,93.6,1.7,2,2.7,NA,100,tramadol hydrochloride 50 MG Ora (39%),,1,zero-events-in-ipci; orphans(1),ZERO_OR_LOW
+N54,"3 Other, validated model",ipci,chronic,1,730,455945,299734,2201,0.734,45,60.3,12,10.19,64.5,13.8,17.8,3.2,0.6159,5.58,Physical AND emotional exhaustio (22%),Psychotic disorder (43%),6,early-events-spike; orphans(6),REVIEW_FLAG
+N57,"3 Other, validated model",ipci,chronic,1,1095,3897,2836,75,2.645,62,48.5,12,12.22,42.3,18.7,17.7,18.7,0.5342,76.38,Cirrhosis of liver (100%),Ascites (100%),0,low-events(<100); early-events-spike,ZERO_OR_LOW
+N60,"3 Other, validated model",ipci,acute,1,365,119353,71484,93,0.13,49,58.6,30.1,14.55,85.1,5.8,8.1,0.8,0.6836,82.26,Asthma (81%),Asthma (81%),6,low-events(<100); early-events-spike; orphans(6),ZERO_OR_LOW
+N61,"3 Other, validated model",ipci,acute,1,365,1280,916,-10,NA,70,58.2,NA,NA,NA,NA,NA,NA,NA,NA,Bronchiectasis (100%),Bronchiectasis (100%),2,low-events(<100); orphans(2),ZERO_OR_LOW
+N62b,"3 Other, validated model",ipci,chronic,366,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,1,zero-events-in-ipci; orphans(1),ZERO_OR_LOW
+N64b,"3 Other, validated model",ipci,acute,1,730,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+N65,"3 Other, validated model",ipci,acute,91,1825,23111,17418,116,0.666,62,53.5,2.6,3.73,31.8,29.1,28.7,9.6,0.7707,82.07,Deep venous thrombosis of lower  (52%),Pulmonary embolism (61%),10,site-year-auroc>=0.70; zero-sites>25%; orphans(10),CONFOUNDING_FLAG
+SAR-043r,"3 Other, validated model",ipci,chronic,1,730,10231,8272,0,0,77,52.2,NA,NA,54.4,34.9,4.7,6,NA,100,Chronic kidney disease stage 3A (76%),,12,zero-events-in-ipci; orphans(12),ZERO_OR_LOW
+SAR-065r,"3 Other, validated model",ipci,acute,1,365,2510,2196,-10,NA,55,47.8,NA,NA,NA,NA,NA,NA,NA,NA,methotrexate 2.5 MG Oral Tablet (56%),,6,low-events(<100); orphans(6),ZERO_OR_LOW
+SAR-264,"3 Other, validated model",ipci,acute,1,30,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,7,zero-events-in-ipci; orphans(7),ZERO_OR_LOW
+SAR-265,"3 Other, validated model",ipci,acute,1,30,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,7,zero-events-in-ipci; orphans(7),ZERO_OR_LOW
+N09,4 Other,ipci,chronic,1,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,4,zero-events-in-ipci; orphans(4),ZERO_OR_LOW
+N22,4 Other,ipci,chronic,1,180,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,9,zero-events-in-ipci; orphans(9),ZERO_OR_LOW
+N23,4 Other,ipci,chronic,1,180,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,10,zero-events-in-ipci; orphans(10),ZERO_OR_LOW
+N28,4 Other,ipci,chronic,1,180,9436,5614,14,0.249,32,100,28.6,7,90.7,4.6,4.3,0.2,NA,93.09,Polycystic ovary syndrome (57%),Malignant tumor of ovary (100%),6,low-events(<100); early-events-spike; orphans(6),ZERO_OR_LOW
+N31,4 Other,ipci,chronic,1,1825,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,0,zero-events-in-ipci,ZERO_OR_LOW
+N32,4 Other,ipci,chronic,1,1825,1743,1171,111,9.479,72,39.2,4.5,6.47,26.5,23.8,24.3,15.9,0.5682,65.33,"Chronic lymphoid leukemia, disea (100%)",Chlorambucil 2 MG Delayed Releas (17%),0,zero-sites>25%; early-events-spike,CONFOUNDING_FLAG
+N33b,4 Other,ipci,chronic,1,730,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+N42,4 Other,ipci,acute,1,365,113,69,0,0,30,52.2,NA,NA,68.1,7.2,20.3,4.3,NA,100,Cystic fibrosis (100%),,5,zero-events-in-ipci; orphans(5),ZERO_OR_LOW
+N48,4 Other,ipci,acute,1,90,1622,1483,0,0,72,40.8,NA,NA,84.1,1.6,2.3,12.1,NA,100,Inpatient Visit (100%),,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+N59,4 Other,ipci,acute,15,75,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+SAR-013r,4 Other,ipci,acute,1,365,293353,158571,10,0.006,63,53.8,0,0,85.7,6.4,6.7,1.2,NA,96.28,Essential hypertension (100%),Cerebral hemorrhage (60%),10,low-events(<100); orphans(10),ZERO_OR_LOW
+SAR-015,4 Other,ipci,acute,1,365,293353,152970,1571,1.027,63,54,5.4,2.61,85,6.3,6.6,1.1,0.5718,9.99,Essential hypertension (100%),Atrial fibrillation (95%),7,orphans(7),PASS_V3
+SAR-045r,4 Other,ipci,acute,1,365,10231,8266,-10,NA,77,52.2,NA,NA,NA,NA,NA,NA,NA,NA,Chronic kidney disease stage 3A (76%),,12,low-events(<100); orphans(12),ZERO_OR_LOW
+SAR-071,4 Other,ipci,acute,1,365,15738,10182,0,0,49,55.3,NA,NA,85.4,6.2,7,1.4,NA,100,Ulcerative colitis (72%),,7,zero-events-in-ipci; orphans(7),ZERO_OR_LOW
+SAR-081r,4 Other,ipci,chronic,1,365,41197,27419,154,0.562,71,82.4,4.5,2.15,81.5,7.6,7.5,2.8,0.5313,60.72,Osteoporosis (100%),Fracture of neck of femur (100%),6,zero-sites>25%; orphans(6),CONFOUNDING_FLAG
+SAR-091,4 Other,ipci,acute,1,365,36318,26130,549,2.101,82,60.2,8.2,3.48,65.2,5.5,18.6,8.6,0.6091,27.04,Dementia (56%),Delirium (97%),6,zero-sites>25%; orphans(6),CONFOUNDING_FLAG
+SAR-108r,4 Other,ipci,acute,1,365,26734,24422,22,0.09,74,45.6,4.5,2.1,78.1,9.6,7.1,5.1,0.5231,92.28,apixaban 5 MG Oral Tablet (23%),Rectal hemorrhage (86%),6,low-events(<100); orphans(6),ZERO_OR_LOW
+SAR-193r,4 Other,ipci,acute,1,90,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,1,zero-events-in-ipci; orphans(1),ZERO_OR_LOW
+SAR-212r,4 Other,ipci,acute,1,365,188,171,0,0,54,100,NA,NA,81.9,8.8,4.1,5.3,NA,100,25 ML doxorubicin 2 MG/ML Inject (30%),,0,zero-events-in-ipci,ZERO_OR_LOW
+SAR-214r,4 Other,ipci,chronic,1,180,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,5,zero-events-in-ipci; orphans(5),ZERO_OR_LOW
+SAR-226,4 Other,ipci,chronic,1,365,0,0,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,,,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW
+SAR-231,4 Other,ipci,chronic,1,365,9124,7512,0,0,51,61.5,NA,NA,83.3,8,7.9,0.8,NA,100,Raynaud's disease (100%),,6,zero-events-in-ipci; orphans(6),ZERO_OR_LOW

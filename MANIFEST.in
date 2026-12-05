@@ -1,0 +1,4 @@
+include README.md pyproject.toml setup.py
+recursive-include pkg/inst/tasks *.csv
+recursive-include pkg/inst/cohorts *.csv *.json *.sql
+recursive-include pkg/inst/classic_studies *.csv *.json *.sql

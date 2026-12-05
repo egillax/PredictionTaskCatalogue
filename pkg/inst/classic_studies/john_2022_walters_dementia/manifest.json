@@ -1,0 +1,258 @@
+{
+  "study_id": "john_2022_walters_dementia",
+  "title": "External Validation of Walters' 5-Year Dementia Risk Score (John et al., 2022)",
+  "short_title": "John et al. (2022) — Walters Dementia Cox Score",
+  "citation": "John LH, Kors JA, Fridgeirsson EA, Reps JM, Rijnbeek PR. External validation of existing dementia prediction models on observational health data. BMC Med Res Methodol. 2022;22:311.",
+  "year": 2022,
+  "pmid": "36471238",
+  "pmcid": "PMC9720950",
+  "doi": "10.1186/s12874-022-01793-5",
+  "repo_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/tree/3a131fc3b923a4538464d6a616a61e5b95923546",
+  "repo_sha": "3a131fc3b923a4538464d6a616a61e5b95923546",
+  "license": "Apache-2.0",
+  "fidelity": "verbatim_published",
+  "fidelity_notes": "Derived directly from mi-erasmusmc/EmcWaltersDementiaModel/inst/cohorts/*.json with lossless reversal of legacy R Hydra/RJSONIO flattening (e.g. ExpressionLimit string -> {Type}, ObservationWindow list -> {PriorDays, PostDays}, {attr_class: AsIs} -> []) so Circe JSON compiles cleanly in CirceR 1.4+ and ohdsi-circepy/prognos while preserving 100% identical SQL semantics to upstream inst/sql/sql_server/*.sql.",
+  "pattern": "published_cox_score_external_validation",
+  "has_lookahead": false,
+  "lookahead_summary": "Zero post-index look-ahead across the target (#18210), outcome (#7414), and all 9 clinical predictor cohorts (#18206..#19842).",
+  "cohorts": [
+    {
+      "key": "primary_care_60_79",
+      "role": "target",
+      "cohort_id": 18210,
+      "published_id": 18210,
+      "cohort_name": "Primary care patients aged 60-79",
+      "upstream_file": "inst/cohorts/Walters_Target_0_Prior_0_Post.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Walters_Target_0_Prior_0_Post.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "incident_dementia",
+      "role": "outcome",
+      "cohort_id": 7414,
+      "published_id": 7414,
+      "cohort_name": "Incident dementia",
+      "upstream_file": "inst/cohorts/Persons_with_dementia.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Persons_with_dementia.json",
+      "predictor_group": null,
+      "window_start": null,
+      "window_end": null,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        864,
+        96864
+      ]
+    },
+    {
+      "key": "alcohol_problems",
+      "role": "predictor",
+      "cohort_id": 18208,
+      "published_id": 18208,
+      "cohort_name": "History of alcohol problems",
+      "upstream_file": "inst/cohorts/History_of_alcohol_problems.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/History_of_alcohol_problems.json",
+      "predictor_group": "history_any",
+      "window_start": null,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        333
+      ]
+    },
+    {
+      "key": "diabetes",
+      "role": "predictor",
+      "cohort_id": 19842,
+      "published_id": 19842,
+      "cohort_name": "History of diabetes",
+      "upstream_file": "inst/cohorts/History_of_diabetes.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/History_of_diabetes.json",
+      "predictor_group": "history_any",
+      "window_start": null,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        91957
+      ]
+    },
+    {
+      "key": "stroke",
+      "role": "predictor",
+      "cohort_id": 18284,
+      "published_id": 18284,
+      "cohort_name": "Stroke",
+      "upstream_file": "inst/cohorts/Stroke.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Stroke.json",
+      "predictor_group": "history_any",
+      "window_start": null,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        982,
+        94015
+      ]
+    },
+    {
+      "key": "atrial_fibrillation",
+      "role": "predictor",
+      "cohort_id": 18282,
+      "published_id": 18282,
+      "cohort_name": "Atrial fibrillation",
+      "upstream_file": "inst/cohorts/Atrial_fibrillation.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Atrial_fibrillation.json",
+      "predictor_group": "history_any",
+      "window_start": null,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        405
+      ]
+    },
+    {
+      "key": "depression",
+      "role": "predictor",
+      "cohort_id": 18230,
+      "published_id": 18230,
+      "cohort_name": "Depression",
+      "upstream_file": "inst/cohorts/Depression.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Depression.json",
+      "predictor_group": "history_1y",
+      "window_start": -365,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": [
+        1020
+      ]
+    },
+    {
+      "key": "aspirin",
+      "role": "predictor",
+      "cohort_id": 18283,
+      "published_id": 18283,
+      "cohort_name": "Current aspirin use",
+      "upstream_file": "inst/cohorts/Current_aspirin_use.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Current_aspirin_use.json",
+      "predictor_group": "history_1y",
+      "window_start": -365,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "social_deprivation",
+      "role": "predictor",
+      "cohort_id": 18224,
+      "published_id": 18224,
+      "cohort_name": "Social deprivation",
+      "upstream_file": "inst/cohorts/Social_deprivation.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Social_deprivation.json",
+      "predictor_group": "history_1y",
+      "window_start": -365,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "smoking_past",
+      "role": "predictor",
+      "cohort_id": 18207,
+      "published_id": 18207,
+      "cohort_name": "Smoking status past",
+      "upstream_file": "inst/cohorts/Smoking_status_past.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Smoking_status_past.json",
+      "predictor_group": "smoking_5y",
+      "window_start": -1825,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    },
+    {
+      "key": "smoking_current",
+      "role": "predictor",
+      "cohort_id": 18206,
+      "published_id": 18206,
+      "cohort_name": "Smoking status current",
+      "upstream_file": "inst/cohorts/Smoking_status_current.json",
+      "source_url": "https://github.com/mi-erasmusmc/EmcWaltersDementiaModel/blob/3a131fc3b923a4538464d6a616a61e5b95923546/inst/cohorts/Smoking_status_current.json",
+      "predictor_group": "smoking_5y",
+      "window_start": -1825,
+      "window_end": 0,
+      "has_lookahead": false,
+      "lookahead_findings": [],
+      "lookahead_note": "",
+      "related_canonical_cohorts": []
+    }
+  ],
+  "predictor_groups": [
+    {
+      "name": "history_any",
+      "window_start": null,
+      "window_end": 0,
+      "cohort_keys": [
+        "alcohol_problems",
+        "diabetes",
+        "stroke",
+        "atrial_fibrillation"
+      ]
+    },
+    {
+      "name": "history_1y",
+      "window_start": -365,
+      "window_end": 0,
+      "cohort_keys": [
+        "depression",
+        "aspirin",
+        "social_deprivation"
+      ]
+    },
+    {
+      "name": "smoking_5y",
+      "window_start": -1825,
+      "window_end": 0,
+      "cohort_keys": [
+        "smoking_past",
+        "smoking_current"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "walters_dementia_5y",
+      "target_key": "primary_care_60_79",
+      "outcome_key": "incident_dementia",
+      "risk_window_start": 1,
+      "risk_window_end": 1825,
+      "washout_days": 365,
+      "first_entry_only": false,
+      "remove_prior_outcome": false,
+      "incomplete_follow_up": "keep",
+      "start_date": null,
+      "end_date": null,
+      "notes": "5-year Cox validation of Walters' Dementia Risk Score (prior dementia excluded inside target #18210)."
+    }
+  ]
+}

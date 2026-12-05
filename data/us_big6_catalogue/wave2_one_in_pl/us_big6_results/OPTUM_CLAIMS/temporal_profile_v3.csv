@@ -1,0 +1,743 @@
+task_id,domain,concept_id,concept_name,pct_m365_m31,pct_m30_m1,pct_day0,pct_p1_p30,any_n
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,320128,Essential hypertension,75.4,43.9,35.5,50,4364
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,312327,Acute myocardial infarction,29.6,14.6,27.6,21.1,2506
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,432867,Hyperlipidemia,61.2,31.2,26.4,32.5,3816
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,77670,Chest pain,58.2,26.1,25.3,24.2,3990
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,319835,Congestive heart failure,36.7,21.6,24.5,29.8,2503
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,317576,Coronary arteriosclerosis,43.5,27.3,24,30.1,2859
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,201826,Type 2 diabetes mellitus,42,26.6,23.4,29.7,2287
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Condition,444406,Acute subendocardial infarction,23.5,8.4,19.8,14.9,1885
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21600972,Heparin group,14.7,6.2,4.4,4.8,1139
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21601195,Electrolyte solutions,15,5,3.8,3.4,1079
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21605126,Other ophthalmologicals,12,4.8,3.6,3.5,904
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21601179,Salt solutions,14.1,4.7,3.4,3.1,1009
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21600885,Sodium,9.2,2.9,2.4,1.8,689
+big6_cv_ami_discharge_to_recurrent_mi_stroke_3y,Drug_ATC4,21601517,"Sulfonamides, plain",30.2,16.8,2,15.8,1905
+big6_cv_cabg_discharge_to_readmit_30d,Condition,42537729,Aortocoronary bypass graft present,16.3,82.4,74.1,82.4,4888
+big6_cv_cabg_discharge_to_readmit_30d,Condition,764123,Atherosclerosis of coronary artery without angina pectoris,61,90.3,52.6,74.8,4627
+big6_cv_cabg_discharge_to_readmit_30d,Condition,320128,Essential hypertension,81.4,85.7,33.3,65.3,4746
+big6_cv_cabg_discharge_to_readmit_30d,Condition,432867,Hyperlipidemia,68.5,77.2,32.6,48.9,4637
+big6_cv_cabg_discharge_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,46.5,47.9,27.2,38.9,2690
+big6_cv_cabg_discharge_to_readmit_30d,Condition,254061,Pleural effusion,16.6,64.2,25.7,34.1,3814
+big6_cv_cabg_discharge_to_readmit_30d,Condition,312437,Dyspnea,44.4,43.6,20.2,26,3676
+big6_cv_cabg_discharge_to_readmit_30d,Condition,319835,Congestive heart failure,19,27.9,17.1,23.8,2069
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,19.9,8.7,3.5,3.4,1486
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21601517,"Sulfonamides, plain",17.5,45.7,3.5,27.3,3168
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,19.1,7.9,3.1,3,1389
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21600972,Heparin group,26.6,14.6,2.9,4.6,2064
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,63,53.1,2.6,47.3,4287
+big6_cv_cabg_discharge_to_readmit_30d,Drug_ATC4,21601682,"Beta blocking agents, selective",38.3,57.3,2.2,44.8,3797
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,320128,Essential hypertension,73.2,38.1,53.5,63.1,4525
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,372924,Cerebral artery occlusion,5.2,1.5,47.9,29.6,2570
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,4110192,Cerebral infarction due to thrombosis of cerebral arteries,5.2,1.6,47.4,30.9,2585
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,443454,Cerebral infarction,6.5,2.2,43.3,28.7,2486
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,432867,Hyperlipidemia,55.4,20.8,31,37.5,3644
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,201826,Type 2 diabetes mellitus,37.4,20.5,23.8,29,2091
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,373503,Transient cerebral ischemia,12.4,8.2,20.8,24.5,1998
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Condition,313217,Atrial fibrillation,19.2,12.4,16.2,21.9,1553
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21601195,Electrolyte solutions,12.4,4.3,4.3,3.5,977
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21600972,Heparin group,10,4.4,4.2,5.9,944
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21601179,Salt solutions,11.7,4.1,4,3.1,916
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21600885,Sodium,7.3,2.4,3.1,2.1,609
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21605126,Other ophthalmologicals,7.9,3.4,2.8,3.3,653
+big6_cv_carotid_stenosis_to_ischemic_stroke_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,11.7,3.6,2.2,3,832
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,439928,Gangrenous disorder,26.4,51.9,62.6,50.1,3975
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,201826,Type 2 diabetes mellitus,73.5,67.9,52.6,65.7,3991
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,321052,Peripheral vascular disease,76.4,79.7,48.3,76.8,4900
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,320128,Essential hypertension,86.7,66.2,40.1,66.5,4786
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,315558,Atherosclerosis of arteries of the extremities,49.2,44.2,30.4,31.5,3247
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,135350,Acute osteomyelitis of ankle and/or foot,10.6,21,26.4,21.3,2122
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,4181965,Chronic ulcer of foot,32,39.5,23.8,26.5,2338
+big6_cv_clti_revasc_to_major_amputation_1y,Condition,37110250,Atherosclerosis of artery of lower limb,33.3,44.1,23.4,24.7,2614
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21604200,Opioid anesthetics,24.4,10.4,8.1,2.3,1723
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21602869,First-generation cephalosporins,37.4,10.5,7.8,6.3,2434
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21604635,Benzodiazepine derivatives,25.1,10.2,5.5,2.5,1682
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21604208,Other general anesthetics,6.5,2,5.1,0.7,580
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,16.8,5.6,4.4,3.7,1237
+big6_cv_clti_revasc_to_major_amputation_1y,Drug_ATC4,21604228,Amides,8,2.7,4.1,0.7,647
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,321596,Peripheral venous insufficiency,0,0,83.5,20,4223
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,320128,Essential hypertension,64.5,23.3,15,23.8,3444
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,201826,Type 2 diabetes mellitus,30.4,15.6,9.9,15.3,1623
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,4070679,Postthrombotic syndrome,0,0,9.8,2,517
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,433595,Edema,31.6,8.6,7.9,8.9,2003
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,138525,Pain in limb,35.8,7.7,7.2,7.6,2117
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,4127117,Varicose ulcer of lower extremity,0,0,6.2,3.2,352
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Condition,43531681,Acute deep vein thrombosis of lower limb,43.8,9.7,6.1,8.3,2289
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21601517,"Sulfonamides, plain",27.6,12.9,2,12.9,1590
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21602869,First-generation cephalosporins,22.3,4.2,1.9,3.5,1392
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21601607,Corticosteroids,11.1,2.2,1.7,2.7,719
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21600972,Heparin group,27.8,4.3,1.6,5.2,1559
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21604343,Anilides,31,7.9,1.5,8.6,1725
+big6_cv_dvt_to_post_thrombotic_syndrome_2y,Drug_ATC4,21602104,"Corticosteroids, moderately potent (group II)",11.7,2.3,1.5,2.4,738
+big6_cv_hf_discharge_to_mortality_1y,Condition,197320,Acute kidney injury,36.9,30,0.2,0,2588
+big6_cv_hf_discharge_to_mortality_1y,Condition,255573,Chronic obstructive pulmonary disease,37.9,19.5,0.2,0.3,2087
+big6_cv_hf_discharge_to_mortality_1y,Condition,319049,Acute respiratory failure,20.5,23.8,0.1,0.1,1740
+big6_cv_hf_discharge_to_mortality_1y,Condition,321042,Cardiac arrest,2.8,11.5,0.1,0,649
+big6_cv_hf_discharge_to_mortality_1y,Condition,201826,Type 2 diabetes mellitus,38.4,20.6,0.1,0.1,2014
+big6_cv_hf_discharge_to_mortality_1y,Condition,193782,End-stage renal disease,4.3,3.6,0.1,0,274
+big6_cv_hf_discharge_to_mortality_1y,Condition,319835,Congestive heart failure,64.6,42.5,0.1,0.1,4086
+big6_cv_hf_discharge_to_mortality_1y,Condition,313217,Atrial fibrillation,40.2,26.6,0.1,0.1,2396
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21601682,"Beta blocking agents, selective",35.8,6.5,0.1,0,1843
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21601517,"Sulfonamides, plain",45.6,10.7,0,0,2425
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21600095,Proton pump inhibitors,30.2,5.4,0,0,1575
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21601784,"ACE inhibitors, plain",28.8,3.8,0,0,1465
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21604709,Selective serotonin reuptake inhibitors,19.3,3.6,0,0,1003
+big6_cv_hf_discharge_to_mortality_1y,Drug_ATC4,21604565,Benzodiazepine derivatives,16.5,5.4,0,0,987
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,319835,Congestive heart failure,59.1,27.3,64.7,60.5,4358
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,320128,Essential hypertension,73.5,32.1,36.8,50.9,4282
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,312437,Dyspnea,47.5,17,25.4,28.7,3421
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,201826,Type 2 diabetes mellitus,36.6,19.6,25,28.1,2040
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,432867,Hyperlipidemia,50.3,14.9,24.7,24.9,3081
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,313217,Atrial fibrillation,27.9,15.1,24.1,29.5,2057
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,77670,Chest pain,34.6,9.1,19.7,19.1,2664
+big6_cv_hf_outpatient_to_hf_hosp_1y,Condition,197320,Acute kidney injury,11.4,3.3,15.6,18,1394
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21601195,Electrolyte solutions,16.6,5,5.1,4.3,1189
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21601179,Salt solutions,15.5,4.7,4.7,3.9,1112
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21601517,"Sulfonamides, plain",48.9,28.6,4.2,30.4,3070
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21600972,Heparin group,14.6,4.8,4,5.3,1130
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21600885,Sodium,9.1,2.5,3,2.1,679
+big6_cv_hf_outpatient_to_hf_hosp_1y,Drug_ATC4,21604200,Opioid anesthetics,16.1,4.1,2.9,2.3,1118
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,319835,Congestive heart failure,63.2,33.9,37.3,40.8,3894
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,313217,Atrial fibrillation,39.9,31.9,37.2,39.5,2943
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,320128,Essential hypertension,76.7,38.7,33.1,41.1,4325
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,437579,Paroxysmal ventricular tachycardia,3.3,2.3,30.8,17.6,1627
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,321042,Cardiac arrest,0.1,0.4,30,13.9,1594
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,201826,Type 2 diabetes mellitus,41.6,24.9,22.1,24,2290
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,432867,Hyperlipidemia,55.2,19.9,20.5,20.1,3240
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Condition,197320,Acute kidney injury,20.6,12.8,19.9,20,1977
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21601195,Electrolyte solutions,17.9,5.1,5.8,2.7,1237
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21601179,Salt solutions,16.7,4.7,5,2.5,1139
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21600280,Adrenergic and dopaminergic agents,5,1.6,4.3,1.1,527
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21600972,Heparin group,16.2,5.6,3.7,3.9,1151
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21604200,Opioid anesthetics,15.5,3.7,3.5,1.5,1081
+big6_cv_hf_to_vt_vf_cardiac_arrest_3y,Drug_ATC4,21603672,Sympathomimetics in glaucoma therapy,2.6,0.6,3.3,0.6,315
+big6_cv_pe_acute_to_mortality_30d,Condition,321042,Cardiac arrest,1.1,23.1,0.8,0,1207
+big6_cv_pe_acute_to_mortality_30d,Condition,319049,Acute respiratory failure,9.5,38.7,0.8,0.1,2104
+big6_cv_pe_acute_to_mortality_30d,Condition,46271075,Acute hypoxemic respiratory failure,7.1,27.8,0.7,0.1,1487
+big6_cv_pe_acute_to_mortality_30d,Condition,197320,Acute kidney injury,17.8,40.5,0.6,0.1,2371
+big6_cv_pe_acute_to_mortality_30d,Condition,43530605,Pulmonary embolism with pulmonary infarction,1.1,50.8,0.6,0.1,2556
+big6_cv_pe_acute_to_mortality_30d,Condition,254061,Pleural effusion,23.6,42.3,0.6,0,2494
+big6_cv_pe_acute_to_mortality_30d,Condition,440417,Pulmonary embolism,1.1,45.4,0.5,0.1,2278
+big6_cv_pe_acute_to_mortality_30d,Condition,255573,Chronic obstructive pulmonary disease,29.2,26.1,0.5,0.3,1806
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21601195,Electrolyte solutions,21.4,10.8,0.1,0,1353
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21601179,Salt solutions,20.3,9.9,0.1,0,1270
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21600885,Sodium,12.7,5.8,0.1,0,828
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21601855,HMG CoA reductase inhibitors,35.4,5.7,0,0.1,1801
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21604255,Natural opium alkaloids,16.3,9.8,0,0,1092
+big6_cv_pe_acute_to_mortality_30d,Drug_ATC4,21600876,Potassium,18.4,4.7,0,0,1021
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,4206148,Syncope and collapse,17.4,100,51.4,49.3,5000
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,320128,Essential hypertension,76,64.1,45.7,56.9,4494
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,432867,Hyperlipidemia,57.6,37.6,34.6,33,3684
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,201826,Type 2 diabetes mellitus,39.9,31.8,26.5,28.3,2217
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,313217,Atrial fibrillation,30.9,30.8,24.4,30.9,2418
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,764123,Atherosclerosis of coronary artery without angina pectoris,25.5,22.2,22.9,23.3,1775
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,4261842,Sick sinus syndrome,10.2,5.9,22.6,17.2,1320
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Condition,319835,Congestive heart failure,29.2,23.3,22,25.8,2180
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21601195,Electrolyte solutions,12.4,16.5,5.2,4.7,1406
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21601179,Salt solutions,11.4,14.7,4.6,3.9,1256
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21600972,Heparin group,10.1,10.1,4.3,5.4,1079
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21600885,Sodium,7.3,10.1,3.3,2.5,895
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21604200,Opioid anesthetics,10.5,3,2.9,2.1,830
+big6_cv_syncope_ed_to_arrhythmia_pacemaker_30d,Drug_ATC4,21605126,Other ophthalmologicals,8.3,5.5,2.7,3,735
+big6_idrs_acei_angioedema_1y,Condition,432791,Angioedema,2.7,2.7,68.2,37.3,3480
+big6_idrs_acei_angioedema_1y,Condition,320128,Essential hypertension,74.3,40.6,61.1,54.5,4629
+big6_idrs_acei_angioedema_1y,Condition,139900,Urticaria,3.5,2.3,22.6,8.7,1335
+big6_idrs_acei_angioedema_1y,Condition,201826,Type 2 diabetes mellitus,30.5,16.6,19.1,19.9,1711
+big6_idrs_acei_angioedema_1y,Condition,432867,Hyperlipidemia,42.7,14.8,15.3,18.2,2622
+big6_idrs_acei_angioedema_1y,Condition,139902,Allergic urticaria,1.2,0.7,12,3.3,716
+big6_idrs_acei_angioedema_1y,Condition,4182161,Finding of head region,1.9,1.2,10.5,2.6,683
+big6_idrs_acei_angioedema_1y,Condition,312437,Dyspnea,21.5,6.7,9.4,9.2,1684
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21602728,Glucocorticoids,39,15.1,42.8,38,3941
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21604456,Ethers chemically close to antihistamines,4.8,2.6,24.4,4.9,1528
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21600652,Corticosteroids acting locally,22.4,7.6,18.4,27,2790
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21600081,H2-receptor antagonists,7,3,8.3,9.5,1145
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21600280,Adrenergic and dopaminergic agents,5,1.6,7.7,7,925
+big6_idrs_acei_angioedema_1y,Drug_ATC4,21601195,Electrolyte solutions,10.9,3.4,6.4,3.4,944
+big6_idrs_copd_severe_exac_1y,Condition,255573,Chronic obstructive pulmonary disease,70.4,29.8,73.6,50.8,4654
+big6_idrs_copd_severe_exac_1y,Condition,320128,Essential hypertension,59.6,28.8,40.6,40.6,3719
+big6_idrs_copd_severe_exac_1y,Condition,312437,Dyspnea,41.7,17.4,21.1,22.6,3071
+big6_idrs_copd_severe_exac_1y,Condition,432867,Hyperlipidemia,44.2,14.3,20,19.4,2722
+big6_idrs_copd_severe_exac_1y,Condition,201826,Type 2 diabetes mellitus,28.1,15.3,18.3,20.5,1594
+big6_idrs_copd_severe_exac_1y,Condition,319835,Congestive heart failure,18.1,10.7,17,19.5,1533
+big6_idrs_copd_severe_exac_1y,Condition,77670,Chest pain,30.5,11.5,16.6,16.7,2485
+big6_idrs_copd_severe_exac_1y,Condition,255848,Pneumonia,14.5,7,13.1,16.8,1537
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21601195,Electrolyte solutions,14,5.2,4.9,5.3,1078
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21602728,Glucocorticoids,43.1,15.9,4.5,18.1,2700
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21601179,Salt solutions,13.4,5,4.5,4.8,1023
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,13.3,6,3.4,6.2,1047
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21604255,Natural opium alkaloids,12.4,5.5,3.3,7.1,997
+big6_idrs_copd_severe_exac_1y,Drug_ATC4,21600885,Sodium,7.5,2.5,2.9,2.3,605
+big6_idrs_delivery_smm_42d,Condition,4014295,Single live birth from singleton pregnancy,0.7,10.5,70.6,29,4094
+big6_idrs_delivery_smm_42d,Condition,433260,Mother delivered,0.6,9.7,62.4,28.6,3491
+big6_idrs_delivery_smm_42d,Condition,4041280,Postpartum finding,3,9.4,55.5,30.5,3186
+big6_idrs_delivery_smm_42d,Condition,444094,Finding related to pregnancy,72.5,47.1,51.3,27.4,4072
+big6_idrs_delivery_smm_42d,Condition,196488,Atonic postpartum hemorrhage,0,0.2,51.1,14.5,2610
+big6_idrs_delivery_smm_42d,Condition,441641,Delivery normal,0.4,5.1,28.9,17.2,2350
+big6_idrs_delivery_smm_42d,Condition,198492,Second degree perineal laceration,0.2,2.8,20.4,7.9,1166
+big6_idrs_delivery_smm_42d,Condition,435875,"Complication of pregnancy, childbirth and/or puerperium",2.9,3.8,20.3,7.5,1332
+big6_idrs_delivery_smm_42d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,12.2,2,2.3,1.5,791
+big6_idrs_delivery_smm_42d,Drug_ATC4,21604200,Opioid anesthetics,2.3,0.6,2.1,0.6,269
+big6_idrs_delivery_smm_42d,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,2.7,1.3,1.8,0.6,295
+big6_idrs_delivery_smm_42d,Drug_ATC4,21601195,Electrolyte solutions,3.5,1.1,1.7,1.3,330
+big6_idrs_delivery_smm_42d,Drug_ATC4,21602431,Ergot alkaloids,0.6,0.4,1.7,2.8,256
+big6_idrs_delivery_smm_42d,Drug_ATC4,21602705,Oxytocin and analogues,0.2,0.4,1.6,0.3,125
+big6_idrs_nsaid_aki_hosp_90d,Condition,197320,Acute kidney injury,12.1,2.7,98.3,75,4968
+big6_idrs_nsaid_aki_hosp_90d,Condition,320128,Essential hypertension,62.2,37.8,37.5,52.4,3957
+big6_idrs_nsaid_aki_hosp_90d,Condition,201826,Type 2 diabetes mellitus,35.7,22.8,25.3,30.5,2081
+big6_idrs_nsaid_aki_hosp_90d,Condition,432867,Hyperlipidemia,42,17,22,23.9,2763
+big6_idrs_nsaid_aki_hosp_90d,Condition,435796,Dehydration,7.1,4.7,20.9,14.2,1553
+big6_idrs_nsaid_aki_hosp_90d,Condition,319835,Congestive heart failure,16.8,10.4,17.1,21.5,1557
+big6_idrs_nsaid_aki_hosp_90d,Condition,132797,Sepsis,4.9,3,16.6,18.5,1293
+big6_idrs_nsaid_aki_hosp_90d,Condition,81902,Urinary tract infectious disease,18.2,9.6,16.5,18.8,1794
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21601195,Electrolyte solutions,14.1,10.9,6.9,7.2,1434
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21601179,Salt solutions,13.4,10.4,6.3,6.6,1350
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,17.2,17.8,5.3,8.6,1754
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21600885,Sodium,8.3,6.9,4.9,4.2,946
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21604255,Natural opium alkaloids,14,14.2,4.7,8.5,1480
+big6_idrs_nsaid_aki_hosp_90d,Drug_ATC4,21600972,Heparin group,8.7,4.4,3.1,5.6,851
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,192671,Gastrointestinal hemorrhage,7,3.6,67.6,57.4,3836
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,320128,Essential hypertension,50.2,27.7,35,38,3278
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,439777,Anemia,22.3,13.9,24.1,37.1,2667
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,434894,Acute posthemorrhagic anemia,3.8,2.7,21.4,19.1,1499
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,200219,Abdominal pain,21.6,14.9,20.1,20.1,2425
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,201826,Type 2 diabetes mellitus,24.8,15.4,14.6,18.2,1468
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,432867,Hyperlipidemia,34.7,12.6,14.3,14.8,2175
+big6_idrs_nsaid_upper_gi_bleed_180d,Condition,443530,Hematochezia,3.7,4,13.5,16.2,1301
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21600095,Proton pump inhibitors,26.6,12.7,5.5,40.2,2873
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21601195,Electrolyte solutions,12.5,6.7,5.1,5.2,1087
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21601179,Salt solutions,11.9,6.3,4.7,4.9,1030
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,14.4,9.4,3.6,6.1,1215
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21600885,Sodium,6.8,3.9,3.5,2.5,651
+big6_idrs_nsaid_upper_gi_bleed_180d,Drug_ATC4,21604255,Natural opium alkaloids,13.5,8.1,2.6,6.2,1100
+big6_idrs_osa_incident_af_5y,Condition,313217,Atrial fibrillation,0,0,76.9,51.1,4183
+big6_idrs_osa_incident_af_5y,Condition,320128,Essential hypertension,70.1,32.6,39.3,49.1,4089
+big6_idrs_osa_incident_af_5y,Condition,432867,Hyperlipidemia,52.9,18.8,23.9,29,3355
+big6_idrs_osa_incident_af_5y,Condition,201826,Type 2 diabetes mellitus,39.9,21.1,21.9,28.4,2227
+big6_idrs_osa_incident_af_5y,Condition,312437,Dyspnea,36,15,17.5,23.2,2754
+big6_idrs_osa_incident_af_5y,Condition,442588,Obstructive sleep apnea syndrome,66.6,24.4,17.3,31,3690
+big6_idrs_osa_incident_af_5y,Condition,4154290,Paroxysmal atrial fibrillation,0,0,16.5,16.6,1158
+big6_idrs_osa_incident_af_5y,Condition,77670,Chest pain,27.1,11.8,16.5,17.5,2407
+big6_idrs_osa_incident_af_5y,Drug_ATC4,21601195,Electrolyte solutions,13,4.5,4.4,4.5,1044
+big6_idrs_osa_incident_af_5y,Drug_ATC4,21600972,Heparin group,11.4,4.6,4.1,5.5,1026
+big6_idrs_osa_incident_af_5y,Drug_ATC4,21601682,"Beta blocking agents, selective",29.1,13.9,3.9,23.6,2142
+big6_idrs_osa_incident_af_5y,Drug_ATC4,21601179,Salt solutions,12.4,4.2,3.8,4.1,972
+big6_idrs_osa_incident_af_5y,Drug_ATC4,43534760,Direct factor Xa inhibitors,3,2.1,3.1,12.1,786
+big6_idrs_osa_incident_af_5y,Drug_ATC4,21600885,Sodium,7.7,2.3,2.6,2.3,626
+big6_idrs_peds_asthma_severe_exac_1y,Condition,317009,Asthma,63,17.7,66.4,28.2,4317
+big6_idrs_peds_asthma_severe_exac_1y,Condition,257581,Acute asthma,12.6,4.5,18.3,6.7,1486
+big6_idrs_peds_asthma_severe_exac_1y,Condition,312950,IgE-mediated allergic asthma,21,5.9,13.3,9.5,1612
+big6_idrs_peds_asthma_severe_exac_1y,Condition,254761,Cough,27.7,7.7,10.1,6.3,1923
+big6_idrs_peds_asthma_severe_exac_1y,Condition,257007,Allergic rhinitis,31.7,8.6,9.9,10.7,2052
+big6_idrs_peds_asthma_severe_exac_1y,Condition,4305080,Abnormal breathing,9.1,2.8,7,3.7,918
+big6_idrs_peds_asthma_severe_exac_1y,Condition,255848,Pneumonia,8.6,3.1,6.7,5.6,813
+big6_idrs_peds_asthma_severe_exac_1y,Condition,37116845,Acute severe refractory exacerbation of asthma,3.5,1.2,6.4,4.3,530
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21602728,Glucocorticoids,34.7,10.1,14.5,15.9,2656
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21603255,Selective beta-2-adrenoreceptor agonists,62.7,16.7,14.3,17.6,3783
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21600652,Corticosteroids acting locally,32,8.7,12.2,15,2459
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21600033,Corticosteroids for local oral treatment,16.3,4.3,5.9,7.5,1269
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21602969,Macrolides,36.4,7.7,5.4,8.1,2338
+big6_idrs_peds_asthma_severe_exac_1y,Drug_ATC4,21603353,Leukotriene receptor antagonists,22,10.4,2.3,13.7,1566
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,317009,Asthma,0,0,48.1,13.7,2608
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,312950,IgE-mediated allergic asthma,0,0,14.6,5,858
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,257011,Acute upper respiratory infection,53.3,10.1,11.9,7.9,3067
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,254761,Cough,35.4,8.6,11.7,8.1,2349
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,257581,Acute asthma,0,0,9.7,3.1,547
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,314754,Wheezing,31.1,5.3,8.5,5.8,1944
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,257007,Allergic rhinitis,20.3,4.2,8.4,6,1464
+big6_idrs_peds_wheeze_eczema_asthma_5y,Condition,372328,Otitis media,31.8,4.8,5.6,5.6,1821
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21603255,Selective beta-2-adrenoreceptor agonists,36.1,5.9,34.7,11.1,3022
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21602728,Glucocorticoids,28.6,6.5,20.4,10,2500
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21600652,Corticosteroids acting locally,29.7,6.3,19.9,9.8,2514
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21600033,Corticosteroids for local oral treatment,26.4,5.8,19.2,9.3,2362
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21602969,Macrolides,38.2,7.2,11,7.6,2499
+big6_idrs_peds_wheeze_eczema_asthma_5y,Drug_ATC4,21603283,Glucocorticoids,10.7,2.4,10.9,8.5,1200
+big6_idrs_ppi_cdi_180d,Condition,193688,Clostridioides difficile infection,0,0,84.1,53.6,4204
+big6_idrs_ppi_cdi_180d,Condition,196523,Diarrhea,26.4,30.3,23.8,33.9,3281
+big6_idrs_ppi_cdi_180d,Condition,320128,Essential hypertension,64.8,40.7,23,36.4,3656
+big6_idrs_ppi_cdi_180d,Condition,197320,Acute kidney injury,21.7,12.9,16.8,19.2,1866
+big6_idrs_ppi_cdi_180d,Condition,200219,Abdominal pain,37.1,22.3,16.5,22.8,2992
+big6_idrs_ppi_cdi_180d,Condition,4307981,Clostridium difficile colitis,0,0,15.9,10,803
+big6_idrs_ppi_cdi_180d,Condition,81902,Urinary tract infectious disease,32.8,19.8,15.7,19,2384
+big6_idrs_ppi_cdi_180d,Condition,435796,Dehydration,19.2,11.6,15.7,14.1,1963
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21604856,Nitroimidazole derivatives,15.1,19.5,4.2,26.3,2541
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21601195,Electrolyte solutions,18.5,10.8,3,5.8,1344
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21600602,Antibiotics,9.4,8,2.6,18.5,1552
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,23.2,14.8,2.6,8.7,1673
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21601179,Salt solutions,17.4,9.8,2.6,5.1,1244
+big6_idrs_ppi_cdi_180d,Drug_ATC4,21600095,Proton pump inhibitors,67.9,56.9,1.9,26.4,4999
+big6_idrs_sga_vte_1y,Condition,43531681,Acute deep vein thrombosis of lower limb,0,0,26.7,18.2,1533
+big6_idrs_sga_vte_1y,Condition,320128,Essential hypertension,64.3,36.6,26,38,3586
+big6_idrs_sga_vte_1y,Condition,440417,Pulmonary embolism,0,0,17,13.4,885
+big6_idrs_sga_vte_1y,Condition,43530605,Pulmonary embolism with pulmonary infarction,0,0,16.8,12.5,894
+big6_idrs_sga_vte_1y,Condition,312437,Dyspnea,30.4,14.5,15.2,19.7,2502
+big6_idrs_sga_vte_1y,Condition,77670,Chest pain,33.4,12.4,13.3,13.7,2471
+big6_idrs_sga_vte_1y,Condition,201826,Type 2 diabetes mellitus,29,17.6,12.6,18.6,1630
+big6_idrs_sga_vte_1y,Condition,432867,Hyperlipidemia,42.7,15.9,12.5,17.2,2470
+big6_idrs_sga_vte_1y,Drug_ATC4,21600972,Heparin group,16.6,9.4,7.8,15.3,1650
+big6_idrs_sga_vte_1y,Drug_ATC4,21601195,Electrolyte solutions,24.5,12.3,4.1,8.9,1567
+big6_idrs_sga_vte_1y,Drug_ATC4,21601179,Salt solutions,22.7,10.9,3.7,7.9,1460
+big6_idrs_sga_vte_1y,Drug_ATC4,43534760,Direct factor Xa inhibitors,4,2.8,3.3,16.4,1013
+big6_idrs_sga_vte_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,29.8,16.8,3,12.1,1764
+big6_idrs_sga_vte_1y,Drug_ATC4,21605126,Other ophthalmologicals,13.3,6.8,3,5.5,923
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,201826,Type 2 diabetes mellitus,93.8,64,79,83.4,2606
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,443734,Ketoacidosis due to type 2 diabetes mellitus,29,9.4,63,44.7,1949
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,320128,Essential hypertension,77.9,41.7,42.7,58.3,2253
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,197320,Acute kidney injury,38.8,16.1,39.5,38,1683
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,201254,Type 1 diabetes mellitus,85.5,30.4,39,40,2649
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,201820,Diabetes mellitus,45.5,16.7,31.2,36.4,1652
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,432867,Hyperlipidemia,62,25.5,31,33.9,1927
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Condition,4009303,Diabetic ketoacidosis without coma,23.7,7.1,29.8,26.7,1249
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21601195,Electrolyte solutions,26.1,7.9,6.6,6,917
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21601179,Salt solutions,23.3,7.1,5.6,4.6,813
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,30.8,11.7,5,10.3,1070
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21600885,Sodium,17.7,5.2,4.3,3.2,628
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21600972,Heparin group,18.6,5.9,2.8,7.1,661
+big6_mrgi_03_t1dm_to_dka_hospitalization_180d,Drug_ATC4,21604255,Natural opium alkaloids,22.2,7.8,2.3,7.2,725
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,376966,Exudative age-related macular degeneration,5.1,9.4,19.6,10.5,1077
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,380097,Macular edema due to diabetes mellitus,0,0,16.5,5.7,849
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,372903,Retinal edema,5.9,9,14.5,6.7,1050
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,376683,Nonproliferative retinopathy due to diabetes mellitus,12.9,12,14.2,6.4,1287
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,201826,Type 2 diabetes mellitus,74.7,26.1,11.8,22,3935
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,201820,Diabetes mellitus,29.1,14.2,11.6,11.8,1825
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,380096,Proliferative retinopathy due to diabetes mellitus,4.8,7.5,11.1,6.3,769
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Condition,443767,Disorder of eye due to diabetes mellitus,8.4,7.1,11,5.8,975
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,21605120,Antineovascularisation agents,0.8,0.3,21.2,9.9,1238
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,955245,VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors,0.2,0.1,17.3,7.4,969
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,21602728,Glucocorticoids,24,4.7,9.1,6.2,1662
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,21603617,"Corticosteroids, plain",14,6.3,7.8,8,1341
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,43534855,Fluoroquinolones,9.5,5.8,4.9,5.5,1062
+big6_mrgi_04_t2dm_to_vision_threatening_dr_procedure_3y,Drug_ATC4,21603553,Antibiotics,6.2,2.4,4.4,2.5,672
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,201826,Type 2 diabetes mellitus,0,0,98.4,25.2,4928
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,320128,Essential hypertension,52.3,18.5,32.6,19.7,3123
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,432867,Hyperlipidemia,44.2,13.5,25.7,13.3,2808
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,438720,Mixed hyperlipidemia,19.2,5.3,10,4.4,1241
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,312648,Benign essential hypertension,20.9,5.6,9.6,5.1,1199
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,437827,Pure hypercholesterolemia,19.4,4.6,8.7,4.1,1254
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,433736,Obesity,14.9,2.8,6.1,4.5,1018
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Condition,436070,Vitamin D deficiency,14.1,3.5,5.8,2.7,928
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21600745,Biguanides,18.9,11.7,8,15.2,1590
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21601855,HMG CoA reductase inhibitors,42.7,20.2,4.4,23.3,2413
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21602728,Glucocorticoids,30.3,6.5,2.5,5.6,1739
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,8.4,1.8,2.3,2.4,624
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21604200,Opioid anesthetics,7.2,0.9,2.1,1.5,543
+big6_mrgi_05_prediabetes_to_incident_t2dm_3y,Drug_ATC4,21604635,Benzodiazepine derivatives,8.1,1.3,2,1.8,576
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,201826,Type 2 diabetes mellitus,0,0,90.8,17.5,2472
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,320128,Essential hypertension,15,5.8,16.2,6.5,674
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,37016349,Hyperglycemia due to type 2 diabetes mellitus,0,0,11.6,3.9,335
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,140673,Hypothyroidism,15,4.5,11.6,4.9,564
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,43531010,Pre-existing type 2 diabetes mellitus in pregnancy,0,0,10.4,3.8,293
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,433736,Obesity,22,5,9.5,5.6,824
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,436070,Vitamin D deficiency,12.2,3.5,9.5,4.2,594
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Condition,432867,Hyperlipidemia,5.9,1.6,9,2.8,392
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,19.3,3.8,10.6,5.1,823
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21600745,Biguanides,20.6,8.7,9,12,916
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21602728,Glucocorticoids,23,4,7.3,5.1,880
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21604208,Other general anesthetics,4.4,0.8,6.8,1.3,333
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21604200,Opioid anesthetics,6.1,0.8,6.6,1.6,370
+big6_mrgi_06_gdm_to_postpartum_t2dm_3y,Drug_ATC4,21603940,Acetic acid derivatives and related substances,10.4,2.2,6.4,2.3,489
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,434005,Morbid obesity,90.5,96.3,33.9,42.7,731
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,320128,Essential hypertension,60.2,64.3,28.3,37.9,556
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,312437,Dyspnea,33.1,17.9,21.1,19.6,444
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,440417,Pulmonary embolism,1.7,0,19.5,12.5,154
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,43531681,Acute deep vein thrombosis of lower limb,0.9,0,18.7,14.5,172
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,201826,Type 2 diabetes mellitus,35.7,35,18.6,24.1,325
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,43530605,Pulmonary embolism with pulmonary infarction,1.1,0,18.6,14.5,159
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Condition,4256640,Body mass index 40+ - severely obese,47.4,68.1,15,17.8,536
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21600972,Heparin group,5.9,22.1,7.9,12.9,296
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21601195,Electrolyte solutions,11.3,9,4.6,5.7,192
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21604255,Natural opium alkaloids,14.9,25,4.2,11.2,296
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,17.7,34.5,4.1,12.9,368
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21601179,Salt solutions,11.2,7.6,3.6,4.3,168
+big6_mrgi_07_bariatric_surgery_to_vte_30d,Drug_ATC4,21605126,Other ophthalmologicals,3,6.6,3,2.5,98
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,192671,Gastrointestinal hemorrhage,15.6,5.3,73,62,4187
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,439777,Anemia,63.6,33.7,34.8,55.6,4211
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,197320,Acute kidney injury,55.7,26.6,29.9,36.6,3594
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,201826,Type 2 diabetes mellitus,58.5,37.8,29.7,41.9,3150
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,319835,Congestive heart failure,50.8,31.3,27.2,36.7,3095
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,320128,Essential hypertension,83.7,42.4,26.2,51,4550
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,434894,Acute posthemorrhagic anemia,14.8,6.5,25.1,24.9,2173
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Condition,193782,End-stage renal disease,35.7,24.1,20.7,26.5,2097
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21601195,Electrolyte solutions,21.9,6.6,3.7,5.6,1395
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21601179,Salt solutions,20.8,6.1,3.4,5.2,1318
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21600095,Proton pump inhibitors,37.6,15.3,3.3,29.6,2729
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21600885,Sodium,11.4,2.7,2.2,2.6,758
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,19.7,6.2,2.1,5.7,1265
+big6_mrgi_13_hemodialysis_to_major_bleeding_3y,Drug_ATC4,21601132,Other antianemic preparations,26,17.5,1.8,16.3,1550
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,4064161,Cirrhosis of liver,0,0,75.2,34.9,4010
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,46271811,Child-Pugh score class A,3,1.1,66.8,32.7,3705
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,320128,Essential hypertension,72.6,32.5,26.3,38.5,3926
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,4059290,Steatotic liver disease,55.2,15.5,20.9,16.8,3305
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,201826,Type 2 diabetes mellitus,42.9,24.3,20.5,26.1,2288
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,196463,Alcoholic cirrhosis,0,0,19.4,16,1190
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,432867,Hyperlipidemia,48.1,16.2,15.5,18.9,2816
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Condition,200528,Ascites,7.9,7.4,14.9,18.2,1313
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21601195,Electrolyte solutions,21.1,6.8,5.4,5.5,1473
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,27.3,8.2,4.9,7.8,1770
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21601179,Salt solutions,19.4,6,4.8,5,1349
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21604200,Opioid anesthetics,17,3.3,3.6,4.2,1218
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21604255,Natural opium alkaloids,17.1,6.1,3.4,7.7,1195
+big6_mrgi_15_masld_nafld_to_cirrhosis_decompensation_5y,Drug_ATC4,21604635,Benzodiazepine derivatives,16.6,3.2,3.2,4.2,1169
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,81893,Ulcerative colitis,43,15.1,38.8,27,2693
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,201606,Crohn's disease,39.2,18.8,38.4,30.6,2576
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,200219,Abdominal pain,51.1,16.4,21.2,24.3,3263
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,320128,Essential hypertension,34.4,15,20.2,20.2,2034
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,196523,Diarrhea,47.7,14.8,12.5,17.5,2873
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,4043371,Inflammatory disorder of digestive tract,48.3,11.7,11.3,15.9,2792
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,439777,Anemia,26.9,9.5,10.1,15.9,1904
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Condition,432867,Hyperlipidemia,24.4,7,9.2,9.5,1436
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21601195,Electrolyte solutions,18.3,6.2,4.8,6.6,1288
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,19.8,6.7,4.7,7.2,1376
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21601179,Salt solutions,17.7,5.8,4.3,6.4,1239
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21602728,Glucocorticoids,49.8,20,4,25.4,3099
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21604255,Natural opium alkaloids,14.2,4.8,3.5,6.8,1072
+big6_mrgi_19_ibd_to_ibd_hospitalization_flare_1y,Drug_ATC4,21600885,Sodium,10.6,3,2.4,2.3,740
+big6_np_adhd_youth_to_sud_3y,Condition,433753,Harmful pattern of use of alcohol,0,0,41.5,12.6,2167
+big6_np_adhd_youth_to_sud_3y,Condition,434327,Harmful pattern of use of Cannabis,0,0,30.8,14,1636
+big6_np_adhd_youth_to_sud_3y,Condition,438409,Attention deficit hyperactivity disorder,40.8,10.9,12.7,14.2,2458
+big6_np_adhd_youth_to_sud_3y,Condition,440387,Cannabis dependence,0,0,11.7,8.8,691
+big6_np_adhd_youth_to_sud_3y,Condition,440383,Depressive disorder,18.2,6.4,10.9,9.9,1464
+big6_np_adhd_youth_to_sud_3y,Condition,435243,Alcohol dependence,0,0,9.9,7.2,599
+big6_np_adhd_youth_to_sud_3y,Condition,437264,Tobacco dependence syndrome,6.2,1.8,8,3.8,766
+big6_np_adhd_youth_to_sud_3y,Condition,438120,Opioid dependence,0,0,7.2,4.6,408
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,8.4,1.5,4.7,2.3,716
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21601195,Electrolyte solutions,3.9,0.9,4,0.9,444
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21601179,Salt solutions,3.7,0.8,3.8,0.9,417
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21600885,Sodium,3,0.6,3.2,0.7,346
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21604753,Centrally acting sympathomimetics,59.2,26.4,2.3,25.5,3126
+big6_np_adhd_youth_to_sud_3y,Drug_ATC4,21604565,Benzodiazepine derivatives,12.3,5.2,2.2,5,815
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,320128,Essential hypertension,60.1,26.5,34.1,39.7,3506
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,375415,Injury of head,6.2,3.3,23.1,5.4,1541
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,201826,Type 2 diabetes mellitus,27.9,14.7,15.1,18.6,1530
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,4170554,Pain of hip region,10.7,4.3,13,9.3,1343
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,432867,Hyperlipidemia,41.9,13.3,12.9,17.9,2443
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,77670,Chest pain,26.7,6.5,10.7,8.2,2001
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,378253,Headache,11.8,3.1,9.2,4,1147
+big6_np_bzd_new_user_to_injurious_fall_180d,Condition,4206148,Syncope and collapse,8.9,3,9,9,1015
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21604255,Natural opium alkaloids,14,6.4,6.4,7.7,1233
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21604343,Anilides,29.5,11.5,6.4,18,2161
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21603396,Opium alkaloids and derivatives,27,10,5.3,15.5,1964
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,19.5,7.6,4.5,5.4,1393
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21601195,Electrolyte solutions,16.5,6,4.3,4.5,1190
+big6_np_bzd_new_user_to_injurious_fall_180d,Drug_ATC4,21601179,Salt solutions,15.7,5.7,4,4.1,1122
+big6_np_first_seizure_to_epilepsy_2y,Condition,380378,Epilepsy,0,0,54.2,20.3,2879
+big6_np_first_seizure_to_epilepsy_2y,Condition,377091,Seizure,88,33.2,24.5,36.5,4727
+big6_np_first_seizure_to_epilepsy_2y,Condition,320128,Essential hypertension,49.2,21.5,20.4,24.6,2722
+big6_np_first_seizure_to_epilepsy_2y,Condition,374915,Focal epilepsy,0,0,18.8,8.6,1076
+big6_np_first_seizure_to_epilepsy_2y,Condition,4055361,Generalized epilepsy,0,0,17.3,7,979
+big6_np_first_seizure_to_epilepsy_2y,Condition,201826,Type 2 diabetes mellitus,20.9,10.9,9,12.1,1134
+big6_np_first_seizure_to_epilepsy_2y,Condition,432867,Hyperlipidemia,34.1,10.6,9,10.9,1957
+big6_np_first_seizure_to_epilepsy_2y,Condition,436222,Altered mental status,21.8,6,6.6,6.9,1413
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21604428,Other antiepileptics,31,21.1,6.8,28,2270
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21601195,Electrolyte solutions,16.5,4.1,3.3,2.9,1061
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21601179,Salt solutions,15.6,3.9,3,2.6,1000
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,17.6,4,2.5,3.9,1062
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21604565,Benzodiazepine derivatives,23.5,8.7,2.4,8.5,1406
+big6_np_first_seizure_to_epilepsy_2y,Drug_ATC4,21600885,Sodium,10.1,2,2.1,1.3,669
+big6_np_mci_to_dementia_3y,Condition,4182210,Dementia,0,0,52.1,24.3,2826
+big6_np_mci_to_dementia_3y,Condition,320128,Essential hypertension,74.3,29.9,32.6,38.6,4012
+big6_np_mci_to_dementia_3y,Condition,432867,Hyperlipidemia,53.4,16.3,19.7,22.5,3120
+big6_np_mci_to_dementia_3y,Condition,374888,Dementia associated with another disease,0,0,19.2,9.4,1152
+big6_np_mci_to_dementia_3y,Condition,201826,Type 2 diabetes mellitus,28.9,15,15.4,17.5,1552
+big6_np_mci_to_dementia_3y,Condition,378419,Alzheimer's disease,0,0,13.6,5.8,795
+big6_np_mci_to_dementia_3y,Condition,764123,Atherosclerosis of coronary artery without angina pectoris,26.5,9.6,11.4,14,1580
+big6_np_mci_to_dementia_3y,Condition,140673,Hypothyroidism,24,7.9,10,10.5,1358
+big6_np_mci_to_dementia_3y,Drug_ATC4,21604793,Anticholinesterases,24.6,10.8,6.8,13.8,1720
+big6_np_mci_to_dementia_3y,Drug_ATC4,21604798,Other anti-dementia drugs,8.2,4.3,2.8,5.6,632
+big6_np_mci_to_dementia_3y,Drug_ATC4,21601195,Electrolyte solutions,12.1,2.3,2.5,3.6,842
+big6_np_mci_to_dementia_3y,Drug_ATC4,21601179,Salt solutions,11.1,2.1,2.3,3.1,767
+big6_np_mci_to_dementia_3y,Drug_ATC4,21600972,Heparin group,7.6,1.9,1.9,3.7,621
+big6_np_mci_to_dementia_3y,Drug_ATC4,21604709,Selective serotonin reuptake inhibitors,24.5,11.5,1.8,10.6,1359
+big6_np_oud_moud_to_overdose_1y,Condition,438028,Poisoning by drug AND/OR medicinal substance,21.5,7.4,43.8,26.4,1089
+big6_np_oud_moud_to_overdose_1y,Condition,436222,Altered mental status,27.9,8.8,32.4,18.6,944
+big6_np_oud_moud_to_overdose_1y,Condition,320128,Essential hypertension,51.1,23.4,26.8,34.1,1013
+big6_np_oud_moud_to_overdose_1y,Condition,4209423,Nicotine dependence,40.6,16.5,24.7,22.1,850
+big6_np_oud_moud_to_overdose_1y,Condition,438120,Opioid dependence,72.5,32.5,21.9,40.2,1414
+big6_np_oud_moud_to_overdose_1y,Condition,436581,Accidental poisoning,11.1,3,21,12.2,600
+big6_np_oud_moud_to_overdose_1y,Condition,4335394,Accidental poisoning by opiate agonist,5,0.5,20.7,8,442
+big6_np_oud_moud_to_overdose_1y,Condition,4152376,Intentional self poisoning,7.9,1.9,17.1,10.6,418
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21601195,Electrolyte solutions,30.7,7.3,9,6.9,687
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21601179,Salt solutions,27.8,6.4,8.2,6.3,628
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21600885,Sodium,23.5,4.7,6.5,4.5,526
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,44.3,13.2,6.4,11.4,921
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21605229,Antidotes,7.1,1.4,5.9,1.6,249
+big6_np_oud_moud_to_overdose_1y,Drug_ATC4,21600593,Peripheral opioid receptor antagonists,7.2,1.9,5.8,1.8,253
+big6_np_pd_to_dementia_3y,Condition,381270,Parkinson's disease,83.9,37.4,41.6,42.5,4368
+big6_np_pd_to_dementia_3y,Condition,374888,Dementia associated with another disease,0,0,30.7,14.2,1729
+big6_np_pd_to_dementia_3y,Condition,320128,Essential hypertension,67.2,31.1,28.3,37.5,3841
+big6_np_pd_to_dementia_3y,Condition,4182210,Dementia,0,0,22.1,12.4,1308
+big6_np_pd_to_dementia_3y,Condition,378419,Alzheimer's disease,0,0,18.4,7.1,1020
+big6_np_pd_to_dementia_3y,Condition,432867,Hyperlipidemia,46.3,15,14,18.2,2721
+big6_np_pd_to_dementia_3y,Condition,201826,Type 2 diabetes mellitus,29.9,15.8,13.6,17.4,1640
+big6_np_pd_to_dementia_3y,Condition,380701,Lewy body disease,0,0,9.3,3.5,511
+big6_np_pd_to_dementia_3y,Drug_ATC4,21604793,Anticholinesterases,13.8,7.6,3.1,10.4,1037
+big6_np_pd_to_dementia_3y,Drug_ATC4,21604463,Dopa and dopa derivatives,46,23.2,2.5,21.1,2476
+big6_np_pd_to_dementia_3y,Drug_ATC4,21601195,Electrolyte solutions,10.6,2.6,2.3,3.1,775
+big6_np_pd_to_dementia_3y,Drug_ATC4,21601179,Salt solutions,10,2.2,2.2,2.8,716
+big6_np_pd_to_dementia_3y,Drug_ATC4,21600885,Sodium,6.6,1.6,1.6,1.9,498
+big6_np_pd_to_dementia_3y,Drug_ATC4,21600972,Heparin group,6.8,1.9,1.5,3,538
+big6_np_pd_to_hip_fracture_2y,Condition,320128,Essential hypertension,68.9,26.6,29.4,41.9,3906
+big6_np_pd_to_hip_fracture_2y,Condition,381270,Parkinson's disease,82.4,30.3,23.9,37.3,4424
+big6_np_pd_to_hip_fracture_2y,Condition,4170554,Pain of hip region,15.6,4.8,13.6,12.4,1687
+big6_np_pd_to_hip_fracture_2y,Condition,375415,Injury of head,13.4,3.3,13.3,5,1391
+big6_np_pd_to_hip_fracture_2y,Condition,434500,Closed fracture of neck of femur,3.3,0,13.2,14.4,971
+big6_np_pd_to_hip_fracture_2y,Condition,432867,Hyperlipidemia,47,12.4,12.7,19.8,2729
+big6_np_pd_to_hip_fracture_2y,Condition,201826,Type 2 diabetes mellitus,28.8,12.5,11.8,16.4,1553
+big6_np_pd_to_hip_fracture_2y,Condition,77670,Chest pain,25.8,5.4,9.9,8.1,1933
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21604255,Natural opium alkaloids,8,2.3,4.9,4.7,786
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21604343,Anilides,19.7,7.5,4.8,12.1,1504
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21603396,Opium alkaloids and derivatives,17,6.4,4,10.4,1313
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,10.5,2.3,3.1,3.1,800
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21601195,Electrolyte solutions,10.5,2,2.5,2.9,758
+big6_np_pd_to_hip_fracture_2y,Drug_ATC4,21601179,Salt solutions,9.9,1.9,2.3,2.6,708
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,4286201,Schizoaffective disorder,33.3,22.9,6.7,20,46
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,433450,Paranoid schizophrenia,44.8,21.9,5.7,25.7,55
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,435783,Schizophrenia,61,32.4,4.8,34.3,71
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,320128,Essential hypertension,29.5,15.2,3.8,15.2,36
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,4101149,Non-organic psychosis,30.5,10.5,2.9,5.7,34
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,440383,Depressive disorder,24.8,8.6,2.9,2.9,30
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,444434,Schizophreniform disorder,NA,NA,NA,NA,-10
+big6_np_schizophrenia_to_clozapine_trs_2y,Condition,4244078,"Schizoaffective disorder, bipolar type",11.4,11.4,1.9,5.7,16
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21604540,"Diazepines, oxazepines, thiazepines and oxepines",45.7,21,100,75.2,105
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21604709,Selective serotonin reuptake inhibitors,31.4,14.3,9.5,20,43
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21601682,"Beta blocking agents, selective",7.6,6.7,9.5,11.4,21
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21604565,Benzodiazepine derivatives,28.6,5.7,8.6,10.5,40
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21604421,Fatty acid derivatives,17.1,12.4,7.6,11.4,31
+big6_np_schizophrenia_to_clozapine_trs_2y,Drug_ATC4,21604459,Ethers of tropine or tropine derivatives,17.1,9.5,6.7,10.5,30
+big6_np_tbi_to_pte_2y,Condition,380378,Epilepsy,0,0,55.2,28.1,3045
+big6_np_tbi_to_pte_2y,Condition,320128,Essential hypertension,72.2,46,33.6,44.4,3988
+big6_np_tbi_to_pte_2y,Condition,377091,Seizure,32.3,31.2,25.6,39.1,3552
+big6_np_tbi_to_pte_2y,Condition,374915,Focal epilepsy,0,0,17.5,10.1,1034
+big6_np_tbi_to_pte_2y,Condition,201826,Type 2 diabetes mellitus,32.4,21.5,16.3,21.2,1829
+big6_np_tbi_to_pte_2y,Condition,432867,Hyperlipidemia,48.8,21.3,15.6,20.2,2815
+big6_np_tbi_to_pte_2y,Condition,4055361,Generalized epilepsy,0,0,14.6,8.3,843
+big6_np_tbi_to_pte_2y,Condition,436222,Altered mental status,33.4,18.8,14,16.7,2614
+big6_np_tbi_to_pte_2y,Drug_ATC4,21604428,Other antiepileptics,24.1,20.6,5.4,28.9,2326
+big6_np_tbi_to_pte_2y,Drug_ATC4,21601195,Electrolyte solutions,16.7,4.9,2.7,2.8,1110
+big6_np_tbi_to_pte_2y,Drug_ATC4,21601179,Salt solutions,15.5,4.4,2.5,2.6,1019
+big6_np_tbi_to_pte_2y,Drug_ATC4,21604565,Benzodiazepine derivatives,19.4,8,2,7.8,1262
+big6_np_tbi_to_pte_2y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,19.4,5.2,1.7,3.5,1193
+big6_np_tbi_to_pte_2y,Drug_ATC4,21600885,Sodium,10.1,2.9,1.5,1.6,694
+big6_onc_aml_to_mortality_1y,Condition,140352,"Acute myeloid leukemia, disease",78,61.2,0.7,0.3,4991
+big6_onc_aml_to_mortality_1y,Condition,432870,Thrombocytopenic disorder,58,32.6,0.3,0.1,3432
+big6_onc_aml_to_mortality_1y,Condition,319049,Acute respiratory failure,15.1,19.7,0.3,0.1,1393
+big6_onc_aml_to_mortality_1y,Condition,439777,Anemia,76.2,35.6,0.2,0,4170
+big6_onc_aml_to_mortality_1y,Condition,255848,Pneumonia,39.4,27.8,0.2,0,2586
+big6_onc_aml_to_mortality_1y,Condition,4305080,Abnormal breathing,25.9,13.2,0.2,0,1679
+big6_onc_aml_to_mortality_1y,Condition,320128,Essential hypertension,71.5,29.5,0.2,0.1,3721
+big6_onc_aml_to_mortality_1y,Condition,312437,Dyspnea,53.4,28.8,0.2,0.1,3275
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21601682,"Beta blocking agents, selective",29.5,4.1,0,0,1524
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21604255,Natural opium alkaloids,21.5,7.4,0,0,1286
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21604565,Benzodiazepine derivatives,19.9,4.8,0,0.1,1114
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21603553,Antibiotics,12.2,2.2,0,0,695
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21601195,Electrolyte solutions,36.6,9.4,0,0,1968
+big6_onc_aml_to_mortality_1y,Drug_ATC4,21600095,Proton pump inhibitors,35.9,5.8,0,0.1,1882
+big6_onc_breast_ai_to_fracture_3y,Condition,320128,Essential hypertension,48.7,15.2,16.7,23.9,2777
+big6_onc_breast_ai_to_fracture_3y,Condition,4162253,Primary malignant neoplasm of breast,86.5,35.1,16.4,35.9,4460
+big6_onc_breast_ai_to_fracture_3y,Condition,138525,Pain in limb,15.1,4.4,6.6,6,1231
+big6_onc_breast_ai_to_fracture_3y,Condition,201826,Type 2 diabetes mellitus,20.7,8.5,6.4,10.6,1109
+big6_onc_breast_ai_to_fracture_3y,Condition,74138,Pathological fracture of vertebra,1.2,0,6.3,2.8,393
+big6_onc_breast_ai_to_fracture_3y,Condition,432867,Hyperlipidemia,34,6.9,6.2,11.1,1977
+big6_onc_breast_ai_to_fracture_3y,Condition,77670,Chest pain,18.7,3.6,6.1,5.5,1381
+big6_onc_breast_ai_to_fracture_3y,Condition,437116,Closed fracture of distal end of radius,0.3,0,6,5.6,401
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,21604343,Anilides,35,10.2,8.6,17.8,2460
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,21603396,Opium alkaloids and derivatives,32,9.2,7.9,16.2,2271
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,21604255,Natural opium alkaloids,19.1,5.2,4.8,10,1399
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,1123896,Opioids in combination with non-opioid analgesics,18.9,4.6,3.8,9.5,1409
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,30.6,5.6,3.8,8.4,1870
+big6_onc_breast_ai_to_fracture_3y,Drug_ATC4,21601195,Electrolyte solutions,19.7,5.5,2.1,6.3,1181
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,4162253,Primary malignant neoplasm of breast,97.1,72,66.5,82,1279
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,319835,Congestive heart failure,10.9,7,44.8,49.3,840
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,312437,Dyspnea,36.9,18.4,34.1,42.2,903
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,320128,Essential hypertension,72.8,35.9,27.9,50.5,1009
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,432867,Hyperlipidemia,50.5,14.8,24.7,24.9,762
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,201826,Type 2 diabetes mellitus,33.9,20.5,23.5,26.8,483
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,444101,Hypertensive heart failure,5.2,2.5,22.9,16.4,384
+big6_onc_breast_trastuzumab_to_hf_1y,Condition,254061,Pleural effusion,14.3,10,21,29.8,531
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,21601195,Electrolyte solutions,61.2,42.8,11.4,24.3,925
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,21601179,Salt solutions,57.5,39.7,10.1,21.6,858
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,84.7,49.7,9,24.2,1185
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,21600972,Heparin group,52.7,25.6,8.1,19.4,795
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,955013,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors,85.6,75.6,7.5,37.6,1291
+big6_onc_breast_trastuzumab_to_hf_1y,Drug_ATC4,21605126,Other ophthalmologicals,53.2,26.1,6.5,16.2,794
+big6_onc_cancer_systemic_to_mortality_180d,Condition,4311499,Primary malignant neoplasm of respiratory tract,35.5,24.9,0.4,0.1,1854
+big6_onc_cancer_systemic_to_mortality_180d,Condition,319049,Acute respiratory failure,11.3,15.8,0.3,0.1,1136
+big6_onc_cancer_systemic_to_mortality_180d,Condition,321042,Cardiac arrest,0.9,7.4,0.3,0,416
+big6_onc_cancer_systemic_to_mortality_180d,Condition,255573,Chronic obstructive pulmonary disease,33.8,14.4,0.3,0.2,1800
+big6_onc_cancer_systemic_to_mortality_180d,Condition,197320,Acute kidney injury,23.8,18,0.3,0.1,1663
+big6_onc_cancer_systemic_to_mortality_180d,Condition,132797,Sepsis,16.9,16.3,0.2,0,1406
+big6_onc_cancer_systemic_to_mortality_180d,Condition,320128,Essential hypertension,73.1,27.8,0.2,0,3756
+big6_onc_cancer_systemic_to_mortality_180d,Condition,255848,Pneumonia,30.3,20,0.2,0,1997
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21601195,Electrolyte solutions,57.4,17.7,0.1,0,3114
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21600280,Adrenergic and dopaminergic agents,9.2,2.1,0.1,0,545
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21603672,Sympathomimetics in glaucoma therapy,4,1.4,0.1,0,265
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21601179,Salt solutions,54.2,16.4,0,0,2935
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21600095,Proton pump inhibitors,40.5,6.3,0,0,2107
+big6_onc_cancer_systemic_to_mortality_180d,Drug_ATC4,21600885,Sodium,29.8,7.7,0,0,1654
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,437663,Fever,24.1,10.6,66.8,57.5,2960
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,432574,Diffuse large B-cell lymphoma,87.5,82.9,62.2,77.8,3642
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,320073,Neutropenia,17,11.9,57.3,61.9,2829
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,36713112,Pancytopenia due to antineoplastic chemotherapy,12.6,10,42,30,2027
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,320128,Essential hypertension,72.4,42.4,37.9,47.2,2853
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,132797,Sepsis,13.6,7.3,33.3,34.1,1888
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,432881,Pancytopenia,16.2,9.7,27.9,33.4,1880
+big6_onc_dlbcl_rchop_to_fn_180d,Condition,432867,Hyperlipidemia,57,24.7,27.1,25.1,2316
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21601195,Electrolyte solutions,49.4,49.2,8.1,30.6,2599
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21601179,Salt solutions,45.8,45.9,7.3,28.2,2417
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21600885,Sodium,30.3,24.2,5.2,14.5,1689
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,73.7,80.7,3.5,47.7,3563
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21602914,Fourth-generation cephalosporins,1.9,1.1,3.5,2.9,287
+big6_onc_dlbcl_rchop_to_fn_180d,Drug_ATC4,21603850,Colony stimulating factors,50.5,71.2,2.9,44.4,3244
+big6_onc_hematochezia_to_crc_1y,Condition,74582,Primary malignant neoplasm of rectum,0,0,31.4,32.7,2026
+big6_onc_hematochezia_to_crc_1y,Condition,197500,Primary malignant neoplasm of colon,0,0,30.3,38.4,2680
+big6_onc_hematochezia_to_crc_1y,Condition,197925,Hemorrhage of rectum and anus,68.6,48.2,25.5,15.5,5000
+big6_onc_hematochezia_to_crc_1y,Condition,77234,Benign neoplasm of colon,13.3,15.5,25.5,14.3,2379
+big6_onc_hematochezia_to_crc_1y,Condition,320128,Essential hypertension,42.7,19.2,17.5,31.7,2824
+big6_onc_hematochezia_to_crc_1y,Condition,436635,Primary malignant neoplasm of sigmoid colon,0,0,15.4,18.2,1155
+big6_onc_hematochezia_to_crc_1y,Condition,438699,Primary malignant neoplasm of rectosigmoid junction,0,0,13.6,23.7,1516
+big6_onc_hematochezia_to_crc_1y,Condition,81611,Diverticular disease of colon,9.3,7,11.9,6.6,1364
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21604635,Benzodiazepine derivatives,9,4.3,6.9,8.2,1159
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21604200,Opioid anesthetics,7.3,3.4,6.5,8,1068
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21604208,Other general anesthetics,2.7,1.4,4.4,2.4,442
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21601195,Electrolyte solutions,9.6,6.1,3.5,8.5,1080
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,4.7,3.5,3.4,4.5,685
+big6_onc_hematochezia_to_crc_1y,Drug_ATC4,21601179,Salt solutions,9.3,5.9,3.3,8,1048
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,140673,Hypothyroidism,0,0,65.1,34.2,3473
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,320128,Essential hypertension,71.6,31.4,21.7,33.3,3741
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,4311499,Primary malignant neoplasm of respiratory tract,37.3,24.6,17.5,25.1,1945
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,37016342,Hypothyroidism caused by drug,0,0,16.8,10.1,977
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,432867,Hyperlipidemia,51.8,16,12.7,17.8,2836
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,201826,Type 2 diabetes mellitus,28.4,15.8,12.1,16.6,1553
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,3654548,Nicotine dependence in remission,48,17.2,12,17.8,2597
+big6_onc_ici_to_thyroid_dysfunction_1y,Condition,198985,Primary malignant neoplasm of kidney,15,12.6,10,12.7,764
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,955128,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,85.6,71.3,30.4,57.2,4877
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,21601195,Electrolyte solutions,59.2,32.1,15.5,28,3282
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,21601179,Salt solutions,54.7,30,14.8,26.4,3029
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,21602753,Thyroid hormones,18.9,26.3,13.7,36,2638
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,21602728,Glucocorticoids,76,28.1,8,27.3,4083
+big6_onc_ici_to_thyroid_dysfunction_1y,Drug_ATC4,21600972,Heparin group,37.2,16.9,7.6,14.8,2082
+big6_onc_itp_to_severe_bleeding_1y,Condition,192671,Gastrointestinal hemorrhage,25.9,7.8,71.5,59.3,4189
+big6_onc_itp_to_severe_bleeding_1y,Condition,439777,Anemia,72.7,42.9,34.7,55.4,4443
+big6_onc_itp_to_severe_bleeding_1y,Condition,320128,Essential hypertension,71.5,37.5,26.2,41.1,3951
+big6_onc_itp_to_severe_bleeding_1y,Condition,434894,Acute posthemorrhagic anemia,20.8,8.8,25.6,26.2,2350
+big6_onc_itp_to_severe_bleeding_1y,Condition,197320,Acute kidney injury,33,19.1,21.3,25.9,2479
+big6_onc_itp_to_severe_bleeding_1y,Condition,201826,Type 2 diabetes mellitus,40.1,24.3,19.3,26.7,2187
+big6_onc_itp_to_severe_bleeding_1y,Condition,432870,Thrombocytopenic disorder,44.5,21.9,16.2,24.9,2949
+big6_onc_itp_to_severe_bleeding_1y,Condition,319835,Congestive heart failure,30.2,19,14.7,22,1966
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21601195,Electrolyte solutions,39.4,16.8,5.3,11,2333
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21601179,Salt solutions,37,15.4,4.7,10.1,2184
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21600095,Proton pump inhibitors,46.5,18.9,3.6,30,3072
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,41.3,19,3.5,11.9,2389
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21600885,Sodium,22.2,7.1,3.3,5.3,1403
+big6_onc_itp_to_severe_bleeding_1y,Drug_ATC4,21604255,Natural opium alkaloids,25.2,10.4,2,9.4,1581
+big6_onc_myeloma_to_serious_infection_1y,Condition,437233,Multiple myeloma,93.4,92.9,84.3,91,4959
+big6_onc_myeloma_to_serious_infection_1y,Condition,255848,Pneumonia,13,2.7,41.6,37.3,2680
+big6_onc_myeloma_to_serious_infection_1y,Condition,320128,Essential hypertension,73.2,36.7,30.9,45.4,3990
+big6_onc_myeloma_to_serious_infection_1y,Condition,132797,Sepsis,5.4,0.6,28.9,26.3,1921
+big6_onc_myeloma_to_serious_infection_1y,Condition,197320,Acute kidney injury,33.4,12.6,25.7,28.1,2616
+big6_onc_myeloma_to_serious_infection_1y,Condition,312437,Dyspnea,41.9,14.5,19.8,25.8,3127
+big6_onc_myeloma_to_serious_infection_1y,Condition,432867,Hyperlipidemia,51.8,18.3,19.8,20.6,2932
+big6_onc_myeloma_to_serious_infection_1y,Condition,437663,Fever,13.8,7.3,18.9,21.9,1934
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21601195,Electrolyte solutions,44.9,31.1,6.3,17.9,2965
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21601179,Salt solutions,42.2,27.1,5.3,15.8,2708
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,53.4,30.2,3.1,20,3358
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21600885,Sodium,20.6,11.4,3.1,6.3,1523
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21602728,Glucocorticoids,84.9,53.7,3,30.8,4674
+big6_onc_myeloma_to_serious_infection_1y,Drug_ATC4,21603553,Antibiotics,9.7,2.5,3,3.7,801
+big6_onc_prostate_adt_to_fracture_3y,Condition,200962,Primary malignant neoplasm of prostate,96.9,53.4,26.7,53.6,4928
+big6_onc_prostate_adt_to_fracture_3y,Condition,320128,Essential hypertension,64.7,22,23.3,34.4,3658
+big6_onc_prostate_adt_to_fracture_3y,Condition,201826,Type 2 diabetes mellitus,30.4,13.4,11.9,17.8,1621
+big6_onc_prostate_adt_to_fracture_3y,Condition,432867,Hyperlipidemia,47.6,11,10.7,17.8,2770
+big6_onc_prostate_adt_to_fracture_3y,Condition,77670,Chest pain,19.4,4.4,9.6,7,1588
+big6_onc_prostate_adt_to_fracture_3y,Condition,375415,Injury of head,4.4,1.9,9.2,2.7,779
+big6_onc_prostate_adt_to_fracture_3y,Condition,4170554,Pain of hip region,12.5,4.8,8.9,8.9,1251
+big6_onc_prostate_adt_to_fracture_3y,Condition,74138,Pathological fracture of vertebra,0.7,0,8.1,4.2,506
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,21604343,Anilides,25.1,9.2,5.6,14.8,1945
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,21603396,Opium alkaloids and derivatives,23.8,8.6,5.1,13.3,1807
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,21604255,Natural opium alkaloids,12.1,5.3,5,8.8,1107
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,15.4,4.4,2.9,5.4,1091
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,1123896,Opioids in combination with non-opioid analgesics,13.9,4.6,2.6,7.9,1063
+big6_onc_prostate_adt_to_fracture_3y,Drug_ATC4,21602728,Glucocorticoids,36.9,13.5,2.3,12.2,2196
+big6_onc_prostate_adt_to_mace_3y,Condition,320128,Essential hypertension,69.7,34.2,46.9,56.2,4344
+big6_onc_prostate_adt_to_mace_3y,Condition,200962,Primary malignant neoplasm of prostate,96.3,54.9,30.8,49.4,4891
+big6_onc_prostate_adt_to_mace_3y,Condition,432867,Hyperlipidemia,49.2,18.9,28.5,31.9,3322
+big6_onc_prostate_adt_to_mace_3y,Condition,201826,Type 2 diabetes mellitus,37,20.5,24.9,27.4,2103
+big6_onc_prostate_adt_to_mace_3y,Condition,77670,Chest pain,20.9,11.1,24.8,20.5,2499
+big6_onc_prostate_adt_to_mace_3y,Condition,197320,Acute kidney injury,11.5,7.9,19.8,20.1,1698
+big6_onc_prostate_adt_to_mace_3y,Condition,443454,Cerebral infarction,1,0.5,19.1,14,1127
+big6_onc_prostate_adt_to_mace_3y,Condition,313217,Atrial fibrillation,19.9,12.8,18.7,23.2,1765
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21601195,Electrolyte solutions,13.7,5.6,4.5,3.7,1042
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21601179,Salt solutions,13.2,5.2,4,3.4,972
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21600972,Heparin group,8.8,3.2,3.7,4.6,805
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21600885,Sodium,7.1,2.4,2.8,1.9,591
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21605126,Other ophthalmologicals,6.4,2.4,2.6,2.8,568
+big6_onc_prostate_adt_to_mace_3y,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,15.1,5.8,1.8,2.7,1011
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,254062,Acute chest syndrome,18,4,100,48,50
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,26942,Hemoglobin SS disease with crisis,44,32,74,62,44
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,77670,Chest pain,32,14,34,20,31
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,255848,Pneumonia,14,10,28,30,24
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,22281,Sickle cell-hemoglobin SS disease,10,2,26,16,15
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,437663,Fever,16,12,22,22,21
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,254061,Pleural effusion,8,8,18,28,19
+big6_onc_scd_to_acute_chest_syndrome_1y,Condition,437390,Hypoxemia,12,6,18,14,15
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,21601160,Solutions affecting the electrolyte balance,NA,NA,NA,NA,-10
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,21605285,Medical gases,NA,NA,NA,NA,-10
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,1123896,Opioids in combination with non-opioid analgesics,18,6,2,18,18
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,21601128,Folic acid and derivatives,22,12,2,24,18
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,21605341,Other diagnostic agents,22,12,2,24,18
+big6_onc_scd_to_acute_chest_syndrome_1y,Drug_ATC4,21602894,Third-generation cephalosporins,22,6,2,8,16
+big6_onc_scd_voc_to_readmission_30d,Condition,26942,Hemoglobin SS disease with crisis,27.5,77.3,25.4,25.8,647
+big6_onc_scd_voc_to_readmission_30d,Condition,320128,Essential hypertension,45.2,39,20.6,31,419
+big6_onc_scd_voc_to_readmission_30d,Condition,30683,Hemoglobin SS disease without crisis,32.5,27.1,16.8,22.6,299
+big6_onc_scd_voc_to_readmission_30d,Condition,439777,Anemia,38.7,31.4,16.6,27.2,465
+big6_onc_scd_voc_to_readmission_30d,Condition,77670,Chest pain,33.6,33.2,14.5,17.1,455
+big6_onc_scd_voc_to_readmission_30d,Condition,201826,Type 2 diabetes mellitus,24.8,20.2,14.3,18.9,224
+big6_onc_scd_voc_to_readmission_30d,Condition,312437,Dyspnea,31.3,24,14,18.3,399
+big6_onc_scd_voc_to_readmission_30d,Condition,255848,Pneumonia,16.2,20.5,13.3,16.6,296
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21601195,Electrolyte solutions,23.7,12,4.6,7.4,253
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,25.4,14.7,4.4,9.1,284
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21601179,Salt solutions,20.9,10.7,4,6.5,223
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21604255,Natural opium alkaloids,29.3,25.6,3.9,17.7,345
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21600972,Heparin group,14.3,9.1,3,7,182
+big6_onc_scd_voc_to_readmission_30d,Drug_ATC4,21600885,Sodium,13.4,6,2.5,2.7,146
+big6_surg_bariatric_to_readmit_30d,Condition,434005,Morbid obesity,92.1,95.6,45.2,41.4,4895
+big6_surg_bariatric_to_readmit_30d,Condition,320128,Essential hypertension,63.4,62.4,33.2,35.4,3708
+big6_surg_bariatric_to_readmit_30d,Condition,200219,Abdominal pain,21.4,15.2,25.6,24.2,2709
+big6_surg_bariatric_to_readmit_30d,Condition,4256640,Body mass index 40+ - severely obese,47.9,62.6,21.8,17,3433
+big6_surg_bariatric_to_readmit_30d,Condition,201826,Type 2 diabetes mellitus,40,36.7,21.7,25.5,2253
+big6_surg_bariatric_to_readmit_30d,Condition,442588,Obstructive sleep apnea syndrome,44.1,39.9,17.7,21.6,2547
+big6_surg_bariatric_to_readmit_30d,Condition,27674,Nausea and vomiting,8.6,9.1,17.3,19.9,1733
+big6_surg_bariatric_to_readmit_30d,Condition,435796,Dehydration,3,5.9,16,14.8,1317
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,20.3,35.6,10,17.9,2661
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21601195,Electrolyte solutions,14,8.7,8.1,7.8,1399
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21604255,Natural opium alkaloids,17.2,23.4,6.7,11,1942
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21601179,Salt solutions,13.5,7.8,6.6,6.7,1289
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21600972,Heparin group,8.5,18.9,6.3,6.3,1569
+big6_surg_bariatric_to_readmit_30d,Drug_ATC4,21600095,Proton pump inhibitors,38.7,39.2,4.9,27.7,3366
+big6_surg_lumbar_surg_to_ssi_90d,Condition,320128,Essential hypertension,75.8,67.4,47.6,61.8,4199
+big6_surg_lumbar_surg_to_ssi_90d,Condition,43530818,Superficial incisional surgical site infection,0.7,0.3,40.3,24.3,2299
+big6_surg_lumbar_surg_to_ssi_90d,Condition,4237450,Postoperative wound infection,0.2,0,33.8,8.2,1961
+big6_surg_lumbar_surg_to_ssi_90d,Condition,201826,Type 2 diabetes mellitus,40.5,35,28.3,34.1,2223
+big6_surg_lumbar_surg_to_ssi_90d,Condition,43530819,Deep incisional surgical site infection,0.4,0.2,27.6,24.8,1859
+big6_surg_lumbar_surg_to_ssi_90d,Condition,432867,Hyperlipidemia,53.7,40.5,27.5,34,3343
+big6_surg_lumbar_surg_to_ssi_90d,Condition,136788,Spinal stenosis of lumbar region,80.6,71.8,23.4,39.7,4605
+big6_surg_lumbar_surg_to_ssi_90d,Condition,36712827,Dehiscence of external surgical incision wound,2.3,13.4,23.4,25.8,1981
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21604255,Natural opium alkaloids,33.3,33.4,7,20.2,2905
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21603553,Antibiotics,10.7,9.7,6.5,11.1,1557
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21603042,Glycopeptide antibacterials,6.1,8.5,6.3,12.8,1390
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21600602,Antibiotics,8.3,8.6,6.2,11.5,1442
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,28.5,21.3,5.7,8.9,2405
+big6_surg_lumbar_surg_to_ssi_90d,Drug_ATC4,21602869,First-generation cephalosporins,24.9,26,5.5,16.2,2618
+big6_surg_ventral_hernia_to_ssi_30d,Condition,320128,Essential hypertension,70.3,63.7,38.9,51.8,1682
+big6_surg_ventral_hernia_to_ssi_30d,Condition,43530818,Superficial incisional surgical site infection,1.5,1.4,38.8,19.4,893
+big6_surg_ventral_hernia_to_ssi_30d,Condition,4237450,Postoperative wound infection,0.7,0.2,31,4.6,714
+big6_surg_ventral_hernia_to_ssi_30d,Condition,42538804,Organ surgical site infection,1.1,1.1,24.4,14.2,584
+big6_surg_ventral_hernia_to_ssi_30d,Condition,201826,Type 2 diabetes mellitus,38.6,34.1,24.1,30.1,913
+big6_surg_ventral_hernia_to_ssi_30d,Condition,4137468,Abscess of skin and/or subcutaneous tissue,4.8,9.3,22.2,25.9,795
+big6_surg_ventral_hernia_to_ssi_30d,Condition,4214610,Abscess of abdominal wall,3.6,8.2,20.5,23.9,728
+big6_surg_ventral_hernia_to_ssi_30d,Condition,432867,Hyperlipidemia,46.4,34.2,19.4,25.2,1240
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21600492,Serotonin (5HT3) antagonists,29.8,37,7.1,11,1214
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21604255,Natural opium alkaloids,21.5,38.1,6.6,15.4,1090
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21602861,"Combinations of penicillins, incl. beta-lactamase inhibitors",16.4,10.9,6.2,16.6,800
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21601195,Electrolyte solutions,19.8,13.5,6.1,7.4,735
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21601179,Salt solutions,18.5,11.6,5.7,6.6,677
+big6_surg_ventral_hernia_to_ssi_30d,Drug_ATC4,21602869,First-generation cephalosporins,18.8,24.3,5.1,7.4,885

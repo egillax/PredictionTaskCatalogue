@@ -1,0 +1,630 @@
+task_id,role,cohort_id,concept_id,concept_name,vocabulary_id,domain_id,n_persons,pct_of_sample
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,313217,Atrial fibrillation,SNOMED,Condition,16986,67.94
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,4154290,Paroxysmal atrial fibrillation,SNOMED,Condition,6563,26.25
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,314665,Atrial flutter,SNOMED,Condition,2418,9.67
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,4141360,Chronic atrial fibrillation,SNOMED,Condition,865,3.46
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,4232697,Persistent atrial fibrillation,SNOMED,Condition,573,2.29
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,36714994,Typical atrial flutter,SNOMED,Condition,339,1.36
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,36712986,Atypical atrial flutter,SNOMED,Condition,124,0.5
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,45768480,Longstanding persistent atrial fibrillation,SNOMED,Condition,60,0.24
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,target,405,4232691,Permanent atrial fibrillation,SNOMED,Condition,54,0.22
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,outcome,938,262,Emergency Room and Inpatient Visit,Visit,Visit,2539,50.78
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,outcome,938,9201,Inpatient Visit,Visit,Visit,1623,32.46
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,outcome,938,9203,Emergency Room Visit,Visit,Visit,838,16.76
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,764123,Atherosclerosis of coronary artery without angina pectoris,SNOMED,Condition,8435,33.74
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,312934,Atherosclerosis of aorta,SNOMED,Condition,3916,15.66
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,321318,Angina pectoris,SNOMED,Condition,2489,9.96
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,37110250,Atherosclerosis of artery of lower limb,SNOMED,Condition,1781,7.12
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,40481919,Coronary atherosclerosis,SNOMED,Condition,1386,5.54
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,314666,Old myocardial infarction,SNOMED,Condition,1158,4.63
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,317576,Coronary arteriosclerosis,SNOMED,Condition,996,3.98
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,982,3.93
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,315296,Preinfarction syndrome,SNOMED,Condition,723,2.89
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,target,1031,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,678,2.71
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,outcome,938,262,Emergency Room and Inpatient Visit,Visit,Visit,2476,49.52
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,outcome,938,9201,Inpatient Visit,Visit,Visit,1636,32.72
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,outcome,938,9203,Emergency Room Visit,Visit,Visit,888,17.76
+big6_cv_htn_to_ischemic_stroke_3y,target,770,320128,Essential hypertension,SNOMED,Condition,23228,92.91
+big6_cv_htn_to_ischemic_stroke_3y,target,770,312648,Benign essential hypertension,SNOMED,Condition,1793,7.17
+big6_cv_htn_to_ischemic_stroke_3y,target,770,317898,Malignant essential hypertension,SNOMED,Condition,NA,NA
+big6_cv_htn_to_ischemic_stroke_3y,target,770,316866,Hypertensive disorder,SNOMED,Condition,-10,NA
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,443454,Cerebral infarction,SNOMED,Condition,4225,84.5
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,551,11.02
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,372924,Cerebral artery occlusion,SNOMED,Condition,491,9.82
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,229,4.58
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,4043731,Infarction - precerebral,SNOMED,Condition,169,3.38
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,45772786,Cerebral infarction due to embolism of middle cerebral artery,SNOMED,Condition,158,3.16
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,45767658,Cerebral infarction due to thrombosis of middle cerebral artery,SNOMED,Condition,92,1.84
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,4110189,Cerebral infarct due to thrombosis of precerebral artery,SNOMED,Condition,54,1.08
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,4110190,Cerebral infarction due to embolism of precerebral arteries,SNOMED,Condition,53,1.06
+big6_cv_htn_to_ischemic_stroke_3y,outcome,75,375557,Cerebral embolism,SNOMED,Condition,33,0.66
+big6_cv_post_stroke_no_af_to_incident_af_2y,target,91075,9201,Inpatient Visit,Visit,Visit,1929,7.72
+big6_cv_post_stroke_no_af_to_incident_af_2y,target,91075,262,Emergency Room and Inpatient Visit,Visit,Visit,1091,4.36
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,313217,Atrial fibrillation,SNOMED,Condition,3195,63.9
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,4154290,Paroxysmal atrial fibrillation,SNOMED,Condition,1544,30.88
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,314665,Atrial flutter,SNOMED,Condition,372,7.44
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,4141360,Chronic atrial fibrillation,SNOMED,Condition,175,3.5
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,4232697,Persistent atrial fibrillation,SNOMED,Condition,97,1.94
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,36714994,Typical atrial flutter,SNOMED,Condition,48,0.96
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,45768480,Longstanding persistent atrial fibrillation,SNOMED,Condition,14,0.28
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,36712986,Atypical atrial flutter,SNOMED,Condition,13,0.26
+big6_cv_post_stroke_no_af_to_incident_af_2y,outcome,405,4232691,Permanent atrial fibrillation,SNOMED,Condition,11,0.22
+big6_idrs_cap_outpt_hosp_30d,target,92261,4133224,Lobar pneumonia,SNOMED,Condition,11290,45.16
+big6_idrs_cap_outpt_hosp_30d,target,92261,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,4331,17.32
+big6_idrs_cap_outpt_hosp_30d,target,92261,256722,Bronchopneumonia,SNOMED,Condition,3269,13.08
+big6_idrs_cap_outpt_hosp_30d,target,92261,46270318,Pneumonia caused by influenza virus,SNOMED,Condition,1245,4.98
+big6_idrs_cap_outpt_hosp_30d,target,92261,256723,Pneumonia and influenza,SNOMED,Condition,938,3.75
+big6_idrs_cap_outpt_hosp_30d,target,92261,258785,Pneumococcal pneumonia,SNOMED,Condition,579,2.32
+big6_idrs_cap_outpt_hosp_30d,target,92261,36676238,Pneumonia caused by Influenza A virus,SNOMED,Condition,439,1.76
+big6_idrs_cap_outpt_hosp_30d,target,92261,436145,Pneumonia caused by respiratory syncytial virus,SNOMED,Condition,429,1.72
+big6_idrs_cap_outpt_hosp_30d,target,92261,40479642,Pneumonia caused by Severe acute respiratory syndrome coronavirus,SNOMED,Condition,424,1.7
+big6_idrs_cap_outpt_hosp_30d,target,92261,37394479,Influenza with pneumonia due to seasonal influenza virus,SNOMED,Condition,395,1.58
+big6_idrs_cap_outpt_hosp_30d,outcome,23,9201,Inpatient Visit,Visit,Visit,2764,55.28
+big6_idrs_cap_outpt_hosp_30d,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,2236,44.72
+big6_idrs_hiv_art_mace_5y,target,91036,439727,Human immunodeficiency virus infection,SNOMED,Condition,18194,72.78
+big6_idrs_hiv_art_mace_5y,target,91036,4241530,Asymptomatic human immunodeficiency virus infection,SNOMED,Condition,7146,28.58
+big6_idrs_hiv_art_mace_5y,target,91036,36715476,Human immunodeficiency virus complicating pregnancy childbirth and the puerperium,SNOMED,Condition,205,0.82
+big6_idrs_hiv_art_mace_5y,target,91036,4013106,HIV detected,SNOMED,Condition,115,0.46
+big6_idrs_hiv_art_mace_5y,target,91036,45757132,Human immunodeficiency virus in mother complicating childbirth,SNOMED,Condition,55,0.22
+big6_idrs_hiv_art_mace_5y,target,91036,4276586,Finding of HIV status,SNOMED,Measurement,32,0.13
+big6_idrs_hiv_art_mace_5y,outcome,965,443454,Cerebral infarction,SNOMED,Condition,1789,35.78
+big6_idrs_hiv_art_mace_5y,outcome,965,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,974,19.48
+big6_idrs_hiv_art_mace_5y,outcome,965,321042,Cardiac arrest,SNOMED,Condition,869,17.38
+big6_idrs_hiv_art_mace_5y,outcome,965,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,482,9.64
+big6_idrs_hiv_art_mace_5y,outcome,965,37309626,Myocardial infarction due to demand ischemia,SNOMED,Condition,363,7.26
+big6_idrs_hiv_art_mace_5y,outcome,965,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,321,6.42
+big6_idrs_hiv_art_mace_5y,outcome,965,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,162,3.24
+big6_idrs_hiv_art_mace_5y,outcome,965,312327,Acute myocardial infarction,SNOMED,Condition,156,3.12
+big6_idrs_hiv_art_mace_5y,outcome,965,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,133,2.66
+big6_idrs_hiv_art_mace_5y,outcome,965,372924,Cerebral artery occlusion,SNOMED,Condition,116,2.32
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,46273463,Upper respiratory tract infection caused by influenza virus,SNOMED,Condition,21303,85.21
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,36714388,Influenza caused by seasonal influenza virus,SNOMED,Condition,12561,50.24
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,46270491,Upper respiratory tract infection caused by Influenza A virus,SNOMED,Condition,2489,9.96
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,4266367,Influenza,SNOMED,Condition,1073,4.29
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,4112824,Influenza with gastrointestinal tract involvement,SNOMED,Condition,529,2.12
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,40483537,Influenza caused by Influenza A virus,SNOMED,Condition,305,1.22
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,46270318,Pneumonia caused by influenza virus,SNOMED,Condition,149,0.6
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,256723,Pneumonia and influenza,SNOMED,Condition,120,0.48
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,46269706,Otitis media caused by influenza virus,SNOMED,Condition,77,0.31
+big6_idrs_influenza_pneumonia_hosp_30d,target,91072,36676238,Pneumonia caused by Influenza A virus,SNOMED,Condition,56,0.22
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,46270318,Pneumonia caused by influenza virus,SNOMED,Condition,1622,32.44
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,256723,Pneumonia and influenza,SNOMED,Condition,1379,27.58
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,4133224,Lobar pneumonia,SNOMED,Condition,1351,27.02
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,36676238,Pneumonia caused by Influenza A virus,SNOMED,Condition,377,7.54
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,37394479,Influenza with pneumonia due to seasonal influenza virus,SNOMED,Condition,295,5.9
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,252,5.04
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,256722,Bronchopneumonia,SNOMED,Condition,150,3
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,258785,Pneumococcal pneumonia,SNOMED,Condition,142,2.84
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,46270027,Pneumonia caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,80,1.6
+big6_idrs_influenza_pneumonia_hosp_30d,outcome,92262,46274035,Pneumonia caused by methicillin susceptible Staphylococcus aureus,SNOMED,Condition,73,1.46
+big6_idrs_peds_febrile_seizure_recur_2y,target,91054,377101,Simple febrile seizure,SNOMED,Condition,20160,80.64
+big6_idrs_peds_febrile_seizure_recur_2y,target,91054,374168,Complex febrile seizure,SNOMED,Condition,3422,13.69
+big6_idrs_peds_febrile_seizure_recur_2y,target,91054,444413,Febrile convulsion,SNOMED,Condition,2078,8.31
+big6_idrs_peds_febrile_seizure_recur_2y,outcome,91054,377101,Simple febrile seizure,SNOMED,Condition,3864,77.28
+big6_idrs_peds_febrile_seizure_recur_2y,outcome,91054,374168,Complex febrile seizure,SNOMED,Condition,973,19.46
+big6_idrs_peds_febrile_seizure_recur_2y,outcome,91054,444413,Febrile convulsion,SNOMED,Condition,294,5.88
+big6_idrs_postpartum_vte_42d,target,92433,4014295,Single live birth from singleton pregnancy,SNOMED,Condition,16560,66.24
+big6_idrs_postpartum_vte_42d,target,92433,2784578,"Delivery of Products of Conception, External Approach",ICD10PCS,Procedure,8514,34.06
+big6_idrs_postpartum_vte_42d,target,92433,441641,Delivery normal,SNOMED,Condition,6211,24.84
+big6_idrs_postpartum_vte_42d,target,92433,2110307,"Routine obstetric care including antepartum care, vaginal delivery (with or without episiotomy, and/or forceps) and postpartum care",CPT4,Procedure,4661,18.64
+big6_idrs_postpartum_vte_42d,target,92433,2784565,"Extraction of Products of Conception, Low, Open Approach",ICD10PCS,Procedure,4646,18.58
+big6_idrs_postpartum_vte_42d,target,92433,2110315,"Routine obstetric care including antepartum care, cesarean delivery, and postpartum care",CPT4,Procedure,2744,10.98
+big6_idrs_postpartum_vte_42d,target,92433,4015701,Cesarean section,SNOMED,Procedure,2334,9.34
+big6_idrs_postpartum_vte_42d,target,92433,44784097,Vaginal delivery of fetus,SNOMED,Procedure,1856,7.42
+big6_idrs_postpartum_vte_42d,target,92433,45757113,False labor before 37 completed weeks of gestation,SNOMED,Condition,1803,7.21
+big6_idrs_postpartum_vte_42d,target,92433,36712703,Preterm labor without delivery,SNOMED,Condition,1246,4.98
+big6_idrs_postpartum_vte_42d,outcome,1005,440417,Pulmonary embolism,SNOMED,Condition,1376,27.52
+big6_idrs_postpartum_vte_42d,outcome,1005,320741,Thrombophlebitis,SNOMED,Condition,1244,24.88
+big6_idrs_postpartum_vte_42d,outcome,1005,44782760,Acute thrombosis of superficial vein of upper extremity,SNOMED,Condition,555,11.1
+big6_idrs_postpartum_vte_42d,outcome,1005,4143293,Superficial thrombophlebitis in puerperium,SNOMED,Condition,482,9.64
+big6_idrs_postpartum_vte_42d,outcome,1005,4327889,Thromboembolism of vein,SNOMED,Condition,393,7.86
+big6_idrs_postpartum_vte_42d,outcome,1005,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,376,7.52
+big6_idrs_postpartum_vte_42d,outcome,1005,4146460,Superficial thrombophlebitis in pregnancy,SNOMED,Condition,204,4.08
+big6_idrs_postpartum_vte_42d,outcome,1005,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,203,4.06
+big6_idrs_postpartum_vte_42d,outcome,1005,44782743,Acute deep venous thrombosis of popliteal vein,SNOMED,Condition,188,3.76
+big6_idrs_postpartum_vte_42d,outcome,1005,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,149,2.98
+big6_idrs_sepsis_survivor_readmit_1y,target,91411,9201,Inpatient Visit,Visit,Visit,572,2.29
+big6_idrs_sepsis_survivor_readmit_1y,target,91411,262,Emergency Room and Inpatient Visit,Visit,Visit,458,1.83
+big6_idrs_sepsis_survivor_readmit_1y,outcome,23,9201,Inpatient Visit,Visit,Visit,2755,55.1
+big6_idrs_sepsis_survivor_readmit_1y,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,2245,44.9
+big6_idrs_uti_outpt_hosp_30d,target,92301,81902,Urinary tract infectious disease,SNOMED,Condition,18561,74.24
+big6_idrs_uti_outpt_hosp_30d,target,92301,194081,Acute cystitis,SNOMED,Condition,2789,11.16
+big6_idrs_uti_outpt_hosp_30d,target,92301,37018854,Hematuria co-occurrent and due to acute cystitis,SNOMED,Condition,1964,7.86
+big6_idrs_uti_outpt_hosp_30d,target,92301,195588,Cystitis,SNOMED,Condition,828,3.31
+big6_idrs_uti_outpt_hosp_30d,target,92301,4146482,Urinary tract infection in pregnancy,SNOMED,Condition,530,2.12
+big6_idrs_uti_outpt_hosp_30d,target,92301,4280571,Acute pyelonephritis,SNOMED,Condition,399,1.6
+big6_idrs_uti_outpt_hosp_30d,target,92301,4060296,Infections of the genital tract in pregnancy,SNOMED,Condition,221,0.88
+big6_idrs_uti_outpt_hosp_30d,target,92301,37016338,Hematuria co-occurrent and due to cystitis,SNOMED,Condition,194,0.78
+big6_idrs_uti_outpt_hosp_30d,target,92301,77340,Genitourinary tract infection in pregnancy,SNOMED,Condition,81,0.32
+big6_idrs_uti_outpt_hosp_30d,target,92301,201621,Chronic cystitis,SNOMED,Condition,69,0.28
+big6_idrs_uti_outpt_hosp_30d,outcome,23,9201,Inpatient Visit,Visit,Visit,3135,62.7
+big6_idrs_uti_outpt_hosp_30d,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,1865,37.3
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,201826,Type 2 diabetes mellitus,SNOMED,Condition,24422,97.69
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,37016349,Hyperglycemia due to type 2 diabetes mellitus,SNOMED,Condition,3075,12.3
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,43531578,Chronic kidney disease due to type 2 diabetes mellitus,SNOMED,Condition,576,2.3
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,443729,Peripheral circulatory disorder due to type 2 diabetes mellitus,SNOMED,Condition,386,1.54
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,37017432,Polyneuropathy due to type 2 diabetes mellitus,SNOMED,Condition,350,1.4
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,376065,Disorder of nervous system due to type 2 diabetes mellitus,SNOMED,Condition,319,1.28
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,192279,Disorder of kidney due to diabetes mellitus,SNOMED,Condition,194,0.78
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,443734,Ketoacidosis due to type 2 diabetes mellitus,SNOMED,Condition,190,0.76
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,443731,Renal disorder due to type 2 diabetes mellitus,SNOMED,Condition,174,0.7
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,target,91957,443767,Disorder of eye due to diabetes mellitus,SNOMED,Condition,154,0.62
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4272232,Amputation of toe at metatarsophalangeal joint,SNOMED,Procedure,1673,33.46
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,2105806,"Amputation, metatarsal, with toe, single",CPT4,Procedure,1060,21.2
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4302020,Amputation of toe at interphalangeal joint,SNOMED,Procedure,828,16.56
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4338257,Amputation of lower limb through tibia and fibula,SNOMED,Procedure,600,12
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4195136,Amputation above-knee,SNOMED,Procedure,425,8.5
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4143797,Amputation through metatarsal bones,SNOMED,Procedure,383,7.66
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,2105448,"Amputation, leg, through tibia and fibula; open, circular (guillotine)",CPT4,Procedure,130,2.6
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,2105450,"Amputation, leg, through tibia and fibula; re-amputation",CPT4,Procedure,47,0.94
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,2105211,"Amputation, thigh, through femur, any level; open, circular (guillotine)",CPT4,Procedure,30,0.6
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,outcome,999,4143795,Through knee amputation,SNOMED,Procedure,30,0.6
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,201826,Type 2 diabetes mellitus,SNOMED,Condition,24420,97.68
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,37016349,Hyperglycemia due to type 2 diabetes mellitus,SNOMED,Condition,3076,12.3
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,43531578,Chronic kidney disease due to type 2 diabetes mellitus,SNOMED,Condition,580,2.32
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,443729,Peripheral circulatory disorder due to type 2 diabetes mellitus,SNOMED,Condition,388,1.55
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,37017432,Polyneuropathy due to type 2 diabetes mellitus,SNOMED,Condition,350,1.4
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,376065,Disorder of nervous system due to type 2 diabetes mellitus,SNOMED,Condition,320,1.28
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,192279,Disorder of kidney due to diabetes mellitus,SNOMED,Condition,194,0.78
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,443734,Ketoacidosis due to type 2 diabetes mellitus,SNOMED,Condition,191,0.76
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,443731,Renal disorder due to type 2 diabetes mellitus,SNOMED,Condition,174,0.7
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,target,91957,443767,Disorder of eye due to diabetes mellitus,SNOMED,Condition,154,0.62
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,24609,Hypoglycemia,SNOMED,Condition,3307,66.14
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,45757363,Hypoglycemia due to type 2 diabetes mellitus,SNOMED,Condition,2082,41.64
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,4029423,Hypoglycemia due to diabetes mellitus,SNOMED,Condition,54,1.08
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,36714116,Hypoglycemic coma due to type 2 diabetes mellitus,SNOMED,Condition,28,0.56
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,380688,Hypoglycemic coma,SNOMED,Condition,NA,NA
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,4226798,Hypoglycemic coma due to diabetes mellitus,SNOMED,Condition,-10,NA
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,outcome,91996,4029422,Hypoglycemic event due to diabetes,SNOMED,Condition,-10,NA
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,target,91362,9201,Inpatient Visit,Visit,Visit,965,3.86
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,target,91362,262,Emergency Room and Inpatient Visit,Visit,Visit,602,2.41
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,193782,End-stage renal disease,SNOMED,Condition,2332,46.64
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,443611,Chronic kidney disease stage 5,SNOMED,Condition,1294,25.88
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,44782690,Chronic kidney disease stage 5 due to hypertension,SNOMED,Condition,1119,22.38
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,4019967,Dependence on renal dialysis,SNOMED,Observation,593,11.86
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,2213572,Hemodialysis procedure with single evaluation by a physician or other qualified health care professional,CPT4,Procedure,491,9.82
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,2213576,"Dialysis procedure other than hemodialysis (eg, peritoneal dialysis, hemofiltration, or other continuous renal replacement therapies), with single evaluation by a physician or other qualified health care professional",CPT4,Procedure,274,5.48
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,2213601,"Unlisted dialysis procedure, inpatient or outpatient",CPT4,Procedure,132,2.64
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,2213573,Hemodialysis procedure requiring repeated evaluation(s) with or without substantial revision of dialysis prescription,CPT4,Procedure,61,1.22
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,1314323,Dialysis procedure at a medicare certified esrd facility for acute kidney injury without esrd,HCPCS,Procedure,51,1.02
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,outcome,91930,2213577,"Dialysis procedure other than hemodialysis (eg, peritoneal dialysis, hemofiltration, or other continuous renal replacement therapies) requiring repeated evaluations by a physician or other qualified health care professional, with or without substantial...",CPT4,Procedure,45,0.9
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,197320,Acute kidney injury,SNOMED,Condition,9190,36.76
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,44782429,Chronic kidney disease due to hypertension,SNOMED,Condition,3395,13.58
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443597,Chronic kidney disease stage 3,SNOMED,Condition,3386,13.54
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,46271022,Chronic kidney disease,SNOMED,Condition,3062,12.25
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,2799,11.2
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,43531578,Chronic kidney disease due to type 2 diabetes mellitus,SNOMED,Condition,2118,8.47
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,443731,Renal disorder due to type 2 diabetes mellitus,SNOMED,Condition,1939,7.76
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,1534,6.14
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,45757466,Acute renal failure due to tubular necrosis,SNOMED,Condition,698,2.79
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,target,91923,439696,Hypertensive heart and renal disease with (congestive) heart failure,SNOMED,Condition,691,2.76
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,197320,Acute kidney injury,SNOMED,Condition,4819,96.38
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,45757466,Acute renal failure due to tubular necrosis,SNOMED,Condition,425,8.5
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,444044,Acute tubular necrosis,SNOMED,Condition,NA,NA
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,197329,Acute renal failure due to acute cortical necrosis,SNOMED,Condition,-10,NA
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,432961,Acute renal papillary necrosis with renal failure,SNOMED,Condition,-10,NA
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,37016366,Acute kidney injury caused by contrast agent,SNOMED,Condition,-10,NA
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,outcome,91267,1314323,Dialysis procedure at a medicare certified esrd facility for acute kidney injury without esrd,HCPCS,Procedure,-10,NA
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,197320,Acute kidney injury,SNOMED,Condition,8471,33.88
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443597,Chronic kidney disease stage 3,SNOMED,Condition,3510,14.04
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,44782429,Chronic kidney disease due to hypertension,SNOMED,Condition,3394,13.58
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,46271022,Chronic kidney disease,SNOMED,Condition,3108,12.43
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,2940,11.76
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,43531578,Chronic kidney disease due to type 2 diabetes mellitus,SNOMED,Condition,2074,8.3
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443731,Renal disorder due to type 2 diabetes mellitus,SNOMED,Condition,2072,8.29
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,1611,6.44
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,443614,Chronic kidney disease stage 1,SNOMED,Condition,729,2.92
+big6_mrgi_12_ckd_to_ascvd_mace_3y,target,91923,439696,Hypertensive heart and renal disease with (congestive) heart failure,SNOMED,Condition,568,2.27
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,443454,Cerebral infarction,SNOMED,Condition,1739,34.78
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,1147,22.94
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,321042,Cardiac arrest,SNOMED,Condition,730,14.6
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,485,9.7
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,37309626,Myocardial infarction due to demand ischemia,SNOMED,Condition,425,8.5
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,285,5.7
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,312327,Acute myocardial infarction,SNOMED,Condition,172,3.44
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,130,2.6
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,129,2.58
+big6_mrgi_12_ckd_to_ascvd_mace_3y,outcome,965,372924,Cerebral artery occlusion,SNOMED,Condition,109,2.18
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,193782,End-stage renal disease,SNOMED,Condition,12265,49.06
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,44782690,Chronic kidney disease stage 5 due to hypertension,SNOMED,Condition,6271,25.08
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,443611,Chronic kidney disease stage 5,SNOMED,Condition,5589,22.36
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,4019967,Dependence on renal dialysis,SNOMED,Observation,2866,11.46
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,2213572,Hemodialysis procedure with single evaluation by a physician or other qualified health care professional,CPT4,Procedure,2216,8.86
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,2213576,"Dialysis procedure other than hemodialysis (eg, peritoneal dialysis, hemofiltration, or other continuous renal replacement therapies), with single evaluation by a physician or other qualified health care professional",CPT4,Procedure,1416,5.66
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,2213601,"Unlisted dialysis procedure, inpatient or outpatient",CPT4,Procedure,555,2.22
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,2213573,Hemodialysis procedure requiring repeated evaluation(s) with or without substantial revision of dialysis prescription,CPT4,Procedure,378,1.51
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,2788072,"Pheresis of Plasma, Multiple",ICD10PCS,Procedure,304,1.22
+big6_mrgi_14_incident_hemodialysis_to_mortality_1y,target,91930,4049372,Plasmapheresis,SNOMED,Procedure,296,1.18
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,target,91730,9201,Inpatient Visit,Visit,Visit,1145,4.58
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,target,91730,262,Emergency Room and Inpatient Visit,Visit,Visit,785,3.14
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,199074,Acute pancreatitis,SNOMED,Condition,4115,82.3
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,4340493,Alcohol-induced acute pancreatitis,SNOMED,Condition,1051,21.02
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,4340960,Idiopathic acute pancreatitis,SNOMED,Condition,489,9.78
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,4341763,Gallstone acute pancreatitis,SNOMED,Condition,465,9.3
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,4340961,Drug-induced acute pancreatitis,SNOMED,Condition,54,1.08
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,44806251,Biliary acute pancreatitis,SNOMED,Condition,NA,NA
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,2109400,Resection or debridement of pancreas and peripancreatic tissue for acute necrotizing pancreatitis,CPT4,Procedure,-10,NA
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,outcome,986,2109395,"Placement of drains, peripancreatic, for acute pancreatitis; with cholecystostomy, gastrostomy, and jejunostomy",CPT4,Procedure,-10,NA
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,199074,Acute pancreatitis,SNOMED,Condition,21055,84.22
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,4341763,Gallstone acute pancreatitis,SNOMED,Condition,3871,15.48
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,4340493,Alcohol-induced acute pancreatitis,SNOMED,Condition,2693,10.77
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,4340960,Idiopathic acute pancreatitis,SNOMED,Condition,1873,7.49
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,4340961,Drug-induced acute pancreatitis,SNOMED,Condition,342,1.37
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,44806251,Biliary acute pancreatitis,SNOMED,Condition,NA,NA
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,2109394,"Placement of drains, peripancreatic, for acute pancreatitis",CPT4,Procedure,-10,NA
+big6_mrgi_17_acute_pancreatitis_to_mortality_30d,target,986,2109400,Resection or debridement of pancreas and peripancreatic tissue for acute necrotizing pancreatitis,CPT4,Procedure,-10,NA
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,433753,Harmful pattern of use of alcohol,SNOMED,Condition,11944,47.78
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,435243,Alcohol dependence,SNOMED,Condition,6178,24.71
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,4104431,Alcohol intoxication,SNOMED,Condition,4282,17.13
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,915727,Patient not identified as an unhealthy alcohol user when screened for unhealthy alcohol use using a systematic screening method,HCPCS,Observation,1861,7.44
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,439005,Chronic alcoholism in remission,SNOMED,Condition,1436,5.74
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,4083236,Alcoholism counseling,SNOMED,Procedure,1370,5.48
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,36714559,Disorder caused by alcohol,SNOMED,Condition,1028,4.11
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,40484946,High alcohol level in blood,SNOMED,Measurement,820,3.28
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,195300,Alcoholic gastritis,SNOMED,Condition,239,0.96
+big6_np_aud_to_alcoholic_cirrhosis_3y,target,333,4340493,Alcohol-induced acute pancreatitis,SNOMED,Condition,231,0.92
+big6_np_aud_to_alcoholic_cirrhosis_3y,outcome,1334,196463,Alcoholic cirrhosis,SNOMED,Condition,5000,100
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751247,lithium carbonate 300 MG Oral Capsule,RxNorm,Drug,8902,35.61
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751249,lithium carbonate 300 MG Extended Release Oral Tablet,RxNorm,Drug,5832,23.33
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751362,lithium carbonate 150 MG Oral Capsule,RxNorm,Drug,3804,15.22
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751250,lithium carbonate 450 MG Extended Release Oral Tablet,RxNorm,Drug,3276,13.1
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,19019111,lithium carbonate 300 MG Oral Tablet,RxNorm,Drug,2840,11.36
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,751251,lithium carbonate 600 MG Oral Capsule,RxNorm,Drug,1007,4.03
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,19128968,lithium citrate 60 MG/ML Oral Solution,RxNorm,Drug,53,0.21
+big6_np_bipolar_lithium_to_ckd_3y,target,91576,19033464,lithium carbonate 300 MG Extended Release Oral Tablet [Lithobid],RxNorm,Drug,24,0.1
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,197320,Acute kidney injury,SNOMED,Condition,2905,58.1
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,46271022,Chronic kidney disease,SNOMED,Condition,540,10.8
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,44782429,Chronic kidney disease due to hypertension,SNOMED,Condition,426,8.52
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,443597,Chronic kidney disease stage 3,SNOMED,Condition,359,7.18
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,443601,Chronic kidney disease stage 2,SNOMED,Condition,349,6.98
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,443731,Renal disorder due to type 2 diabetes mellitus,SNOMED,Condition,235,4.7
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,43531578,Chronic kidney disease due to type 2 diabetes mellitus,SNOMED,Condition,230,4.6
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,45757466,Acute renal failure due to tubular necrosis,SNOMED,Condition,215,4.3
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,130,2.6
+big6_np_bipolar_lithium_to_ckd_3y,outcome,91923,192359,Renal failure syndrome,SNOMED,Condition,116,2.32
+big6_np_epilepsy_asm_to_dre_2y,target,92007,711589,levetiracetam 500 MG Oral Tablet,RxNorm,Drug,4986,19.94
+big6_np_epilepsy_asm_to_dre_2y,target,92007,42629457,levetiracetam Injection [Keppra],RxNorm,Drug,2502,10.01
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19077548,gabapentin 300 MG Oral Capsule,RxNorm,Drug,1927,7.71
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19102504,levetiracetam 100 MG/ML Oral Solution,RxNorm,Drug,1900,7.6
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19077547,gabapentin 100 MG Oral Capsule,RxNorm,Drug,1356,5.42
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19078781,levetiracetam 750 MG Oral Tablet,RxNorm,Drug,1042,4.17
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19069199,lamotrigine 25 MG Oral Tablet,RxNorm,Drug,884,3.54
+big6_np_epilepsy_asm_to_dre_2y,target,92007,19101553,levetiracetam 1000 MG Oral Tablet,RxNorm,Drug,865,3.46
+big6_np_epilepsy_asm_to_dre_2y,target,92007,742303,topiramate 25 MG Oral Tablet,RxNorm,Drug,723,2.89
+big6_np_epilepsy_asm_to_dre_2y,target,92007,711588,levetiracetam 250 MG Oral Tablet,RxNorm,Drug,707,2.83
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,711589,levetiracetam 500 MG Oral Tablet,RxNorm,Drug,556,11.12
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19077548,gabapentin 300 MG Oral Capsule,RxNorm,Drug,373,7.46
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19069199,lamotrigine 25 MG Oral Tablet,RxNorm,Drug,243,4.86
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19077547,gabapentin 100 MG Oral Capsule,RxNorm,Drug,220,4.4
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,798875,clonazepam 0.5 MG Oral Tablet,RxNorm,Drug,204,4.08
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19078781,levetiracetam 750 MG Oral Tablet,RxNorm,Drug,186,3.72
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19102504,levetiracetam 100 MG/ML Oral Solution,RxNorm,Drug,180,3.6
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,19101553,levetiracetam 1000 MG Oral Tablet,RxNorm,Drug,175,3.5
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,40163208,phenytoin sodium 100 MG Extended Release Oral Capsule,RxNorm,Drug,153,3.06
+big6_np_epilepsy_asm_to_dre_2y,outcome,91254,718128,oxcarbazepine 300 MG Oral Tablet,RxNorm,Drug,148,2.96
+big6_np_ich_to_late_seizure_2y,target,74,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,16685,66.74
+big6_np_ich_to_late_seizure_2y,target,74,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,8597,34.39
+big6_np_ich_to_late_seizure_2y,target,74,43530674,Spontaneous cerebellar hemorrhage,SNOMED,Condition,879,3.52
+big6_np_ich_to_late_seizure_2y,target,74,376713,Cerebral hemorrhage,SNOMED,Condition,720,2.88
+big6_np_ich_to_late_seizure_2y,target,74,432923,Subarachnoid hemorrhage,SNOMED,Condition,381,1.52
+big6_np_ich_to_late_seizure_2y,target,74,439847,Intracranial hemorrhage,SNOMED,Condition,376,1.5
+big6_np_ich_to_late_seizure_2y,target,74,42535425,Spontaneous hemorrhage of cerebral hemisphere,SNOMED,Condition,349,1.4
+big6_np_ich_to_late_seizure_2y,outcome,1007,380378,Epilepsy,SNOMED,Condition,3349,66.98
+big6_np_ich_to_late_seizure_2y,outcome,1007,374915,Focal epilepsy,SNOMED,Condition,773,15.46
+big6_np_ich_to_late_seizure_2y,outcome,1007,4332304,Status epilepticus,SNOMED,Condition,451,9.02
+big6_np_ich_to_late_seizure_2y,outcome,1007,4055361,Generalized epilepsy,SNOMED,Condition,271,5.42
+big6_np_ich_to_late_seizure_2y,outcome,1007,37470962,Acute symptomatic epileptic seizure due to traumatic brain injury,SNOMED,Condition,182,3.64
+big6_np_ich_to_late_seizure_2y,outcome,1007,4274575,Idiopathic generalized epilepsy,SNOMED,Condition,173,3.46
+big6_np_ich_to_late_seizure_2y,outcome,1007,37470886,Acute symptomatic epileptic seizure,SNOMED,Condition,75,1.5
+big6_np_ich_to_late_seizure_2y,outcome,1007,4194232,Absence seizure,SNOMED,Condition,21,0.42
+big6_np_ich_to_late_seizure_2y,outcome,1007,43530626,Focal onset aware epileptic seizure,SNOMED,Condition,21,0.42
+big6_np_ich_to_late_seizure_2y,outcome,1007,4236312,Focal onset impaired awareness epileptic seizure,SNOMED,Condition,20,0.4
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,443454,Cerebral infarction,SNOMED,Condition,22470,89.88
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,1546,6.18
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,1233,4.93
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,4043731,Infarction - precerebral,SNOMED,Condition,1100,4.4
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,45772786,Cerebral infarction due to embolism of middle cerebral artery,SNOMED,Condition,1021,4.08
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,45767658,Cerebral infarction due to thrombosis of middle cerebral artery,SNOMED,Condition,524,2.1
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,4110189,Cerebral infarct due to thrombosis of precerebral artery,SNOMED,Condition,333,1.33
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,4110190,Cerebral infarction due to embolism of precerebral arteries,SNOMED,Condition,266,1.06
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,46270031,Cerebral infarction due to occlusion of precerebral artery,SNOMED,Condition,223,0.89
+big6_np_ischemic_stroke_to_recurrent_stroke_1y,target,249,1076484,Iatrogenic ischemic cerebral infarction,SNOMED,Condition,109,0.44
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,715940,escitalopram 10 MG Oral Tablet,RxNorm,Drug,3285,13.14
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,739209,sertraline 50 MG Oral Tablet,RxNorm,Drug,2936,11.74
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19079497,sertraline 25 MG Oral Tablet,RxNorm,Drug,2570,10.28
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,40163473,trazodone hydrochloride 50 MG Oral Tablet,RxNorm,Drug,1812,7.25
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19077462,fluoxetine 10 MG Oral Capsule,RxNorm,Drug,1774,7.1
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,40221871,24 HR bupropion hydrochloride 150 MG Extended Release Oral Tablet,RxNorm,Drug,1564,6.26
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19077463,fluoxetine 20 MG Oral Capsule,RxNorm,Drug,1413,5.65
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,715962,escitalopram 5 MG Oral Tablet,RxNorm,Drug,1331,5.32
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19023636,citalopram 20 MG Oral Tablet,RxNorm,Drug,852,3.41
+big6_np_mdd_antidepressant_to_trd_1y,target,92020,19122148,duloxetine 30 MG Delayed Release Oral Capsule,RxNorm,Drug,707,2.83
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,40163473,trazodone hydrochloride 50 MG Oral Tablet,RxNorm,Drug,458,9.16
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19122479,aripiprazole 2 MG Oral Tablet,RxNorm,Drug,409,8.18
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19102213,aripiprazole 5 MG Oral Tablet,RxNorm,Drug,399,7.98
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,40221871,24 HR bupropion hydrochloride 150 MG Extended Release Oral Tablet,RxNorm,Drug,353,7.06
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,766820,quetiapine 25 MG Oral Tablet,RxNorm,Drug,322,6.44
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,715940,escitalopram 10 MG Oral Tablet,RxNorm,Drug,313,6.26
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,739209,sertraline 50 MG Oral Tablet,RxNorm,Drug,275,5.5
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,766923,quetiapine 50 MG Oral Tablet,RxNorm,Drug,238,4.76
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,19079497,sertraline 25 MG Oral Tablet,RxNorm,Drug,169,3.38
+big6_np_mdd_antidepressant_to_trd_1y,outcome,1009,725178,mirtazapine 15 MG Oral Tablet,RxNorm,Drug,150,3
+big6_np_mg_to_myasthenic_crisis_1y,target,92021,43531561,Myasthenia gravis without exacerbation,SNOMED,Condition,22002,88.01
+big6_np_mg_to_myasthenic_crisis_1y,target,92021,43531560,Myasthenia gravis with exacerbation,SNOMED,Condition,3272,13.09
+big6_np_mg_to_myasthenic_crisis_1y,target,92021,76685,Myasthenia gravis,SNOMED,Condition,105,0.42
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,46271075,Acute hypoxemic respiratory failure,SNOMED,Condition,2179,66.35
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,319049,Acute respiratory failure,SNOMED,Condition,867,26.4
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,46273719,Acute hypercapnic respiratory failure,SNOMED,Condition,438,13.34
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,37016114,Acute on chronic hypoxemic respiratory failure,SNOMED,Condition,291,8.86
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,36716978,Acute on chronic hypercapnic respiratory failure,SNOMED,Condition,152,4.63
+big6_np_mg_to_myasthenic_crisis_1y,outcome,403,312940,Acute-on-chronic respiratory failure,SNOMED,Condition,89,2.71
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,442077,Anxiety disorder,SNOMED,Condition,4770,19.08
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,4209423,Nicotine dependence,SNOMED,Condition,2808,11.23
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,3654548,Nicotine dependence in remission,SNOMED,Condition,2621,10.48
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,434613,Generalized anxiety disorder,SNOMED,Condition,2182,8.73
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,4282096,"Major depression, single episode",SNOMED,Condition,1514,6.06
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,440383,Depressive disorder,SNOMED,Condition,1191,4.76
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,36684319,Adjustment disorder with mixed anxiety and depressed mood,SNOMED,Condition,776,3.1
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,436677,Adjustment disorder,SNOMED,Condition,643,2.57
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,440083,Acute stress disorder,SNOMED,Condition,618,2.47
+big6_np_mh_outpatient_to_suicide_attempt_90d,target,91350,437264,Tobacco dependence syndrome,SNOMED,Condition,591,2.36
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4152376,Intentional self poisoning,SNOMED,Condition,2495,49.9
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,439235,Self inflicted injury,SNOMED,Condition,2216,44.32
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4219484,Suicide attempt,SNOMED,Observation,1262,25.24
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4303690,Intentionally harming self,SNOMED,Observation,906,18.12
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,42536693,Non suicidal self inflicted injury,SNOMED,Condition,405,8.1
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,443272,Injury undetermined whether accidentally or purposely inflicted,SNOMED,Condition,320,6.4
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4092411,Self-injurious behavior,SNOMED,Condition,301,6.02
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,435155,Injury of unknown intent by firearms and explosives,SNOMED,Condition,70,1.4
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,4072226,Injury of unknown intent by sharp instrument,SNOMED,Condition,57,1.14
+big6_np_mh_outpatient_to_suicide_attempt_90d,outcome,91123,441190,Injury of unknown intent due to fall from height,SNOMED,Condition,43,0.86
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,1593478,ocrelizumab 30 MG/ML Injection [Ocrevus],RxNorm,Drug,5110,20.44
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,1593476,10 ML ocrelizumab 30 MG/ML Injection [Ocrevus],RxNorm,Drug,2550,10.2
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,44785526,1 ML glatiramer acetate 40 MG/ML Prefilled Syringe [Copaxone],RxNorm,Drug,2544,10.18
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,46275688,natalizumab 20 MG/ML Injection [Tysabri],RxNorm,Drug,1931,7.72
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,43526509,{14 (dimethyl fumarate 120 MG Delayed Release Oral Capsule [Tecfidera]) / 46 (dimethyl fumarate 240 MG Delayed Release Oral Capsule [Tecfidera]) } Pack [Tecfidera 30-Day Starter Pack],RxNorm,Drug,1763,7.05
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,43526431,dimethyl fumarate 240 MG Delayed Release Oral Capsule [Tecfidera],RxNorm,Drug,1428,5.71
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,40226582,fingolimod 0.5 MG Oral Capsule [Gilenya],RxNorm,Drug,1352,5.41
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,37003584,0.4 ML ofatumumab 50 MG/ML Pen Injector [Kesimpta],RxNorm,Drug,1311,5.24
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,42900587,teriflunomide 14 MG Oral Tablet [Aubagio],RxNorm,Drug,1236,4.94
+big6_np_ms_dmt_to_serious_infection_1y,target,92026,44785525,1 ML glatiramer acetate 40 MG/ML Prefilled Syringe,RxNorm,Drug,1014,4.06
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,132797,Sepsis,SNOMED,Condition,1051,27
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,255848,Pneumonia,SNOMED,Condition,896,23.02
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,37109019,White matter disease,SNOMED,Condition,450,11.56
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,759853,Cellulitis of right lower limb,SNOMED,Condition,203,5.21
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,759852,Cellulitis of left lower limb,SNOMED,Condition,192,4.93
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,4280571,Acute pyelonephritis,SNOMED,Condition,138,3.54
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,196236,Septic shock,SNOMED,Condition,135,3.47
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,4133224,Lobar pneumonia,SNOMED,Condition,112,2.88
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,443943,Herpes zoster,SNOMED,Condition,109,2.8
+big6_np_ms_dmt_to_serious_infection_1y,outcome,1074,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,100,2.57
+big6_np_psych_discharge_to_readmission_30d,target,91351,9201,Inpatient Visit,Visit,Visit,4228,16.91
+big6_np_psych_discharge_to_readmission_30d,target,91351,262,Emergency Room and Inpatient Visit,Visit,Visit,1087,4.35
+big6_np_psych_discharge_to_readmission_30d,outcome,23,9201,Inpatient Visit,Visit,Visit,3883,77.66
+big6_np_psych_discharge_to_readmission_30d,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,1117,22.34
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,435783,Schizophrenia,SNOMED,Condition,18834,75.34
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,433450,Paranoid schizophrenia,SNOMED,Condition,4561,18.24
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,4008566,Undifferentiated schizophrenia,SNOMED,Condition,495,1.98
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,433996,Catatonic schizophrenia,SNOMED,Condition,388,1.55
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,441828,Disorganized schizophrenia,SNOMED,Condition,366,1.46
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,439004,Residual schizophrenia,SNOMED,Condition,186,0.74
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,436067,Simple schizophrenia,SNOMED,Condition,142,0.57
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,436944,Chronic paranoid schizophrenia,SNOMED,Condition,116,0.46
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,437243,Acute exacerbation of chronic paranoid schizophrenia,SNOMED,Condition,74,0.3
+big6_np_schizophrenia_to_relapse_hosp_1y,target,571,4105330,Chronic undifferentiated schizophrenia,SNOMED,Condition,53,0.21
+big6_np_schizophrenia_to_relapse_hosp_1y,outcome,23,9201,Inpatient Visit,Visit,Visit,3028,60.56
+big6_np_schizophrenia_to_relapse_hosp_1y,outcome,23,262,Emergency Room and Inpatient Visit,Visit,Visit,1972,39.44
+big6_np_stimulant_ud_to_overdose_1y,target,1367,40479573,Harmful pattern of use of stimulant,SNOMED,Condition,6797,27.19
+big6_np_stimulant_ud_to_overdose_1y,target,1367,432303,Harmful pattern of use of cocaine,SNOMED,Condition,4877,19.51
+big6_np_stimulant_ud_to_overdose_1y,target,1367,40483172,Stimulant dependence,SNOMED,Condition,4828,19.31
+big6_np_stimulant_ud_to_overdose_1y,target,1367,436389,Cocaine dependence,SNOMED,Condition,2453,9.81
+big6_np_stimulant_ud_to_overdose_1y,target,1367,1448831,Stimulant use disorder,SNOMED,Condition,2306,9.22
+big6_np_stimulant_ud_to_overdose_1y,target,1367,4264766,Organic mental disorder caused by cocaine,SNOMED,Condition,1985,7.94
+big6_np_stimulant_ud_to_overdose_1y,target,1367,432302,Cocaine dependence in remission,SNOMED,Condition,805,3.22
+big6_np_stimulant_ud_to_overdose_1y,target,1367,37164566,Psychostimulant dependence in remission,SNOMED,Condition,669,2.68
+big6_np_stimulant_ud_to_overdose_1y,target,1367,436098,Nondependent harmful pattern of use of cocaine in remission,SNOMED,Condition,618,2.47
+big6_np_stimulant_ud_to_overdose_1y,target,1367,4176464,Psychostimulant withdrawal,SNOMED,Condition,466,1.86
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,440307,Accidental poisoning by heroin,SNOMED,Condition,863,17.26
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,4335394,Accidental poisoning by opiate agonist,SNOMED,Condition,676,13.52
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,607217,Intoxication caused by psychoactive substance,SNOMED,Condition,429,8.58
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,606764,Accidental poisoning caused by amphetamine and/or amphetamine derivative,SNOMED,Condition,425,8.5
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,4101256,Cocaine intoxication,SNOMED,Condition,418,8.36
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,4314247,Accidental poisoning by cocaine,SNOMED,Condition,363,7.26
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,4156768,Accidental fentanyl poisoning,SNOMED,Condition,321,6.42
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,4159691,Poisoning by anti-psychotic agent,SNOMED,Condition,319,6.38
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,434819,Poisoning by benzodiazepine-based tranquilizer,SNOMED,Condition,269,5.38
+big6_np_stimulant_ud_to_overdose_1y,outcome,92330,438945,Accidental poisoning by benzodiazepine-based tranquilizer,SNOMED,Condition,263,5.26
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2109066,"Laparoscopy, surgical; colectomy, partial, with removal of terminal ileum with ileocolostomy",CPT4,Procedure,3658,14.63
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2109068,"Laparoscopy, surgical; colectomy, partial, with anastomosis, with coloproctostomy (low pelvic anastomosis)",CPT4,Procedure,3395,13.58
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2109065,"Laparoscopy, surgical; colectomy, partial, with anastomosis",CPT4,Procedure,3159,12.64
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2753371,"Resection of Right Large Intestine, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,3114,12.46
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2109074,"Laparoscopy, surgical, mobilization (take-down) of splenic flexure performed in conjunction with partial colectomy (List separately in addition to primary procedure)",CPT4,Procedure,3086,12.34
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2753370,"Resection of Right Large Intestine, Open Approach",ICD10PCS,Procedure,2783,11.13
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2753399,"Resection of Sigmoid Colon, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,1718,6.87
+big6_onc_crc_resection_to_distant_met_3y,target,91813,4195151,Partial colectomy with anastomosis,SNOMED,Procedure,1684,6.74
+big6_onc_crc_resection_to_distant_met_3y,target,91813,40485422,Excision of part of colon and excision of terminal ileum with ileocolic anastomosis,SNOMED,Procedure,1608,6.43
+big6_onc_crc_resection_to_distant_met_3y,target,91813,2753398,"Resection of Sigmoid Colon, Open Approach",ICD10PCS,Procedure,1480,5.92
+big6_surg_abdom_surg_to_vte_30d,target,865,4203771,Total replacement of hip,SNOMED,Procedure,3805,15.22
+big6_surg_abdom_surg_to_vte_30d,target,865,2746766,"Excision of Stomach, Percutaneous Endoscopic Approach, Vertical",ICD10PCS,Procedure,3143,12.57
+big6_surg_abdom_surg_to_vte_30d,target,865,2749004,"Bypass Stomach to Jejunum, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,1310,5.24
+big6_surg_abdom_surg_to_vte_30d,target,865,2108974,"Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and Roux-en-Y gastroenterostomy (roux limb 150 cm or less)",CPT4,Procedure,1212,4.85
+big6_surg_abdom_surg_to_vte_30d,target,865,2778687,"Resection of Bilateral Ovaries, Open Approach",ICD10PCS,Procedure,871,3.48
+big6_surg_abdom_surg_to_vte_30d,target,865,2109068,"Laparoscopy, surgical; colectomy, partial, with anastomosis, with coloproctostomy (low pelvic anastomosis)",CPT4,Procedure,747,2.99
+big6_surg_abdom_surg_to_vte_30d,target,865,2107740,"Thromboendarterectomy, including patch graft, if performed; carotid, vertebral, subclavian, by neck incision",CPT4,Procedure,680,2.72
+big6_surg_abdom_surg_to_vte_30d,target,865,2109074,"Laparoscopy, surgical, mobilization (take-down) of splenic flexure performed in conjunction with partial colectomy (List separately in addition to primary procedure)",CPT4,Procedure,617,2.47
+big6_surg_abdom_surg_to_vte_30d,target,865,42742521,"Thoracoscopy, surgical; with mediastinal and regional lymphadenectomy (List separately in addition to code for primary procedure)",CPT4,Procedure,584,2.34
+big6_surg_abdom_surg_to_vte_30d,target,865,2109065,"Laparoscopy, surgical; colectomy, partial, with anastomosis",CPT4,Procedure,569,2.28
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,440417,Pulmonary embolism,SNOMED,Condition,1631,32.62
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,660,13.2
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782760,Acute thrombosis of superficial vein of upper extremity,SNOMED,Condition,652,13.04
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,320741,Thrombophlebitis,SNOMED,Condition,530,10.6
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,4327889,Thromboembolism of vein,SNOMED,Condition,462,9.24
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,447,8.94
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782743,Acute deep venous thrombosis of popliteal vein,SNOMED,Condition,333,6.66
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,266,5.32
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782744,Acute deep venous thrombosis of tibial vein,SNOMED,Condition,246,4.92
+big6_surg_abdom_surg_to_vte_30d,outcome,1005,44782752,Acute deep venous thrombosis of internal jugular vein,SNOMED,Condition,115,2.3
+big6_surg_asbo_to_recurrent_sbo_2y,target,91805,9201,Inpatient Visit,Visit,Visit,2584,10.34
+big6_surg_asbo_to_recurrent_sbo_2y,target,91805,262,Emergency Room and Inpatient Visit,Visit,Visit,909,3.64
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,193518,Intestinal obstruction,SNOMED,Condition,3800,76
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,192953,Intestinal adhesions with obstruction,SNOMED,Condition,544,10.88
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,201341,Incisional hernia with obstruction,SNOMED,Condition,270,5.4
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,197916,Obstructed hernia of anterior abdominal wall,SNOMED,Condition,247,4.94
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,197603,Intestinal volvulus,SNOMED,Condition,193,3.86
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,434085,Obstruction of duodenum,SNOMED,Condition,178,3.56
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,46269886,Intestinal obstruction due to Crohn's disease of small intestine,SNOMED,Condition,138,2.76
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,194683,Obstructed umbilical hernia,SNOMED,Condition,125,2.5
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,4025663,Obstructed inguinal hernia,SNOMED,Condition,105,2.1
+big6_surg_asbo_to_recurrent_sbo_2y,outcome,92805,36716654,Obstructed parastomal hernia,SNOMED,Condition,77,1.54
+big6_surg_cabg_to_poaf_30d,target,875,2724740,"Bypass Coronary Artery, One Artery from Left Internal Mammary, Open Approach",ICD10PCS,Procedure,20167,80.67
+big6_surg_cabg_to_poaf_30d,target,875,2725227,"Bypass Coronary Artery, Two Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,8315,33.26
+big6_surg_cabg_to_poaf_30d,target,875,2724719,"Bypass Coronary Artery, One Artery from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,5559,22.24
+big6_surg_cabg_to_poaf_30d,target,875,2725289,"Bypass Coronary Artery, Three Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,4494,17.98
+big6_surg_cabg_to_poaf_30d,target,875,2724725,"Bypass Coronary Artery, One Artery from Aorta with Autologous Arterial Tissue, Open Approach",ICD10PCS,Procedure,1771,7.08
+big6_surg_cabg_to_poaf_30d,target,875,2724739,"Bypass Coronary Artery, One Artery from Right Internal Mammary, Open Approach",ICD10PCS,Procedure,1237,4.95
+big6_surg_cabg_to_poaf_30d,target,875,2725351,"Bypass Coronary Artery, Four or More Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,1065,4.26
+big6_surg_cabg_to_poaf_30d,target,875,2724722,"Bypass Coronary Artery, One Artery from Left Internal Mammary with Autologous Arterial Tissue, Open Approach",ICD10PCS,Procedure,925,3.7
+big6_surg_cabg_to_poaf_30d,target,875,2724716,"Bypass Coronary Artery, One Artery from Left Internal Mammary with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,585,2.34
+big6_surg_cabg_to_poaf_30d,target,875,2724714,"Bypass Coronary Artery, One Artery from Coronary Artery with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,576,2.3
+big6_surg_cabg_to_poaf_30d,outcome,405,313217,Atrial fibrillation,SNOMED,Condition,3214,64.28
+big6_surg_cabg_to_poaf_30d,outcome,405,4154290,Paroxysmal atrial fibrillation,SNOMED,Condition,1522,30.44
+big6_surg_cabg_to_poaf_30d,outcome,405,314665,Atrial flutter,SNOMED,Condition,502,10.04
+big6_surg_cabg_to_poaf_30d,outcome,405,4141360,Chronic atrial fibrillation,SNOMED,Condition,118,2.36
+big6_surg_cabg_to_poaf_30d,outcome,405,36714994,Typical atrial flutter,SNOMED,Condition,84,1.68
+big6_surg_cabg_to_poaf_30d,outcome,405,4232697,Persistent atrial fibrillation,SNOMED,Condition,80,1.6
+big6_surg_cabg_to_poaf_30d,outcome,405,36712986,Atypical atrial flutter,SNOMED,Condition,27,0.54
+big6_surg_cabg_to_poaf_30d,outcome,405,45768480,Longstanding persistent atrial fibrillation,SNOMED,Condition,-10,NA
+big6_surg_cabg_to_poaf_30d,outcome,405,4232691,Permanent atrial fibrillation,SNOMED,Condition,-10,NA
+big6_surg_cardiac_to_mortality_30d,target,875,2724740,"Bypass Coronary Artery, One Artery from Left Internal Mammary, Open Approach",ICD10PCS,Procedure,20126,80.5
+big6_surg_cardiac_to_mortality_30d,target,875,2725227,"Bypass Coronary Artery, Two Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,8386,33.54
+big6_surg_cardiac_to_mortality_30d,target,875,2724719,"Bypass Coronary Artery, One Artery from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,5801,23.2
+big6_surg_cardiac_to_mortality_30d,target,875,2725289,"Bypass Coronary Artery, Three Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,4503,18.01
+big6_surg_cardiac_to_mortality_30d,target,875,2724725,"Bypass Coronary Artery, One Artery from Aorta with Autologous Arterial Tissue, Open Approach",ICD10PCS,Procedure,1668,6.67
+big6_surg_cardiac_to_mortality_30d,target,875,2724739,"Bypass Coronary Artery, One Artery from Right Internal Mammary, Open Approach",ICD10PCS,Procedure,1156,4.62
+big6_surg_cardiac_to_mortality_30d,target,875,2725351,"Bypass Coronary Artery, Four or More Arteries from Aorta with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,1043,4.17
+big6_surg_cardiac_to_mortality_30d,target,875,2724722,"Bypass Coronary Artery, One Artery from Left Internal Mammary with Autologous Arterial Tissue, Open Approach",ICD10PCS,Procedure,846,3.38
+big6_surg_cardiac_to_mortality_30d,target,875,2724714,"Bypass Coronary Artery, One Artery from Coronary Artery with Autologous Venous Tissue, Open Approach",ICD10PCS,Procedure,552,2.21
+big6_surg_cardiac_to_mortality_30d,target,875,2725248,"Bypass Coronary Artery, Two Arteries from Left Internal Mammary, Open Approach",ICD10PCS,Procedure,528,2.11
+big6_surg_cea_to_stroke_30d,target,868,2728413,"Extirpation of Matter from Right Internal Carotid Artery, Open Approach",ICD10PCS,Procedure,9786,39.14
+big6_surg_cea_to_stroke_30d,target,868,2728540,"Extirpation of Matter from Left Internal Carotid Artery, Open Approach",ICD10PCS,Procedure,9595,38.38
+big6_surg_cea_to_stroke_30d,target,868,2728410,"Extirpation of Matter from Left Common Carotid Artery, Open Approach",ICD10PCS,Procedure,4745,18.98
+big6_surg_cea_to_stroke_30d,target,868,2728407,"Extirpation of Matter from Right Common Carotid Artery, Open Approach",ICD10PCS,Procedure,4738,18.95
+big6_surg_cea_to_stroke_30d,target,868,2728546,"Extirpation of Matter from Left External Carotid Artery, Open Approach",ICD10PCS,Procedure,3949,15.8
+big6_surg_cea_to_stroke_30d,target,868,2728543,"Extirpation of Matter from Right External Carotid Artery, Open Approach",ICD10PCS,Procedure,3885,15.54
+big6_surg_cea_to_stroke_30d,target,868,2728555,"Extirpation of Matter from Face Artery, Open Approach",ICD10PCS,Procedure,15,0.06
+big6_surg_cea_to_stroke_30d,target,868,2728564,"Extirpation of Matter from Right Thyroid Artery, Open Approach",ICD10PCS,Procedure,11,0.04
+big6_surg_cea_to_stroke_30d,target,868,2728567,"Extirpation of Matter from Left Thyroid Artery, Open Approach",ICD10PCS,Procedure,-10,NA
+big6_surg_cea_to_stroke_30d,target,868,2728412,"Extirpation of Matter from Left Common Carotid Artery, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,-10,NA
+big6_surg_cea_to_stroke_30d,outcome,982,443454,Cerebral infarction,SNOMED,Condition,895,68.85
+big6_surg_cea_to_stroke_30d,outcome,982,4043731,Infarction - precerebral,SNOMED,Condition,250,19.23
+big6_surg_cea_to_stroke_30d,outcome,982,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,103,7.92
+big6_surg_cea_to_stroke_30d,outcome,982,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,88,6.77
+big6_surg_cea_to_stroke_30d,outcome,982,4110189,Cerebral infarct due to thrombosis of precerebral artery,SNOMED,Condition,39,3
+big6_surg_cea_to_stroke_30d,outcome,982,1076484,Iatrogenic ischemic cerebral infarction,SNOMED,Condition,38,2.92
+big6_surg_cea_to_stroke_30d,outcome,982,4110190,Cerebral infarction due to embolism of precerebral arteries,SNOMED,Condition,30,2.31
+big6_surg_cea_to_stroke_30d,outcome,982,45772786,Cerebral infarction due to embolism of middle cerebral artery,SNOMED,Condition,30,2.31
+big6_surg_cea_to_stroke_30d,outcome,982,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,27,2.08
+big6_surg_cea_to_stroke_30d,outcome,982,45767658,Cerebral infarction due to thrombosis of middle cerebral artery,SNOMED,Condition,13,1
+big6_surg_htn_adults_to_injurious_fall_1y,target,770,320128,Essential hypertension,SNOMED,Condition,23269,93.08
+big6_surg_htn_adults_to_injurious_fall_1y,target,770,312648,Benign essential hypertension,SNOMED,Condition,1752,7.01
+big6_surg_htn_adults_to_injurious_fall_1y,target,770,317898,Malignant essential hypertension,SNOMED,Condition,NA,NA
+big6_surg_htn_adults_to_injurious_fall_1y,target,770,316866,Hypertensive disorder,SNOMED,Condition,-10,NA
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,436583,Fall,SNOMED,Observation,2327,46.54
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,437175,"Fall on same level from slipping, tripping or stumbling",SNOMED,Observation,1403,28.06
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,4140830,Fall on same level,SNOMED,Observation,811,16.22
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,441749,Fall on or from stairs or steps,SNOMED,Observation,425,8.5
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,436882,Fall from bed,SNOMED,Observation,140,2.8
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,436299,Fall from one level to another,SNOMED,Observation,125,2.5
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,432803,Fall from ladder,SNOMED,Observation,94,1.88
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,4308870,Fall from chair,SNOMED,Observation,77,1.54
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,435991,Accidental fall,SNOMED,Observation,47,0.94
+big6_surg_htn_adults_to_injurious_fall_1y,outcome,91931,4236512,Fall in bathtub,SNOMED,Observation,45,0.9
+big6_surg_mncs_to_resp_failure_30d,target,865,4203771,Total replacement of hip,SNOMED,Procedure,3937,15.75
+big6_surg_mncs_to_resp_failure_30d,target,865,2746766,"Excision of Stomach, Percutaneous Endoscopic Approach, Vertical",ICD10PCS,Procedure,3279,13.12
+big6_surg_mncs_to_resp_failure_30d,target,865,2749004,"Bypass Stomach to Jejunum, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,1357,5.43
+big6_surg_mncs_to_resp_failure_30d,target,865,2108974,"Laparoscopy, surgical, gastric restrictive procedure; with gastric bypass and Roux-en-Y gastroenterostomy (roux limb 150 cm or less)",CPT4,Procedure,1254,5.02
+big6_surg_mncs_to_resp_failure_30d,target,865,2778687,"Resection of Bilateral Ovaries, Open Approach",ICD10PCS,Procedure,895,3.58
+big6_surg_mncs_to_resp_failure_30d,target,865,2109068,"Laparoscopy, surgical; colectomy, partial, with anastomosis, with coloproctostomy (low pelvic anastomosis)",CPT4,Procedure,773,3.09
+big6_surg_mncs_to_resp_failure_30d,target,865,2107740,"Thromboendarterectomy, including patch graft, if performed; carotid, vertebral, subclavian, by neck incision",CPT4,Procedure,649,2.6
+big6_surg_mncs_to_resp_failure_30d,target,865,2109074,"Laparoscopy, surgical, mobilization (take-down) of splenic flexure performed in conjunction with partial colectomy (List separately in addition to primary procedure)",CPT4,Procedure,626,2.5
+big6_surg_mncs_to_resp_failure_30d,target,865,2109065,"Laparoscopy, surgical; colectomy, partial, with anastomosis",CPT4,Procedure,571,2.28
+big6_surg_mncs_to_resp_failure_30d,target,865,42742521,"Thoracoscopy, surgical; with mediastinal and regional lymphadenectomy (List separately in addition to code for primary procedure)",CPT4,Procedure,559,2.24
+big6_surg_mncs_to_resp_failure_30d,outcome,403,46271075,Acute hypoxemic respiratory failure,SNOMED,Condition,3119,62.38
+big6_surg_mncs_to_resp_failure_30d,outcome,403,319049,Acute respiratory failure,SNOMED,Condition,1660,33.2
+big6_surg_mncs_to_resp_failure_30d,outcome,403,46273719,Acute hypercapnic respiratory failure,SNOMED,Condition,306,6.12
+big6_surg_mncs_to_resp_failure_30d,outcome,403,37016114,Acute on chronic hypoxemic respiratory failure,SNOMED,Condition,212,4.24
+big6_surg_mncs_to_resp_failure_30d,outcome,403,312940,Acute-on-chronic respiratory failure,SNOMED,Condition,121,2.42
+big6_surg_mncs_to_resp_failure_30d,outcome,403,36716978,Acute on chronic hypercapnic respiratory failure,SNOMED,Condition,49,0.98
+big6_surg_psa_to_mace_3y,target,91748,40319772,Psoriatic arthritis,SNOMED,Condition,24209,96.84
+big6_surg_psa_to_mace_3y,target,91748,4064048,Psoriatic arthritis with spine involvement,SNOMED,Condition,344,1.38
+big6_surg_psa_to_mace_3y,target,91748,4083682,Psoriatic arthritis with distal interphalangeal joint involvement,SNOMED,Condition,337,1.35
+big6_surg_psa_to_mace_3y,target,91748,4079733,Juvenile psoriatic arthritis,SNOMED,Condition,198,0.79
+big6_surg_psa_to_mace_3y,outcome,965,443454,Cerebral infarction,SNOMED,Condition,1837,36.74
+big6_surg_psa_to_mace_3y,outcome,965,4270024,Acute non-ST segment elevation myocardial infarction,SNOMED,Condition,1269,25.38
+big6_surg_psa_to_mace_3y,outcome,965,4296653,Acute ST segment elevation myocardial infarction,SNOMED,Condition,638,12.76
+big6_surg_psa_to_mace_3y,outcome,965,321042,Cardiac arrest,SNOMED,Condition,524,10.48
+big6_surg_psa_to_mace_3y,outcome,965,37309626,Myocardial infarction due to demand ischemia,SNOMED,Condition,404,8.08
+big6_surg_psa_to_mace_3y,outcome,965,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,269,5.38
+big6_surg_psa_to_mace_3y,outcome,965,312327,Acute myocardial infarction,SNOMED,Condition,159,3.18
+big6_surg_psa_to_mace_3y,outcome,965,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,148,2.96
+big6_surg_psa_to_mace_3y,outcome,965,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,94,1.88
+big6_surg_psa_to_mace_3y,outcome,965,43020460,Acute ST segment elevation myocardial infarction involving left anterior descending coronary artery,SNOMED,Condition,83,1.66
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,1592710,0.4 ML adalimumab 100 MG/ML Auto-Injector [Humira],RxNorm,Drug,6371,25.48
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,46234063,1 ML etanercept 50 MG/ML Auto-Injector [Enbrel],RxNorm,Drug,5831,23.32
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,46275567,0.8 ML adalimumab 50 MG/ML Auto-Injector [Humira],RxNorm,Drug,3256,13.02
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,937369,infliximab 100 MG Injection [Remicade],RxNorm,Drug,1520,6.08
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,46234105,golimumab 12.5 MG/ML Injection [Simponi],RxNorm,Drug,1446,5.78
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,1361683,1 ML etanercept 50 MG/ML Cartridge [Enbrel],RxNorm,Drug,904,3.62
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,42902822,certolizumab pegol 200 MG/ML Prefilled Syringe [Cimzia],RxNorm,Drug,880,3.52
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,43532960,4 ML golimumab 12.5 MG/ML Injection [Simponi],RxNorm,Drug,801,3.2
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,19131494,1 ML etanercept 50 MG/ML Prefilled Syringe [Enbrel],RxNorm,Drug,748,2.99
+big6_surg_ra_bdmard_to_serious_inf_1y,target,1066,19127197,0.8 ML adalimumab 50 MG/ML Prefilled Syringe [Humira],RxNorm,Drug,619,2.48
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,255848,Pneumonia,SNOMED,Condition,1674,33.48
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,132797,Sepsis,SNOMED,Condition,1283,25.66
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,759853,Cellulitis of right lower limb,SNOMED,Condition,337,6.74
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,759852,Cellulitis of left lower limb,SNOMED,Condition,301,6.02
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,196236,Septic shock,SNOMED,Condition,200,4
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,4280571,Acute pyelonephritis,SNOMED,Condition,193,3.86
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,4133224,Lobar pneumonia,SNOMED,Condition,180,3.6
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,443943,Herpes zoster,SNOMED,Condition,164,3.28
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,3661408,Pneumonia caused by SARS-CoV-2,SNOMED,Condition,159,3.18
+big6_surg_ra_bdmard_to_serious_inf_1y,outcome,1074,435613,Cellulitis,SNOMED,Condition,154,3.08
+big6_surg_ra_to_ild_3y,target,858,80809,Rheumatoid arthritis,SNOMED,Condition,17664,70.66
+big6_surg_ra_to_ild_3y,target,858,4035611,Seropositive rheumatoid arthritis,SNOMED,Condition,4089,16.36
+big6_surg_ra_to_ild_3y,target,858,4083556,Seronegative rheumatoid arthritis,SNOMED,Condition,2577,10.31
+big6_surg_ra_to_ild_3y,target,858,4117686,Rheumatoid arthritis of multiple joints,SNOMED,Condition,1781,7.12
+big6_surg_ra_to_ild_3y,target,858,4115161,Rheumatoid arthritis - hand joint,SNOMED,Condition,513,2.05
+big6_surg_ra_to_ild_3y,target,858,4116151,Rheumatoid arthritis of knee,SNOMED,Condition,361,1.44
+big6_surg_ra_to_ild_3y,target,858,4107913,Myopathy due to rheumatoid arthritis,SNOMED,Condition,337,1.35
+big6_surg_ra_to_ild_3y,target,858,4117687,Rheumatoid arthritis - ankle and/or foot,SNOMED,Condition,231,0.92
+big6_surg_ra_to_ild_3y,target,858,4102493,Polyneuropathy in rheumatoid arthritis,SNOMED,Condition,210,0.84
+big6_surg_ra_to_ild_3y,target,858,4116441,Rheumatoid arthritis of wrist,SNOMED,Condition,131,0.52
+big6_surg_ra_to_ild_3y,outcome,1272,4119786,Interstitial lung disease,SNOMED,Condition,4389,87.78
+big6_surg_ra_to_ild_3y,outcome,1272,440748,Interstitial emphysema of lung,SNOMED,Condition,516,10.32
+big6_surg_ra_to_ild_3y,outcome,1272,4112813,Drug-induced interstitial lung disorder,SNOMED,Condition,50,1
+big6_surg_ra_to_ild_3y,outcome,1272,37208102,PF-ILD-progressive fibrosing interstitial lung disease,SNOMED,Condition,29,0.58
+big6_surg_ra_to_ild_3y,outcome,1272,438782,Idiopathic pulmonary hemosiderosis,SNOMED,Condition,-10,NA
+big6_surg_ra_to_ild_3y,outcome,1272,4112814,Chronic drug-induced interstitial lung disorders,SNOMED,Condition,-10,NA
+big6_surg_ra_to_ild_3y,outcome,1272,46270493,Interstitial lung disease of childhood,SNOMED,Condition,-10,NA
+big6_surg_ra_to_ild_3y,outcome,1272,45768996,Pulmonary interstitial glycogenosis,SNOMED,Condition,-10,NA
+big6_surg_ra_to_ild_3y,outcome,1272,4174275,Pulmonary lymphangioleiomyomatosis,SNOMED,Condition,-10,NA
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,437116,Closed fracture of distal end of radius,SNOMED,Condition,1814,7.26
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,4289914,Closed fracture of fifth metatarsal bone,SNOMED,Condition,963,3.85
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,435082,Closed fracture of nasal bones,SNOMED,Condition,877,3.51
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,40492392,Closed fracture of fibula,SNOMED,Condition,777,3.11
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,78273,Closed fracture of multiple ribs,SNOMED,Condition,772,3.09
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,75941,Closed fracture of one rib,SNOMED,Condition,763,3.05
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,4012588,"Closed fracture proximal phalanx, toe",SNOMED,Condition,665,2.66
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,441428,Closed fracture of lateral malleolus,SNOMED,Condition,656,2.62
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,434502,Closed fracture of phalanx of foot,SNOMED,Condition,643,2.57
+big6_surg_sentinel_fx_to_imminent_mof_2y,target,990,4307254,Closed fracture,SNOMED,Condition,619,2.48
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,437116,Closed fracture of distal end of radius,SNOMED,Condition,281,5.62
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,78273,Closed fracture of multiple ribs,SNOMED,Condition,158,3.16
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,4289914,Closed fracture of fifth metatarsal bone,SNOMED,Condition,136,2.72
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,434500,Closed fracture of neck of femur,SNOMED,Condition,127,2.54
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,4211657,Closed fracture of lower leg,SNOMED,Condition,122,2.44
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,75941,Closed fracture of one rib,SNOMED,Condition,111,2.22
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,441428,Closed fracture of lateral malleolus,SNOMED,Condition,111,2.22
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,40492392,Closed fracture of fibula,SNOMED,Condition,110,2.2
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,435082,Closed fracture of nasal bones,SNOMED,Condition,107,2.14
+big6_surg_sentinel_fx_to_imminent_mof_2y,outcome,990,73574,Nonunion of fracture,SNOMED,Condition,103,2.06

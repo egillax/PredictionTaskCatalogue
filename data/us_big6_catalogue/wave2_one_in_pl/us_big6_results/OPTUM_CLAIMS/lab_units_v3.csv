@@ -1,0 +1,6 @@
+task_id,role,cohort_id,concept_id,concept_name,unit_concept_id,unit_name,n_rows,n_persons,mean_val
+big6_onc_dlbcl_rchop_to_fn_180d,outcome,93029,3020891,Body temperature,586323,degree Celsius,195,132,37.02
+big6_onc_dlbcl_rchop_to_fn_180d,outcome,93029,3020891,Body temperature,0,NO_UNIT,-10,-10,NA
+big6_onc_dlbcl_rchop_to_fn_180d,outcome,93029,3020891,Body temperature,9289,degree Fahrenheit,-10,-10,NA
+big6_onc_dlbcl_rchop_to_fn_180d,outcome,93029,3020891,Body temperature,0,No matching concept,-10,-10,NA
+big6_onc_dlbcl_rchop_to_fn_180d,outcome,93029,3025085,Axillary temperature,586323,degree Celsius,-10,-10,NA

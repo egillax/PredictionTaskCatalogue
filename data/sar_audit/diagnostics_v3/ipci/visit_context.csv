@@ -1,0 +1,101 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+N19,No_Visit_On_Day,74,36.6,0
+N19,Outpatient Visit,68,33.7,100
+N19,Home Visit,28,13.9,100
+N19,Telehealth,27,13.4,100
+N19,Inpatient Visit,17,8.4,29.4
+N21,Outpatient Visit,139,46.2,100
+N21,No_Visit_On_Day,81,26.9,0
+N21,Telehealth,61,20.3,100
+N21,Home Visit,39,13,100
+N21,Inpatient Visit,16,5.3,18.8
+N29,Telehealth,-10,NA,NA
+N29,Outpatient Visit,-10,NA,NA
+N29,No_Visit_On_Day,-10,NA,NA
+N29,Home Visit,-10,NA,NA
+N29,Inpatient Visit,-10,NA,NA
+N35,Inpatient Visit,79,74.5,100
+N35,Emergency Room Visit,40,37.7,100
+N35,Outpatient Visit,-10,NA,NA
+N35,Home Visit,-10,NA,NA
+N35,Telehealth,-10,NA,NA
+SAR-248,No_Visit_On_Day,-10,NA,NA
+SAR-248,Outpatient Visit,-10,NA,NA
+SAR-248,Telehealth,-10,NA,NA
+SAR-248,Home Visit,-10,NA,NA
+N01,No_Visit_On_Day,NA,NA,NA
+N01,Telehealth,-10,NA,NA
+N01,Outpatient Visit,-10,NA,NA
+N05,No_Visit_On_Day,NA,NA,NA
+N05,Telehealth,-10,NA,NA
+N05,Outpatient Visit,-10,NA,NA
+N05,Inpatient Visit,-10,NA,NA
+N08,Inpatient Visit,12,75,66.7
+N08,Emergency Room Visit,-10,NA,NA
+N08,Outpatient Visit,-10,NA,NA
+N08,Home Visit,-10,NA,NA
+N08,Telehealth,-10,NA,NA
+N13,Inpatient Visit,4980,99.6,99.9
+N13,Emergency Room Visit,866,17.3,100
+N13,Outpatient Visit,423,8.5,100
+N13,Home Visit,202,4,100
+N13,Telehealth,187,3.7,100
+N17b,Outpatient Visit,90,65.7,100
+N17b,No_Visit_On_Day,33,24.1,0
+N17b,Telehealth,18,13.1,100
+N51,Inpatient Visit,NA,NA,NA
+N51,Telehealth,-10,NA,NA
+N54,No_Visit_On_Day,790,35.9,0
+N54,Outpatient Visit,751,34.1,100
+N54,Telehealth,518,23.5,100
+N54,Home Visit,371,16.9,100
+N54,Inpatient Visit,58,2.6,43.1
+N57,Outpatient Visit,27,36,100
+N57,No_Visit_On_Day,20,26.7,0
+N57,Telehealth,17,22.7,100
+N57,Home Visit,NA,NA,NA
+N57,Emergency Room Visit,-10,NA,NA
+N60,Inpatient Visit,58,62.4,77.6
+N60,Emergency Room Visit,53,57,100
+N60,Outpatient Visit,49,52.7,100
+N60,Home Visit,NA,NA,NA
+N60,Telehealth,-10,NA,NA
+N61,Inpatient Visit,-10,NA,NA
+N61,Home Visit,-10,NA,NA
+N61,Outpatient Visit,-10,NA,NA
+N65,Emergency Room Visit,91,78.4,100
+N65,Outpatient Visit,69,59.5,100
+N65,Inpatient Visit,41,35.3,61
+N65,Telehealth,-10,NA,NA
+N65,Home Visit,-10,NA,NA
+N28,No_Visit_On_Day,-10,NA,NA
+N28,Outpatient Visit,-10,NA,NA
+N28,Home Visit,-10,NA,NA
+N28,Inpatient Visit,-10,NA,NA
+N28,Telehealth,-10,NA,NA
+N32,No_Visit_On_Day,86,77.5,0
+N32,Outpatient Visit,NA,NA,NA
+N32,Telehealth,-10,NA,NA
+N32,Inpatient Visit,-10,NA,NA
+SAR-013r,Inpatient Visit,-10,NA,NA
+SAR-013r,Emergency Room Visit,-10,NA,NA
+SAR-015,Outpatient Visit,763,48.6,100
+SAR-015,No_Visit_On_Day,540,34.4,0
+SAR-015,Telehealth,232,14.8,100
+SAR-015,Home Visit,126,8,100
+SAR-015,Inpatient Visit,44,2.8,68.2
+SAR-081r,No_Visit_On_Day,71,46.1,0
+SAR-081r,Outpatient Visit,28,18.2,100
+SAR-081r,Home Visit,27,17.5,100
+SAR-081r,Inpatient Visit,23,14.9,52.2
+SAR-081r,Telehealth,19,12.3,100
+SAR-091,Home Visit,202,36.8,100
+SAR-091,Outpatient Visit,180,32.8,100
+SAR-091,Telehealth,168,30.6,100
+SAR-091,No_Visit_On_Day,106,19.3,0
+SAR-091,Inpatient Visit,30,5.5,63.3
+SAR-108r,Inpatient Visit,16,72.7,87.5
+SAR-108r,Emergency Room Visit,NA,NA,NA
+SAR-108r,Outpatient Visit,-10,NA,NA
+SAR-108r,Telehealth,-10,NA,NA
+SAR-108r,Home Visit,-10,NA,NA

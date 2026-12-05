@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target_population": {"type": "string"},
+          "prediction_moment": {"type": "string"},
+          "outcome": {"type": "string"},
+          "target_concept": {"type": "string"},
+          "outcome_concept": {"type": "string"},
+          "moment_type": {"type": "string", "enum": ["new_diagnosis", "drug_start", "procedure", "hospital_discharge", "hospital_admission", "visit_or_landmark", "symptom_or_finding", "birth_or_pregnancy", "other"]},
+          "horizons": {"type": "string"},
+          "setting": {"type": "string", "enum": ["primary_care", "outpatient_specialist", "hospital", "emergency_department", "icu", "general_population", "mixed", "not_stated"]},
+          "age_group": {"type": "string", "enum": ["adults", "older_adults", "children", "all_ages", "not_stated"]},
+          "computable": {"type": "string", "enum": ["yes", "partly", "no"]},
+          "computable_reason": {"type": "string"},
+          "data_requirements": {"type": "array", "items": {"type": "string", "enum": ["diagnoses", "drugs", "procedures", "measurements", "inpatient_stays", "death", "timing_within_day", "long_follow_up"]}},
+          "labels": {"type": "array", "items": {"type": "string", "enum": ["in_hospital_timing", "icu", "paediatric", "pregnancy", "death_outcome", "lab_defined_outcome", "treatment_decision_outcome", "future_diagnosis_after_symptom"]}}
+        },
+        "required": ["target_population", "prediction_moment", "outcome", "target_concept", "outcome_concept", "moment_type", "horizons", "setting", "age_group", "computable", "computable_reason", "data_requirements", "labels"],
+        "additionalProperties": false
+      }
+    },
+    "study_type": {"type": "string", "enum": ["development", "external_validation", "development_and_validation", "update", "systematic_review", "other"]},
+    "validation": {"type": "string", "enum": ["internal_only", "external", "internal_and_external", "none_reported", "not_applicable"]},
+    "external_cohorts": {"type": "string"},
+    "country": {"type": "string"},
+    "data_type": {"type": "string", "enum": ["ehr", "claims", "registry", "prospective_cohort", "trial", "mixed", "not_stated"]},
+    "sample_size": {"type": "string"},
+    "events": {"type": "string"},
+    "c_statistic": {"type": "string"},
+    "named_model": {"type": "string"},
+    "n_reviewed": {"type": "string"},
+    "support_quote": {"type": "string"},
+    "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+  },
+  "required": ["tasks", "study_type", "validation", "external_cohorts", "country", "data_type", "sample_size", "events", "c_statistic", "named_model", "n_reviewed", "support_quote", "confidence"],
+  "additionalProperties": false
+}

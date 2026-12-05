@@ -1,0 +1,597 @@
+task_id,role,cohort_id,concept_id,concept_name,vocabulary_id,domain_id,sample_source_vals,n_persons,pct_of_sample
+N19,target,200010,1377163,hydroxyurea 500 MG Oral Capsule,RxNorm,Drug,"Hydroxyurea Suspension, Hydroxyurea, hydroxyurea, hydroxyurea [Hydrea], Hydrea",581,12.06
+N19,target,200010,1344909,carboplatin 10 MG/ML Injectable Solution,RxNorm,Drug,"carboplatin, CARBOplatin, CARBOplatin Desensitization",451,9.36
+N19,target,200010,35606514,cyclophosphamide 1000 MG Injection,RxNorm,Drug,"CycloPHOSPHAMIDE*, CycloPHOSphamide, cyclophosphamide, Cyclophosphamide, CycloPH",420,8.72
+N19,target,200010,1593013,2 ML vincristine sulfate 1 MG/ML Injection,RxNorm,Drug,"VinCRIStine (Oncovin), vincristine, VinCRIStine",387,8.03
+N19,target,200010,19033606,etoposide 20 MG/ML Injectable Solution [Toposar],RxNorm,Drug,"VinCRIStine (Oncovin), VinCRIStine*, DOXOrubicin*, DOXOrubicin, Etoposide*, Etop",275,5.71
+N19,target,200010,36249243,doxorubicin hydrochloride 2 MG/ML Injection [Adriamycin],RxNorm,Drug,DOXOrubicin,246,5.11
+N19,target,200010,19102219,bortezomib 3.5 MG Injection [Velcade],RxNorm,Drug,"Bortezomib, INV-Bortezomib, Velcade, bortezomib, bortezomib [Velcade]",211,4.38
+N19,target,200010,1378385,paclitaxel 6 MG/ML Injectable Solution,RxNorm,Drug,"PACLItaxel (TaxOL), paclitaxel, PACLItaxel Desensitization , Paclitaxel",207,4.3
+N19,outcome,101005,440417,Pulmonary embolism,SNOMED,Condition,"I2694, I2609, I2693, I2699",73,22.19
+N19,outcome,101005,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"I824Z3, 45340, I824Y2, I824Z2, I82492, I824Z1, 45341, I824Y1, 45342, I82493",59,17.93
+N19,outcome,101005,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,49,14.89
+N19,outcome,101005,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,"45382, 45383, I82621, I82622, I82623",42,12.77
+N19,outcome,101005,44782760,Acute thrombosis of superficial vein of upper extremity,SNOMED,Condition,"45381, I82613, I82611, I82612",39,11.85
+N19,outcome,101005,320741,Thrombophlebitis,SNOMED,Condition,"I808, I809, 4519, 45189",24,7.29
+N19,outcome,101005,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,"I82412, I82413, I82411",21,6.38
+N19,outcome,101005,44782751,Acute deep venous thrombosis of axillary vein,SNOMED,Condition,"I82A12, I82A11, 45384",19,5.78
+N21,target,200011,201826,Type 2 diabetes mellitus,SNOMED,Condition,"E11621, 25090, E11311, E11628, E113399, E1143, E113293, E1165, E11649, E113393, ",19995,99.97
+N21,target,200011,4099651,Type 2 diabetes mellitus with ulcer,SNOMED,Condition,E11622,31,0.15
+N21,outcome,200055,440649,Primary malignant neoplasm of head of pancreas,SNOMED,Condition,"1570, C250",72,43.64
+N21,outcome,200055,199754,Primary malignant neoplasm of pancreas,SNOMED,Condition,"C257, C259, 1579, 1578",66,40.0
+N21,outcome,200055,432843,Primary malignant neoplasm of tail of pancreas,SNOMED,Condition,"C252, 1572",13,7.88
+N21,outcome,200055,441225,Primary malignant neoplasm of ampulla of Vater,SNOMED,Condition,"1562, C241",-10,NA
+N21,outcome,200055,434293,Primary malignant neoplasm of body of pancreas,SNOMED,Condition,"1571, C251",-10,NA
+N21,outcome,200055,433423,Primary malignant neoplasm of pancreatic duct,SNOMED,Condition,"1573, C253",-10,NA
+N21,outcome,200055,25486,Primary malignant neoplasm of islets of Langerhans,SNOMED,Condition,C254,-10,NA
+N21,outcome,200055,192261,Overlapping malignant neoplasm of pancreas,SNOMED,Condition,C258,-10,NA
+N24,target,200014,196463,Alcoholic cirrhosis,SNOMED,Condition,"K7031, 5712, K7030",3391,44.67
+N24,target,200014,194692,Cirrhosis - non-alcoholic,SNOMED,Condition,5715,2289,30.15
+N24,target,200014,4064161,Cirrhosis of liver,SNOMED,Condition,"K7460, K7469",1831,24.12
+N24,target,200014,192675,Biliary cirrhosis,SNOMED,Condition,"5716, K745",122,1.61
+N24,target,200014,4135822,Primary biliary cholangitis,SNOMED,Condition,K743,NA,NA
+N24,target,200014,4046016,Toxic cirrhosis,SNOMED,Condition,K717,-10,NA
+N24,target,200014,4046123,Secondary biliary cirrhosis,SNOMED,Condition,K744,-10,NA
+N24,outcome,200058,4001171,Liver cell carcinoma,SNOMED,Condition,C220,142,100.0
+N26b,target,200087,4002359,Monoclonal gammopathy (clinical),SNOMED,Condition,"2731, 2732, D472",1167,95.5
+N26b,target,200087,4098597,Waldenström macroglobulinemia,SNOMED,Condition,C880,NA,NA
+N26b,target,200087,4047607,AL amyloidosis,SNOMED,Condition,E8581,-10,NA
+N26b,outcome,200059,437233,Multiple myeloma,SNOMED,Condition,"C9000, 20301, 20300",34,100.0
+N27,target,200016,2003626,Other kidney transplantation,ICD9Proc,Procedure,5569,393,67.29
+N27,target,200016,2003166,Other transplant of liver,ICD9Proc,Procedure,5059,NA,NA
+N27,target,200016,4067459,Heterotopic liver transplant,SNOMED,Procedure,5051,-10,NA
+N27,target,200016,4067458,Orthotopic liver transplant,SNOMED,Procedure,47135,-10,NA
+N27,target,200016,2109326,"Backbench standard preparation of cadaver donor whole liver graft prior to allotransplantation, including cholecystectomy, if necessary, and dissection and removal of surrounding soft tissues to prepare the vena cava, portal vein, hepatic artery, and c...",CPT4,Procedure,47143,-10,NA
+N29,target,200018,19102219,bortezomib 3.5 MG Injection [Velcade],RxNorm,Drug,"Bortezomib, Velcade, INV-Bortezomib, bortezomib, bortezomib [Velcade]",200,47.85
+N29,target,200018,1301292,melphalan 50 MG Injection,RxNorm,Drug,Melphalan,79,18.9
+N29,target,200018,40168052,melphalan 50 MG Injection [Alkeran],RxNorm,Drug,Melphalan,38,9.09
+N29,target,200018,19026977,lenalidomide 10 MG Oral Capsule [Revlimid],RxNorm,Drug,"lenalidomide, lenalidomide [Revlimid], Revlimid, lenalidomide [REVLIMID], REVLIM",27,6.46
+N29,target,200018,19027014,lenalidomide 25 MG Oral Capsule [Revlimid],RxNorm,Drug,"lenalidomide [Revlimid], lenalidomide [REVLIMID], Revlimid, lenalidomide, REVLIM",23,5.5
+N29,target,200018,19026978,lenalidomide 5 MG Oral Capsule [Revlimid],RxNorm,Drug,"lenalidomide, REVLIMID, lenalidomide [Revlimid], Revlimid",17,4.07
+N29,target,200018,19027011,lenalidomide 15 MG Oral Capsule [Revlimid],RxNorm,Drug,"lenalidomide [REVLIMID], REVLIMID, lenalidomide, lenalidomide [Revlimid], INV-Le",NA,NA
+N29,target,200018,19047763,thalidomide 50 MG Oral Capsule [Thalomid],RxNorm,Drug,"Thalomid, thalidomide, Thalidomide",-10,NA
+N29,outcome,101005,440417,Pulmonary embolism,SNOMED,Condition,"I2694, I2699",-10,NA
+N29,outcome,101005,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"45341, I824Z3, I82492",-10,NA
+N29,outcome,101005,44782744,Acute deep venous thrombosis of tibial vein,SNOMED,Condition,I82442,-10,NA
+N29,outcome,101005,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,-10,NA
+N29,outcome,101005,44782735,Chronic deep venous thrombosis of lower extremity,SNOMED,Condition,45350,-10,NA
+N29,outcome,101005,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,I82411,-10,NA
+N29,outcome,101005,320741,Thrombophlebitis,SNOMED,Condition,I808,-10,NA
+N29,outcome,101005,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,I82622,-10,NA
+N30,target,200019,19075392,cisplatin 1 MG/ML Injectable Solution,RxNorm,Drug,"CycloPHOSPHAMIDE, cisplatin, Magnesium Sulfate, Mannitol, Etoposide, CISplatin D",241,96.02
+N30,target,200019,19030418,cisplatin 1 MG/ML Injectable Solution [Platinol],RxNorm,Drug,CISplatin,10,3.98
+N30,outcome,200062,197320,Acute kidney injury,SNOMED,Condition,"5849, N179, 5845",NA,NA
+N30,outcome,200062,45757466,Acute renal failure due to tubular necrosis,SNOMED,Condition,N170,-10,NA
+N35,target,200010,1377163,hydroxyurea 500 MG Oral Capsule,RxNorm,Drug,"Hydroxyurea, hydroxyurea",NA,NA
+N35,target,200010,19102219,bortezomib 3.5 MG Injection [Velcade],RxNorm,Drug,"Bortezomib, Velcade, bortezomib, bortezomib [Velcade]",-10,NA
+N35,target,200010,19007332,methotrexate 2.5 MG Oral Tablet,RxNorm,Drug,methotrexate sodium,-10,NA
+N35,target,200010,19132126,trastuzumab 22 MG/ML Injectable Solution [Herceptin],RxNorm,Drug,Herceptin,-10,NA
+N35,target,200010,955641,fluorouracil 50 MG/ML Injectable Solution,RxNorm,Drug,Fluorouracil,-10,NA
+N35,target,200010,19023530,capecitabine 500 MG Oral Tablet,RxNorm,Drug,"capecitabine [Xeloda], Xeloda",-10,NA
+N35,target,200010,1378389,paclitaxel 100 MG Injection [Abraxane],RxNorm,Drug,Paclitaxel-Protein Bound (Abraxane),-10,NA
+N35,target,200010,40236071,erlotinib 150 MG Oral Tablet [Tarceva],RxNorm,Drug,"erlotinib [Tarceva], Tarceva",-10,NA
+N35,outcome,200066,262,Emergency Room and Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, EW EMER.",-10,NA
+N35,outcome,200066,9203,Emergency Room Visit,Visit,Visit,ED,-10,NA
+N35,outcome,200066,9201,Inpatient Visit,Visit,Visit,DIRECT EMER.,-10,NA
+N40,target,200024,4058821,Primary sclerosing cholangitis,SNOMED,Condition,K8301,84,100.0
+N40,outcome,200068,200528,Ascites,SNOMED,Condition,R188,-10,NA
+N40,outcome,200068,46269816,Ascites due to alcoholic cirrhosis,SNOMED,Condition,K7031,-10,NA
+N40,outcome,200068,28779,Bleeding esophageal varices,SNOMED,Condition,I8511,-10,NA
+N43,target,200027,438383,Essential thrombocythemia,SNOMED,Condition,"23871, D473",1620,100.0
+N43,outcome,200071,440417,Pulmonary embolism,SNOMED,Condition,"I2694, I2693, I2609, I2699",20,20.62
+N43,outcome,200071,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"I82491, 45341, 45342, I824Z1, I824Z2, I824Z3, 45340",13,13.4
+N43,outcome,200071,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,12,12.37
+N43,outcome,200071,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,"I82622, I82621, 45382, I82629",10,10.31
+N43,outcome,200071,314666,Old myocardial infarction,SNOMED,Condition,"412, I252",-10,NA
+N43,outcome,200071,44782762,Acute thrombosis of subclavian vein,SNOMED,Condition,"45385, I82B12, I82B11",-10,NA
+N43,outcome,200071,444406,Acute subendocardial infarction,SNOMED,Condition,41071,-10,NA
+N43,outcome,200071,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,"I82412, I82411, I82413",-10,NA
+N44,target,200028,35623051,Autosomal dominant polycystic kidney disease,SNOMED,Condition,"75313, Q612",75,100.0
+N44,outcome,200072,193782,End-stage renal disease,SNOMED,Condition,"5856, N186",NA,NA
+N44,outcome,200072,4019967,Dependence on renal dialysis,SNOMED,Observation,Z992,-10,NA
+N44,outcome,200072,4120120,Hemodialysis,SNOMED,Procedure,"225441, 3995",-10,NA
+N45,target,200029,138994,Myelodysplastic syndrome (clinical),SNOMED,Condition,"D469, D46C, 23875, D46Z, 23874, 23872",857,96.84
+N45,target,200029,37166869,Myelodysplastic syndrome with low blasts,SNOMED,Condition,"D46B, D464, D460, D46A",NA,NA
+N45,target,200029,136949,Myelodysplastic syndrome with excess blasts,SNOMED,Condition,"23873, D4620",11,1.24
+N45,target,200029,4187355,Myelodysplastic syndrome with excess blasts-2,SNOMED,Condition,D4622,-10,NA
+N45,target,200029,4003186,Myelodysplastic syndrome with ring sideroblasts and single lineage dysplasia,SNOMED,Condition,D461,-10,NA
+N45,outcome,200073,140352,"Acute myeloid leukemia, disease",SNOMED,Condition,"C9250, C9200, 20500, C9420, C9202",NA,NA
+N45,outcome,200073,40483761,Acute myeloid leukemia with myelodysplasia-related changes,SNOMED,Condition,C92A0,-10,NA
+N47,target,200030,313223,Granulomatosis with polyangiitis,SNOMED,Condition,"4464, M3130",100,72.46
+N47,target,200030,606328,Microscopic polyangiitis,SNOMED,Condition,M317,24,17.39
+N47,target,200030,4344493,Granulomatosis with polyangiitis with multisystem involvement,SNOMED,Condition,M3131,14,10.14
+N47,outcome,200072,193782,End-stage renal disease,SNOMED,Condition,"5856, N186",-10,NA
+N47,outcome,200072,4120120,Hemodialysis,SNOMED,Procedure,"225441, 3995",-10,NA
+N47,outcome,200072,4019967,Dependence on renal dialysis,SNOMED,Observation,Z992,-10,NA
+SAR-189r,target,200043,1378385,paclitaxel 6 MG/ML Injectable Solution,RxNorm,Drug,"PACLItaxel (TaxOL), PACLItaxel Desensitization , paclitaxel",48,17.39
+SAR-189r,target,200043,19023530,capecitabine 500 MG Oral Tablet,RxNorm,Drug,"Capecitabine, capecitabine tablet *****NF*****, capecitabine, *NF* Capecitabine,",38,13.77
+SAR-189r,target,200043,19132126,trastuzumab 22 MG/ML Injectable Solution [Herceptin],RxNorm,Drug,"Trastuzumab, Herceptin, trastuzumab [Herceptin], trastuzumab",30,10.87
+SAR-189r,target,200043,19029025,celecoxib 200 MG Oral Capsule,RxNorm,Drug,"Celecoxib, CELECOXIB",25,9.06
+SAR-189r,target,200043,35606514,cyclophosphamide 1000 MG Injection,RxNorm,Drug,"CycloPHOSphamide, cyclophosphamide, CycloPHOSPHAMIDE, Cyclophosphamide",15,5.43
+SAR-189r,target,200043,1344909,carboplatin 10 MG/ML Injectable Solution,RxNorm,Drug,"CARBOplatin, CARBOplatin Desensitization",13,4.71
+SAR-189r,target,200043,1118088,celecoxib 200 MG Oral Capsule [Celebrex],RxNorm,Drug,"celecoxib [Celebrex], Celecoxib, Celebrex, celecoxib",NA,NA
+SAR-189r,target,200043,19007332,methotrexate 2.5 MG Oral Tablet,RxNorm,Drug,"methotrexate sodium [Methotrexate (Anti-Rheumatic), Methotrexate, methotrexate s",-10,NA
+SAR-189r,outcome,100208,3020891,Body temperature,LOINC,Measurement,"223761, temperature",-10,NA
+SAR-189r,outcome,100208,437663,Fever,SNOMED,Condition,"78061, R5081",-10,NA
+SAR-189r,outcome,100208,759853,Cellulitis of right lower limb,SNOMED,Condition,L03115,-10,NA
+SAR-189r,outcome,100208,257011,Acute upper respiratory infection,SNOMED,Condition,"J069, 4659",-10,NA
+SAR-189r,outcome,100208,255848,Pneumonia,SNOMED,Condition,486,-10,NA
+SAR-189r,outcome,100208,4307981,Clostridium difficile colitis,SNOMED,Condition,A0472,-10,NA
+SAR-189r,outcome,100208,759852,Cellulitis of left lower limb,SNOMED,Condition,L03116,-10,NA
+SAR-189r,outcome,100208,40491960,Sepsis caused by methicillin resistant Staphylococcus aureus,SNOMED,Condition,03812,-10,NA
+SAR-225,target,100769,134442,Systemic sclerosis,SNOMED,Condition,"M340, M349, M3489, 7101",263,85.11
+SAR-225,target,100769,4135937,CREST syndrome,SNOMED,Condition,M341,32,10.36
+SAR-225,target,100769,255304,Lung disease with systemic sclerosis,SNOMED,Condition,"5172, M3481",NA,NA
+SAR-225,target,100769,40483692,Systemic sclerosis caused by chemical,SNOMED,Condition,M342,-10,NA
+SAR-248,target,100119,257628,Systemic lupus erythematosus,SNOMED,Condition,"M328, M329, 7100, M3210",1057,80.81
+SAR-248,target,100119,40184084,hydroxychloroquine sulfate 200 MG Oral Tablet,RxNorm,Drug,"hydroxychloroquine, Hydroxychloroquine, Plaquenil, hydroxychloroquine [Plaquenil",325,24.85
+SAR-248,target,100119,439777,Anemia,SNOMED,Condition,"D649, 2859",150,11.47
+SAR-248,target,100119,80809,Rheumatoid arthritis,SNOMED,Condition,"M0680, M0520, 7140, M069",102,7.8
+SAR-248,target,100119,1551192,prednisone 5 MG Oral Tablet,RxNorm,Drug,"PredniSONE 5mg TAB, PredniSONE, Prednisone, prednisone",72,5.5
+SAR-248,target,100119,1551101,prednisone 10 MG Oral Tablet,RxNorm,Drug,"prednisone, PredniSONE 20mg TAB, Prednisone, PredniSONE",70,5.35
+SAR-248,target,100119,4285717,SLE glomerulonephritis syndrome,SNOMED,Condition,M3214,65,4.97
+SAR-248,target,100119,4066824,Discoid lupus erythematosus,SNOMED,Condition,L930,53,4.05
+SAR-248,outcome,101005,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,"45383, 45382, I82622",-10,NA
+SAR-248,outcome,101005,44782743,Acute deep venous thrombosis of popliteal vein,SNOMED,Condition,"I82431, I82432",-10,NA
+SAR-248,outcome,101005,44782760,Acute thrombosis of superficial vein of upper extremity,SNOMED,Condition,45381,-10,NA
+SAR-248,outcome,101005,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,"I82412, I82411",-10,NA
+SAR-248,outcome,101005,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,-10,NA
+SAR-248,outcome,101005,440417,Pulmonary embolism,SNOMED,Condition,I2699,-10,NA
+SAR-248,outcome,101005,44782752,Acute deep venous thrombosis of internal jugular vein,SNOMED,Condition,"45386, I82C11",-10,NA
+SAR-248,outcome,101005,44782751,Acute deep venous thrombosis of axillary vein,SNOMED,Condition,45384,-10,NA
+N01,target,200001,40232756,oxycodone hydrochloride 5 MG Oral Tablet,RxNorm,Drug,"OxycoDONE (Immediate Release) , Sotalol, oxycodone, OxycoDONE Liquid, OxycoDONE ",6111,30.55
+N01,target,200001,1110410,morphine,RxNorm,Drug,"Morphine Sulfate, 225154",2949,14.74
+N01,target,200001,40231925,acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet,RxNorm,Drug,"OxyCODONE--Acetaminophen (5mg-325mg), Oxycodone-Acetaminophen (5mg-325mg), Oxyco",2884,14.42
+N01,target,200001,1126658,hydromorphone,RxNorm,Drug,"HYDROmorphone (Dilaudid), 221833",2729,13.64
+N01,target,200001,35603636,1 ML hydromorphone hydrochloride 1 MG/ML Cartridge,RxNorm,Drug,HYDROmorphone (Dilaudid),1908,9.54
+N01,target,200001,1154029,fentanyl,RxNorm,Drug,"225942, Fentanyl Citrate, 221744",1861,9.3
+N01,target,200001,35605859,morphine sulfate 5 MG/ML Injection,RxNorm,Drug,"Morphine, Morphine Sulfate",1696,8.48
+N01,target,200001,35605845,morphine sulfate 4 MG/ML Injection,RxNorm,Drug,"morphine, Morphine Sulfat 4mg/1mL 1mL VIAL, Morphine Sulfate, Morphine Sulfate 4",1550,7.75
+N01,outcome,200050,438120,Opioid dependence,SNOMED,Condition,"F1124, F11288, F1123, 30400, F1120, F1129",249,34.02
+N01,outcome,200050,438130,Harmful pattern of use of opioid,SNOMED,Condition,"30553, F1113, F1110, F11188, F11129, 30551, F11121, F11120, 30550, F1119, 30552",232,31.69
+N01,outcome,200050,440693,Continuous opioid dependence,SNOMED,Condition,30401,108,14.75
+N01,outcome,200050,1448830,Opioid use disorder,SNOMED,Condition,F1190,55,7.51
+N01,outcome,200050,432301,Opioid dependence in remission,SNOMED,Condition,"30403, F1121",46,6.28
+N01,outcome,200050,436088,Nondependent harmful pattern of use of opioid in remission,SNOMED,Condition,F1111,20,2.73
+N01,outcome,200050,37165545,"Combined opioid with non-opioid substance dependence, continuous",SNOMED,Condition,30471,13,1.78
+N01,outcome,200050,37165540,Combined opioid with non-opioid substance dependence,SNOMED,Condition,30470,13,1.78
+N02,target,101106,2746766,"Excision of Stomach, Percutaneous Endoscopic Approach, Vertical",ICD10PCS,Procedure,0DB64Z3,35,24.82
+N02,target,101106,2003966,Other transurethral prostatectomy,ICD9Proc,Procedure,6029,NA,NA
+N02,target,101106,2002250,Endovascular implantation of other graft in abdominal aorta,ICD9Proc,Procedure,3971,-10,NA
+N02,target,101106,2740690,"Resection of Spleen, Open Approach",ICD10PCS,Procedure,07TP0ZZ,-10,NA
+N02,target,101106,2004263,Other removal of both ovaries and tubes at same operative episode,ICD9Proc,Procedure,6561,-10,NA
+N02,target,101106,2753383,"Resection of Appendix, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTJ4ZZ,-10,NA
+N02,target,101106,2774059,"Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Uncemented, Open Approach",ICD10PCS,Procedure,0SR904A,-10,NA
+N02,target,101106,2747274,"Excision of Ascending Colon, Via Natural or Artificial Opening Endoscopic, Diagnostic",ICD10PCS,Procedure,0DBK8ZX,-10,NA
+N04,target,200002,43531648,Total knee replacement,SNOMED,Procedure,8154,1396,90.65
+N04,target,200002,2105103,"Arthroplasty, knee, condyle and plateau; medial AND lateral compartments with or without patella resurfacing (total knee arthroplasty)",CPT4,Procedure,27447,144,9.35
+N04,outcome,101005,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,-10,NA
+N04,outcome,101005,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"45341, 45342, 45340",-10,NA
+N04,outcome,101005,40480461,Infarction of lung due to iatrogenic pulmonary embolism,SNOMED,Condition,41511,-10,NA
+N04,outcome,101005,4323778,Thrombosis of superficial vein of lower limb,SNOMED,Condition,4536,-10,NA
+N05,target,200004,40167213,metoprolol tartrate 25 MG Oral Tablet,RxNorm,Drug,"metoprolol tartrate, Metoprolol, Metoprolol Tartrate 25mg TAB, Metoprolol Tartra",8681,43.41
+N05,target,200004,40167196,5 ML metoprolol tartrate 1 MG/ML Injection,RxNorm,Drug,"Metoprolol, Metoprolol Tartrate",2839,14.2
+N05,target,200004,40166828,24 HR metoprolol succinate 25 MG Extended Release Oral Tablet,RxNorm,Drug,"Toprol XL, Metoprolol Tartrate, Metoprolol Succinate XL, metoprolol succinate, M",2093,10.46
+N05,target,200004,1307046,metoprolol,RxNorm,Drug,"225974, Metoprolol Tartrate",1833,9.16
+N05,target,200004,40167218,metoprolol tartrate 50 MG Oral Tablet,RxNorm,Drug,"metoprolol tartrate [Lopressor], Metoprolol, Metoprolol Tartrate, metoprolol tar",1713,8.56
+N05,target,200004,19018811,atenolol 25 MG Oral Tablet,RxNorm,Drug,"Atenolol 25mg TAB, atenolol, Tenormin, Atenolol",991,4.96
+N05,target,200004,1314008,atenolol 50 MG Oral Tablet,RxNorm,Drug,"atenolol, Atenolol, Atenolol 50mg TAB",855,4.28
+N05,target,200004,40166831,24 HR metoprolol succinate 50 MG Extended Release Oral Tablet [Toprol],RxNorm,Drug,"metoprolol succinate, Metoprolol Succinate XL, Toprol XL, Metoprolol XL (Toprol ",698,3.49
+N05,outcome,200084,4282096,"Major depression, single episode",SNOMED,Condition,"F329, 29620",500,93.28
+N05,outcome,200084,4282316,Recurrent major depression,SNOMED,Condition,"F339, 29630",13,2.43
+N05,outcome,200084,435220,Severe recurrent major depression without psychotic features,SNOMED,Condition,"F332, 29633",NA,NA
+N05,outcome,200084,432883,"Recurrent major depressive episodes, moderate",SNOMED,Condition,29632,-10,NA
+N05,outcome,200084,438406,"Severe major depression, single episode, with psychotic features",SNOMED,Condition,29624,-10,NA
+N05,outcome,200084,441534,"Severe major depression, single episode, without psychotic features",SNOMED,Condition,29623,-10,NA
+N05,outcome,200084,434911,"Recurrent major depressive episodes, severe, with psychosis",SNOMED,Condition,29634,-10,NA
+N07,target,200005,19007332,methotrexate 2.5 MG Oral Tablet,RxNorm,Drug,"Methotrexate (Anti-Rheumatic), Methotr, methotrexate sodium [Methotrexate (Anti-",434,84.11
+N07,target,200005,46275601,40 ML methotrexate 25 MG/ML Injection,RxNorm,Drug,"Methotrexate Sodium, methotrexate sodium (PF), methotrexate sodium, Methotrexate",43,8.33
+N07,target,200005,46275604,2 ML methotrexate 25 MG/ML Injection,RxNorm,Drug,"Methotrexate Sodium, Methotrexate Sodium P.F., Methotrexate",11,2.13
+N07,target,200005,1305088,methotrexate 10 MG Oral Tablet [Trexall],RxNorm,Drug,methotrexate sodium,-10,NA
+N07,target,200005,1305090,methotrexate 15 MG Oral Tablet [Trexall],RxNorm,Drug,"methotrexate sodium, methotrexate sodium [Trexall], Trexall",-10,NA
+N07,target,200005,44506727,0.4 ML methotrexate 25 MG/ML Auto-Injector [Otrexup],RxNorm,Drug,methotrexate (PF),-10,NA
+N07,target,200005,1305089,methotrexate 7.5 MG Oral Tablet [Trexall],RxNorm,Drug,methotrexate sodium,-10,NA
+N07,target,200005,792631,methotrexate 25 MG/ML Injectable Solution,RxNorm,Drug,"Methotrexate, Methotrexate Sodium P.F.",-10,NA
+N08,target,200006,40167213,metoprolol tartrate 25 MG Oral Tablet,RxNorm,Drug,"Metoprolol Tartrate 25mg TAB, Metoprolol, metoprolol tartrate, Metoprolol Tartra",2653,13.27
+N08,target,200006,1332419,amlodipine 5 MG Oral Tablet,RxNorm,Drug,"Amlodipine 5mg TAB, amlodipine, AmLODIPine 5mg TAB, Amlodipine, amLODIPine, Norv",2360,11.8
+N08,target,200006,19080129,lisinopril 20 MG Oral Tablet,RxNorm,Drug,"lisinopril [Zestril], Zestril, Lisinopril, Lisinopril 20mg TAB, lisinopril",2108,10.54
+N08,target,200006,40174776,1 ML hydralazine hydrochloride 20 MG/ML Injection,RxNorm,Drug,"HydrALAZINE, HydrALAzine, hydralazine",1785,8.93
+N08,target,200006,19080128,lisinopril 10 MG Oral Tablet,RxNorm,Drug,"Lisinopril, lisinopril, Prinivil, Acyclovir, Zestril",1702,8.51
+N08,target,200006,19022486,hydrochlorothiazide 12.5 MG Oral Capsule,RxNorm,Drug,"hydrochlorothiazide [Microzide], Hydrochlorothiazide, Microzide, hydrochlorothia",1526,7.63
+N08,target,200006,1308251,lisinopril 5 MG Oral Tablet,RxNorm,Drug,"Zestril, lisinopril [Zestril], Lisinopril 5mg TAB, CeFAZolin, lisinopril, Lisino",1147,5.74
+N08,target,200006,19018811,atenolol 25 MG Oral Tablet,RxNorm,Drug,"Atenolol 25mg TAB, Tenormin, Atenolol, atenolol",1088,5.44
+N08,outcome,100888,192671,Gastrointestinal hemorrhage,SNOMED,Condition,"5789, K922",458,47.36
+N08,outcome,100888,26727,Hematemesis,SNOMED,Condition,"5780, K920",111,11.48
+N08,outcome,100888,4232181,Chronic duodenal ulcer with hemorrhage,SNOMED,Condition,K264,52,5.38
+N08,outcome,100888,28779,Bleeding esophageal varices,SNOMED,Condition,"45620, I8511, I8501, 4560",51,5.27
+N08,outcome,100888,4291649,Upper gastrointestinal bleeding,SNOMED,Condition,"53783, K31811, 53784, 53551",50,5.17
+N08,outcome,100888,436148,Chronic duodenal ulcer with hemorrhage but without obstruction,SNOMED,Condition,53240,46,4.76
+N08,outcome,100888,197018,Chronic gastric ulcer with hemorrhage but without obstruction,SNOMED,Condition,53140,40,4.14
+N08,outcome,100888,316457,Mallory-Weiss syndrome,SNOMED,Condition,"K226, 5307",39,4.03
+N13,target,200008,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT EMER., DIRECT OBSERVATION, ELECTIVE, URGENT, EW EMER., OBSERVATION ADMIT",12273,61.37
+N13,target,200008,9201,Inpatient Visit,Visit,Visit,"OBSERVATION ADMIT, DIRECT OBSERVATION, URGENT, EW EMER., DIRECT EMER., ELECTIVE,",7728,38.64
+N13,outcome,200054,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT EMER., SURGICAL SAME DAY ADMISSION, OBSERVATION ADMIT, URGENT, EW EMER., ",2979,59.58
+N13,outcome,200054,9201,Inpatient Visit,Visit,Visit,"DIRECT OBSERVATION, URGENT, OBSERVATION ADMIT, SURGICAL SAME DAY ADMISSION, EW E",2021,40.42
+N17b,target,200009,2784578,"Delivery of Products of Conception, External Approach",ICD10PCS,Procedure,10E0XZZ,3232,29.24
+N17b,target,200009,37312440,Lower uterine segment cesarean section,SNOMED,Procedure,741,2588,23.41
+N17b,target,200009,2004746,Other artificial rupture of membranes,ICD9Proc,Procedure,7309,1959,17.72
+N17b,target,200009,2784565,"Extraction of Products of Conception, Low, Open Approach",ICD10PCS,Procedure,10D00Z1,1641,14.85
+N17b,target,200009,2004765,Other manually assisted delivery,ICD9Proc,Procedure,7359,1585,14.34
+N17b,target,200009,4311671,Episiotomy,SNOMED,Procedure,736,337,3.05
+N17b,target,200009,2784570,"Extraction of Products of Conception, Vacuum, Via Natural or Artificial Opening",ICD10PCS,Procedure,10D07Z6,136,1.23
+N17b,target,200009,2004730,Other vacuum extraction,ICD9Proc,Procedure,7279,114,1.03
+N17b,outcome,200090,4060424,"Mental disorders during pregnancy, childbirth and the puerperium",SNOMED,Condition,"64841, 64844, O99345, O99344, O99341, 64843",47,52.22
+N17b,outcome,200090,440383,Depressive disorder,SNOMED,Condition,"311, F32A",30,33.33
+N17b,outcome,200090,4282096,"Major depression, single episode",SNOMED,Condition,"F329, 29620",NA,NA
+N17b,outcome,200090,37165997,Mental disorder during puerperium,SNOMED,Condition,F53,-10,NA
+N17b,outcome,200090,4239471,Postpartum depression,SNOMED,Condition,F530,-10,NA
+N17b,outcome,200090,435220,Severe recurrent major depression without psychotic features,SNOMED,Condition,"F332, 29633",-10,NA
+N17b,outcome,200090,4282316,Recurrent major depression,SNOMED,Condition,29630,-10,NA
+N17b,outcome,200090,438406,"Severe major depression, single episode, with psychotic features",SNOMED,Condition,"F323, 29624",-10,NA
+N51,target,200032,373503,Transient cerebral ischemia,SNOMED,Condition,"G458, 4358, G459, 4359",1544,95.37
+N51,target,200032,4338523,Amaurosis fugax,SNOMED,Condition,G453,64,3.95
+N51,target,200032,374055,Basilar artery syndrome,SNOMED,Condition,"4350, G450",NA,NA
+N51,target,200032,4112020,Carotid artery syndrome hemispheric,SNOMED,Condition,G451,-10,NA
+N51,outcome,100944,443454,Cerebral infarction,SNOMED,Condition,"I639, I63511, 43311, I6381",-10,NA
+N51,outcome,100944,372924,Cerebral artery occlusion,SNOMED,Condition,"43491, 43490",-10,NA
+N51,outcome,100944,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,43491,-10,NA
+N51,outcome,100944,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,"I63432, I63442",-10,NA
+N51,outcome,100944,4043731,Infarction - precerebral,SNOMED,Condition,I63231,-10,NA
+N51,outcome,100944,46270031,Cerebral infarction due to occlusion of precerebral artery,SNOMED,Condition,I63212,-10,NA
+N51,outcome,100944,441874,Thrombosis of cerebral artery,SNOMED,Condition,43400,-10,NA
+N52,target,200033,443454,Cerebral infarction,SNOMED,Condition,"I6381, 43381, I63532, I63541, 43301, I63531, I639, I63523, I638, I63542, I63512,",2664,34.08
+N52,target,200033,4108356,Cerebral infarction due to embolism of cerebral arteries,SNOMED,Condition,"I63433, I63442, I63441, I63443, I63439, I63431, I6349, I63421, I63449, 43411, I6",2275,29.1
+N52,target,200033,4110192,Cerebral infarction due to thrombosis of cerebral arteries,SNOMED,Condition,"I6330, I63322, I63332, 43401, I63333, I63331, 43491, I63349, I63343, I6339, I633",2094,26.78
+N52,target,200033,45772786,Cerebral infarction due to embolism of middle cerebral artery,SNOMED,Condition,"I63419, I63413, I63411, I63412",856,10.95
+N52,target,200033,377254,"Multi-infarct dementia, uncomplicated",SNOMED,Condition,29040,450,5.76
+N52,target,200033,4110190,Cerebral infarction due to embolism of precerebral arteries,SNOMED,Condition,"I6312, I63119, I63133, I6310, I63113, I63131, I63112, I63111, I6319, I63132, I63",281,3.59
+N52,target,200033,1076484,Iatrogenic ischemic cerebral infarction,SNOMED,Condition,"I97820, I97821",197,2.52
+N52,target,200033,4043731,Infarction - precerebral,SNOMED,Condition,"I6320, I6329, I63231, I63239, I63232, I63233",165,2.11
+N52,outcome,200075,377091,Seizure,SNOMED,Condition,"223824, 78039, G4089, R569",109,67.7
+N52,outcome,200075,380378,Epilepsy,SNOMED,Condition,"G40802, G40909, 34590",27,16.77
+N52,outcome,200075,374915,Focal epilepsy,SNOMED,Condition,"34540, G40209, G40109, 34550",12,7.45
+N52,outcome,200075,4332304,Status epilepticus,SNOMED,Condition,"G40911, G40401, G40901, G40801",-10,NA
+N52,outcome,200075,4029498,Seizure disorder,SNOMED,Condition,34580,-10,NA
+N52,outcome,200075,373748,Tonic-clonic status epilepticus,SNOMED,Condition,3453,-10,NA
+N52,outcome,200075,4055361,Generalized epilepsy,SNOMED,Condition,"G40401, G40409, 34510",-10,NA
+N52,outcome,200075,4282301,Todd's paresis,SNOMED,Condition,G8384,-10,NA
+N53,target,200034,40232756,oxycodone hydrochloride 5 MG Oral Tablet,RxNorm,Drug,"OxycoDONE (Immediate Release), Ampicillin, OxyCODONE (Immediate Rel 5mg TAB, Oxy",5963,29.82
+N53,target,200034,40231925,acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet,RxNorm,Drug,"Oxycodone-Acetaminophen, Oxycodone-Acetaminophen 1TAB TAB, OxyCODONE-Acetaminoph",3066,15.33
+N53,target,200034,1110410,morphine,RxNorm,Drug,"Morphine Sulfate, 225154",3023,15.12
+N53,target,200034,1126658,hydromorphone,RxNorm,Drug,"221833, HYDROmorphone (Dilaudid)",2618,13.09
+N53,target,200034,1154029,fentanyl,RxNorm,Drug,"Fentanyl Citrate, 221744, 225942",1957,9.79
+N53,target,200034,35603636,1 ML hydromorphone hydrochloride 1 MG/ML Cartridge,RxNorm,Drug,HYDROmorphone (Dilaudid),1855,9.28
+N53,target,200034,35605859,morphine sulfate 5 MG/ML Injection,RxNorm,Drug,"Morphine Sulfate, Morphine",1804,9.02
+N53,target,200034,35605845,morphine sulfate 4 MG/ML Injection,RxNorm,Drug,"Morphine Sulfate 4mg/1mL 1mL SYR, Morphine Sulfat 4mg/1mL 1mL VIAL, morphine, Mo",1633,8.16
+N53,outcome,200076,4335394,Accidental poisoning by opiate agonist,SNOMED,Condition,"T402X1A, E8502",NA,NA
+N53,outcome,200076,440307,Accidental poisoning by heroin,SNOMED,Condition,"E8500, T401X1A",-10,NA
+N53,outcome,200076,438037,Accidental poisoning by methadone,SNOMED,Condition,"E8501, T403X1A",-10,NA
+N54,target,200035,3654548,Nicotine dependence in remission,SNOMED,Condition,"Z87891, F17211",4107,20.54
+N54,target,200035,440383,Depressive disorder,SNOMED,Condition,"311, F32A, F328, F3289",3016,15.08
+N54,target,200035,442077,Anxiety disorder,SNOMED,Condition,"F419, F418",2757,13.79
+N54,target,200035,4282096,"Major depression, single episode",SNOMED,Condition,"F329, 29620, 29625",2698,13.49
+N54,target,200035,433753,Harmful pattern of use of alcohol,SNOMED,Condition,"30500, F10139, F10131, F10121, 30502, F1011, F1010, 30501, F10120, F1014, F10182",2618,13.09
+N54,target,200035,437264,Tobacco dependence syndrome,SNOMED,Condition,3051,2025,10.12
+N54,target,200035,4209423,Nicotine dependence,SNOMED,Condition,"F17210, F17218, F17220, F17213, F17219, F17290, F17200",1833,9.16
+N54,target,200035,373995,Delirium,SNOMED,Condition,"F05, 2930",918,4.59
+N54,outcome,200077,436073,Psychotic disorder,SNOMED,Condition,"2989, F28",339,29.87
+N54,outcome,200077,432590,Delusional disorder,SNOMED,Condition,"2971, 2978, 2979, F22",214,18.85
+N54,outcome,200077,4286201,Schizoaffective disorder,SNOMED,Condition,"29570, F258, F259",149,13.13
+N54,outcome,200077,4101149,Non-organic psychosis,SNOMED,Condition,F29,140,12.33
+N54,outcome,200077,435783,Schizophrenia,SNOMED,Condition,"F2089, F209, 29590, 29580",127,11.19
+N54,outcome,200077,4182683,Brief reactive psychosis,SNOMED,Condition,F23,29,2.56
+N54,outcome,200077,440987,Hallucinosis caused by drug,SNOMED,Condition,"F15251, 29212, F15951, F19951",29,2.56
+N54,outcome,200077,4244078,"Schizoaffective disorder, bipolar type",SNOMED,Condition,F250,23,2.03
+N57,target,200014,196463,Alcoholic cirrhosis,SNOMED,Condition,"5712, K7030",1520,34.13
+N57,target,200014,194692,Cirrhosis - non-alcoholic,SNOMED,Condition,5715,1468,32.96
+N57,target,200014,4064161,Cirrhosis of liver,SNOMED,Condition,"K7469, K7460",1334,29.95
+N57,target,200014,192675,Biliary cirrhosis,SNOMED,Condition,"5716, K745",99,2.22
+N57,target,200014,4135822,Primary biliary cholangitis,SNOMED,Condition,K743,NA,NA
+N57,target,200014,4046123,Secondary biliary cirrhosis,SNOMED,Condition,K744,-10,NA
+N57,target,200014,4046016,Toxic cirrhosis,SNOMED,Condition,K717,-10,NA
+N57,outcome,200068,200528,Ascites,SNOMED,Condition,"78959, 78951, R180, R188",472,58.63
+N57,outcome,200068,46269816,Ascites due to alcoholic cirrhosis,SNOMED,Condition,K7031,156,19.38
+N57,outcome,200068,4029488,Hepatic encephalopathy,SNOMED,Condition,5722,95,11.8
+N57,outcome,200068,28779,Bleeding esophageal varices,SNOMED,Condition,"45620, I8511, 4560, I8501",80,9.94
+N57,outcome,200068,763021,Chronic viral hepatitis C with hepatic coma,SNOMED,Condition,07044,49,6.09
+N57,outcome,200068,439672,Hepatic coma due to viral hepatitis C,SNOMED,Condition,"07071, B1921",42,5.22
+N57,outcome,200068,46269835,Hepatic ascites due to chronic alcoholic hepatitis,SNOMED,Condition,K7011,NA,NA
+N57,outcome,200068,377604,Hepatic coma,SNOMED,Condition,"K7291, K7201",-10,NA
+N60,target,200037,317009,Asthma,SNOMED,Condition,"J45998, 49320, 49390",2055,48.77
+N60,target,200037,45768910,Uncomplicated asthma,SNOMED,Condition,J45909,1675,39.75
+N60,target,200037,257581,Acute asthma,SNOMED,Condition,"J45901, 49392",389,9.23
+N60,target,200037,43530693,Acute exacerbation of chronic obstructive pulmonary disease with asthma,SNOMED,Condition,"49322, 49321",39,0.93
+N60,target,200037,4146581,Mild intermittent asthma,SNOMED,Condition,J4520,33,0.78
+N60,target,200037,312950,IgE-mediated allergic asthma,SNOMED,Condition,49300,17,0.4
+N60,target,200037,313236,Cough variant asthma,SNOMED,Condition,"49382, J45991",-10,NA
+N60,target,200037,45768964,Uncomplicated moderate persistent asthma,SNOMED,Condition,J4540,-10,NA
+N60,outcome,200079,317009,Asthma,SNOMED,Condition,"49320, 49390",318,47.39
+N60,outcome,200079,45768910,Uncomplicated asthma,SNOMED,Condition,J45909,248,36.96
+N60,outcome,200079,257581,Acute asthma,SNOMED,Condition,"49392, J45901",67,9.99
+N60,outcome,200079,43530693,Acute exacerbation of chronic obstructive pulmonary disease with asthma,SNOMED,Condition,49322,17,2.53
+N60,outcome,200079,4146581,Mild intermittent asthma,SNOMED,Condition,J4520,-10,NA
+N60,outcome,200079,312950,IgE-mediated allergic asthma,SNOMED,Condition,49300,-10,NA
+N60,outcome,200079,45769350,Acute severe exacerbation of severe persistent asthma,SNOMED,Condition,J4551,-10,NA
+N60,outcome,200079,45768965,Uncomplicated severe persistent asthma,SNOMED,Condition,J4550,-10,NA
+N61,target,200038,256449,Bronchiectasis,SNOMED,Condition,"4940, J479",NA,NA
+N61,target,200038,40483342,Acute exacerbation of bronchiectasis,SNOMED,Condition,4941,-10,NA
+N61,outcome,200080,256449,Bronchiectasis,SNOMED,Condition,"4940, J479, J470",NA,NA
+N61,outcome,200080,40483342,Acute exacerbation of bronchiectasis,SNOMED,Condition,4941,-10,NA
+N62b,target,200039,2003626,Other kidney transplantation,ICD9Proc,Procedure,5569,398,100.0
+N62b,outcome,200091,4120120,Hemodialysis,SNOMED,Procedure,"225441, 3995",22,59.46
+N62b,outcome,200091,4019967,Dependence on renal dialysis,SNOMED,Observation,Z992,NA,NA
+N62b,outcome,200091,2003626,Other kidney transplantation,ICD9Proc,Procedure,5569,-10,NA
+N62b,outcome,200091,4324124,Peritoneal dialysis,SNOMED,Procedure,5498,-10,NA
+N64b,target,200003,43531648,Total knee replacement,SNOMED,Procedure,8154,1421,56.91
+N64b,target,200003,4203771,Total replacement of hip,SNOMED,Procedure,"27130, 8151",926,37.08
+N64b,target,200003,2105103,"Arthroplasty, knee, condyle and plateau; medial AND lateral compartments with or without patella resurfacing (total knee arthroplasty)",CPT4,Procedure,27447,NA,NA
+N64b,target,200003,2104837,"Conversion of previous hip surgery to total hip arthroplasty, with or without autograft or allograft",CPT4,Procedure,27132,-10,NA
+N64b,outcome,200092,440276,"Infection AND/OR inflammatory reaction due to internal prosthetic device, implant AND/OR graft",SNOMED,Condition,"99667, T8452XA, 99666, T8451XA, T84629A, 99662, T8454XA, T8453XA",NA,NA
+N64b,outcome,200092,4308394,"Infection and inflammatory reaction due to prosthetic device, implant and graft in urinary system",SNOMED,Condition,99664,-10,NA
+N64b,outcome,200092,40480515,Infected seroma after surgical procedure,SNOMED,Condition,99851,-10,NA
+N65,target,200040,440417,Pulmonary embolism,SNOMED,Condition,"I2694, I2699, I2693, I2609",1909,26.69
+N65,target,200040,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"45340, I824Z3, I82493, I824Y3, I82491, I824Y2, I82492, I824Z2, I824Z9, I824Z1, 4",1886,26.37
+N65,target,200040,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,1435,20.06
+N65,target,200040,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,"I82413, I82412, I82411",818,11.44
+N65,target,200040,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,"I82621, 45382, I82622, I82623, 45383, I82629",736,10.29
+N65,target,200040,44782743,Acute deep venous thrombosis of popliteal vein,SNOMED,Condition,"I82431, I82433, I82432, I82439",606,8.47
+N65,target,200040,44782744,Acute deep venous thrombosis of tibial vein,SNOMED,Condition,"I82442, I82441, I82449, I82443",366,5.12
+N65,target,200040,44782752,Acute deep venous thrombosis of internal jugular vein,SNOMED,Condition,"45386, I82C11, I82C13, I82C19, I82C12",337,4.71
+N65,outcome,200083,43531681,Acute deep vein thrombosis of lower limb,SNOMED,Condition,"45342, I82493, 45341, I82491, 45340, I824Z3, I824Z1, I82492, I824Z2",125,24.9
+N65,outcome,200083,44782732,Chronic pulmonary embolism,SNOMED,Condition,"4162, I2782",90,17.93
+N65,outcome,200083,440417,Pulmonary embolism,SNOMED,Condition,"I2694, I2693, I2609, I2699",70,13.94
+N65,outcome,200083,43530605,Pulmonary embolism with pulmonary infarction,SNOMED,Condition,41519,59,11.75
+N65,outcome,200083,44782747,Acute deep venous thrombosis of femoral vein,SNOMED,Condition,"I82413, I82412, I82411",56,11.16
+N65,outcome,200083,44782743,Acute deep venous thrombosis of popliteal vein,SNOMED,Condition,"I82433, I82432, I82431",43,8.57
+N65,outcome,200083,44782421,Acute deep venous thrombosis of upper extremity,SNOMED,Condition,"45382, I82621, I82622, 45383",40,7.97
+N65,outcome,200083,44782735,Chronic deep venous thrombosis of lower extremity,SNOMED,Condition,"45350, 45351, 45352",37,7.37
+SAR-043r,target,200047,443597,Chronic kidney disease stage 3,SNOMED,Condition,"5853, N183, N1830",10477,78.57
+SAR-043r,target,200047,443612,Chronic kidney disease stage 4,SNOMED,Condition,"N184, 5854",2542,19.06
+SAR-043r,target,200047,45763855,Chronic kidney disease stage 3B,SNOMED,Condition,N1832,179,1.34
+SAR-043r,target,200047,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,N1831,145,1.09
+SAR-043r,outcome,200086,4120120,Hemodialysis,SNOMED,Procedure,"3995, 225441",417,70.2
+SAR-043r,outcome,200086,4019967,Dependence on renal dialysis,SNOMED,Observation,Z992,NA,NA
+SAR-043r,outcome,200086,4324124,Peritoneal dialysis,SNOMED,Procedure,5498,-10,NA
+SAR-065r,target,200041,19007332,methotrexate 2.5 MG Oral Tablet,RxNorm,Drug,"methotrexate sodium [Methotrexate (Anti-Rheumatic), Methotrexate (Anti-Rheumatic",19,21.35
+SAR-065r,target,200041,42902984,adalimumab 50 MG/ML Prefilled Syringe,RxNorm,Drug,"Humira, Humira Pediatric Crohns Start, Humira Ped Crohn's Starter Pk, adalimumab",12,13.48
+SAR-065r,target,200041,937369,infliximab 100 MG Injection [Remicade],RxNorm,Drug,"InFLIXimab, Infliximab, InFLIXimab (RemiCADE), Remicade, infliximab [Remicade]",NA,NA
+SAR-065r,target,200041,19131494,1 ML etanercept 50 MG/ML Prefilled Syringe [Enbrel],RxNorm,Drug,"Etanercept, Enbrel, etanercept [Enbrel], etanercept",-10,NA
+SAR-065r,target,200041,44816128,apremilast 30 MG Oral Tablet [Otezla],RxNorm,Drug,"apremilast, Otezla",-10,NA
+SAR-065r,target,200041,19010583,"cyclosporine, modified 100 MG Oral Capsule [Neoral]",RxNorm,Drug,CycloSPORINE (Neoral) MODIFIED,-10,NA
+SAR-065r,target,200041,46275604,2 ML methotrexate 25 MG/ML Injection,RxNorm,Drug,"Methotrexate Sodium P.F., Methotrexate",-10,NA
+SAR-065r,target,200041,19082899,cyclosporine 100 MG Oral Capsule,RxNorm,Drug,cyclosporine,-10,NA
+SAR-065r,outcome,101074,132797,Sepsis,SNOMED,Condition,"99591, A4189, 0389, A419",-10,NA
+SAR-065r,outcome,101074,255848,Pneumonia,SNOMED,Condition,J189,-10,NA
+SAR-065r,outcome,101074,196236,Septic shock,SNOMED,Condition,R6521,-10,NA
+SAR-065r,outcome,101074,4228503,Cellulitis of groin,SNOMED,Condition,L03314,-10,NA
+SAR-065r,outcome,101074,196735,Acute pyelonephritis without medullary necrosis,SNOMED,Condition,59010,-10,NA
+SAR-065r,outcome,101074,434860,Meningitis caused by lymphocytic choriomeningitis virus,SNOMED,Condition,0490,-10,NA
+SAR-065r,outcome,101074,200757,Abscess of peritoneum,SNOMED,Condition,56722,-10,NA
+SAR-065r,outcome,101074,78497,Cellulitis and abscess of toe,SNOMED,Condition,68110,-10,NA
+SAR-264,target,100872,2002762,Open and other right hemicolectomy,ICD9Proc,Procedure,4573,228,10.89
+SAR-264,target,100872,2753399,"Resection of Sigmoid Colon, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTN4ZZ,201,9.6
+SAR-264,target,100872,2753371,"Resection of Right Large Intestine, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTF4ZZ,196,9.36
+SAR-264,target,100872,2002765,Open and other sigmoidectomy,ICD9Proc,Procedure,4576,192,9.17
+SAR-264,target,100872,2753398,"Resection of Sigmoid Colon, Open Approach",ICD10PCS,Procedure,0DTN0ZZ,124,5.92
+SAR-264,target,100872,2753370,"Resection of Right Large Intestine, Open Approach",ICD10PCS,Procedure,0DTF0ZZ,87,4.15
+SAR-264,target,100872,2002764,Open and other left hemicolectomy,ICD9Proc,Procedure,4575,74,3.53
+SAR-264,target,100872,2002769,Open total intra-abdominal colectomy,ICD9Proc,Procedure,4582,66,3.15
+SAR-264,outcome,100852,42538804,Organ surgical site infection,SNOMED,Condition,T8143XA,-10,NA
+SAR-265,target,100872,2002762,Open and other right hemicolectomy,ICD9Proc,Procedure,4573,198,10.62
+SAR-265,target,100872,2753399,"Resection of Sigmoid Colon, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTN4ZZ,182,9.76
+SAR-265,target,100872,2753371,"Resection of Right Large Intestine, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTF4ZZ,177,9.49
+SAR-265,target,100872,2002765,Open and other sigmoidectomy,ICD9Proc,Procedure,4576,170,9.12
+SAR-265,target,100872,2753398,"Resection of Sigmoid Colon, Open Approach",ICD10PCS,Procedure,0DTN0ZZ,102,5.47
+SAR-265,target,100872,2753370,"Resection of Right Large Intestine, Open Approach",ICD10PCS,Procedure,0DTF0ZZ,64,3.43
+SAR-265,target,100872,2002764,Open and other left hemicolectomy,ICD9Proc,Procedure,4575,59,3.16
+SAR-265,target,100872,2002769,Open total intra-abdominal colectomy,ICD9Proc,Procedure,4582,57,3.06
+SAR-265,outcome,100362,197320,Acute kidney injury,SNOMED,Condition,"N179, 5845, 5849",NA,NA
+SAR-265,outcome,100362,444044,Acute tubular necrosis,SNOMED,Condition,5845,-10,NA
+SAR-265,outcome,100362,45757466,Acute renal failure due to tubular necrosis,SNOMED,Condition,N170,-10,NA
+N09,target,200007,257628,Systemic lupus erythematosus,SNOMED,Condition,"M3210, M328, 7100, M329",1169,96.93
+N09,target,200007,4344158,Systemic lupus erythematosus with organ/system involvement,SNOMED,Condition,M3219,20,1.66
+N09,target,200007,4063581,Drug-induced systemic lupus erythematosus,SNOMED,Condition,M320,10,0.83
+N09,target,200007,4055640,Lung disease with systemic lupus erythematosus,SNOMED,Condition,M3213,-10,NA
+N09,target,200007,4149913,Systemic lupus erythematosus with pericarditis,SNOMED,Condition,M3212,-10,NA
+N09,outcome,200053,4285717,SLE glomerulonephritis syndrome,SNOMED,Condition,M3214,29,100.0
+N22,target,200012,75004,Frank hematuria,SNOMED,Condition,"59971, R310",1961,51.51
+N22,target,200012,78472,Microscopic hematuria,SNOMED,Condition,"59972, R312, R3129",1041,27.34
+N22,target,200012,4085878,Recurrent hematuria,SNOMED,Condition,"N028, N029",208,5.46
+N22,target,200012,4298809,Nephritic syndrome,SNOMED,Condition,"N055, N057, N051, N052, N050, N058, N059",189,4.96
+N22,target,200012,37309664,Asymptomatic microscopic hematuria,SNOMED,Condition,R3121,132,3.47
+N22,target,200012,37016338,Hematuria co-occurrent and due to cystitis,SNOMED,Condition,"N3091, N3081",122,3.2
+N22,target,200012,37018854,Hematuria co-occurrent and due to acute cystitis,SNOMED,Condition,N3001,72,1.89
+N22,target,200012,36714355,Hematuria due to radiation cystitis,SNOMED,Condition,N3041,32,0.84
+N22,outcome,200056,196360,Primary malignant neoplasm of urinary bladder,SNOMED,Condition,"C679, 1888, 1889",19,44.19
+N22,outcome,200056,198985,Primary malignant neoplasm of kidney,SNOMED,Condition,"C641, 1890, C642",NA,NA
+N22,outcome,200056,195480,Primary malignant neoplasm of renal pelvis,SNOMED,Condition,"1891, C652",-10,NA
+N22,outcome,200056,435484,Primary malignant neoplasm of trigone of urinary bladder,SNOMED,Condition,C670,-10,NA
+N22,outcome,200056,40650072,Primary malignant neoplasm of lateral wall of urinary bladder,SNOMED,Condition,C672,-10,NA
+N22,outcome,200056,200054,Primary malignant neoplasm of ureter,SNOMED,Condition,"C661, 1892",-10,NA
+N22,outcome,200056,40649300,Primary malignant neoplasm of anterior wall of urinary bladder,SNOMED,Condition,C673,-10,NA
+N22,outcome,200056,436923,Primary malignant neoplasm of urinary bladder neck,SNOMED,Condition,1885,-10,NA
+N23,target,200013,31317,Dysphagia,SNOMED,Condition,"R1314, R1310, R1319, 78729, 78720, 43882, 78724",7695,79.83
+N23,target,200013,440530,Oropharyngeal dysphagia,SNOMED,Condition,"78723, 78722, R1312",1722,17.86
+N23,target,200013,443465,Dysphagia as a late effect of cerebrovascular accident,SNOMED,Condition,"I69891, I69291, I69991, I69391",185,1.92
+N23,target,200013,26823,Oral phase dysphagia,SNOMED,Condition,"R1311, 78721",168,1.74
+N23,target,200013,45757559,Pharyngeal dysphagia,SNOMED,Condition,R1313,81,0.84
+N23,target,200013,42535413,Dysphagia due to and following non-traumatic intracerebral hemorrhage,SNOMED,Condition,I69191,16,0.17
+N23,outcome,200057,26638,Primary malignant neoplasm of esophagus,SNOMED,Condition,"C159, 1508, 1509",-10,NA
+N23,outcome,200057,432838,Primary malignant neoplasm of cardia of stomach,SNOMED,Condition,"1510, C160",-10,NA
+N23,outcome,200057,193138,Primary malignant neoplasm of lower third of esophagus,SNOMED,Condition,1505,-10,NA
+N23,outcome,200057,196044,Primary malignant neoplasm of stomach,SNOMED,Condition,"C169, 1519",-10,NA
+N23,outcome,200057,437805,Primary malignant neoplasm of middle third of esophagus,SNOMED,Condition,C154,-10,NA
+N28,target,200017,197610,Cyst of ovary,SNOMED,Condition,"N83291, 6202, N83202, N83299, N83209, N83201, N83292, N8320, N8329",2072,57.57
+N28,target,200017,40443308,Polycystic ovary syndrome,SNOMED,Condition,E282,523,14.53
+N28,target,200017,36683296,Polycystic ovary,SNOMED,Condition,2564,380,10.56
+N28,target,200017,199764,Benign neoplasm of ovary,SNOMED,Condition,"D279, 220",234,6.5
+N28,target,200017,436164,Corpus luteum cyst,SNOMED,Condition,"6201, N8311, N8312, N831, N8310",221,6.14
+N28,target,200017,37208040,Benign neoplasm of right ovary,SNOMED,Condition,D270,109,3.03
+N28,target,200017,37208043,Benign neoplasm of left ovary,SNOMED,Condition,D271,92,2.56
+N28,target,200017,193530,Follicular cyst of ovary,SNOMED,Condition,"N8300, N830, 6200",40,1.11
+N28,outcome,200061,200051,Primary malignant neoplasm of ovary,SNOMED,Condition,"C562, C561, C569, 1830",16,100.0
+N31,target,200020,4120961,Excision of axillary lymph node,SNOMED,Procedure,4023,162,35.29
+N31,target,200020,2108469,"Biopsy or excision of lymph node(s); open, deep axillary node(s)",CPT4,Procedure,38525,97,21.13
+N31,target,200020,2738146,"Excision of Left Axillary Lymphatic, Open Approach, Diagnostic",ICD10PCS,Procedure,07B60ZX,91,19.83
+N31,target,200020,2738140,"Excision of Right Axillary Lymphatic, Open Approach, Diagnostic",ICD10PCS,Procedure,07B50ZX,91,19.83
+N31,target,200020,40757010,"Intraoperative identification (eg, mapping) of sentinel lymph node(s) includes injection of non-radioactive dye, when performed (List separately in addition to code for primary procedure)",CPT4,Procedure,38900,19,4.14
+N31,target,200020,4261671,Partial mastectomy with axillary lymphadenectomy,SNOMED,Procedure,19302,16,3.49
+N31,target,200020,2740660,"Resection of Right Axillary Lymphatic, Open Approach",ICD10PCS,Procedure,07T50ZZ,16,3.49
+N31,target,200020,2738141,"Excision of Right Axillary Lymphatic, Open Approach",ICD10PCS,Procedure,07B50ZZ,14,3.05
+N31,outcome,200063,438178,Postmastectomy lymphedema syndrome,SNOMED,Condition,"4570, I972",-10,NA
+N32,target,200021,138379,"Chronic lymphoid leukemia, disease",SNOMED,Condition,"20412, 20411, 20410",397,53.65
+N32,target,200021,4173824,B-cell chronic lymphocytic leukemia variant,SNOMED,Condition,"C9110, C9111, C9112",NA,NA
+N32,target,200021,4173974,B-cell prolymphocytic leukemia,SNOMED,Condition,C9130,-10,NA
+N32,outcome,200064,46275083,50 ML rituximab 10 MG/ML Injection [Rituxan],RxNorm,Drug,"riTUXimab, RITUXimab, Rituximab",20,15.62
+N32,outcome,200064,1593013,2 ML vincristine sulfate 1 MG/ML Injection,RxNorm,Drug,VinCRIStine (Oncovin),14,10.94
+N32,outcome,200064,35606514,cyclophosphamide 1000 MG Injection,RxNorm,Drug,"CycloPHOSPHAMIDE, Cyclophosphamide, CycloPHOSphamide",13,10.16
+N32,outcome,200064,1377163,hydroxyurea 500 MG Oral Capsule,RxNorm,Drug,Hydroxyurea,12,9.38
+N32,outcome,200064,44507851,ibrutinib 140 MG Oral Capsule [Imbruvica],RxNorm,Drug,"Imbruvica, ibrutinib, Ibrutinib",-10,NA
+N32,outcome,200064,19033606,etoposide 20 MG/ML Injectable Solution [Toposar],RxNorm,Drug,"DOXOrubicin, VinCRIStine (Oncovin), Etoposide",-10,NA
+N32,outcome,200064,40220999,bendamustine hydrochloride 100 MG Injection [Treanda],RxNorm,Drug,BENDAmustine,-10,NA
+N32,outcome,200064,36249243,doxorubicin hydrochloride 2 MG/ML Injection [Adriamycin],RxNorm,Drug,DOXOrubicin,-10,NA
+N33b,target,200088,36769301,Metastasis to bone,Cancer Modifier,Measurement,"1985, C7951",263,43.19
+N33b,target,200088,36768587,Lymph nodes,Cancer Modifier,Measurement,"C774, C773, C778, C770, C779",229,37.6
+N33b,target,200088,36770544,Metastasis to liver,Cancer Modifier,Measurement,"1977, C787",153,25.12
+N33b,target,200088,35226074,Metastasis to bone marrow,Cancer Modifier,Measurement,"1985, C7952",115,18.88
+N33b,target,200088,35226180,Metastasis to intrahepatic bile ducts,Cancer Modifier,Measurement,C787,90,14.78
+N33b,target,200088,36770283,Metastasis to lung,Cancer Modifier,Measurement,"C7800, 1970",83,13.63
+N33b,target,200088,36769180,Metastasis,Cancer Modifier,Measurement,"C799, C7989, C800, 19889",54,8.87
+N33b,target,200088,35226253,Metastasis to peritoneum,Cancer Modifier,Measurement,"C786, 1976",28,4.6
+N33b,outcome,200089,36768862,Metastasis to brain,Cancer Modifier,Measurement,"C7931, 1983",47,90.38
+N33b,outcome,200089,35225743,Metastasis to spinal cord,Cancer Modifier,Measurement,1983,NA,NA
+N33b,outcome,200089,35226099,Metastasis to cerebral meninges,Cancer Modifier,Measurement,C7932,-10,NA
+N42,target,200026,434615,Cystic fibrosis without meconium ileus,SNOMED,Condition,27700,-10,NA
+N42,target,200026,441267,Cystic fibrosis,SNOMED,Condition,"E848, E849",-10,NA
+N42,target,200026,254320,Cystic fibrosis of the lung,SNOMED,Condition,27702,-10,NA
+N48,target,200031,262,Emergency Room and Inpatient Visit,Visit,Visit,"DIRECT EMER., URGENT, DIRECT OBSERVATION, OBSERVATION ADMIT, EW EMER.",3304,63.93
+N48,target,200031,9201,Inpatient Visit,Visit,Visit,"DIRECT OBSERVATION, URGENT, EW EMER., SURGICAL SAME DAY ADMISSION, ELECTIVE, DIR",1864,36.07
+N48,outcome,200074,434281,Aspergillosis,SNOMED,Condition,"1173, B449",-10,NA
+N48,outcome,200074,261053,Pneumonia in aspergillosis,SNOMED,Condition,4846,-10,NA
+N59,target,200036,193688,Clostridioides difficile infection,SNOMED,Condition,"00845, A047",3407,70.0
+N59,target,200036,4307981,Clostridium difficile colitis,SNOMED,Condition,"A0471, A0472",1460,30.0
+N59,outcome,200078,193688,Clostridioides difficile infection,SNOMED,Condition,"A047, 00845",441,76.83
+N59,outcome,200078,4307981,Clostridium difficile colitis,SNOMED,Condition,"A0471, A0472",133,23.17
+SAR-013r,target,100770,320128,Essential hypertension,SNOMED,Condition,"4019, I10",19668,98.34
+SAR-013r,target,100770,312648,Benign essential hypertension,SNOMED,Condition,4011,330,1.65
+SAR-013r,target,100770,317898,Malignant essential hypertension,SNOMED,Condition,4010,53,0.27
+SAR-013r,outcome,200093,376713,Cerebral hemorrhage,SNOMED,Condition,431,133,38.78
+SAR-013r,outcome,200093,4134162,Subarachnoid hemorrhage due to traumatic injury,SNOMED,Condition,"85209, S066X9D, 85203, 85202, 85200, 85201, S066X9A, 85206, S066X0A, S066X1A",79,23.03
+SAR-013r,outcome,200093,43530727,Spontaneous cerebral hemorrhage,SNOMED,Condition,"I629, I619, I618, I611, I613",72,20.99
+SAR-013r,outcome,200093,432923,Subarachnoid hemorrhage,SNOMED,Condition,430,37,10.79
+SAR-013r,outcome,200093,4148906,Spontaneous subarachnoid hemorrhage,SNOMED,Condition,"I6051, I609, I606, I608",28,8.16
+SAR-013r,outcome,200093,4176892,Cortical hemorrhage,SNOMED,Condition,I611,22,6.41
+SAR-013r,outcome,200093,4144154,Non-traumatic intracerebral ventricular hemorrhage,SNOMED,Condition,I615,NA,NA
+SAR-013r,outcome,200093,43530674,Spontaneous cerebellar hemorrhage,SNOMED,Condition,I614,-10,NA
+SAR-015,target,100770,320128,Essential hypertension,SNOMED,Condition,"4019, I10",19661,98.31
+SAR-015,target,100770,312648,Benign essential hypertension,SNOMED,Condition,4011,325,1.62
+SAR-015,target,100770,317898,Malignant essential hypertension,SNOMED,Condition,4010,61,0.3
+SAR-015,outcome,100405,313217,Atrial fibrillation,SNOMED,Condition,"I4891, 42731",1561,84.2
+SAR-015,outcome,100405,314665,Atrial flutter,SNOMED,Condition,"I4892, 42732",228,12.3
+SAR-015,outcome,100405,4154290,Paroxysmal atrial fibrillation,SNOMED,Condition,I480,180,9.71
+SAR-015,outcome,100405,4141360,Chronic atrial fibrillation,SNOMED,Condition,"I482, I4820",19,1.02
+SAR-015,outcome,100405,4232697,Persistent atrial fibrillation,SNOMED,Condition,"I481, I4819",NA,NA
+SAR-015,outcome,100405,36714994,Typical atrial flutter,SNOMED,Condition,I483,-10,NA
+SAR-015,outcome,100405,36712986,Atypical atrial flutter,SNOMED,Condition,I484,-10,NA
+SAR-045r,target,200047,443597,Chronic kidney disease stage 3,SNOMED,Condition,"N183, N1830, 5853",9087,80.05
+SAR-045r,target,200047,443612,Chronic kidney disease stage 4,SNOMED,Condition,"N184, 5854",1999,17.61
+SAR-045r,target,200047,45763855,Chronic kidney disease stage 3B,SNOMED,Condition,N1832,142,1.25
+SAR-045r,target,200047,45763854,Chronic kidney disease stage 3A,SNOMED,Condition,N1831,131,1.15
+SAR-045r,outcome,100940,434610,Hyperkalemia,SNOMED,Condition,"2767, E875",623,100.0
+SAR-045r,outcome,100940,3023103,Potassium [Moles/volume] in Serum or Plasma,LOINC,Measurement,50971,594,95.35
+SAR-045r,outcome,100940,4154489,Serum potassium measurement,SNOMED,Measurement,227442,70,11.24
+SAR-045r,outcome,100940,3016038,Potassium [Moles/volume] in Urine,LOINC,Measurement,51097,44,7.06
+SAR-045r,outcome,100940,4207483,Blood potassium measurement,SNOMED,Measurement,227464,35,5.62
+SAR-071,target,100775,201606,Crohn's disease,SNOMED,Condition,"5559, K5090, K50913",1632,37.31
+SAR-071,target,100775,81893,Ulcerative colitis,SNOMED,Condition,"K5190, K5180, K51918, 5569, 5568",1453,33.22
+SAR-071,target,100775,195585,Crohn's disease of small intestine,SNOMED,Condition,"K5000, 5550",301,6.88
+SAR-071,target,100775,194684,Crohn's disease of large bowel,SNOMED,Condition,"K5010, 5551",165,3.77
+SAR-071,target,100775,40479837,Chronic ulcerative colitis,SNOMED,Condition,5566,142,3.25
+SAR-071,target,100775,77317,Chronic ulcerative rectosigmoiditis,SNOMED,Condition,"5563, K5130",132,3.02
+SAR-071,target,100775,195575,Crohn's disease of small and large intestines,SNOMED,Condition,"5552, K5080",118,2.7
+SAR-071,target,100775,40482241,Chronic ulcerative pancolitis,SNOMED,Condition,K5100,87,1.99
+SAR-071,outcome,101296,2002762,Open and other right hemicolectomy,ICD9Proc,Procedure,4573,44,13.75
+SAR-071,outcome,101296,2002769,Open total intra-abdominal colectomy,ICD9Proc,Procedure,4582,44,13.75
+SAR-071,outcome,101296,2753177,"Resection of Large Intestine, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTE4ZZ,41,12.81
+SAR-071,outcome,101296,2002768,Laparoscopic total intra-abdominal colectomy,ICD9Proc,Procedure,4581,26,8.12
+SAR-071,outcome,101296,2002751,Open and other cecectomy,ICD9Proc,Procedure,4572,20,6.25
+SAR-071,outcome,101296,2753379,"Resection of Cecum, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTH4ZZ,18,5.62
+SAR-071,outcome,101296,2753371,"Resection of Right Large Intestine, Percutaneous Endoscopic Approach",ICD10PCS,Procedure,0DTF4ZZ,14,4.38
+SAR-071,outcome,101296,2002765,Open and other sigmoidectomy,ICD9Proc,Procedure,4576,13,4.06
+SAR-081r,target,200048,80502,Osteoporosis,SNOMED,Condition,"73300, M818, 73309, M810",10469,96.82
+SAR-081r,target,200048,45757320,Osteoporotic fracture of vertebra,SNOMED,Condition,"M8008XD, M8088XD, M8008XA, M8088XA",201,1.86
+SAR-081r,target,200048,45767037,Osteoporotic fracture of femur,SNOMED,Condition,"M80051D, M80852K, M80051A, M80052A, M80059A, M80852A, M80851A",99,0.92
+SAR-081r,target,200048,40480160,Osteoporotic fracture,SNOMED,Condition,"M80862A, M80071A, M80871A, M80062A, M80831P, M8080XD, M8080XA, M80061A, M80861A,",44,0.41
+SAR-081r,target,200048,80824,Senile osteoporosis,SNOMED,Condition,"M800AXA, M800AXD, 73301",18,0.17
+SAR-081r,target,200048,45767042,Osteoporotic fracture of humerus,SNOMED,Condition,"M80021A, M80021G, M80022A, M80821A",NA,NA
+SAR-081r,target,200048,81390,Idiopathic osteoporosis,SNOMED,Condition,73302,-10,NA
+SAR-081r,target,200048,4004623,Localized osteoporosis - Lequesne,SNOMED,Condition,M816,-10,NA
+SAR-081r,outcome,2007,434500,Closed fracture of neck of femur,SNOMED,Condition,"S72002A, S72001P, S72001A, 8208, S72002K, S72002D",26,52.0
+SAR-081r,outcome,2007,436247,Closed fracture of midcervical section of femur,SNOMED,Condition,"82002, S72032A, 82009",16,32.0
+SAR-081r,outcome,2007,443459,Pathological fracture of neck of femur,SNOMED,Condition,73314,-10,NA
+SAR-081r,outcome,2007,437703,Closed fracture of intracapsular section of femur,SNOMED,Condition,"S72011A, S72012A",-10,NA
+SAR-081r,outcome,2007,435956,Closed fracture of base of neck of femur,SNOMED,Condition,82003,-10,NA
+SAR-091,target,100864,4182210,Dementia,SNOMED,Condition,"F0390, 29420",5083,51.14
+SAR-091,target,100864,374888,Dementia associated with another disease,SNOMED,Condition,"29411, F0280, 29410",3029,30.48
+SAR-091,target,100864,378419,Alzheimer's disease,SNOMED,Condition,"G308, 3310, G309",2338,23.52
+SAR-091,target,100864,43530666,Dementia with behavioral disturbance,SNOMED,Condition,"F0391, 29421, F0281, 29411",653,6.57
+SAR-091,target,100864,37109056,Vascular dementia without behavioral disturbance,SNOMED,Condition,F0150,472,4.75
+SAR-091,target,100864,377254,"Multi-infarct dementia, uncomplicated",SNOMED,Condition,29040,429,4.32
+SAR-091,target,100864,375791,Uncomplicated senile dementia,SNOMED,Condition,2900,364,3.66
+SAR-091,target,100864,380701,Lewy body disease,SNOMED,Condition,33182,313,3.15
+SAR-091,outcome,100095,373995,Delirium,SNOMED,Condition,"F05, 2930",362,90.95
+SAR-091,outcome,100095,444091,Multi-infarct dementia with delirium,SNOMED,Condition,29041,17,4.27
+SAR-091,outcome,100095,373449,Delirium caused by drug,SNOMED,Condition,29281,NA,NA
+SAR-091,outcome,100095,376946,Senile dementia with delirium,SNOMED,Condition,2903,-10,NA
+SAR-091,outcome,100095,377830,Alcohol withdrawal delirium,SNOMED,Condition,"F10231, 2910",-10,NA
+SAR-091,outcome,100095,379779,Subacute delirium,SNOMED,Condition,2931,-10,NA
+SAR-091,outcome,100095,381832,Presenile dementia with delirium,SNOMED,Condition,29011,-10,NA
+SAR-108r,target,200042,43013031,apixaban 5 MG Oral Tablet [Eliquis],RxNorm,Drug,"Apixaban, Eliquis, apixaban, Sotalol",3684,19.46
+SAR-108r,target,200042,40163555,warfarin sodium 5 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,3648,19.27
+SAR-108r,target,200042,40163511,warfarin sodium 1 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,3346,17.68
+SAR-108r,target,200042,40163525,warfarin sodium 2 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,2237,11.82
+SAR-108r,target,200042,40163535,warfarin sodium 2.5 MG Oral Tablet [Coumadin],RxNorm,Drug,Warfarin,1782,9.42
+SAR-108r,target,200042,43013027,apixaban 2.5 MG Oral Tablet [Eliquis],RxNorm,Drug,"Ranitidine (Liquid), apixaban, Eliquis, Apixaban",1282,6.77
+SAR-108r,target,200042,40244449,rivaroxaban 20 MG Oral Tablet [Xarelto],RxNorm,Drug,"rivaroxaban, Xarelto, Sotalol, Rivaroxaban",1227,6.48
+SAR-108r,target,200042,40163554,warfarin sodium 5 MG Oral Tablet,RxNorm,Drug,"warfarin [Coumadin], Warfarin 5mg TAB, Jantoven, Coumadin, warfarin, Warfarin",697,3.68
+SAR-108r,outcome,100888,192671,Gastrointestinal hemorrhage,SNOMED,Condition,"5789, K922",239,57.45
+SAR-108r,outcome,100888,26727,Hematemesis,SNOMED,Condition,"5780, K920",31,7.45
+SAR-108r,outcome,100888,4291649,Upper gastrointestinal bleeding,SNOMED,Condition,"53783, K31811, 53551, 53784",30,7.21
+SAR-108r,outcome,100888,4211001,Chronic gastric ulcer with hemorrhage,SNOMED,Condition,K254,27,6.49
+SAR-108r,outcome,100888,4232181,Chronic duodenal ulcer with hemorrhage,SNOMED,Condition,K264,22,5.29
+SAR-108r,outcome,100888,45757543,Hemorrhage of colon due to diverticulosis,SNOMED,Condition,56212,21,5.05
+SAR-108r,outcome,100888,46269907,Intestinal hemorrhage with diverticulosis,SNOMED,Condition,"K5791, K5733, K5731",19,4.57
+SAR-108r,outcome,100888,25844,Ulcer of esophagus,SNOMED,Condition,"53020, K2210",15,3.61
+SAR-193r,target,200044,1344909,carboplatin 10 MG/ML Injectable Solution,RxNorm,Drug,"CARBOplatin, carboplatin",40,43.01
+SAR-193r,target,200044,1378385,paclitaxel 6 MG/ML Injectable Solution,RxNorm,Drug,"PACLItaxel (TaxOL), paclitaxel",12,12.9
+SAR-193r,target,200044,19077215,etoposide 20 MG/ML Injectable Solution,RxNorm,Drug,Etoposide,11,11.83
+SAR-193r,target,200044,35604785,pemetrexed 500 MG Injection [Alimta],RxNorm,Drug,"PEMEtrexed, Pemetrexed",-10,NA
+SAR-193r,target,200044,19033606,etoposide 20 MG/ML Injectable Solution [Toposar],RxNorm,Drug,Etoposide,-10,NA
+SAR-193r,target,200044,40236071,erlotinib 150 MG Oral Tablet [Tarceva],RxNorm,Drug,"erlotinib [Tarceva], Tarceva, erlotinib",-10,NA
+SAR-193r,target,200044,40236073,erlotinib 25 MG Oral Tablet [Tarceva],RxNorm,Drug,"Tarceva, erlotinib [Tarceva], *NF* Erlotinib",-10,NA
+SAR-193r,target,200044,40242682,crizotinib 250 MG Oral Capsule [Xalkori],RxNorm,Drug,"Xalkori, crizotinib",-10,NA
+SAR-193r,outcome,100208,437663,Fever,SNOMED,Condition,"78060, R5081, R509",-10,NA
+SAR-193r,outcome,100208,3020891,Body temperature,LOINC,Measurement,"223761, temperature",-10,NA
+SAR-193r,outcome,100208,252351,Pneumonia caused by Pseudomonas,SNOMED,Condition,J151,-10,NA
+SAR-193r,outcome,100208,255848,Pneumonia,SNOMED,Condition,"J189, J188",-10,NA
+SAR-193r,outcome,100208,443535,Infection caused by Enterococcus,SNOMED,Condition,B952,-10,NA
+SAR-193r,outcome,100208,46274035,Pneumonia caused by methicillin susceptible Staphylococcus aureus,SNOMED,Condition,J15211,-10,NA
+SAR-193r,outcome,100208,4025165,Abscess of lung with pneumonia,SNOMED,Condition,J851,-10,NA
+SAR-212r,target,200045,40243759,doxorubicin hydrochloride 2 MG/ML Injectable Solution,RxNorm,Drug,"Adriamycin, doxorubicin, DOXOrubicin",13,35.14
+SAR-212r,target,200045,36249243,doxorubicin hydrochloride 2 MG/ML Injection [Adriamycin],RxNorm,Drug,DOXOrubicin,-10,NA
+SAR-212r,target,200045,42629353,10 ML doxorubicin hydrochloride liposome 2 MG/ML Injection,RxNorm,Drug,"doxorubicin HCl peg-liposomal [Doxil], doxorubicin, peg-liposomal [Doxil], Doxil",-10,NA
+SAR-212r,target,200045,19076077,4 ML daunorubicin 5 MG/ML Injection,RxNorm,Drug,DAUNOrubicin,-10,NA
+SAR-212r,target,200045,42629365,10 ML doxorubicin hydrochloride liposome 2 MG/ML Injection [Doxil],RxNorm,Drug,Liposomal DOXOrubicin (Doxil),-10,NA
+SAR-212r,target,200045,42629363,doxorubicin hydrochloride liposome 2 MG/ML Injection [Doxil],RxNorm,Drug,Liposomal DOXOrubicin (Doxil),-10,NA
+SAR-212r,target,200045,35605878,25 ML epirubicin hydrochloride 2 MG/ML Injection [Ellence],RxNorm,Drug,Epirubicin,-10,NA
+SAR-212r,target,200045,42629348,25 ML doxorubicin hydrochloride 2 MG/ML Injection,RxNorm,Drug,DOXOrubicin,-10,NA
+SAR-226,target,100769,134442,Systemic sclerosis,SNOMED,Condition,"7101, M340, M3489, M349",257,86.24
+SAR-226,target,100769,255304,Lung disease with systemic sclerosis,SNOMED,Condition,"M3481, 5172",30,10.07
+SAR-226,target,100769,4135937,CREST syndrome,SNOMED,Condition,M341,NA,NA
+SAR-226,target,100769,40483692,Systemic sclerosis caused by chemical,SNOMED,Condition,M342,-10,NA
+SAR-226,outcome,101272,4119786,Interstitial lung disease,SNOMED,Condition,J849,-10,NA
+SAR-231,target,100780,4143972,Raynaud's phenomenon,SNOMED,Condition,4430,530,51.56
+SAR-231,target,100780,314962,Raynaud's disease,SNOMED,Condition,I7300,NA,NA
+SAR-231,target,100780,46273522,Gangrene due to Raynaud disease,SNOMED,Condition,I7301,-10,NA
+SAR-231,outcome,100769,134442,Systemic sclerosis,SNOMED,Condition,"7101, M349",-10,NA
+SAR-231,outcome,100769,4135937,CREST syndrome,SNOMED,Condition,M341,-10,NA

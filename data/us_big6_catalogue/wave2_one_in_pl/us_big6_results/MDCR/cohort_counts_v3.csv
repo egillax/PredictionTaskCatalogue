@@ -1,0 +1,89 @@
+database,wave,cohort_id,cohort_name,cohort_entries,cohort_subjects
+MDCR,wave2,23,"Inpatient Hospitalization (1Pe, 0Era)",26640001,5268014
+MDCR,wave2,25,All cause mortality,0,0
+MDCR,wave2,75,Ischemic stroke with inpatient admission,1354056,665327
+MDCR,wave2,77,Gastrointestinal bleeding with inpatient admission,1130665,609305
+MDCR,wave2,274,Cardiac arrest or Pathological Ventricular tachycardia,472117,472117
+MDCR,wave2,334,Asthma,5624608,1316132
+MDCR,wave2,405,Atrial Fibrillation or Flutter,11113669,1907729
+MDCR,wave2,710,Cirrhosis of liver or its sequela,119786,119786
+MDCR,wave2,768,Sickle Cell Anemia,23145,23145
+MDCR,wave2,775,Inflammatory Bowel Disease,171945,171945
+MDCR,wave2,790,Colorectal Cancer,137515,137515
+MDCR,wave2,864,Earliest event of Dementia,1069604,1069604
+MDCR,wave2,898,Acute renal failure events,1523023,1061801
+MDCR,wave2,938,Hospitalization with heart failure events,3775883,1516440
+MDCR,wave2,965,3-point MACE,1618759,1309492
+MDCR,wave2,990,Bone Fracture,2843730,1890943
+MDCR,wave2,999,Lower extremity amputation,78489,58360
+MDCR,wave2,1005,Venous thromboembolism,985232,733345
+MDCR,wave2,1007,Earliest event of Epilepsy,210252,210252
+MDCR,wave2,1074,Serious Infection,3045959,2077672
+MDCR,wave2,1088,Deep Vein Thrombosis (DVT),567113,480288
+MDCR,wave2,1105,Clostridium difficile - first episode,150727,150727
+MDCR,wave2,91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",284072,284072
+MDCR,wave2,91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",962239,784781
+MDCR,wave2,91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",3012325,3012325
+MDCR,wave2,92330,[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330),27903,24387
+MDCR,wave2,92433,[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433),243,242
+MDCR,wave2,93001,[Wave2] AMI inpatient discharge alive (from PL#71),1033843,596999
+MDCR,wave2,93002,[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA),1678758,1140891
+MDCR,wave2,93003,[Wave2] Outpatient Carotid Artery Stenosis age >= 40,1081062,1081062
+MDCR,wave2,93004,[Wave2] Post-thrombotic syndrome or chronic venous insufficiency,633158,633158
+MDCR,wave2,93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)",1176910,1176910
+MDCR,wave2,93006,[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS),2112686,2112686
+MDCR,wave2,93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)",426232,360890
+MDCR,wave2,93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD",805772,605641
+MDCR,wave2,93009,[Wave2] CABG inpatient discharge alive (from PL#1299),34695,28745
+MDCR,wave2,93010,[Wave2] PAD/CLTI Lower-Extremity Revascularization,67977,67977
+MDCR,wave2,93011,[Wave2] Incident MASLD / NAFLD age >= 18,219965,219965
+MDCR,wave2,93012,[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA),128294,74816
+MDCR,wave2,93013,[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth),3753052,3753052
+MDCR,wave2,93014,[Wave2] New Outpatient PPI User age >= 18,3129973,3129973
+MDCR,wave2,93015,[Wave2] New Second-Generation Antipsychotic User age >= 18,541605,541605
+MDCR,wave2,93016,[Wave2] New Oral ACE Inhibitor User age >= 18,3477486,3477486
+MDCR,wave2,93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)",72709,64547
+MDCR,wave2,93018,[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR,415273,415273
+MDCR,wave2,93019,[Wave2] Incident Prediabetes age >= 18,782734,782734
+MDCR,wave2,93020,[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18,6739,6739
+MDCR,wave2,93021,[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18,229298,229298
+MDCR,wave2,93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)",40516,32106
+MDCR,wave2,93023,[Wave2] First Unprovoked Seizure age >= 18,414689,414689
+MDCR,wave2,93024,[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18,219338,219338
+MDCR,wave2,93025,[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991),108080,108080
+MDCR,wave2,93026,[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40,618392,618392
+MDCR,wave2,93027,[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991),9364,9364
+MDCR,wave2,93028,[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy,6605,6605
+MDCR,wave2,93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)",94022,78996
+MDCR,wave2,93030,[Wave2] New ADT User nested in Prostate Cancer (PL#1030),133950,133950
+MDCR,wave2,93031,[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791),18316,18316
+MDCR,wave2,93032,[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy,27145,27145
+MDCR,wave2,93033,[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290),2143735,2143735
+MDCR,wave2,93034,[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739),181644,181644
+MDCR,wave2,93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)",829513,609305
+MDCR,wave2,93036,[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18,190286,190286
+MDCR,wave2,93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)",30046,24951
+MDCR,wave2,93038,[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571),6199,6199
+MDCR,wave2,93039,[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy),2020,2020
+MDCR,wave2,93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)",1564229,1564229
+MDCR,wave2,93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)",3450395,1245593
+MDCR,wave2,93042,[Wave2] Incident Obstructive Sleep Apnea age >= 18,907531,907531
+MDCR,wave2,93043,[Wave2] New Systemic Benzodiazepine User age >= 18,3274922,3274922
+MDCR,wave2,93044,[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18,5161,5161
+MDCR,wave2,93045,[Wave2] Ventral or Incisional Hernia Repair age >= 18,134349,134349
+MDCR,wave2,93046,[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50),-10,-10
+MDCR,wave2,93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)",2332534,1421870
+MDCR,wave2,93048,[Wave2] Acute Chest Syndrome IP/ED (14d ERA),655,613
+MDCR,wave2,93049,[Wave2] Sickle Cell VOC Inpatient Discharge Alive,1440,675
+MDCR,wave2,93050,[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3,0,0
+MDCR,wave2,93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)",0,0
+MDCR,wave2,93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)",986581,564949
+MDCR,wave2,93053,[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134),124,124
+MDCR,wave2,93054,[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine),235457,235457
+MDCR,wave2,93055,[Wave2] Bariatric Surgery Inpatient Discharge Alive,7481,6607
+MDCR,wave2,93056,[Wave2] Parkinson's Disease age >= 65,230468,230468
+MDCR,wave2,93057,[Wave2] Mild Cognitive Impairment age >= 65,140218,140218
+MDCR,wave2,93058,[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979),4805450,1502258
+MDCR,wave2,93059,[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090),275947,209027
+MDCR,wave2,93060,[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18,22497,22497
+MDCR,wave2,93061,[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18,434156,434156

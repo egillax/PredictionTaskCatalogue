@@ -1,0 +1,218 @@
+task_id,visit_type,n_cases,pct_cases,pct_on_vstart
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Inpatient Visit,2850,57,100
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Emergency Room and Inpatient Visit,1645,32.9,100
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Emergency Room Visit,505,10.1,100
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Outpatient Visit,450,9,96.7
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Non-hospital institution Visit,55,1.1,14.5
+big6_cv_af_no_hf_to_incident_hf_hosp_3y,Pharmacy visit,11,0.2,100
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Inpatient Visit,3048,61,100
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Emergency Room and Inpatient Visit,1521,30.4,100
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Emergency Room Visit,432,8.6,99.8
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Outpatient Visit,381,7.6,94.2
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Non-hospital institution Visit,52,1,15.4
+big6_cv_cad_no_hf_to_incident_hf_hosp_3y,Pharmacy visit,11,0.2,100
+big6_cv_htn_to_ischemic_stroke_3y,Inpatient Visit,3273,65.5,84.5
+big6_cv_htn_to_ischemic_stroke_3y,Emergency Room and Inpatient Visit,1322,26.4,90.4
+big6_cv_htn_to_ischemic_stroke_3y,Outpatient Visit,356,7.1,96.6
+big6_cv_htn_to_ischemic_stroke_3y,Emergency Room Visit,317,6.3,97.8
+big6_cv_htn_to_ischemic_stroke_3y,Non-hospital institution Visit,NA,NA,NA
+big6_cv_htn_to_ischemic_stroke_3y,Pharmacy visit,-10,NA,NA
+big6_cv_post_stroke_no_af_to_incident_af_2y,Outpatient Visit,1906,38.1,99.3
+big6_cv_post_stroke_no_af_to_incident_af_2y,Inpatient Visit,1843,36.9,76.6
+big6_cv_post_stroke_no_af_to_incident_af_2y,Emergency Room and Inpatient Visit,887,17.7,81.7
+big6_cv_post_stroke_no_af_to_incident_af_2y,Non-hospital institution Visit,323,6.5,59.4
+big6_cv_post_stroke_no_af_to_incident_af_2y,Emergency Room Visit,196,3.9,97.4
+big6_cv_post_stroke_no_af_to_incident_af_2y,Home Visit,47,0.9,100
+big6_idrs_cap_outpt_hosp_30d,Inpatient Visit,3765,75.3,100
+big6_idrs_cap_outpt_hosp_30d,Emergency Room and Inpatient Visit,1235,24.7,100
+big6_idrs_cap_outpt_hosp_30d,Non-hospital institution Visit,403,8.1,0
+big6_idrs_cap_outpt_hosp_30d,Emergency Room Visit,20,0.4,0
+big6_idrs_cap_outpt_hosp_30d,Outpatient Visit,20,0.4,0
+big6_idrs_hiv_art_mace_5y,Inpatient Visit,198,52.1,76.8
+big6_idrs_hiv_art_mace_5y,Emergency Room and Inpatient Visit,130,34.2,84.6
+big6_idrs_hiv_art_mace_5y,Emergency Room Visit,52,13.7,100
+big6_idrs_hiv_art_mace_5y,Outpatient Visit,NA,NA,NA
+big6_idrs_hiv_art_mace_5y,Ambulance Visit,-10,NA,NA
+big6_idrs_hiv_art_mace_5y,Non-hospital institution Visit,-10,NA,NA
+big6_idrs_influenza_pneumonia_hosp_30d,Inpatient Visit,1139,51.8,89.3
+big6_idrs_influenza_pneumonia_hosp_30d,Emergency Room and Inpatient Visit,815,37.1,90.7
+big6_idrs_influenza_pneumonia_hosp_30d,Emergency Room Visit,245,11.2,97.1
+big6_idrs_influenza_pneumonia_hosp_30d,Outpatient Visit,197,9,97
+big6_idrs_influenza_pneumonia_hosp_30d,Non-hospital institution Visit,NA,NA,NA
+big6_idrs_influenza_pneumonia_hosp_30d,Pharmacy visit,-10,NA,NA
+big6_idrs_peds_febrile_seizure_recur_2y,Outpatient Visit,453,46.7,99.3
+big6_idrs_peds_febrile_seizure_recur_2y,Inpatient Visit,237,24.5,54.4
+big6_idrs_peds_febrile_seizure_recur_2y,Non-hospital institution Visit,196,20.2,61.7
+big6_idrs_peds_febrile_seizure_recur_2y,Emergency Room and Inpatient Visit,49,5.1,46.9
+big6_idrs_peds_febrile_seizure_recur_2y,Emergency Room Visit,33,3.4,97
+big6_idrs_peds_febrile_seizure_recur_2y,Home Visit,24,2.5,100
+big6_idrs_sepsis_survivor_readmit_1y,Inpatient Visit,2738,54.8,100
+big6_idrs_sepsis_survivor_readmit_1y,Emergency Room and Inpatient Visit,2262,45.2,100
+big6_idrs_sepsis_survivor_readmit_1y,Non-hospital institution Visit,217,4.3,0
+big6_idrs_sepsis_survivor_readmit_1y,Outpatient Visit,NA,NA,NA
+big6_idrs_sepsis_survivor_readmit_1y,Emergency Room Visit,-10,NA,NA
+big6_idrs_uti_outpt_hosp_30d,Inpatient Visit,3473,69.5,100
+big6_idrs_uti_outpt_hosp_30d,Emergency Room and Inpatient Visit,1527,30.5,100
+big6_idrs_uti_outpt_hosp_30d,Non-hospital institution Visit,168,3.4,0
+big6_idrs_uti_outpt_hosp_30d,Outpatient Visit,62,1.2,0
+big6_idrs_uti_outpt_hosp_30d,Emergency Room Visit,26,0.5,0
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Inpatient Visit,2890,66.1,100
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Outpatient Visit,987,22.6,98.5
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Emergency Room and Inpatient Visit,478,10.9,100
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Non-hospital institution Visit,187,4.3,12.3
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Emergency Room Visit,NA,NA,NA
+big6_mrgi_01_t2dm_to_lower_extremity_amputation_3y,Ambulance Visit,-10,NA,NA
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Inpatient Visit,2676,53.5,73.2
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Emergency Room Visit,1237,24.7,98.9
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Emergency Room and Inpatient Visit,1095,21.9,75.8
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Outpatient Visit,993,19.9,97.8
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Non-hospital institution Visit,168,3.4,12.5
+big6_mrgi_02_t2dm_to_severe_hypoglycemia_ed_ip_1y,Ambulance Visit,100,2,100
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Inpatient Visit,2564,51.3,87.3
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Outpatient Visit,1396,27.9,99.6
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Emergency Room and Inpatient Visit,728,14.6,85.2
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Non-hospital institution Visit,326,6.5,50.6
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Emergency Room Visit,122,2.4,99.2
+big6_mrgi_10_hospitalized_aki_to_advanced_ckd_eskd_1y,Laboratory Visit,33,0.7,100
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Emergency Room and Inpatient Visit,2562,51.2,82.3
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Inpatient Visit,2172,43.4,68.6
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Emergency Room Visit,269,5.4,98.9
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Outpatient Visit,229,4.6,95.6
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Non-hospital institution Visit,92,1.8,2.2
+big6_mrgi_11_ckd_to_hospitalized_aki_1y,Ambulance Visit,12,0.2,100
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Emergency Room and Inpatient Visit,2239,44.8,84.9
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Inpatient Visit,2232,44.6,72.9
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Emergency Room Visit,536,10.7,98.5
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Outpatient Visit,444,8.9,95.7
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Non-hospital institution Visit,55,1.1,7.3
+big6_mrgi_12_ckd_to_ascvd_mace_3y,Ambulance Visit,40,0.8,100
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Inpatient Visit,3495,69.9,88.4
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Emergency Room and Inpatient Visit,1013,20.3,91.9
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Emergency Room Visit,494,9.9,99
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Outpatient Visit,438,8.8,95.7
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Non-hospital institution Visit,58,1.2,5.2
+big6_mrgi_16_acute_pancreatitis_to_recurrent_ap_2y,Pharmacy visit,10,0.2,100
+big6_np_aud_to_alcoholic_cirrhosis_3y,Outpatient Visit,1161,45.7,100
+big6_np_aud_to_alcoholic_cirrhosis_3y,Inpatient Visit,712,28.1,71.9
+big6_np_aud_to_alcoholic_cirrhosis_3y,Emergency Room and Inpatient Visit,478,18.8,70.1
+big6_np_aud_to_alcoholic_cirrhosis_3y,Non-hospital institution Visit,125,4.9,72
+big6_np_aud_to_alcoholic_cirrhosis_3y,Emergency Room Visit,73,2.9,97.3
+big6_np_aud_to_alcoholic_cirrhosis_3y,Home Visit,26,1,100
+big6_np_bipolar_lithium_to_ckd_3y,Outpatient Visit,133,47,100
+big6_np_bipolar_lithium_to_ckd_3y,Inpatient Visit,102,36,85.3
+big6_np_bipolar_lithium_to_ckd_3y,Emergency Room and Inpatient Visit,40,14.1,95
+big6_np_bipolar_lithium_to_ckd_3y,Emergency Room Visit,NA,NA,NA
+big6_np_bipolar_lithium_to_ckd_3y,Non-hospital institution Visit,-10,NA,NA
+big6_np_bipolar_lithium_to_ckd_3y,Laboratory Visit,-10,NA,NA
+big6_np_epilepsy_asm_to_dre_2y,Pharmacy visit,1950,53.1,100
+big6_np_epilepsy_asm_to_dre_2y,Outpatient Visit,808,22,99.4
+big6_np_epilepsy_asm_to_dre_2y,No_Visit_On_Day,390,10.6,0
+big6_np_epilepsy_asm_to_dre_2y,Inpatient Visit,258,7,13.2
+big6_np_epilepsy_asm_to_dre_2y,Non-hospital institution Visit,173,4.7,33.5
+big6_np_epilepsy_asm_to_dre_2y,Emergency Room and Inpatient Visit,88,2.4,10.2
+big6_np_ich_to_late_seizure_2y,Inpatient Visit,1909,38.2,61.4
+big6_np_ich_to_late_seizure_2y,Outpatient Visit,1669,33.4,99.6
+big6_np_ich_to_late_seizure_2y,Emergency Room and Inpatient Visit,848,17,63.2
+big6_np_ich_to_late_seizure_2y,Non-hospital institution Visit,545,10.9,58.7
+big6_np_ich_to_late_seizure_2y,Emergency Room Visit,275,5.5,97.8
+big6_np_ich_to_late_seizure_2y,Home Visit,71,1.4,100
+big6_np_mdd_antidepressant_to_trd_1y,Pharmacy visit,2107,42.1,100
+big6_np_mdd_antidepressant_to_trd_1y,Outpatient Visit,2041,40.8,100
+big6_np_mdd_antidepressant_to_trd_1y,Inpatient Visit,340,6.8,13.8
+big6_np_mdd_antidepressant_to_trd_1y,No_Visit_On_Day,231,4.6,0
+big6_np_mdd_antidepressant_to_trd_1y,Non-hospital institution Visit,177,3.5,44.1
+big6_np_mdd_antidepressant_to_trd_1y,Emergency Room and Inpatient Visit,98,2,7.1
+big6_np_mg_to_myasthenic_crisis_1y,Inpatient Visit,439,63.3,69.5
+big6_np_mg_to_myasthenic_crisis_1y,Emergency Room and Inpatient Visit,241,34.8,78.4
+big6_np_mg_to_myasthenic_crisis_1y,Emergency Room Visit,15,2.2,86.7
+big6_np_mg_to_myasthenic_crisis_1y,Outpatient Visit,NA,NA,NA
+big6_np_mg_to_myasthenic_crisis_1y,Non-hospital institution Visit,-10,NA,NA
+big6_np_mg_to_myasthenic_crisis_1y,Ambulance Visit,-10,NA,NA
+big6_np_mh_outpatient_to_suicide_attempt_90d,Inpatient Visit,150,39,80.7
+big6_np_mh_outpatient_to_suicide_attempt_90d,Emergency Room Visit,119,30.9,97.5
+big6_np_mh_outpatient_to_suicide_attempt_90d,Emergency Room and Inpatient Visit,117,30.4,88.9
+big6_np_mh_outpatient_to_suicide_attempt_90d,Outpatient Visit,93,24.2,97.8
+big6_np_mh_outpatient_to_suicide_attempt_90d,Non-hospital institution Visit,NA,NA,NA
+big6_np_mh_outpatient_to_suicide_attempt_90d,Ambulance Visit,-10,NA,NA
+big6_np_ms_dmt_to_serious_infection_1y,Inpatient Visit,75,54.3,84
+big6_np_ms_dmt_to_serious_infection_1y,Emergency Room and Inpatient Visit,39,28.3,100
+big6_np_ms_dmt_to_serious_infection_1y,Emergency Room Visit,24,17.4,100
+big6_np_ms_dmt_to_serious_infection_1y,Outpatient Visit,NA,NA,NA
+big6_np_ms_dmt_to_serious_infection_1y,Non-hospital institution Visit,-10,NA,NA
+big6_np_ms_dmt_to_serious_infection_1y,Pharmacy visit,-10,NA,NA
+big6_np_psych_discharge_to_readmission_30d,Inpatient Visit,3676,73.5,100
+big6_np_psych_discharge_to_readmission_30d,Emergency Room and Inpatient Visit,1324,26.5,100
+big6_np_psych_discharge_to_readmission_30d,Non-hospital institution Visit,NA,NA,NA
+big6_np_psych_discharge_to_readmission_30d,Outpatient Visit,-10,NA,NA
+big6_np_psych_discharge_to_readmission_30d,Emergency Room Visit,-10,NA,NA
+big6_np_schizophrenia_to_relapse_hosp_1y,Inpatient Visit,4267,85.3,100
+big6_np_schizophrenia_to_relapse_hosp_1y,Emergency Room and Inpatient Visit,733,14.7,100
+big6_np_schizophrenia_to_relapse_hosp_1y,Non-hospital institution Visit,197,3.9,0
+big6_np_schizophrenia_to_relapse_hosp_1y,Outpatient Visit,39,0.8,0
+big6_np_schizophrenia_to_relapse_hosp_1y,Emergency Room Visit,13,0.3,0
+big6_np_stimulant_ud_to_overdose_1y,Inpatient Visit,62,45.3,67.7
+big6_np_stimulant_ud_to_overdose_1y,Emergency Room and Inpatient Visit,40,29.2,82.5
+big6_np_stimulant_ud_to_overdose_1y,Emergency Room Visit,35,25.5,100
+big6_np_stimulant_ud_to_overdose_1y,Outpatient Visit,NA,NA,NA
+big6_np_stimulant_ud_to_overdose_1y,Ambulance Visit,-10,NA,NA
+big6_np_stimulant_ud_to_overdose_1y,Pharmacy visit,-10,NA,NA
+big6_surg_abdom_surg_to_vte_30d,Inpatient Visit,3068,61.4,33.9
+big6_surg_abdom_surg_to_vte_30d,Outpatient Visit,1314,26.3,99.7
+big6_surg_abdom_surg_to_vte_30d,Non-hospital institution Visit,457,9.1,63.7
+big6_surg_abdom_surg_to_vte_30d,Emergency Room Visit,191,3.8,99.5
+big6_surg_abdom_surg_to_vte_30d,Emergency Room and Inpatient Visit,176,3.5,86.9
+big6_surg_abdom_surg_to_vte_30d,Home Visit,10,0.2,100
+big6_surg_asbo_to_recurrent_sbo_2y,Inpatient Visit,3663,73.3,87.4
+big6_surg_asbo_to_recurrent_sbo_2y,Emergency Room and Inpatient Visit,1061,21.2,92.6
+big6_surg_asbo_to_recurrent_sbo_2y,Emergency Room Visit,278,5.6,98.9
+big6_surg_asbo_to_recurrent_sbo_2y,Outpatient Visit,230,4.6,91.3
+big6_surg_asbo_to_recurrent_sbo_2y,Non-hospital institution Visit,88,1.8,2.3
+big6_surg_asbo_to_recurrent_sbo_2y,Ambulance Visit,10,0.2,100
+big6_surg_cabg_to_poaf_30d,Inpatient Visit,2443,63.2,15.1
+big6_surg_cabg_to_poaf_30d,Outpatient Visit,964,24.9,99.8
+big6_surg_cabg_to_poaf_30d,Emergency Room and Inpatient Visit,166,4.3,89.2
+big6_surg_cabg_to_poaf_30d,Non-hospital institution Visit,130,3.4,75.4
+big6_surg_cabg_to_poaf_30d,Home Visit,128,3.3,100
+big6_surg_cabg_to_poaf_30d,Emergency Room Visit,123,3.2,98.4
+big6_surg_cea_to_stroke_30d,Inpatient Visit,387,74.1,38.8
+big6_surg_cea_to_stroke_30d,Emergency Room and Inpatient Visit,85,16.3,82.4
+big6_surg_cea_to_stroke_30d,Outpatient Visit,42,8,95.2
+big6_surg_cea_to_stroke_30d,Emergency Room Visit,NA,NA,NA
+big6_surg_cea_to_stroke_30d,Ambulance Visit,-10,NA,NA
+big6_surg_cea_to_stroke_30d,Home Visit,-10,NA,NA
+big6_surg_htn_adults_to_injurious_fall_1y,Emergency Room Visit,2858,57.2,99.9
+big6_surg_htn_adults_to_injurious_fall_1y,Outpatient Visit,2569,51.4,99.9
+big6_surg_htn_adults_to_injurious_fall_1y,Inpatient Visit,1490,29.8,85.7
+big6_surg_htn_adults_to_injurious_fall_1y,Emergency Room and Inpatient Visit,654,13.1,84.1
+big6_surg_htn_adults_to_injurious_fall_1y,Non-hospital institution Visit,102,2,35.3
+big6_surg_htn_adults_to_injurious_fall_1y,Pharmacy visit,57,1.1,100
+big6_surg_mncs_to_resp_failure_30d,Inpatient Visit,4840,96.8,11.8
+big6_surg_mncs_to_resp_failure_30d,Emergency Room and Inpatient Visit,140,2.8,77.9
+big6_surg_mncs_to_resp_failure_30d,Non-hospital institution Visit,27,0.5,3.7
+big6_surg_mncs_to_resp_failure_30d,Emergency Room Visit,20,0.4,100
+big6_surg_mncs_to_resp_failure_30d,Outpatient Visit,NA,NA,NA
+big6_surg_mncs_to_resp_failure_30d,Ambulance Visit,-10,NA,NA
+big6_surg_psa_to_mace_3y,Inpatient Visit,495,51.5,87.3
+big6_surg_psa_to_mace_3y,Emergency Room and Inpatient Visit,356,37,90.4
+big6_surg_psa_to_mace_3y,Emergency Room Visit,110,11.4,100
+big6_surg_psa_to_mace_3y,Outpatient Visit,89,9.3,98.9
+big6_surg_psa_to_mace_3y,Non-hospital institution Visit,NA,NA,NA
+big6_surg_psa_to_mace_3y,Ambulance Visit,-10,NA,NA
+big6_surg_ra_bdmard_to_serious_inf_1y,Inpatient Visit,900,58.1,90.4
+big6_surg_ra_bdmard_to_serious_inf_1y,Emergency Room and Inpatient Visit,386,24.9,92
+big6_surg_ra_bdmard_to_serious_inf_1y,Emergency Room Visit,266,17.2,98.9
+big6_surg_ra_bdmard_to_serious_inf_1y,Outpatient Visit,232,15,98.7
+big6_surg_ra_bdmard_to_serious_inf_1y,Pharmacy visit,14,0.9,100
+big6_surg_ra_bdmard_to_serious_inf_1y,Non-hospital institution Visit,10,0.6,10
+big6_surg_ra_to_ild_3y,Outpatient Visit,930,59.4,100
+big6_surg_ra_to_ild_3y,Inpatient Visit,341,21.8,61.6
+big6_surg_ra_to_ild_3y,Emergency Room and Inpatient Visit,227,14.5,66.1
+big6_surg_ra_to_ild_3y,Emergency Room Visit,70,4.5,98.6
+big6_surg_ra_to_ild_3y,Non-hospital institution Visit,53,3.4,47.2
+big6_surg_ra_to_ild_3y,Home Visit,12,0.8,100
+big6_surg_sentinel_fx_to_imminent_mof_2y,Outpatient Visit,3638,72.8,100
+big6_surg_sentinel_fx_to_imminent_mof_2y,Emergency Room Visit,672,13.4,100
+big6_surg_sentinel_fx_to_imminent_mof_2y,Emergency Room and Inpatient Visit,608,12.2,95.1
+big6_surg_sentinel_fx_to_imminent_mof_2y,Inpatient Visit,460,9.2,80.7
+big6_surg_sentinel_fx_to_imminent_mof_2y,Non-hospital institution Visit,105,2.1,79
+big6_surg_sentinel_fx_to_imminent_mof_2y,Home Visit,102,2,100

@@ -1,0 +1,63 @@
+"database","wave","cohort_id","cohort_name","cohort_entries","cohort_subjects"
+"HEALTHVERITY","wave1",23,"Inpatient Hospitalization (1Pe, 0Era)",198383766,57226027
+"HEALTHVERITY","wave1",25,"All cause mortality",2456137,2456137
+"HEALTHVERITY","wave1",74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission",5976889,969640
+"HEALTHVERITY","wave1",75,"Ischemic stroke with inpatient admission",22312028,3754664
+"HEALTHVERITY","wave1",249,"Ischemic (Non-hemorrhagic) Stroke In Inpatient",3530475,3094560
+"HEALTHVERITY","wave1",333,"Alcohol Use Disorder",16378684,11878003
+"HEALTHVERITY","wave1",403,"Acute Respiratory Failure in inpatient or Emergency room",6952127,6952127
+"HEALTHVERITY","wave1",405,"Atrial Fibrillation or Flutter",48347947,7925920
+"HEALTHVERITY","wave1",571,"Schizophrenia",44098294,1990118
+"HEALTHVERITY","wave1",770,"Essential Hypertension",64078433,64078433
+"HEALTHVERITY","wave1",789,"Glioblastoma multiforme (GBM)",0,0
+"HEALTHVERITY","wave1",854,"Distant metastasis following colorectal cancer (medium)",0,0
+"HEALTHVERITY","wave1",858,"Earliest event of Rheumatoid Arthritis",3054884,3054884
+"HEALTHVERITY","wave1",865,"Major Non Cardiac Surgery, adults, inpt stay, no ED",2683699,2683699
+"HEALTHVERITY","wave1",868,"Carotid Endarterectomy, adults, inpt stay, no ED",67356,67356
+"HEALTHVERITY","wave1",875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED",205467,205467
+"HEALTHVERITY","wave1",938,"Hospitalization with heart failure events",21491741,7141100
+"HEALTHVERITY","wave1",965,"3-point MACE",9542563,7746620
+"HEALTHVERITY","wave1",982,"Stroke (ischemic or hemorrhagic) in inpatient",5172867,4262164
+"HEALTHVERITY","wave1",986,"Acute pancreatitis2",2038272,1440284
+"HEALTHVERITY","wave1",990,"Bone Fracture",34560832,25880204
+"HEALTHVERITY","wave1",999,"Lower extremity amputation",678816,474973
+"HEALTHVERITY","wave1",1005,"Venous thromboembolism",7165723,5212608
+"HEALTHVERITY","wave1",1007,"Earliest event of Epilepsy",4681243,4681243
+"HEALTHVERITY","wave1",1009,"Earliest event of Treatment resistant depression (TRD)",5566343,5566343
+"HEALTHVERITY","wave1",1031,"Earliest event of Coronary artery disease (CAD)",18599033,18599033
+"HEALTHVERITY","wave1",1066,"New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis",229590,229590
+"HEALTHVERITY","wave1",1074,"Serious Infection",30452114,21957678
+"HEALTHVERITY","wave1",1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome",1749864,1525693
+"HEALTHVERITY","wave1",1334,"Liver cirrhosis from alcohol",756984,756984
+"HEALTHVERITY","wave1",1367,"[P] Stimulant Use Disorder",6280634,4739970
+"HEALTHVERITY","wave1",91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",1135162,1135162
+"HEALTHVERITY","wave1",91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)",759540,427044
+"HEALTHVERITY","wave1",91072,"[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72)",32562813,23330047
+"HEALTHVERITY","wave1",91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)",7952411,3298131
+"HEALTHVERITY","wave1",91123,"[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123)",2287174,1830465
+"HEALTHVERITY","wave1",91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)",4962574,4962574
+"HEALTHVERITY","wave1",91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)",7787670,4029508
+"HEALTHVERITY","wave1",91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)",171028370,102550946
+"HEALTHVERITY","wave1",91351,"[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350)",95704174,27821058
+"HEALTHVERITY","wave1",91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",17092270,7365297
+"HEALTHVERITY","wave1",91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)",13685187,6735010
+"HEALTHVERITY","wave1",91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)",457915,457915
+"HEALTHVERITY","wave1",91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)",1207637,1031408
+"HEALTHVERITY","wave1",91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)",725074,725074
+"HEALTHVERITY","wave1",91805,"[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805)",2538647,1788536
+"HEALTHVERITY","wave1",91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",208830,208830
+"HEALTHVERITY","wave1",91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)",15697352,15697352
+"HEALTHVERITY","wave1",91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",1648844,1648844
+"HEALTHVERITY","wave1",91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",18383417,15254973
+"HEALTHVERITY","wave1",91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",21611329,21611329
+"HEALTHVERITY","wave1",91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)",2615327,1959597
+"HEALTHVERITY","wave1",92007,"[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM)",1004415,1004415
+"HEALTHVERITY","wave1",92020,"[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009)",11896276,11896276
+"HEALTHVERITY","wave1",92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",122898,122898
+"HEALTHVERITY","wave1",92026,"[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026)",150494,150494
+"HEALTHVERITY","wave1",92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)",4429836,3587642
+"HEALTHVERITY","wave1",92262,"[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261)",4515921,3839436
+"HEALTHVERITY","wave1",92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)",109893012,37230256
+"HEALTHVERITY","wave1",92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)",2633358,1845578
+"HEALTHVERITY","wave1",92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)",16021225,11872751
+"HEALTHVERITY","wave1",92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)",2563599,1973207

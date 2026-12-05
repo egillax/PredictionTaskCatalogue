@@ -1,0 +1,2728 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_sha256": "970ab57d4ed9",
+ "n_tasks": 374,
+ "dropped_by_model": 0,
+ "duplicated_by_model": 0,
+ "families": [
+  {
+   "target": "diabetes with foot clinic attendance",
+   "moment_type": "visit_or_landmark",
+   "outcome": "diabetic foot ulcer",
+   "task_ids": [
+    "37350019-0"
+   ]
+  },
+  {
+   "target": "general adults without cardiovascular disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "atherosclerotic cardiovascular disease",
+   "task_ids": [
+    "34604019-0"
+   ]
+  },
+  {
+   "target": "general adult population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "major adverse cardiovascular events",
+   "task_ids": [
+    "38390718-0"
+   ]
+  },
+  {
+   "target": "atrial fibrillation with chronic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "ischaemic stroke",
+   "task_ids": [
+    "41630994-0"
+   ]
+  },
+  {
+   "target": "atrial fibrillation with chronic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "bleeding",
+   "task_ids": [
+    "41630994-1"
+   ]
+  },
+  {
+   "target": "stroke",
+   "moment_type": "hospital_admission",
+   "outcome": "pneumonia",
+   "task_ids": [
+    "31008268-0"
+   ]
+  },
+  {
+   "target": "lung transplantation",
+   "moment_type": "procedure",
+   "outcome": "primary graft dysfunction",
+   "task_ids": [
+    "41833126-0"
+   ]
+  },
+  {
+   "target": "intracerebral hemorrhage",
+   "moment_type": "hospital_admission",
+   "outcome": "poor functional outcome",
+   "task_ids": [
+    "37923968-0"
+   ]
+  },
+  {
+   "target": "intracerebral hemorrhage",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "37923968-1"
+   ]
+  },
+  {
+   "target": "tuberculosis",
+   "moment_type": "new_diagnosis",
+   "outcome": "drug-resistant tuberculosis",
+   "task_ids": [
+    "41098511-0"
+   ]
+  },
+  {
+   "target": "general population at risk of lung cancer",
+   "moment_type": "visit_or_landmark",
+   "outcome": "lung cancer",
+   "task_ids": [
+    "42419775-0",
+    "40038330-0"
+   ]
+  },
+  {
+   "target": "pulmonary nodule",
+   "moment_type": "symptom_or_finding",
+   "outcome": "lung cancer",
+   "task_ids": [
+    "42419775-1"
+   ]
+  },
+  {
+   "target": "hospital inpatients",
+   "moment_type": "hospital_admission",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "32552702-0",
+    "22929993-0",
+    "36207711-0",
+    "28366426-0",
+    "42845603-0"
+   ]
+  },
+  {
+   "target": "hospital inpatients",
+   "moment_type": "hospital_admission",
+   "outcome": "intensive care unit transfer",
+   "task_ids": [
+    "32552702-1"
+   ]
+  },
+  {
+   "target": "hospital inpatients",
+   "moment_type": "hospital_admission",
+   "outcome": "cardiac arrest",
+   "task_ids": [
+    "32552702-2"
+   ]
+  },
+  {
+   "target": "surgical procedure",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "32011813-0"
+   ]
+  },
+  {
+   "target": "surgical procedure",
+   "moment_type": "procedure",
+   "outcome": "postoperative complication",
+   "task_ids": [
+    "32011813-1"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "intensive care unit readmission",
+   "task_ids": [
+    "33773889-0"
+   ]
+  },
+  {
+   "target": "hospitalised adults",
+   "moment_type": "hospital_admission",
+   "outcome": "adverse drug event",
+   "task_ids": [
+    "36805926-0"
+   ]
+  },
+  {
+   "target": "general population without heart failure",
+   "moment_type": "visit_or_landmark",
+   "outcome": "heart failure",
+   "task_ids": [
+    "32943164-0",
+    "35130176-0"
+   ]
+  },
+  {
+   "target": "older adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "care home admission",
+   "task_ids": [
+    "38727580-0"
+   ]
+  },
+  {
+   "target": "infertility treatment",
+   "moment_type": "procedure",
+   "outcome": "pregnancy",
+   "task_ids": [
+    "27141461-0",
+    "40108498-0"
+   ]
+  },
+  {
+   "target": "hepatocellular carcinoma treated with TACE",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "35635637-0"
+   ]
+  },
+  {
+   "target": "general population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "esophageal cancer",
+   "task_ids": [
+    "34926362-0"
+   ]
+  },
+  {
+   "target": "intensive care unit patients",
+   "moment_type": "hospital_admission",
+   "outcome": "hypoglycemia and hyperglycemia",
+   "task_ids": [
+    "41844000-0"
+   ]
+  },
+  {
+   "target": "general adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cardiovascular disease",
+   "task_ids": [
+    "39929598-0",
+    "22396388-0",
+    "32308120-0",
+    "33209812-0",
+    "38875545-3"
+   ]
+  },
+  {
+   "target": "diabetes mellitus",
+   "moment_type": "visit_or_landmark",
+   "outcome": "diabetic retinopathy",
+   "task_ids": [
+    "40717809-0"
+   ]
+  },
+  {
+   "target": "unprovoked venous thromboembolism",
+   "moment_type": "other",
+   "outcome": "recurrent venous thromboembolism",
+   "task_ids": [
+    "27154483-0",
+    "26879848-0"
+   ]
+  },
+  {
+   "target": "stroke",
+   "moment_type": "new_diagnosis",
+   "outcome": "epilepsy",
+   "task_ids": [
+    "37968000-0"
+   ]
+  },
+  {
+   "target": "relapsing-remitting multiple sclerosis",
+   "moment_type": "drug_start",
+   "outcome": "multiple sclerosis relapse",
+   "task_ids": [
+    "34048066-0"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "acute kidney injury",
+   "task_ids": [
+    "26398494-0"
+   ]
+  },
+  {
+   "target": "intensive care unit admission",
+   "moment_type": "hospital_admission",
+   "outcome": "acute kidney injury",
+   "task_ids": [
+    "26398494-1"
+   ]
+  },
+  {
+   "target": "critical illness",
+   "moment_type": "other",
+   "outcome": "acute kidney injury",
+   "task_ids": [
+    "18094679-1"
+   ]
+  },
+  {
+   "target": "community-acquired pneumonia",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "24228253-0",
+    "22839689-1"
+   ]
+  },
+  {
+   "target": "community-acquired pneumonia",
+   "moment_type": "new_diagnosis",
+   "outcome": "intensive care unit admission",
+   "task_ids": [
+    "22839689-0"
+   ]
+  },
+  {
+   "target": "peripheral artery disease",
+   "moment_type": "other",
+   "outcome": "lower limb amputation",
+   "task_ids": [
+    "42874860-0"
+   ]
+  },
+  {
+   "target": "patients referred for colonoscopy",
+   "moment_type": "procedure",
+   "outcome": "colorectal cancer",
+   "task_ids": [
+    "40434809-0"
+   ]
+  },
+  {
+   "target": "patients referred for colonoscopy",
+   "moment_type": "procedure",
+   "outcome": "advanced colorectal adenoma",
+   "task_ids": [
+    "40434809-1"
+   ]
+  },
+  {
+   "target": "primary care patients",
+   "moment_type": "visit_or_landmark",
+   "outcome": "colorectal cancer",
+   "task_ids": [
+    "32410801-0"
+   ]
+  },
+  {
+   "target": "hospitalised patients",
+   "moment_type": "hospital_admission",
+   "outcome": "venous thromboembolism",
+   "task_ids": [
+    "35926802-0",
+    "26551977-0"
+   ]
+  },
+  {
+   "target": "lung resection",
+   "moment_type": "procedure",
+   "outcome": "atrial fibrillation",
+   "task_ids": [
+    "40534447-0"
+   ]
+  },
+  {
+   "target": "chronic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "kidney failure",
+   "task_ids": [
+    "39394084-0"
+   ]
+  },
+  {
+   "target": "general adults at risk of diabetes",
+   "moment_type": "visit_or_landmark",
+   "outcome": "type 2 diabetes mellitus",
+   "task_ids": [
+    "32950874-0"
+   ]
+  },
+  {
+   "target": "acute kidney injury",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "18094679-0"
+   ]
+  },
+  {
+   "target": "very preterm birth",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "34779118-0"
+   ]
+  },
+  {
+   "target": "dental caries risk",
+   "moment_type": "visit_or_landmark",
+   "outcome": "dental caries",
+   "task_ids": [
+    "37904228-0"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "other",
+   "outcome": "death",
+   "task_ids": [
+    "25194291-0"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "other",
+   "outcome": "hospitalization",
+   "task_ids": [
+    "25194291-1"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "other",
+   "outcome": "death or hospitalization",
+   "task_ids": [
+    "25194291-2"
+   ]
+  },
+  {
+   "target": "screening mammography",
+   "moment_type": "procedure",
+   "outcome": "breast cancer",
+   "task_ids": [
+    "41501990-0",
+    "42331353-0"
+   ]
+  },
+  {
+   "target": "gastric cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "31641669-0"
+   ]
+  },
+  {
+   "target": "hepatectomy",
+   "moment_type": "procedure",
+   "outcome": "post-hepatectomy liver failure",
+   "task_ids": [
+    "40611415-0"
+   ]
+  },
+  {
+   "target": "lower respiratory tract infection",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hospital admission",
+   "task_ids": [
+    "34712930-0"
+   ]
+  },
+  {
+   "target": "chronic lymphocytic leukaemia",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "32735048-0"
+   ]
+  },
+  {
+   "target": "chronic lymphocytic leukaemia",
+   "moment_type": "new_diagnosis",
+   "outcome": "first treatment start or death",
+   "task_ids": [
+    "32735048-1"
+   ]
+  },
+  {
+   "target": "chronic lymphocytic leukaemia",
+   "moment_type": "new_diagnosis",
+   "outcome": "disease progression or death",
+   "task_ids": [
+    "32735048-2"
+   ]
+  },
+  {
+   "target": "hospital discharge",
+   "moment_type": "hospital_discharge",
+   "outcome": "unplanned hospital readmission",
+   "task_ids": [
+    "26412010-0",
+    "34583416-0"
+   ]
+  },
+  {
+   "target": "COVID-19",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "34575670-0"
+   ]
+  },
+  {
+   "target": "colorectal polypectomy",
+   "moment_type": "procedure",
+   "outcome": "advanced colorectal neoplasia",
+   "task_ids": [
+    "39080790-0"
+   ]
+  },
+  {
+   "target": "prostate cancer on active surveillance",
+   "moment_type": "visit_or_landmark",
+   "outcome": "Gleason grade upgrading",
+   "task_ids": [
+    "40137400-0"
+   ]
+  },
+  {
+   "target": "traumatic brain injury",
+   "moment_type": "hospital_admission",
+   "outcome": "death or unfavourable functional outcome",
+   "task_ids": [
+    "26884899-0"
+   ]
+  },
+  {
+   "target": "diabetic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "progressive eGFR decline",
+   "task_ids": [
+    "28476763-0"
+   ]
+  },
+  {
+   "target": "diabetes",
+   "moment_type": "visit_or_landmark",
+   "outcome": "diabetic kidney disease",
+   "task_ids": [
+    "28476763-1",
+    "42895056-0",
+    "41928879-0"
+   ]
+  },
+  {
+   "target": "early-stage non-small cell lung cancer",
+   "moment_type": "procedure",
+   "outcome": "cancer recurrence",
+   "task_ids": [
+    "42453006-0"
+   ]
+  },
+  {
+   "target": "early-stage non-small cell lung cancer",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "42453006-1"
+   ]
+  },
+  {
+   "target": "hip fracture surgery",
+   "moment_type": "procedure",
+   "outcome": "postoperative delirium",
+   "task_ids": [
+    "41650049-0"
+   ]
+  },
+  {
+   "target": "herpes zoster",
+   "moment_type": "new_diagnosis",
+   "outcome": "postherpetic neuralgia",
+   "task_ids": [
+    "42575904-0"
+   ]
+  },
+  {
+   "target": "type 2 diabetes undergoing bariatric surgery",
+   "moment_type": "procedure",
+   "outcome": "diabetes remission",
+   "task_ids": [
+    "34670787-0"
+   ]
+  },
+  {
+   "target": "emergency admission",
+   "moment_type": "hospital_admission",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "34728454-0",
+    "38781886-0"
+   ]
+  },
+  {
+   "target": "wheezing in early childhood",
+   "moment_type": "symptom_or_finding",
+   "outcome": "asthma",
+   "task_ids": [
+    "26597131-0"
+   ]
+  },
+  {
+   "target": "patients with comorbidities",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "22929993-1"
+   ]
+  },
+  {
+   "target": "infectious diarrhoea",
+   "moment_type": "other",
+   "outcome": "diarrhoea",
+   "task_ids": [
+    "38249852-0"
+   ]
+  },
+  {
+   "target": "general adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "chronic kidney disease",
+   "task_ids": [
+    "37079751-0"
+   ]
+  },
+  {
+   "target": "type 2 diabetes",
+   "moment_type": "visit_or_landmark",
+   "outcome": "chronic kidney disease",
+   "task_ids": [
+    "37079751-1",
+    "36444743-0"
+   ]
+  },
+  {
+   "target": "acute coronary syndrome after PCI",
+   "moment_type": "procedure",
+   "outcome": "cardiac arrhythmia",
+   "task_ids": [
+    "39608230-0"
+   ]
+  },
+  {
+   "target": "lung adenocarcinoma",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "34705571-0",
+    "35111670-0"
+   ]
+  },
+  {
+   "target": "lung adenocarcinoma",
+   "moment_type": "other",
+   "outcome": "death",
+   "task_ids": [
+    "40950658-0"
+   ]
+  },
+  {
+   "target": "renal cell carcinoma",
+   "moment_type": "procedure",
+   "outcome": "cancer recurrence",
+   "task_ids": [
+    "41530034-0"
+   ]
+  },
+  {
+   "target": "renal cell carcinoma",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "41530034-1"
+   ]
+  },
+  {
+   "target": "abdominal aortic aneurysm",
+   "moment_type": "visit_or_landmark",
+   "outcome": "aneurysm growth",
+   "task_ids": [
+    "41895595-0"
+   ]
+  },
+  {
+   "target": "abdominal aortic aneurysm",
+   "moment_type": "visit_or_landmark",
+   "outcome": "aneurysm rupture",
+   "task_ids": [
+    "41895595-1"
+   ]
+  },
+  {
+   "target": "general adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "coronary heart disease",
+   "task_ids": [
+    "22521901-0"
+   ]
+  },
+  {
+   "target": "community-dwelling adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "emergency hospital admission",
+   "task_ids": [
+    "25023919-0"
+   ]
+  },
+  {
+   "target": "type 2 diabetes",
+   "moment_type": "visit_or_landmark",
+   "outcome": "heart failure",
+   "task_ids": [
+    "36898704-0",
+    "35656988-0"
+   ]
+  },
+  {
+   "target": "adults without known coronary heart disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "major adverse cardiovascular events",
+   "task_ids": [
+    "36924099-0"
+   ]
+  },
+  {
+   "target": "adults without known coronary heart disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cardiovascular death",
+   "task_ids": [
+    "36924099-1"
+   ]
+  },
+  {
+   "target": "adults without known coronary heart disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "all-cause mortality",
+   "task_ids": [
+    "36924099-2"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "30189748-0",
+    "31351136-0",
+    "24684780-0"
+   ]
+  },
+  {
+   "target": "vesicoureteral reflux",
+   "moment_type": "drug_start",
+   "outcome": "urinary tract infection",
+   "task_ids": [
+    "41310109-0"
+   ]
+  },
+  {
+   "target": "vesicoureteral reflux",
+   "moment_type": "other",
+   "outcome": "febrile urinary tract infection",
+   "task_ids": [
+    "41072017-0"
+   ]
+  },
+  {
+   "target": "acute respiratory distress syndrome",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "40392588-0"
+   ]
+  },
+  {
+   "target": "enteral nutrition",
+   "moment_type": "procedure",
+   "outcome": "aspiration",
+   "task_ids": [
+    "40995859-0"
+   ]
+  },
+  {
+   "target": "bacterial infection",
+   "moment_type": "other",
+   "outcome": "antibiotic resistance",
+   "task_ids": [
+    "38875058-0"
+   ]
+  },
+  {
+   "target": "diffuse large B cell lymphoma",
+   "moment_type": "new_diagnosis",
+   "outcome": "survival",
+   "task_ids": [
+    "38346460-0"
+   ]
+  },
+  {
+   "target": "non-muscle-invasive bladder cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "bladder cancer recurrence",
+   "task_ids": [
+    "38994181-0"
+   ]
+  },
+  {
+   "target": "non-muscle-invasive bladder cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "progression to muscle-invasive disease",
+   "task_ids": [
+    "38994181-1"
+   ]
+  },
+  {
+   "target": "primary care patients",
+   "moment_type": "visit_or_landmark",
+   "outcome": "emergency department visit",
+   "task_ids": [
+    "39455267-0"
+   ]
+  },
+  {
+   "target": "primary care patients",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hospitalisation",
+   "task_ids": [
+    "39455267-1"
+   ]
+  },
+  {
+   "target": "primary care patients",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "39455267-2"
+   ]
+  },
+  {
+   "target": "breast cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "30871490-0"
+   ]
+  },
+  {
+   "target": "breast cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "breast cancer recurrence",
+   "task_ids": [
+    "30871490-1",
+    "38312672-0"
+   ]
+  },
+  {
+   "target": "benign paroxysmal positional vertigo",
+   "moment_type": "new_diagnosis",
+   "outcome": "delayed diagnosis",
+   "task_ids": [
+    "42369378-0"
+   ]
+  },
+  {
+   "target": "transient ischemic attack",
+   "moment_type": "new_diagnosis",
+   "outcome": "stroke",
+   "task_ids": [
+    "20185786-0"
+   ]
+  },
+  {
+   "target": "atrial fibrillation",
+   "moment_type": "visit_or_landmark",
+   "outcome": "ischaemic stroke",
+   "task_ids": [
+    "41583076-0",
+    "29854181-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hypertensive disorders of pregnancy",
+   "task_ids": [
+    "38838956-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "visit_or_landmark",
+   "outcome": "preterm birth",
+   "task_ids": [
+    "38838956-1"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "visit_or_landmark",
+   "outcome": "fetal growth restriction",
+   "task_ids": [
+    "38838956-2"
+   ]
+  },
+  {
+   "target": "acute ischemic stroke",
+   "moment_type": "hospital_admission",
+   "outcome": "poor functional outcome",
+   "task_ids": [
+    "32208843-0"
+   ]
+  },
+  {
+   "target": "acute ischemic stroke",
+   "moment_type": "hospital_admission",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "32208843-1"
+   ]
+  },
+  {
+   "target": "chronic obstructive pulmonary disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "30947728-0",
+    "21703842-0"
+   ]
+  },
+  {
+   "target": "chronic obstructive pulmonary disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "respiratory death",
+   "task_ids": [
+    "21703842-1"
+   ]
+  },
+  {
+   "target": "cerebral or spinal tumor surgery",
+   "moment_type": "hospital_admission",
+   "outcome": "nosocomial infection",
+   "task_ids": [
+    "32197255-0"
+   ]
+  },
+  {
+   "target": "cerebral or spinal tumor surgery",
+   "moment_type": "hospital_admission",
+   "outcome": "unplanned reoperation",
+   "task_ids": [
+    "32197255-1"
+   ]
+  },
+  {
+   "target": "cerebral or spinal tumor surgery",
+   "moment_type": "hospital_admission",
+   "outcome": "postoperative adverse event",
+   "task_ids": [
+    "32197255-2"
+   ]
+  },
+  {
+   "target": "Lipoprotein(a) testing",
+   "moment_type": "visit_or_landmark",
+   "outcome": "atherosclerotic cardiovascular disease",
+   "task_ids": [
+    "41138530-0"
+   ]
+  },
+  {
+   "target": "congenital heart disease cardiac catheterization",
+   "moment_type": "procedure",
+   "outcome": "major adverse event after catheterization",
+   "task_ids": [
+    "28430913-0",
+    "26481778-0"
+   ]
+  },
+  {
+   "target": "vascular surgery",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "34157089-0"
+   ]
+  },
+  {
+   "target": "vascular surgery",
+   "moment_type": "procedure",
+   "outcome": "prolonged hospital stay",
+   "task_ids": [
+    "34157089-1"
+   ]
+  },
+  {
+   "target": "vascular surgery",
+   "moment_type": "procedure",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "34157089-2"
+   ]
+  },
+  {
+   "target": "acute myocardial infarction treated with PCI",
+   "moment_type": "procedure",
+   "outcome": "all-cause death",
+   "task_ids": [
+    "29254271-0"
+   ]
+  },
+  {
+   "target": "Parkinson's disease",
+   "moment_type": "hospital_admission",
+   "outcome": "discharge disposition or in-hospital death",
+   "task_ids": [
+    "41896562-0"
+   ]
+  },
+  {
+   "target": "pediatric inpatient admission",
+   "moment_type": "hospital_admission",
+   "outcome": "inpatient clinical outcomes",
+   "task_ids": [
+    "37639620-0"
+   ]
+  },
+  {
+   "target": "general ward admission",
+   "moment_type": "hospital_admission",
+   "outcome": "pressure ulcer",
+   "task_ids": [
+    "42841670-0"
+   ]
+  },
+  {
+   "target": "cardiac arrest survivors without STEMI",
+   "moment_type": "other",
+   "outcome": "circulatory etiology death",
+   "task_ids": [
+    "29074504-0"
+   ]
+  },
+  {
+   "target": "microscopic polyangiitis",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "37986108-0"
+   ]
+  },
+  {
+   "target": "delivery hospitalization",
+   "moment_type": "hospital_admission",
+   "outcome": "severe adverse obstetric outcome",
+   "task_ids": [
+    "34841397-0"
+   ]
+  },
+  {
+   "target": "metastatic castration-resistant prostate cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "30554274-0"
+   ]
+  },
+  {
+   "target": "acute coronary syndrome",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "28818316-0",
+    "31088127-0",
+    "25203239-0"
+   ]
+  },
+  {
+   "target": "total knee arthroplasty",
+   "moment_type": "procedure",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "39952305-0"
+   ]
+  },
+  {
+   "target": "total knee arthroplasty",
+   "moment_type": "procedure",
+   "outcome": "revision knee arthroplasty",
+   "task_ids": [
+    "39952305-1"
+   ]
+  },
+  {
+   "target": "total knee arthroplasty",
+   "moment_type": "procedure",
+   "outcome": "length of hospital stay",
+   "task_ids": [
+    "39952305-2"
+   ]
+  },
+  {
+   "target": "rheumatoid arthritis stopping biologic DMARD",
+   "moment_type": "other",
+   "outcome": "sustained drug-free remission",
+   "task_ids": [
+    "34888435-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "intrapartum stillbirth",
+   "task_ids": [
+    "33206194-0"
+   ]
+  },
+  {
+   "target": "live birth",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "neonatal death",
+   "task_ids": [
+    "33206194-1"
+   ]
+  },
+  {
+   "target": "hospital discharge of older adults",
+   "moment_type": "hospital_discharge",
+   "outcome": "death",
+   "task_ids": [
+    "17466658-0"
+   ]
+  },
+  {
+   "target": "STEMI with multivessel disease",
+   "moment_type": "procedure",
+   "outcome": "major adverse cardiac events",
+   "task_ids": [
+    "32271245-0"
+   ]
+  },
+  {
+   "target": "general adults with routine blood tests",
+   "moment_type": "visit_or_landmark",
+   "outcome": "liver cirrhosis",
+   "task_ids": [
+    "40887472-0"
+   ]
+  },
+  {
+   "target": "in-hospital fall",
+   "moment_type": "other",
+   "outcome": "fall-related injury",
+   "task_ids": [
+    "42664072-0"
+   ]
+  },
+  {
+   "target": "glioma",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "39341114-0",
+    "39243555-0",
+    "34535804-0"
+   ]
+  },
+  {
+   "target": "glioblastoma",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "33746333-0",
+    "38279111-0"
+   ]
+  },
+  {
+   "target": "newborns at hospital discharge",
+   "moment_type": "hospital_discharge",
+   "outcome": "neonatal hospital readmission",
+   "task_ids": [
+    "33345657-0",
+    "33345657-1"
+   ]
+  },
+  {
+   "target": "blunt thoracic aortic injury",
+   "moment_type": "hospital_admission",
+   "outcome": "death during admission",
+   "task_ids": [
+    "38548696-0"
+   ]
+  },
+  {
+   "target": "cardiac disease patients",
+   "moment_type": "other",
+   "outcome": "myocardial infarction",
+   "task_ids": [
+    "39100505-0"
+   ]
+  },
+  {
+   "target": "diabetes mellitus or hyperglycemia",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "41044571-0"
+   ]
+  },
+  {
+   "target": "suspected COVID-19",
+   "moment_type": "symptom_or_finding",
+   "outcome": "hospital admission",
+   "task_ids": [
+    "35909058-0"
+   ]
+  },
+  {
+   "target": "trauma admission",
+   "moment_type": "hospital_admission",
+   "outcome": "diagnosis-related complication",
+   "task_ids": [
+    "21462365-0"
+   ]
+  },
+  {
+   "target": "trauma admission",
+   "moment_type": "hospital_admission",
+   "outcome": "institution-related complication",
+   "task_ids": [
+    "21462365-1"
+   ]
+  },
+  {
+   "target": "ICD implantation",
+   "moment_type": "procedure",
+   "outcome": "all-cause mortality",
+   "task_ids": [
+    "39570241-0"
+   ]
+  },
+  {
+   "target": "ICD implantation",
+   "moment_type": "procedure",
+   "outcome": "death or heart failure hospitalization",
+   "task_ids": [
+    "39570241-1"
+   ]
+  },
+  {
+   "target": "pulmonary hypertension",
+   "moment_type": "new_diagnosis",
+   "outcome": "death or lung transplant",
+   "task_ids": [
+    "42034336-0"
+   ]
+  },
+  {
+   "target": "early-stage ER-positive breast cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "breast cancer death",
+   "task_ids": [
+    "40714573-0"
+   ]
+  },
+  {
+   "target": "patients with EHR disease history",
+   "moment_type": "visit_or_landmark",
+   "outcome": "pancreatic cancer",
+   "task_ids": [
+    "40056434-0"
+   ]
+  },
+  {
+   "target": "patients with EHR disease history",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cancer (pancreatic, ovarian and other)",
+   "task_ids": [
+    "40056434-1"
+   ]
+  },
+  {
+   "target": "pediatric surgery",
+   "moment_type": "procedure",
+   "outcome": "surgical site infection",
+   "task_ids": [
+    "42789965-0"
+   ]
+  },
+  {
+   "target": "hospitalized children",
+   "moment_type": "hospital_admission",
+   "outcome": "venous thromboembolism",
+   "task_ids": [
+    "29207321-0"
+   ]
+  },
+  {
+   "target": "EGFR-mutant lung adenocarcinoma",
+   "moment_type": "procedure",
+   "outcome": "cancer recurrence",
+   "task_ids": [
+    "42749051-0"
+   ]
+  },
+  {
+   "target": "non-ST-elevation acute coronary syndrome",
+   "moment_type": "hospital_admission",
+   "outcome": "major adverse cardiovascular events",
+   "task_ids": [
+    "41727310-0"
+   ]
+  },
+  {
+   "target": "infective endocarditis",
+   "moment_type": "new_diagnosis",
+   "outcome": "ischaemic stroke",
+   "task_ids": [
+    "38259317-0"
+   ]
+  },
+  {
+   "target": "pulmonary arterial hypertension",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "31647310-0"
+   ]
+  },
+  {
+   "target": "adults without mental disorder",
+   "moment_type": "visit_or_landmark",
+   "outcome": "mood and anxiety disorder",
+   "task_ids": [
+    "40999369-0"
+   ]
+  },
+  {
+   "target": "adults without mental disorder",
+   "moment_type": "visit_or_landmark",
+   "outcome": "substance use disorder",
+   "task_ids": [
+    "40999369-1"
+   ]
+  },
+  {
+   "target": "adults without mental disorder",
+   "moment_type": "visit_or_landmark",
+   "outcome": "psychotic disorder",
+   "task_ids": [
+    "40999369-2"
+   ]
+  },
+  {
+   "target": "VA-ECMO",
+   "moment_type": "procedure",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "42097309-0"
+   ]
+  },
+  {
+   "target": "cardiac implantable electronic device procedure",
+   "moment_type": "procedure",
+   "outcome": "cardiac device infection",
+   "task_ids": [
+    "41607135-0"
+   ]
+  },
+  {
+   "target": "cardiac implantable electronic device procedure",
+   "moment_type": "procedure",
+   "outcome": "device pocket infection",
+   "task_ids": [
+    "41607135-1"
+   ]
+  },
+  {
+   "target": "cardiac implantable electronic device procedure",
+   "moment_type": "procedure",
+   "outcome": "device-related systemic infection",
+   "task_ids": [
+    "41607135-2"
+   ]
+  },
+  {
+   "target": "adenoid cystic carcinoma",
+   "moment_type": "new_diagnosis",
+   "outcome": "cancer-specific death",
+   "task_ids": [
+    "32864833-0"
+   ]
+  },
+  {
+   "target": "rapid response team activation",
+   "moment_type": "other",
+   "outcome": "death or unplanned ICU transfer",
+   "task_ids": [
+    "40800661-0"
+   ]
+  },
+  {
+   "target": "acute ischaemic stroke",
+   "moment_type": "hospital_discharge",
+   "outcome": "recurrent stroke",
+   "task_ids": [
+    "41477565-0"
+   ]
+  },
+  {
+   "target": "acute ischaemic stroke",
+   "moment_type": "hospital_discharge",
+   "outcome": "post-stroke disability",
+   "task_ids": [
+    "41477565-1"
+   ]
+  },
+  {
+   "target": "acute ischaemic stroke",
+   "moment_type": "hospital_discharge",
+   "outcome": "death",
+   "task_ids": [
+    "41477565-2"
+   ]
+  },
+  {
+   "target": "congenital heart disease in pregnancy",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "adverse neonatal outcome",
+   "task_ids": [
+    "38679190-0"
+   ]
+  },
+  {
+   "target": "IgA nephropathy",
+   "moment_type": "procedure",
+   "outcome": "ESKD or 50% eGFR decline",
+   "task_ids": [
+    "41444659-0"
+   ]
+  },
+  {
+   "target": "Stevens-Johnson syndrome/toxic epidermal necrolysis",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "33940101-0"
+   ]
+  },
+  {
+   "target": "breast cancer",
+   "moment_type": "visit_or_landmark",
+   "outcome": "locoregional recurrence",
+   "task_ids": [
+    "36088300-0"
+   ]
+  },
+  {
+   "target": "Fitbit wearable users",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hospitalization",
+   "task_ids": [
+    "40496758-0"
+   ]
+  },
+  {
+   "target": "Fitbit wearable users",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cardiovascular disease",
+   "task_ids": [
+    "40496758-1"
+   ]
+  },
+  {
+   "target": "new amiodarone users",
+   "moment_type": "drug_start",
+   "outcome": "thyroid dysfunction",
+   "task_ids": [
+    "36749620-0"
+   ]
+  },
+  {
+   "target": "children at hospital discharge",
+   "moment_type": "hospital_discharge",
+   "outcome": "death",
+   "task_ids": [
+    "16520449-0"
+   ]
+  },
+  {
+   "target": "chest pain",
+   "moment_type": "symptom_or_finding",
+   "outcome": "major adverse cardiac event",
+   "task_ids": [
+    "29622596-0",
+    "27692651-0"
+   ]
+  },
+  {
+   "target": "invasive breast cancer",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "29100191-0"
+   ]
+  },
+  {
+   "target": "veterans",
+   "moment_type": "visit_or_landmark",
+   "outcome": "suicide attempt",
+   "task_ids": [
+    "37769328-0"
+   ]
+  },
+  {
+   "target": "transcatheter aortic valve implantation",
+   "moment_type": "procedure",
+   "outcome": "ischaemic stroke",
+   "task_ids": [
+    "41698770-0"
+   ]
+  },
+  {
+   "target": "hospital admission",
+   "moment_type": "hospital_admission",
+   "outcome": "drug-related problem",
+   "task_ids": [
+    "29991914-0"
+   ]
+  },
+  {
+   "target": "chronic obstructive pulmonary disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "COPD exacerbation",
+   "task_ids": [
+    "37870866-0"
+   ]
+  },
+  {
+   "target": "chronic obstructive pulmonary disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "frequent COPD exacerbations",
+   "task_ids": [
+    "37870866-1"
+   ]
+  },
+  {
+   "target": "chronic obstructive pulmonary disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "severe COPD exacerbation",
+   "task_ids": [
+    "37870866-2"
+   ]
+  },
+  {
+   "target": "general population without osteoarthritis",
+   "moment_type": "visit_or_landmark",
+   "outcome": "osteoarthritis",
+   "task_ids": [
+    "39989277-0"
+   ]
+  },
+  {
+   "target": "general population without osteoarthritis",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hip or knee osteoarthritis",
+   "task_ids": [
+    "39989277-1"
+   ]
+  },
+  {
+   "target": "health plan enrollees",
+   "moment_type": "visit_or_landmark",
+   "outcome": "persistent high health care utilization",
+   "task_ids": [
+    "34592712-0"
+   ]
+  },
+  {
+   "target": "transcatheter aortic valve implantation",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "36384656-0"
+   ]
+  },
+  {
+   "target": "transcatheter aortic valve replacement",
+   "moment_type": "procedure",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "27625404-0"
+   ]
+  },
+  {
+   "target": "left ventricular assist device implantation",
+   "moment_type": "procedure",
+   "outcome": "right ventricular failure",
+   "task_ids": [
+    "38294795-0"
+   ]
+  },
+  {
+   "target": "inflammatory bowel disease",
+   "moment_type": "new_diagnosis",
+   "outcome": "high healthcare costs",
+   "task_ids": [
+    "39028498-0"
+   ]
+  },
+  {
+   "target": "acute myocardial infarction",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "31314120-0"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "31314120-1"
+   ]
+  },
+  {
+   "target": "pneumonia",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "31314120-2"
+   ]
+  },
+  {
+   "target": "cardiology inpatients discharged",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission or death",
+   "task_ids": [
+    "33770164-0"
+   ]
+  },
+  {
+   "target": "cardiology inpatients discharged",
+   "moment_type": "hospital_discharge",
+   "outcome": "death",
+   "task_ids": [
+    "33770164-1"
+   ]
+  },
+  {
+   "target": "spousal bereavement",
+   "moment_type": "other",
+   "outcome": "cause-specific death",
+   "task_ids": [
+    "39979402-0"
+   ]
+  },
+  {
+   "target": "general screened adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cardiovascular disease death",
+   "task_ids": [
+    "17667638-0"
+   ]
+  },
+  {
+   "target": "young people in primary care",
+   "moment_type": "visit_or_landmark",
+   "outcome": "psychotic disorder",
+   "task_ids": [
+    "41668079-0"
+   ]
+  },
+  {
+   "target": "unaffected women with familial breast cancer risk",
+   "moment_type": "visit_or_landmark",
+   "outcome": "breast cancer",
+   "task_ids": [
+    "27171545-0"
+   ]
+  },
+  {
+   "target": "ischemic stroke",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "31544716-0"
+   ]
+  },
+  {
+   "target": "sigmoid volvulus",
+   "moment_type": "hospital_discharge",
+   "outcome": "recurrent sigmoid volvulus",
+   "task_ids": [
+    "38151763-0"
+   ]
+  },
+  {
+   "target": "sigmoid volvulus",
+   "moment_type": "hospital_discharge",
+   "outcome": "all-cause mortality",
+   "task_ids": [
+    "38151763-1"
+   ]
+  },
+  {
+   "target": "mechanical ventilation",
+   "moment_type": "procedure",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "25881675-0"
+   ]
+  },
+  {
+   "target": "breast cancer",
+   "moment_type": "visit_or_landmark",
+   "outcome": "all-cause mortality or major cardiac events",
+   "task_ids": [
+    "30696608-0"
+   ]
+  },
+  {
+   "target": "delivery",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "venous thromboembolism",
+   "task_ids": [
+    "27919934-0"
+   ]
+  },
+  {
+   "target": "oral cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "42205306-0"
+   ]
+  },
+  {
+   "target": "vertebrobasilar occlusion treated with thrombectomy",
+   "moment_type": "procedure",
+   "outcome": "symptomatic intracranial hemorrhage",
+   "task_ids": [
+    "39904619-0"
+   ]
+  },
+  {
+   "target": "pediatric trauma injury",
+   "moment_type": "hospital_discharge",
+   "outcome": "death",
+   "task_ids": [
+    "19159735-0"
+   ]
+  },
+  {
+   "target": "cystic fibrosis",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death or lung transplantation",
+   "task_ids": [
+    "36812602-0"
+   ]
+  },
+  {
+   "target": "intensive care unit admission",
+   "moment_type": "hospital_admission",
+   "outcome": "delirium",
+   "task_ids": [
+    "34309567-0"
+   ]
+  },
+  {
+   "target": "breast cancer treated with epirubicin",
+   "moment_type": "drug_start",
+   "outcome": "heart failure",
+   "task_ids": [
+    "30905520-0"
+   ]
+  },
+  {
+   "target": "ischemic stroke",
+   "moment_type": "new_diagnosis",
+   "outcome": "poor functional outcome",
+   "task_ids": [
+    "36169033-0"
+   ]
+  },
+  {
+   "target": "STEMI",
+   "moment_type": "procedure",
+   "outcome": "death or nonfatal myocardial infarction",
+   "task_ids": [
+    "34650427-0"
+   ]
+  },
+  {
+   "target": "atrial fibrillation undergoing PCI",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "24461143-0"
+   ]
+  },
+  {
+   "target": "atrial fibrillation undergoing PCI",
+   "moment_type": "procedure",
+   "outcome": "major adverse cardiac and cerebrovascular events",
+   "task_ids": [
+    "24461143-1"
+   ]
+  },
+  {
+   "target": "atrial fibrillation undergoing PCI",
+   "moment_type": "procedure",
+   "outcome": "bleeding",
+   "task_ids": [
+    "24461143-2"
+   ]
+  },
+  {
+   "target": "gastrointestinal cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "brain metastasis treated with radiotherapy",
+   "task_ids": [
+    "42649380-0"
+   ]
+  },
+  {
+   "target": "non-ST elevation acute coronary syndrome",
+   "moment_type": "hospital_admission",
+   "outcome": "all-cause death",
+   "task_ids": [
+    "35860886-0"
+   ]
+  },
+  {
+   "target": "acute psychiatric admission",
+   "moment_type": "hospital_admission",
+   "outcome": "prolonged hospital stay",
+   "task_ids": [
+    "42980812-0"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "32911513-0"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "reoperation",
+   "task_ids": [
+    "32911513-1"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "32911513-2"
+   ]
+  },
+  {
+   "target": "cardiac surgery",
+   "moment_type": "procedure",
+   "outcome": "postoperative complications",
+   "task_ids": [
+    "32911513-3"
+   ]
+  },
+  {
+   "target": "extremely low birth weight infants",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "massive pulmonary hemorrhage",
+   "task_ids": [
+    "40191647-0"
+   ]
+  },
+  {
+   "target": "extremely low birth weight infants",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "death due to pulmonary hemorrhage",
+   "task_ids": [
+    "40191647-1"
+   ]
+  },
+  {
+   "target": "lower limb fracture",
+   "moment_type": "hospital_admission",
+   "outcome": "discharge to inpatient rehabilitation",
+   "task_ids": [
+    "22077990-0"
+   ]
+  },
+  {
+   "target": "community-dwelling older adults",
+   "moment_type": "visit_or_landmark",
+   "outcome": "long-term care certification with dementia",
+   "task_ids": [
+    "41873964-0"
+   ]
+  },
+  {
+   "target": "pneumonia",
+   "moment_type": "hospital_admission",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "28411288-0"
+   ]
+  },
+  {
+   "target": "pneumonia",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "28411288-1"
+   ]
+  },
+  {
+   "target": "durable LVAD implantation",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "37258218-0"
+   ]
+  },
+  {
+   "target": "coronary artery disease",
+   "moment_type": "other",
+   "outcome": "all-cause mortality",
+   "task_ids": [
+    "30169498-0"
+   ]
+  },
+  {
+   "target": "heart failure",
+   "moment_type": "new_diagnosis",
+   "outcome": "atrial fibrillation",
+   "task_ids": [
+    "36639191-0"
+   ]
+  },
+  {
+   "target": "rapid response system activation",
+   "moment_type": "other",
+   "outcome": "intensive care unit admission",
+   "task_ids": [
+    "42001783-0"
+   ]
+  },
+  {
+   "target": "PCI for chronic total occlusion",
+   "moment_type": "procedure",
+   "outcome": "coronary artery perforation",
+   "task_ids": [
+    "36281650-0"
+   ]
+  },
+  {
+   "target": "arrhythmogenic right ventricular cardiomyopathy",
+   "moment_type": "new_diagnosis",
+   "outcome": "sudden cardiac death or ventricular arrhythmia",
+   "task_ids": [
+    "32498802-0"
+   ]
+  },
+  {
+   "target": "hospital admission patients",
+   "moment_type": "hospital_admission",
+   "outcome": "incident disease phenotypes",
+   "task_ids": [
+    "39282083-0"
+   ]
+  },
+  {
+   "target": "end-stage kidney disease",
+   "moment_type": "new_diagnosis",
+   "outcome": "suicide",
+   "task_ids": [
+    "41635920-0"
+   ]
+  },
+  {
+   "target": "chronic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "renal replacement therapy",
+   "task_ids": [
+    "30286208-0"
+   ]
+  },
+  {
+   "target": "chronic kidney disease",
+   "moment_type": "visit_or_landmark",
+   "outcome": "rapid eGFR decline",
+   "task_ids": [
+    "35680264-0"
+   ]
+  },
+  {
+   "target": "sepsis",
+   "moment_type": "hospital_admission",
+   "outcome": "delirium",
+   "task_ids": [
+    "42788980-0"
+   ]
+  },
+  {
+   "target": "upper extremity surgery",
+   "moment_type": "procedure",
+   "outcome": "persistent opioid use",
+   "task_ids": [
+    "36780362-0"
+   ]
+  },
+  {
+   "target": "acetaminophen-induced acute liver failure",
+   "moment_type": "hospital_admission",
+   "outcome": "death or liver transplant",
+   "task_ids": [
+    "25885260-0"
+   ]
+  },
+  {
+   "target": "acetaminophen-induced acute liver failure",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death or liver transplant",
+   "task_ids": [
+    "25885260-1"
+   ]
+  },
+  {
+   "target": "primary prevention ICD implantation",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "26299225-0",
+    "26299225-1"
+   ]
+  },
+  {
+   "target": "individuals undergoing BRCA genetic testing",
+   "moment_type": "visit_or_landmark",
+   "outcome": "BRCA1/BRCA2 mutation carrier",
+   "task_ids": [
+    "30061222-1"
+   ]
+  },
+  {
+   "target": "cancer-free women at genetic counseling",
+   "moment_type": "visit_or_landmark",
+   "outcome": "breast cancer",
+   "task_ids": [
+    "30061222-0"
+   ]
+  },
+  {
+   "target": "obstetric delivery",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "postpartum hemorrhage",
+   "task_ids": [
+    "35849436-0"
+   ]
+  },
+  {
+   "target": "multiple sclerosis DMT users",
+   "moment_type": "drug_start",
+   "outcome": "adverse drug event",
+   "task_ids": [
+    "38964369-0"
+   ]
+  },
+  {
+   "target": "paediatric emergency department visit",
+   "moment_type": "hospital_admission",
+   "outcome": "sepsis",
+   "task_ids": [
+    "41082207-0"
+   ]
+  },
+  {
+   "target": "paediatric emergency department visit",
+   "moment_type": "hospital_admission",
+   "outcome": "septic shock",
+   "task_ids": [
+    "41082207-1"
+   ]
+  },
+  {
+   "target": "colorectal cancer",
+   "moment_type": "procedure",
+   "outcome": "lymph node metastasis",
+   "task_ids": [
+    "36435940-0"
+   ]
+  },
+  {
+   "target": "nephrotoxic drug users",
+   "moment_type": "drug_start",
+   "outcome": "acute kidney injury",
+   "task_ids": [
+    "39039992-0"
+   ]
+  },
+  {
+   "target": "general surgery",
+   "moment_type": "procedure",
+   "outcome": "death or emergency department visit",
+   "task_ids": [
+    "37955965-0"
+   ]
+  },
+  {
+   "target": "general surgery",
+   "moment_type": "procedure",
+   "outcome": "postoperative delirium",
+   "task_ids": [
+    "37955965-1"
+   ]
+  },
+  {
+   "target": "general surgery",
+   "moment_type": "procedure",
+   "outcome": "prolonged hospital stay",
+   "task_ids": [
+    "37955965-2",
+    "37955965-3"
+   ]
+  },
+  {
+   "target": "home healthcare patients",
+   "moment_type": "other",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "38269685-0"
+   ]
+  },
+  {
+   "target": "COVID-19 testing or evaluation",
+   "moment_type": "visit_or_landmark",
+   "outcome": "COVID-19",
+   "task_ids": [
+    "34151259-0"
+   ]
+  },
+  {
+   "target": "general hospital patients without atrial fibrillation",
+   "moment_type": "visit_or_landmark",
+   "outcome": "atrial fibrillation",
+   "task_ids": [
+    "31951272-0"
+   ]
+  },
+  {
+   "target": "colorectal cancer surgery",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "35849195-0",
+    "38421482-0"
+   ]
+  },
+  {
+   "target": "COVID-19 hospitalization",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "34560604-0"
+   ]
+  },
+  {
+   "target": "end-stage liver disease",
+   "moment_type": "other",
+   "outcome": "death",
+   "task_ids": [
+    "35589253-0"
+   ]
+  },
+  {
+   "target": "emergency department visit",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "38509133-0"
+   ]
+  },
+  {
+   "target": "new steroid users",
+   "moment_type": "drug_start",
+   "outcome": "bone fracture",
+   "task_ids": [
+    "37190741-0"
+   ]
+  },
+  {
+   "target": "new steroid users",
+   "moment_type": "drug_start",
+   "outcome": "osteonecrosis",
+   "task_ids": [
+    "37190741-1"
+   ]
+  },
+  {
+   "target": "new steroid users",
+   "moment_type": "drug_start",
+   "outcome": "osteoporosis",
+   "task_ids": [
+    "37190741-2"
+   ]
+  },
+  {
+   "target": "patients with medical checkup",
+   "moment_type": "visit_or_landmark",
+   "outcome": "cause of death",
+   "task_ids": [
+    "33211841-0"
+   ]
+  },
+  {
+   "target": "health system patients",
+   "moment_type": "visit_or_landmark",
+   "outcome": "bipolar disorder",
+   "task_ids": [
+    "38272862-0",
+    "36865341-0"
+   ]
+  },
+  {
+   "target": "melanoma",
+   "moment_type": "other",
+   "outcome": "melanoma relapse",
+   "task_ids": [
+    "32492716-0"
+   ]
+  },
+  {
+   "target": "general population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "incident disease (21 diseases)",
+   "task_ids": [
+    "39974125-0"
+   ]
+  },
+  {
+   "target": "general population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "all-cause mortality",
+   "task_ids": [
+    "39974125-1"
+   ]
+  },
+  {
+   "target": "colorectal cancer resection",
+   "moment_type": "procedure",
+   "outcome": "severe postoperative complication",
+   "task_ids": [
+    "35593971-0"
+   ]
+  },
+  {
+   "target": "colorectal cancer resection with anastomosis",
+   "moment_type": "procedure",
+   "outcome": "anastomotic leakage",
+   "task_ids": [
+    "35593971-1"
+   ]
+  },
+  {
+   "target": "home healthcare patients after hospital discharge",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "39024965-0"
+   ]
+  },
+  {
+   "target": "COVID-19",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hospitalization with pneumonia",
+   "task_ids": [
+    "33661754-0"
+   ]
+  },
+  {
+   "target": "influenza",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hospitalization with pneumonia",
+   "task_ids": [
+    "33661754-1"
+   ]
+  },
+  {
+   "target": "general population at health screening",
+   "moment_type": "visit_or_landmark",
+   "outcome": "diabetes mellitus",
+   "task_ids": [
+    "38875545-0"
+   ]
+  },
+  {
+   "target": "general population at health screening",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hypertension",
+   "task_ids": [
+    "38875545-1"
+   ]
+  },
+  {
+   "target": "general population at health screening",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hyperlipidemia",
+   "task_ids": [
+    "38875545-2"
+   ]
+  },
+  {
+   "target": "type 2 diabetes second-line drug users",
+   "moment_type": "drug_start",
+   "outcome": "heart failure",
+   "task_ids": [
+    "35579818-0"
+   ]
+  },
+  {
+   "target": "mechanical ventilation",
+   "moment_type": "other",
+   "outcome": "extubation",
+   "task_ids": [
+    "40380528-0"
+   ]
+  },
+  {
+   "target": "hospitalised patients",
+   "moment_type": "other",
+   "outcome": "clinical outcomes and in-hospital events",
+   "task_ids": [
+    "41806382-0"
+   ]
+  },
+  {
+   "target": "ischemic stroke",
+   "moment_type": "new_diagnosis",
+   "outcome": "hemorrhagic transformation",
+   "task_ids": [
+    "31910437-0"
+   ]
+  },
+  {
+   "target": "peripheral artery disease",
+   "moment_type": "new_diagnosis",
+   "outcome": "major adverse cardiovascular and cerebrovascular events",
+   "task_ids": [
+    "30857412-0"
+   ]
+  },
+  {
+   "target": "new users of angiotensin receptor blockers",
+   "moment_type": "drug_start",
+   "outcome": "drug-induced liver injury",
+   "task_ids": [
+    "37591680-0"
+   ]
+  },
+  {
+   "target": "chronic kidney disease stage 3",
+   "moment_type": "new_diagnosis",
+   "outcome": "chronic kidney disease stage 5",
+   "task_ids": [
+    "38349850-0"
+   ]
+  },
+  {
+   "target": "inflammatory bowel disease",
+   "moment_type": "new_diagnosis",
+   "outcome": "biologic agent initiation",
+   "task_ids": [
+    "33114505-0"
+   ]
+  },
+  {
+   "target": "opioid use disorder",
+   "moment_type": "drug_start",
+   "outcome": "buprenorphine-naloxone treatment retention",
+   "task_ids": [
+    "38923168-0"
+   ]
+  },
+  {
+   "target": "general patient population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "myocardial infarction",
+   "task_ids": [
+    "33008368-0"
+   ]
+  },
+  {
+   "target": "carpal tunnel syndrome",
+   "moment_type": "new_diagnosis",
+   "outcome": "carpal tunnel release surgery",
+   "task_ids": [
+    "41963391-0"
+   ]
+  },
+  {
+   "target": "PD-1/PD-L1 inhibitor users with cancer",
+   "moment_type": "drug_start",
+   "outcome": "immune-related hematological adverse event",
+   "task_ids": [
+    "39857110-0"
+   ]
+  },
+  {
+   "target": "peripheral artery disease",
+   "moment_type": "other",
+   "outcome": "lower limb revascularization",
+   "task_ids": [
+    "42025126-0"
+   ]
+  },
+  {
+   "target": "peripheral artery disease",
+   "moment_type": "other",
+   "outcome": "death",
+   "task_ids": [
+    "42025126-1"
+   ]
+  },
+  {
+   "target": "metastatic renal cell carcinoma",
+   "moment_type": "drug_start",
+   "outcome": "death",
+   "task_ids": [
+    "40831087-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "home delivery",
+   "task_ids": [
+    "36060544-0"
+   ]
+  },
+  {
+   "target": "colorectal cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "32996773-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "gestational diabetes mellitus",
+   "task_ids": [
+    "36618139-0"
+   ]
+  },
+  {
+   "target": "pregnancy",
+   "moment_type": "birth_or_pregnancy",
+   "outcome": "preterm birth",
+   "task_ids": [
+    "25492146-0"
+   ]
+  },
+  {
+   "target": "knee pain",
+   "moment_type": "visit_or_landmark",
+   "outcome": "total knee arthroplasty",
+   "task_ids": [
+    "36177295-0"
+   ]
+  },
+  {
+   "target": "essential thrombocythemia or polycythemia vera",
+   "moment_type": "new_diagnosis",
+   "outcome": "non-melanoma skin cancer",
+   "task_ids": [
+    "25996073-0"
+   ]
+  },
+  {
+   "target": "hospitalized patients with venous thromboembolism",
+   "moment_type": "hospital_admission",
+   "outcome": "recurrent venous thromboembolism",
+   "task_ids": [
+    "22909830-0"
+   ]
+  },
+  {
+   "target": "general population",
+   "moment_type": "visit_or_landmark",
+   "outcome": "carpal tunnel syndrome",
+   "task_ids": [
+    "40382669-0"
+   ]
+  },
+  {
+   "target": "bladder cancer",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "41374349-0"
+   ]
+  },
+  {
+   "target": "non-small cell lung cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "32266143-0"
+   ]
+  },
+  {
+   "target": "prostate cancer treated with radical prostatectomy",
+   "moment_type": "procedure",
+   "outcome": "biochemical recurrence",
+   "task_ids": [
+    "30637711-0"
+   ]
+  },
+  {
+   "target": "intestinal atresia",
+   "moment_type": "procedure",
+   "outcome": "complete enteral nutrition",
+   "task_ids": [
+    "36578664-0"
+   ]
+  },
+  {
+   "target": "esophageal squamous cell carcinoma",
+   "moment_type": "procedure",
+   "outcome": "radiation pneumonitis",
+   "task_ids": [
+    "33392091-0"
+   ]
+  },
+  {
+   "target": "metaplastic breast cancer",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "36092916-0"
+   ]
+  },
+  {
+   "target": "hip fracture surgery",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "39833089-0"
+   ]
+  },
+  {
+   "target": "hypertrophic cardiomyopathy",
+   "moment_type": "visit_or_landmark",
+   "outcome": "sudden cardiac death",
+   "task_ids": [
+    "29582881-0"
+   ]
+  },
+  {
+   "target": "general ward admission",
+   "moment_type": "hospital_admission",
+   "outcome": "cardiac arrest",
+   "task_ids": [
+    "39668659-0"
+   ]
+  },
+  {
+   "target": "intensive care unit admission",
+   "moment_type": "hospital_admission",
+   "outcome": "cardiac arrest",
+   "task_ids": [
+    "39668659-1"
+   ]
+  },
+  {
+   "target": "pancreatic cancer",
+   "moment_type": "other",
+   "outcome": "death",
+   "task_ids": [
+    "37941546-0"
+   ]
+  },
+  {
+   "target": "type 2 diabetes",
+   "moment_type": "hospital_discharge",
+   "outcome": "hospital readmission",
+   "task_ids": [
+    "42068438-0"
+   ]
+  },
+  {
+   "target": "IVF embryo transfer",
+   "moment_type": "procedure",
+   "outcome": "live birth",
+   "task_ids": [
+    "40108498-1"
+   ]
+  },
+  {
+   "target": "sepsis",
+   "moment_type": "hospital_admission",
+   "outcome": "death",
+   "task_ids": [
+    "36556987-0"
+   ]
+  },
+  {
+   "target": "non-small cell lung cancer",
+   "moment_type": "procedure",
+   "outcome": "cancer recurrence or progression",
+   "task_ids": [
+    "36077686-0"
+   ]
+  },
+  {
+   "target": "PCI for coronary heart disease",
+   "moment_type": "procedure",
+   "outcome": "in-stent restenosis",
+   "task_ids": [
+    "41602353-0"
+   ]
+  },
+  {
+   "target": "bladder cancer",
+   "moment_type": "procedure",
+   "outcome": "disease recurrence or death",
+   "task_ids": [
+    "10792158-0"
+   ]
+  },
+  {
+   "target": "STEMI",
+   "moment_type": "visit_or_landmark",
+   "outcome": "major adverse cardiac events",
+   "task_ids": [
+    "29122844-0"
+   ]
+  },
+  {
+   "target": "thyroid cancer",
+   "moment_type": "new_diagnosis",
+   "outcome": "death",
+   "task_ids": [
+    "35741758-0"
+   ]
+  },
+  {
+   "target": "type 2 diabetes",
+   "moment_type": "visit_or_landmark",
+   "outcome": "MACE or heart failure",
+   "task_ids": [
+    "41928879-1"
+   ]
+  },
+  {
+   "target": "esophageal atresia or tracheo-esophageal fistula",
+   "moment_type": "hospital_admission",
+   "outcome": "in-hospital death",
+   "task_ids": [
+    "25487478-0"
+   ]
+  },
+  {
+   "target": "asymptomatic health check-up attendees",
+   "moment_type": "visit_or_landmark",
+   "outcome": "major adverse cardiovascular events",
+   "task_ids": [
+    "23653248-0"
+   ]
+  },
+  {
+   "target": "metastatic renal cell carcinoma",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "29302841-0"
+   ]
+  },
+  {
+   "target": "liver transplantation",
+   "moment_type": "procedure",
+   "outcome": "death",
+   "task_ids": [
+    "17617125-0"
+   ]
+  },
+  {
+   "target": "hepatocellular carcinoma",
+   "moment_type": "visit_or_landmark",
+   "outcome": "death",
+   "task_ids": [
+    "42580991-0"
+   ]
+  },
+  {
+   "target": "hepatocellular carcinoma",
+   "moment_type": "visit_or_landmark",
+   "outcome": "disease progression or death",
+   "task_ids": [
+    "42580991-1"
+   ]
+  },
+  {
+   "target": "colon cancer surgery",
+   "moment_type": "procedure",
+   "outcome": "intensive care unit admission",
+   "task_ids": [
+    "32495141-0"
+   ]
+  },
+  {
+   "target": "percutaneous vertebroplasty for osteoporotic vertebral fracture",
+   "moment_type": "procedure",
+   "outcome": "new vertebral compression fracture",
+   "task_ids": [
+    "42558259-0"
+   ]
+  },
+  {
+   "target": "postmenopausal women",
+   "moment_type": "visit_or_landmark",
+   "outcome": "major osteoporotic fracture",
+   "task_ids": [
+    "33560447-0"
+   ]
+  },
+  {
+   "target": "postmenopausal women",
+   "moment_type": "visit_or_landmark",
+   "outcome": "hip fracture",
+   "task_ids": [
+    "33560447-1"
+   ]
+  }
+ ]
+}

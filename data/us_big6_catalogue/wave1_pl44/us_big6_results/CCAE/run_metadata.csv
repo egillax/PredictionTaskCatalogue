@@ -1,0 +1,2 @@
+package_version,diagnostics_version,wave,database,dbms,min_cell_count,n_tasks,n_cohorts_requested,n_cohorts_failed,failed_cohort_ids,run_timestamp_utc,elapsed_seconds,r_version
+0.2.0,3,wave1,CCAE,spark,10,44,62,0,,2026-11-28T14:19:18Z,6271.3,R version 4.5.0 (2025-04-11 ucrt)
