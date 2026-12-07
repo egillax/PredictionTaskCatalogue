@@ -372,28 +372,30 @@
           <div class="ptc-cohort-card">
             <div class="ptc-cohort-head">
               <span>Target Cohort</span>
-              <span class="ptc-cohort-id">#${t.target_id}</span>
+              <button type="button" class="ptc-cohort-id ptc-cohort-id-btn" data-ptc-cohort="${t.target_id}" data-ptc-tab="readable" data-ptc-role="Target Cohort · #${t.target_id}" data-ptc-title="${esc(t.target_desc)}" data-ptc-prov="${esc(t.target_provenance)}" title="Inspect cohort definition">#${t.target_id}</button>
             </div>
             <p class="ptc-cohort-desc">${esc(t.target_desc)}</p>
             <div class="ptc-cohort-foot">
               <span>${esc(t.target_provenance)}</span>
               <span class="ptc-cohort-links">
-                <a href="${REPO_BLOB}/json/${t.target_id}.json" target="_blank" rel="noopener">JSON</a>
-                <a href="${REPO_BLOB}/sql/${t.target_id}.sql" target="_blank" rel="noopener">SQL</a>
+                <a href="${REPO_BLOB}/json/${t.target_id}.json" data-ptc-cohort="${t.target_id}" data-ptc-tab="readable" data-ptc-role="Target Cohort · #${t.target_id}" data-ptc-title="${esc(t.target_desc)}" data-ptc-prov="${esc(t.target_provenance)}">Inspect</a>
+                <a href="${REPO_BLOB}/json/${t.target_id}.json" data-ptc-cohort="${t.target_id}" data-ptc-tab="json" data-ptc-role="Target Cohort · #${t.target_id}" data-ptc-title="${esc(t.target_desc)}" data-ptc-prov="${esc(t.target_provenance)}">JSON</a>
+                <a href="${REPO_BLOB}/sql/${t.target_id}.sql" data-ptc-cohort="${t.target_id}" data-ptc-tab="sql" data-ptc-role="Target Cohort · #${t.target_id}" data-ptc-title="${esc(t.target_desc)}" data-ptc-prov="${esc(t.target_provenance)}">SQL</a>
               </span>
             </div>
           </div>
           <div class="ptc-cohort-card">
             <div class="ptc-cohort-head">
               <span>Outcome Cohort</span>
-              <span class="ptc-cohort-id">#${t.outcome_id}</span>
+              <button type="button" class="ptc-cohort-id ptc-cohort-id-btn" data-ptc-cohort="${t.outcome_id}" data-ptc-tab="readable" data-ptc-role="Outcome Cohort · #${t.outcome_id}" data-ptc-title="${esc(t.outcome_desc)}" data-ptc-prov="${esc(t.outcome_provenance)}" title="Inspect cohort definition">#${t.outcome_id}</button>
             </div>
             <p class="ptc-cohort-desc">${esc(t.outcome_desc)}</p>
             <div class="ptc-cohort-foot">
               <span>${esc(t.outcome_provenance)}</span>
               <span class="ptc-cohort-links">
-                <a href="${REPO_BLOB}/json/${t.outcome_id}.json" target="_blank" rel="noopener">JSON</a>
-                <a href="${REPO_BLOB}/sql/${t.outcome_id}.sql" target="_blank" rel="noopener">SQL</a>
+                <a href="${REPO_BLOB}/json/${t.outcome_id}.json" data-ptc-cohort="${t.outcome_id}" data-ptc-tab="readable" data-ptc-role="Outcome Cohort · #${t.outcome_id}" data-ptc-title="${esc(t.outcome_desc)}" data-ptc-prov="${esc(t.outcome_provenance)}">Inspect</a>
+                <a href="${REPO_BLOB}/json/${t.outcome_id}.json" data-ptc-cohort="${t.outcome_id}" data-ptc-tab="json" data-ptc-role="Outcome Cohort · #${t.outcome_id}" data-ptc-title="${esc(t.outcome_desc)}" data-ptc-prov="${esc(t.outcome_provenance)}">JSON</a>
+                <a href="${REPO_BLOB}/sql/${t.outcome_id}.sql" data-ptc-cohort="${t.outcome_id}" data-ptc-tab="sql" data-ptc-role="Outcome Cohort · #${t.outcome_id}" data-ptc-title="${esc(t.outcome_desc)}" data-ptc-prov="${esc(t.outcome_provenance)}">SQL</a>
               </span>
             </div>
           </div>
@@ -418,8 +420,8 @@
       const closeBtn = document.getElementById("ptc-sheet-close");
       if (closeBtn) closeBtn.addEventListener("click", closeAnyMobileSheet);
 
-      // Release mobile sheet scroll lock whenever an internal link inside detail is followed
-      detail.querySelectorAll("a[href]:not([target='_blank'])").forEach((a) => {
+      // Release mobile sheet scroll lock whenever an internal navigation link inside detail is followed
+      detail.querySelectorAll("a[href]:not([target='_blank']):not([data-ptc-cohort])").forEach((a) => {
         a.addEventListener("click", closeAnyMobileSheet);
       });
 
