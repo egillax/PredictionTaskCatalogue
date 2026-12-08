@@ -5,7 +5,7 @@ hide:
 
 # Getting Started
 
-`PredictionTaskCatalogue` ships as a standard-library Python package (`prediction_task_catalogue`) and a companion R package (`PredictionTaskCatalogue`), both reading the same 270 pre-compiled OHDSI cohort definitions.
+`PredictionTaskCatalogue` ships as a standard-library Python package (`prediction_task_catalogue`) and a companion R package (`PredictionTaskCatalogue`), both reading the same 277 pre-compiled OHDSI cohort definitions.
 
 ## Installation
 

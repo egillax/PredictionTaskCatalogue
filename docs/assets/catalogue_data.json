@@ -102,7 +102,7 @@
       "paper_alignment": "adapted",
       "paper_population": "All-age EHR cohort of 2,252,219 patients (mean 42.9y, SD 22.3y; 54.4% women) in the 3-hospital UCHealth Colorado system (2011-2018, OMOP-harmonized), excluding prevalent AF; incident AF (ICD-9 427.31 / ICD-10 I48.91) across rolling 6-month encounter intervals.",
       "paper_deviations": "Restricts age to 18-100 years with recorded male or female sex rather than including pediatric patients (pediatric AF reflects congenital heart disease rather than adult thromboembolic screening); Uses fixed annual January 1 index dates (2012-2030) with >=365 days prior observation in primary care rather than rolling 6-month encounter-based intervals in a 2011-2018 Colorado health system (calendar-date indexing avoids healthcare-utilization bias and extends coverage cleanly to post-2022 EHR data); Broadens outcome from ICD-9 427.31 / ICD-10 I48.91 (AF only) to SNOMED atrial fibrillation and atrial flutter descendants (313217, 314665) over days 1-180 (primary-care ICPC-1 K78.00 and unspecified ICD-10 I48 combine AF and flutter under one code, and clinical guidelines manage both under the same anticoagulation framework).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,937,226, events=4,215 (0.22%), Site+Yr AUC=0.632"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,912,231, events=2,954 (0.15%), Site+Yr AUC=0.632"
     },
     {
       "task_id": "adults40_to_ascvd_mace_5y",
@@ -136,7 +136,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Apparently healthy European adults aged 40-69y without prior CVD or diabetes across 45 derivation cohorts (n=677,684) and 25 external validation cohorts (n=1,133,181); sex-specific competing-risk 10-year first fatal or non-fatal CVD (CV death, non-fatal MI, non-fatal stroke).",
       "paper_deviations": "Shortens prediction horizon from 10 years to 5 years (days 1-1825) in a pooled-sex cohort rather than sex-specific 10-year competing-risk equations (a 5-year horizon substantially reduces loss to follow-up in routine primary-care EHRs while preserving primary-prevention alignment with SCORE2's exact 40-69 age range and ASCVD-free, diabetes-free eligibility); Replaces cause-specific cardiovascular mortality with all-cause mortality (OMOP death table) in the composite MACE endpoint (cause-of-death registries are absent or incomplete in most primary-care OMOP databases); Indexes at observation_period_start_date + 365 days across routine EHR data rather than prospective research-cohort enrollment with regional European recalibration.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=828,870, events=25,266 (3.05%), Site+Yr AUC=0.615"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=815,509, events=22,011 (2.70%), Site+Yr AUC=0.615"
     },
     {
       "task_id": "hf_to_mortality_1y",
@@ -340,7 +340,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Dutch PRISMA screening cohort (2014-2019; n=38,767): women aged 50-75y in biennial mammography screening without prior breast cancer, with questionnaire and breast density data, linked to Netherlands Cancer Registry; 5-year invasive breast cancer (plus DCIS for IBIS).",
       "paper_deviations": "Broadens age from 50-75 years (Dutch biennial mammography invitation band) to 40-100 years and includes unscreened primary-care women alongside high-risk women under hospital surveillance (routine primary-care EHRs lack mammography-consent flags and genetic-surveillance registries, and age >=40 aligns with clinical breast cancer risk-assessment guidelines); Indexes at observation_period_start_date + 365 days across all database years rather than 2014-2019 screening mammography attendance with questionnaires and Volpara breast density measurements (breast density imaging metadata and lifestyle questionnaires are unavailable in routine primary-care OMOP CDMs); Ascertains primary breast cancer via EHR diagnosis codes (excluding secondary metastases to breast) without distinguishing invasive carcinoma from DCIS via pathology-linked cancer registries (histology/stage cancer-registry linkage is typically absent from primary-care OMOP databases).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=631,066, events=7,763 (1.23%), Site+Yr AUC=0.634"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=605,851, events=7,763 (1.28%), Site+Yr AUC=0.634"
     },
     {
       "task_id": "incident_t2dm_to_hf_5y",
@@ -374,7 +374,7 @@
       "paper_alignment": "adapted",
       "paper_population": "WATCH-DM derived in 8,756 high-CV-risk T2DM outpatients free of HF (<10% missing data) in the ACCORD RCT (40-79y with CVD or 55-79y with CV risk factors, HbA1c >=7.5%) and validated in ALLHAT T2DM participants; 5-year incident HF hospitalization.",
       "paper_deviations": "Broadens population from high-CV-risk ACCORD clinical-trial participants with established T2DM (aged 40-79y with CVD or 55-79y with CV risk factors, baseline HbA1c >=7.5%, <10% missingness) to all primary-care adults aged >=18 at first-ever recorded T2DM diagnosis (routine GP diabetes cohorts include younger, lower-risk, newly diagnosed patients without trial HbA1c or CV-enrichment gates); Indexes on first-ever recorded T2DM diagnosis (>=365d prior observation) rather than trial randomization among prevalent T2DM patients (avoids disease-duration confounding and immortal-time bias); Broadens outcome from adjudicated inpatient HF hospitalization to any recorded HF diagnosis across outpatient and inpatient settings over 5 years (primary-care OMOP databases primarily capture outpatient GP diagnoses and lack adjudicated trial hospitalization endpoints).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=41,838, events=1,109 (2.65%), Site+Yr AUC=0.590"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=41,349, events=1,003 (2.43%), Site+Yr AUC=0.590"
     },
     {
       "task_id": "incident_t2dm_to_af_5y",
@@ -388,13 +388,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 1825,
-      "target_id": 94012,
+      "target_id": 94052,
       "outcome_id": 94013,
       "recommended_rank": 12,
       "quality_tier": "Tier 1: Flagship Start-Here",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Erasmus MC Primary-Care Circe JSON",
+      "target_provenance": "Curated GP Circe JSON (incident SNOMED 201826, Age >= 18)",
       "outcome_provenance": "Erasmus MC Primary-Care Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
@@ -408,7 +408,7 @@
       "paper_alignment": "adapted",
       "paper_population": "ACCORD RCT cohort of 9,240 high-CV-risk adults with T2DM (62% male, mean 62.6y; 40-79y with CVD or 55-79y with CV risk factors, HbA1c >=7.5%) free of baseline AF (median follow-up 4.9y); 5-year incident AF ascertained by scheduled follow-up ECGs.",
       "paper_deviations": "Broadens population from high-CV-risk ACCORD clinical-trial participants with established T2DM (aged 40-79y with CVD or 55-79y with CV risk factors, baseline HbA1c >=7.5%) to all primary-care adults aged >=18 at first-ever recorded T2DM diagnosis (routine primary-care cohorts capture broader, newly diagnosed patients without trial risk-enrichment thresholds); Indexes on first-ever recorded T2DM diagnosis (>=365d prior observation) rather than trial randomization among prevalent T2DM patients (establishes a reproducible baseline timing in retrospective EHRs); Ascertains 5-year incident AF via routine clinical diagnosis codes rather than protocol-scheduled trial ECGs (routine EHRs capture clinically detected AF rather than systematic ECG-screened subclinical episodes).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=41,136, events=1,184 (2.88%), Site+Yr AUC=0.597"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=40,283, events=1,031 (2.56%), Site+Yr AUC=0.597"
     },
     {
       "task_id": "copd_to_acute_exacerbation_180d",
@@ -476,7 +476,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Open cohort across 239 Scottish GP practices (1998-2008; 480,903 derivation, 247,755 validation) of adults aged 35-74y free of prior COPD and with recorded smoking status; sex-specific 10-year first GP-recorded COPD diagnosis.",
       "paper_deviations": "Uses age 40-100 years rather than Kotz's 35-74 years to align with GOLD diagnostic guidelines (>=40y reduces young-adult asthma miscoding) while retaining older adults >=75 who remain eligible for primary-care COPD diagnosis; Omits exclusion of patients with missing smoking status (smoking status has substantial missingness across routine OMOP primary-care EHRs, so complete-case filtering would induce selection bias); Shortens prediction horizon from 10 years to 3 years (days 1-1095) in a pooled-sex cohort (a 3-year horizon limits right-censoring in routine GP observation periods); Indexes at observation_period_start_date + 365 days across all database years rather than 1998-2008 Scottish open-cohort entry and maps COPD via SNOMED 255573 + descendants.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,201,202, events=20,029 (1.67%), Site+Yr AUC=0.643"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,154,448, events=9,829 (0.85%), Site+Yr AUC=0.643"
     },
     {
       "task_id": "adults50_to_colorectal_cancer_5y",
@@ -490,7 +490,7 @@
       "domain": "oncology_redflag",
       "risk_window_start": 1,
       "risk_window_end": 1825,
-      "target_id": 94022,
+      "target_id": 94053,
       "outcome_id": 94024,
       "recommended_rank": 15,
       "quality_tier": "Tier 2: Strong Core GP",
@@ -510,7 +510,7 @@
       "paper_alignment": "adapted",
       "paper_population": "UK QResearch primary-care cohort (375 derivation, 189 validation practices) of adults aged 30-84y free of prior colorectal cancer and without rectal bleeding, abdominal pain, appetite loss, or weight loss in the prior 12 months; sex-specific 2-year incident colorectal cancer.",
       "paper_deviations": "Focuses age range on 50-100 years rather than QCancer's 30-84 years to target screening-eligible older primary-care adults where colorectal cancer risk concentrates while blocking EHR birth-year artifacts above 100; Omits QCancer's 12-month baseline exclusion for red-flag GI symptoms (rectal bleeding, abdominal pain, appetite loss, weight loss) (symptom coding completeness varies widely across international primary-care EHRs, making symptom-exclusion cohorts non-portable); Extends horizon from 2 years (urgent symptomatic-cancer referral) to 5 years (days 1-1825) in a pooled-sex cohort to align with population CRC screening risk stratification; Indexes at observation_period_start_date + 365 days across routine EHR years rather than QResearch open-cohort entry.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=874,034, events=7,102 (0.81%), Site+Yr AUC=0.642"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=861,830, events=7,102 (0.82%), Site+Yr AUC=0.642"
     },
     {
       "task_id": "adults_to_t2dm_1y",
@@ -544,7 +544,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Prospective open cohort of English primary-care patients aged 25-84y across 1,457 QResearch practices (2005-2016; 8.19M derivation, 2.63M validation), excluding missing Townsend score, T1DM, T2DM, FBG >=7.0 mmol/L, or HbA1c >=48 mmol/mol; sex-specific 10-year incident T2DM.",
       "paper_deviations": "Broadens age from QDiabetes-2018's 25-84 years to 18-100 years to cover all diabetes-free primary-care adults while blocking birth-year artifacts above 100; Omits exclusions for missing UK Townsend deprivation scores and unrecorded baseline hyperglycemia (FBG >=7.0 mmol/L or HbA1c >=48 mmol/mol), while explicitly excluding prior Type 1 diabetes, Type 2 diabetes, and prior antidiabetic/insulin therapy (UK deprivation indices do not exist internationally and routine baseline fasting glucose is unmeasured in most healthy primary-care adults); Shortens horizon from 10 years to 1 year (days 1-365) in a pooled-sex cohort to evaluate near-term T2DM detection without requiring decade-long continuous EHR follow-up; Indexes at observation_period_start_date + 365 days across all database years rather than 2005-2016 QResearch open-cohort entry.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,871,935, events=8,821 (0.47%), Site+Yr AUC=0.630"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=1,844,533, events=6,730 (0.36%), Site+Yr AUC=0.630"
     },
     {
       "task_id": "men50_to_prostate_cancer_5y",
@@ -578,7 +578,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Open cohort of asymptomatic men aged 25-84y with >=1 PSA test in QResearch (1998-2018; 844,455 derivation, 292,084 validation) and CPRD (1998-2015; 316,583 validation), excluding prior prostate cancer and LUTS within 28d pre-PSA; 10-year incident prostate cancer.",
       "paper_deviations": "Removes the mandatory baseline PSA test requirement and 28-day pre-PSA LUTS exclusion, converting a PSA-tested asymptomatic cohort into a general primary-care male screening cohort (PSA ordering patterns and structured urinary-symptom coding differ markedly across healthcare systems, and population indexing supports pre-PSA screening decisions); Focuses age on 50-100 years rather than 25-84 years and indexes at observation_period_start_date + 365 days across all database years rather than 1998-2018 PSA-test open-cohort entry (prostate cancer screening risk concentrates at age >=50 and fixed observation-period indexing ensures 1-year baseline history); Shortens prediction horizon from 10 years to 5 years (days 1-1825) to preserve non-censored follow-up in primary-care EHRs; Ascertains prostate cancer via EHR condition codes rather than linked UK hospital, cancer-registry, and cause-of-death records (cancer-registry linkage is unavailable in most primary-care OMOP CDMs).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=413,163, events=7,803 (1.89%), Site+Yr AUC=0.642"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=403,339, events=5,478 (1.36%), Site+Yr AUC=0.642"
     },
     {
       "task_id": "incident_htn_to_hf_3y",
@@ -612,7 +612,7 @@
       "paper_alignment": "adapted",
       "paper_population": "HOMAGE subject-level meta-analysis of 3 elderly cohorts (Health ABC >=70y, PREDICTOR >65y, PROSPER >70y; n=10,236, mean 74.5y; median follow-up 3.5y) validated in hypertensive ASCOT trial (n=19,257, 40-80y), free of baseline HF; incident HF hospitalization / clinical HF.",
       "paper_deviations": "Focuses target on primary-care adults aged >=18 at first-ever recorded non-gestational hypertension rather than HOMAGE's elderly non-HTN-restricted derivation cohorts (>65-70y, mean 74.5y) or prevalent hypertensive ASCOT trial participants (40-80y) (targets the primary-care incident hypertension management landmark across all adult ages without clinical-trial enrichment); Evaluates a fixed 3-year binary horizon (days 1-1095) across all available database years rather than median 3.5-year Cox survival across 1997-2010 trial cohorts (matches routine GP follow-up duration while approximating HOMAGE's 3.5-year median follow-up); Broadens outcome from adjudicated inpatient HF hospitalization to any recorded HF diagnosis across outpatient and inpatient settings (primary-care OMOP databases capture GP-recorded HF diagnoses without uniform inpatient or echocardiographic adjudication).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=99,928, events=1,182 (1.18%), Site+Yr AUC=0.587"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=99,427, events=1,092 (1.10%), Site+Yr AUC=0.587"
     },
     {
       "task_id": "t2dm_to_stroke_5y",
@@ -646,7 +646,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Taiwanese T2DM patients at two tertiary hospitals (NCKUH n=11,740, mean age 63.3y; NTUH n=20,313, mean age 64.8y; 2012-2019) with >=2 T2DM diagnoses in 1y, baseline HbA1c, and annual visits; stroke, MI, and HF tracked over ~4.3-4.5y mean follow-up.",
       "paper_deviations": "Shifts care setting from two Taiwanese tertiary hospitals (2012-2019) to portable primary-care OMOP EHRs without calendar bounds (supports multi-database primary-care prognosis); Indexes on a single qualifying T2DM visit after >=365 days prior observation without requiring a confirmatory second T2DM diagnosis within 1 year, mandatory pre-index HbA1c, or annual post-index visits (avoids post-index look-ahead bias, immortal-time conditioning, and selection bias against patients lacking pre-index HbA1c); Excludes prior stroke via removePriorOutcome=TRUE rather than modeling prior CVD as a predictor (focuses task on primary stroke prevention in T2DM); Uses a fixed 5-year binary risk window (days 1-1825) rather than variable ~4.3-4.5y mean survival follow-up.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=113,209, events=4,361 (3.85%), Site+Yr AUC=0.623"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=109,681, events=3,454 (3.15%), Site+Yr AUC=0.623"
     },
     {
       "task_id": "cap_to_mortality_30d",
@@ -694,7 +694,7 @@
       "domain": "msk_geriatric",
       "risk_window_start": 1,
       "risk_window_end": 1095,
-      "target_id": 94022,
+      "target_id": 94054,
       "outcome_id": 94010,
       "recommended_rank": 21,
       "quality_tier": "Tier 2: Strong Core GP",
@@ -714,7 +714,7 @@
       "paper_alignment": "adapted",
       "paper_population": "Prospective open cohort of 3.14M derivation and 1.58M validation patients aged 30-100y registered >=1y at 627 UK QResearch general practices (1993-2011) with valid Townsend score; 10-year incident hip fracture (GP records or linked ONS mortality) in sex-specific models.",
       "paper_deviations": "Focuses minimum age on 50-100 years rather than QFracture-2012's 30-100 years (fragility hip fracture risk and bone-protective intervention concentrate at age >=50, eliminating young-adult high-energy trauma); Evaluates a pooled-sex cohort over a 3-year binary horizon (days 1-1095) rather than sex-specific 10-year Cox models (limits right-censoring in routine primary-care EHR follow-up); Indexes at observation_period_start_date + 365 days across international primary-care CDMs without UK Townsend deprivation exclusions or linked ONS cause-of-death fracture records (UK deprivation scores and national cause-of-death tables are absent in most international OMOP databases).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=874,228, events=3,641 (0.42%), Site+Yr AUC=0.640"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=869,435, events=3,317 (0.38%), Site+Yr AUC=0.640"
     },
     {
       "task_id": "asthma_to_severe_exacerbation_1y",
@@ -762,13 +762,13 @@
       "domain": "cardiovascular",
       "risk_window_start": 1,
       "risk_window_end": 1095,
-      "target_id": 94008,
+      "target_id": 94055,
       "outcome_id": 94009,
       "recommended_rank": 23,
       "quality_tier": "Tier 2: Strong Core GP",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Erasmus MC Primary-Care Circe JSON",
+      "target_provenance": "Curated GP Circe JSON (Primary-Care T2DM SNOMED 201826, Age >= 18)",
       "outcome_provenance": "Erasmus MC Primary-Care Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
@@ -782,7 +782,7 @@
       "paper_alignment": "adapted",
       "paper_population": "229,460 derivation (SCID, CPRD, UKB, ERFC) and 217,036 validation (SNDR, SIDIAP, EUBIROD) European adults aged 40-69y with T2DM and no prior CVD; 10-year composite fatal or non-fatal CVD (non-fatal MI, non-fatal stroke, CVD death) in sex-specific competing-risk models.",
       "paper_deviations": "Broadens age from SCORE2-Diabetes's 40-69 years to all adults aged >=18 without requiring baseline HbA1c/eGFR completeness or excluding non-MI prior CVD (stroke, PAD, angina) (retains younger and older routine primary-care T2DM patients without dropping those missing same-day baseline labs); Evaluates incident acute MI alone in a pooled-sex 3-year binary cohort rather than sex-specific 10-year competing-risk composite fatal/non-fatal CVD (MI, stroke, CV death) (isolates acute MI as a GP-ascertainable coronary endpoint where cause-of-death linkage is unavailable and limits EHR right-censoring over 3 years).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,503, events=2,144 (1.91%), Site+Yr AUC=0.612"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=107,284, events=1,315 (1.23%), Site+Yr AUC=0.612"
     },
     {
       "task_id": "oac_new_user_to_gi_bleed_3y",
@@ -830,13 +830,13 @@
       "domain": "metabolic_endocrine",
       "risk_window_start": 1,
       "risk_window_end": 1825,
-      "target_id": 94008,
+      "target_id": 94056,
       "outcome_id": 94014,
       "recommended_rank": 25,
       "quality_tier": "Tier 2: Strong Core GP",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Erasmus MC Primary-Care Circe JSON",
+      "target_provenance": "Curated GP Circe JSON (Primary-Care T2DM SNOMED 201826, Age >= 18)",
       "outcome_provenance": "Curated GP Circe JSON (Diabetic Retinopathy SNOMED 4174977 + descendants)",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
@@ -850,7 +850,7 @@
       "paper_alignment": "adapted",
       "paper_population": "3,319 T2DM patients in the Dutch primary-care Diabetes Care System West-Friesland cohort with gradable baseline two-field fundus photos (free of baseline sight-threatening retinopathy); sight-threatening retinopathy (EURODIAB grades 3-5; 2.3%) over mean 53-month follow-up.",
       "paper_deviations": "Replaces structured Dutch retinal-screening registry enrollment (requiring gradable baseline two-field fundus photographs and permitting baseline mild NPDR) with routine primary-care T2DM patients free of prior coded diabetic retinopathy (ophthalmic fundus-photo grading tables are unavailable in routine primary-care OMOP CDMs); Ascertains any coded diabetic retinopathy (SNOMED 4174977 + descendants) rather than strictly sight-threatening retinopathy (EURODIAB grades 3-5) (primary-care diagnosis coding rarely specifies ETDRS/EURODIAB severity grades); Evaluates a fixed 5-year binary horizon (days 1-1825) rather than personalized 6-month to 5-year screening intervals (mean 53-month follow-up in Aspelund).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=115,318, events=4,138 (3.59%), Site+Yr AUC=0.676"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=112,653, events=3,499 (3.11%), Site+Yr AUC=0.676"
     },
     {
       "task_id": "t2dm_to_diabetic_neuropathy_5y",
@@ -864,13 +864,13 @@
       "domain": "metabolic_endocrine",
       "risk_window_start": 1,
       "risk_window_end": 1825,
-      "target_id": 94008,
+      "target_id": 94057,
       "outcome_id": 94021,
       "recommended_rank": 26,
       "quality_tier": "Tier 2: Strong Core GP",
       "precedent_grade": "A",
       "cohort_mode": "Pure Circe JSON",
-      "target_provenance": "Erasmus MC Primary-Care Circe JSON",
+      "target_provenance": "Curated GP Circe JSON (Primary-Care T2DM SNOMED 201826, Age >= 18)",
       "outcome_provenance": "GP-adapted / modified Circe JSON",
       "target_is_stock_pl": false,
       "outcome_is_stock_pl": false,
@@ -884,7 +884,7 @@
       "paper_alignment": "adapted",
       "paper_population": "RECODe derived in the ACCORD RCT (n=9,635; 2001-2009) enrolling T2DM adults aged 40-79y with CVD or high CVD risk (HbA1c >=7.5%) and validated for microvascular endpoints in DPPOS (n=1,018); 10-year diabetic peripheral neuropathy defined by MNSI exam score >2.0.",
       "paper_deviations": "Broadens population from high-CVD-risk ACCORD trial participants (aged 40-79y, HbA1c >=7.5%) to unselected primary-care T2DM adults aged >=18 without CVD-risk enrichment or baseline HbA1c cutoffs (captures real-world primary-care diabetes prognosis rather than trial-enriched cohorts); Ascertains diabetic neuropathy via clinical diagnosis codes (SNOMED 4044391 + descendants) rather than protocolized Michigan Neuropathy Screening Instrument (MNSI >2.0) physical exams (structured monofilament/vibration exam scores are absent from routine OMOP CDMs); Shortens prediction horizon from 10 years to 5 years (days 1-1825) to limit right-censoring in routine primary-care EHRs.",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=116,306, events=1,947 (1.67%), Site+Yr AUC=0.689"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=114,541, events=1,627 (1.42%), Site+Yr AUC=0.689"
     },
     {
       "task_id": "adults_routine_labs_to_cirrhosis_5y",
@@ -918,7 +918,7 @@
       "paper_alignment": "adapted",
       "paper_population": "2,255,580 retrospective rolling-origin observations (2005-2020) of Israeli Clalit EHR members aged 40-75y with prior-year CBC (Hb, PLT, WBC) and no prior cirrhosis/liver exclusions (plus 90,136 prospective screening cohort); 5-year incident cirrhosis (0.5%).",
       "paper_deviations": "Extends upper age from Fibro-Predict's 40-75 years to 40-100 years so older primary-care adults undergoing routine blood testing remain eligible while preserving the >=40 lower bound; Indexes once per patient on a routine serum/plasma/blood creatinine measurement (covering SI and US LOINCs) rather than Fibro-Predict's repeated rolling calendar dates requiring prior-year CBC panels (Hb, PLT, WBC) (single-entry creatinine anchoring prevents duplicate-patient correlation across rolling origins while ensuring broad cross-CDM laboratory availability); Excludes prior cirrhosis, portal hypertension, esophageal varices, hepatic failure/encephalopathy, and liver transplant, while retaining routine asymptomatic non-cirrhotic liver conditions; Applies a 30-day blanking window (days 30-1825) on coded cirrhosis diagnoses without prospective transient-elastography screening (30-day blanking prevents diagnostic workup leakage; elastography is unavailable in routine OMOP CDMs).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=857,682, events=1,269 (0.15%), Site+Yr AUC=0.649"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=856,227, events=1,080 (0.13%), Site+Yr AUC=0.649"
     },
     {
       "task_id": "t2dm_metformin_to_glycemic_failure_1y",
@@ -966,7 +966,7 @@
       "domain": "renal_lab",
       "risk_window_start": 1,
       "risk_window_end": 1095,
-      "target_id": 94032,
+      "target_id": 94058,
       "outcome_id": 94034,
       "recommended_rank": 29,
       "quality_tier": "Tier 3: Lab-Defined GP",
@@ -986,7 +986,7 @@
       "paper_alignment": "adapted",
       "paper_population": "69,426 Stockholm adults >=18y (SCREAM, 2007-2010; validated in Geisinger n=19,524) initiating ACE-I/ARB across all eGFRs with prior-year creatinine and potassium (1y deaths excluded); 1-year ambulatory/first-inpatient K+ >5.5 mmol/L (1.7%).",
       "paper_deviations": "Targets primary-care adults at first Stage 3 eGFR (30-59.99 mL/min/1.73m2, excluding prior Stage 4-5 CKD and KRT) regardless of ACE-I/ARB initiation rather than SCREAM's new ACE-I/ARB initiators across all eGFRs with mandatory baseline creatinine and potassium (focuses hyperkalemia surveillance on the high-risk Stage 3 CKD primary-care subgroup without restricting exclusively to RAS-blocker initiators); Retains patients who die during follow-up rather than excluding 1-year deaths (eliminates immortal-time/future-outcome conditioning bias) and excludes prior K+ >=5.5 mmol/L to isolate incident hyperkalemia; Uses inclusive 5.5-12.0 mmol/L across serum/plasma/blood potassium LOINCs over 3 years (days 1-1095) rather than strictly >5.5 mmol/L over 1 year in SCREAM (captures incident events across non-ACE-I/ARB-restricted CKD Stage 3 follow-up).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=128,804, events=2,328 (1.81%), Site+Yr AUC=0.632"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=126,450, events=2,147 (1.70%), Site+Yr AUC=0.632"
     },
     {
       "task_id": "t2dm_egfr60_to_lab_ckd_5y",
@@ -1020,7 +1020,7 @@
       "paper_alignment": "adapted",
       "paper_population": "CKD-PC meta-analysis of 34 multinational cohorts (1970-2017; diabetes stratum n=781,627 adults >=18y, mean 62y, 13% women) with baseline eGFR >60 mL/min/1.73m2; 5-year incident eGFR <60 (40% unconfirmed; 67.7% of events confirmed).",
       "paper_deviations": "Restricts diabetes cohort specifically to Type 2 diabetes mellitus (SNOMED 201826 + descendants) rather than CKD-PC's pooled T1DM+T2DM research/VA cohorts (87% male) (aligns target with primary-care T2DM renal risk stratification while explicitly excluding prior low eGFR, CKD Stages 3-5, ESRD, dialysis, and kidney transplant); Requires KDIGO chronicity confirmation (two eGFR <60 measurements spaced 90-730 days apart without intervening recovery >=60 in the prior 89 days, indexed on confirmation) rather than CKD-PC's unconfirmed single-measurement primary endpoint (prevents acute kidney injury dips from masquerading as chronic kidney disease in routine EHRs, matching CKD-PC's confirmed-CKD sensitivity analysis).",
-      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=59,206, events=3,105 (5.24%), Site+Yr AUC=0.691"
+      "validation_summary": "IPCI version S: PASS_V3 \u00b7 pop=57,848, events=2,823 (4.88%), Site+Yr AUC=0.691"
     },
     {
       "task_id": "lab_ckd3_to_ckd_progression_3y",

@@ -413,7 +413,8 @@
             "Occurrence": {
               "Type": 0,
               "Count": 0
-            }
+            },
+            "IgnoreObservationPeriod": true
           }
         ],
         "DemographicCriteriaList": [],

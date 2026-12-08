@@ -15,7 +15,7 @@ def on_post_build(config, **kwargs) -> None:
     repo_root = Path(config["config_file_path"]).resolve().parent
     site_dir = Path(config["site_dir"]).resolve()
 
-    # 1. Canonical cohorts (270 JSON + 270 SQL)
+    # 1. Canonical cohorts (277 JSON + 277 SQL)
     src_cohorts = repo_root / "pkg" / "inst" / "cohorts"
     dst_cohorts = site_dir / "assets" / "cohorts"
     for sub in ("json", "sql"):

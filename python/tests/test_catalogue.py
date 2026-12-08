@@ -193,6 +193,34 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
                         f"Circular rationale '{m_circ.group(0) if m_circ else ''}' in {t.task_id}",
                     )
 
+    def test_gp_incident_targets_enforce_ignore_observation_period_exclusions(self):
+        # Every non-mortality remove_prior_outcome=True GP task must include at least one
+        # IgnoreObservationPeriod=True exclusion rule (Count=0) in its target JSON so migrated
+        # pre-observation-period diagnoses in EHR CDMs cannot escape removePriorOutcome.
+        gp_tasks = ptc.get_tasks("general_practice")
+        cohorts = {c.cohort_id: c for c in ptc.get_cohorts(wave="general_practice")}
+        checked = 0
+        for t in gp_tasks:
+            if not t.remove_prior_outcome or t.outcome_id == 25:
+                continue
+            checked += 1
+            tj = cohorts[t.target_id].json
+            has_pre_op_excl = False
+            for ir in tj.get("InclusionRules", []):
+                for crit in ir.get("expression", {}).get("CriteriaList", []):
+                    occ = crit.get("Occurrence") or {}
+                    if (
+                        crit.get("IgnoreObservationPeriod") is True
+                        and occ.get("Type") == 0
+                        and occ.get("Count") == 0
+                    ):
+                        has_pre_op_excl = True
+            self.assertTrue(
+                has_pre_op_excl,
+                f"GP incident task {t.task_id} (#{t.target_id}) missing IgnoreObservationPeriod=True exclusion rule",
+            )
+        self.assertEqual(checked, 20)
+
     def test_consistent_errors_and_close_match_hints(self):
         with self.assertRaises(KeyError) as cm1:
             ptc.get_task("af_to_mortality_1yr")

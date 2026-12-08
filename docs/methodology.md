@@ -306,4 +306,4 @@ Age constraint placement in OHDSI Circe JSON determines which patients enter a c
 
 </details>
 
-All 270 bundled cohort SQL templates are verified in automated tests across all 8 OHDSI SQL dialects (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`), including live DuckDB execution tests covering custom SQL age enforcement, SI-vs-US laboratory unit normalization (`mmol/L` vs `mg/dL`, `umol/L` vs `mg/dL`), parenteral/IV route guards, and ESRD/old-MI exclusions.
+All 277 bundled cohort SQL templates are verified in automated tests across all 8 OHDSI SQL dialects (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, and `duckdb`), including live DuckDB execution tests covering custom SQL age enforcement, SI-vs-US laboratory unit normalization (`mmol/L` vs `mg/dL`, `umol/L` vs `mg/dL`), parenteral/IV route guards, and ESRD/old-MI exclusions.

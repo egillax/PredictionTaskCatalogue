@@ -1,271 +1,278 @@
-"cohortId","cohortName","source","wave"
-23,"Inpatient Hospitalization (1Pe, 0Era)","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave2;wave1a;wave1b"
-25,"All cause mortality","PhenotypeLibrary_v3.37.0","general_practice;wave1;wave2;wave1a;wave1b"
-74,"Hemorrhagic stroke (intracerebral bleeding) with inpatient admission","PhenotypeLibrary_v3.37.0","wave1a"
-75,"Ischemic stroke with inpatient admission","PhenotypeLibrary_v3.37.0","wave1;wave2;wave1a"
-77,"Gastrointestinal bleeding with inpatient admission","PhenotypeLibrary_v3.37.0","wave2"
-249,"Ischemic (Non-hemorrhagic) Stroke In Inpatient","PhenotypeLibrary_v3.37.0","wave1a"
-274,"Cardiac arrest or Pathological Ventricular tachycardia","PhenotypeLibrary_v3.37.0","wave2"
-333,"Alcohol Use Disorder","PhenotypeLibrary_v3.37.0","wave1a"
-334,"Asthma","PhenotypeLibrary_v3.37.0","wave2"
-403,"Acute Respiratory Failure in inpatient or Emergency room","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave1a;wave1b"
-405,"Atrial Fibrillation or Flutter","PhenotypeLibrary_v3.37.0","general_practice;wave1;wave1c;wave2;wave1a;wave1b"
-410,"Acute Urinary tract infections UTI","PhenotypeLibrary_v3.37.0",""
-417,"Acute gastrointestinal bleeding events","PhenotypeLibrary_v3.37.0",""
-571,"Schizophrenia","PhenotypeLibrary_v3.37.0","wave1a"
-710,"Cirrhosis of liver or its sequela","PhenotypeLibrary_v3.37.0","general_practice;wave2"
-768,"Sickle Cell Anemia","PhenotypeLibrary_v3.37.0",""
-770,"Essential Hypertension","PhenotypeLibrary_v3.37.0","wave1a;wave1b"
-775,"Inflammatory Bowel Disease","PhenotypeLibrary_v3.37.0",""
-789,"Glioblastoma multiforme (GBM)","PhenotypeLibrary_v3.37.0","wave1a"
-790,"Colorectal Cancer","PhenotypeLibrary_v3.37.0","wave2;wave2c"
-854,"Distant metastasis following colorectal cancer (medium)","PhenotypeLibrary_v3.37.0","wave1b"
-858,"Earliest event of Rheumatoid Arthritis","PhenotypeLibrary_v3.37.0","wave1a"
-864,"Earliest event of Dementia","PhenotypeLibrary_v3.37.0","wave2"
-865,"Major Non Cardiac Surgery, adults, inpt stay, no ED","PhenotypeLibrary_v3.37.0","wave1;wave1a"
-868,"Carotid Endarterectomy, adults, inpt stay, no ED","PhenotypeLibrary_v3.37.0","wave1;wave1a"
-875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED","PhenotypeLibrary_v3.37.0","wave1;wave1a"
-898,"Acute renal failure events","PhenotypeLibrary_v3.37.0","wave2"
-938,"Hospitalization with heart failure events","PhenotypeLibrary_v3.37.0","wave1;wave2;wave1a"
-965,"3-point MACE","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave2;wave1b"
-982,"Stroke (ischemic or hemorrhagic) in inpatient","PhenotypeLibrary_v3.37.0","wave1;wave1a"
-986,"Acute pancreatitis2","PhenotypeLibrary_v3.37.0","wave1;wave1a;wave1b"
-990,"Bone Fracture","PhenotypeLibrary_v3.37.0","wave1;wave2;wave1a"
-991,"Breast cancer Malignant tumor of breast","PhenotypeLibrary_v3.37.0",""
-999,"Lower extremity amputation","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave1b"
-1005,"Venous thromboembolism","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave2;wave1a;wave1b"
-1007,"Earliest event of Epilepsy","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave2;wave2c;wave1a"
-1009,"Earliest event of Treatment resistant depression (TRD)","PhenotypeLibrary_v3.37.0","wave1;wave1b"
-1020,"Earliest event of Major depressive disorder, with NO occurrence of certain psychiatric disorder","PhenotypeLibrary_v3.37.0",""
-1030,"Earliest event of Prostate cancer, among adult males","PhenotypeLibrary_v3.37.0","general_practice"
-1031,"Earliest event of Coronary artery disease (CAD)","PhenotypeLibrary_v3.37.0","wave1a"
-1066,"New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis","PhenotypeLibrary_v3.37.0","wave1a"
-1071,"persons at risk at start of year 2012-2022 with 365d prior observation","PhenotypeLibrary_v3.37.0",""
-1074,"Serious Infection","PhenotypeLibrary_v3.37.0","wave1;wave2;wave1a;wave1b"
-1088,"Deep Vein Thrombosis (DVT)","PhenotypeLibrary_v3.37.0",""
-1105,"Clostridium difficile - first episode","PhenotypeLibrary_v3.37.0","wave2"
-1272,"Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave1a"
-1334,"Liver cirrhosis from alcohol","PhenotypeLibrary_v3.37.0","wave1;wave1c;wave1a"
-1367,"[P] Stimulant Use Disorder","PhenotypeLibrary_v3.37.0","wave1b"
-91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)","Wave1B_Repaired_Causal","wave1;wave1b"
-91072,"[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72)","Wave1B_Repaired_Causal","wave1;wave1b"
-91075,"[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91123,"[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123)","Wave1B_Repaired_Causal","wave1;wave1b"
-91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)","Wave1B_Repaired_Causal","wave1;wave1b"
-91267,"[Wave1B] Hospitalized or ED AKI in CKD (from PL#267)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)","Wave1B_Repaired_Causal","wave1;wave1b"
-91351,"[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350)","Wave1B_Repaired_Causal","wave1;wave1b"
-91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91411,"[Wave1B] Sepsis inpatient discharge alive (from PL#411)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91576,"[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)","Wave1B_Repaired_Causal","wave1;wave1b"
-91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)","Wave1B_Repaired_Causal","wave1;wave1b"
-91789,"[Wave1C] Primary Malignant Brain Neoplasm (C71 claims-universal, replaces EHR-only PL#789)","Wave1C_Polished_Prod","wave1;wave1c"
-91805,"[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805)","Wave1B_Repaired_Causal","wave1;wave1b"
-91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91854,"[Wave1C] Distant Organ Metastasis (OMOP Oncology Measurement 36769180, replaces PL#854)","Wave1C_Polished_Prod","wave1;wave1c"
-91858,"[Wave1C] Incident Rheumatoid Arthritis ICD-10 era (>=2016, from PL#858)","Wave1C_Polished_Prod","wave1;wave1c"
-91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)","Wave1B_Repaired_Causal","wave1b"
-91924,"[Wave1C] Pure Chronic Kidney Disease excl. AKI/ATN (causal, from #91923)","Wave1C_Polished_Prod","wave1;wave1c"
-91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)","Wave1B_Repaired_Causal","wave1;wave2;wave2c;wave1b"
-91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)","Wave1B_Repaired_Causal","wave2;wave1b"
-91996,"[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-92007,"[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM)","Wave1B_Repaired_Causal","wave1;wave1b"
-92020,"[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009)","Wave1B_Repaired_Causal","wave1;wave1b"
-92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)","Wave1B_Repaired_Causal","wave1;wave1c;wave1b"
-92026,"[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026)","Wave1B_Repaired_Causal","wave1;wave1b"
-92249,"[Wave1C] Recurrent Ischemic Stroke Inpatient (14d ERA, fixes PL#249 365d collapse)","Wave1C_Polished_Prod","wave1;wave1c"
-92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)","Wave1B_Repaired_Causal","wave1;wave1b"
-92262,"[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261)","Wave1B_Repaired_Causal","wave1;wave1b"
-92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)","Wave1B_Repaired_Causal","wave1;wave1b"
-92330,"[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330)","Wave1B_Repaired_Causal","wave1;wave1c;wave2;wave1b"
-92433,"[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433)","Wave1B_Repaired_Causal","wave1;wave2;wave1b"
-92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)","Wave1B_Repaired_Causal","wave1;wave1b"
-93001,"[Wave2] AMI inpatient discharge alive (from PL#71)","Wave2_Causal_Custom","wave2;wave2c"
-93002,"[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA)","Wave2_Causal_Custom","wave2;wave2c"
-93003,"[Wave2] Outpatient Carotid Artery Stenosis age >= 40","Wave2_Causal_Custom","wave2"
-93004,"[Wave2] Post-thrombotic syndrome or chronic venous insufficiency","Wave2_Causal_Custom","wave2"
-93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)","Wave2_Causal_Custom","wave2"
-93006,"[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS)","Wave2_Causal_Custom","wave2"
-93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)","Wave2_Causal_Custom","wave2"
-93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD","Wave2_Causal_Custom","wave2"
-93009,"[Wave2] CABG inpatient discharge alive (from PL#1299)","Wave2_Causal_Custom","wave2"
-93010,"[Wave2] PAD/CLTI Lower-Extremity Revascularization","Wave2_Causal_Custom","wave2;wave2c"
-93011,"[Wave2] Incident MASLD / NAFLD age >= 18","Wave2_Causal_Custom","wave2"
-93012,"[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA)","Wave2_Causal_Custom","wave2"
-93013,"[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth)","Wave2_Causal_Custom","wave2"
-93014,"[Wave2] New Outpatient PPI User age >= 18","Wave2_Causal_Custom","wave2"
-93015,"[Wave2] New Second-Generation Antipsychotic User age >= 18","Wave2_Causal_Custom","wave2"
-93016,"[Wave2] New Oral ACE Inhibitor User age >= 18","Wave2_Causal_Custom","wave2"
-93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)","Wave2_Causal_Custom","wave2"
-93018,"[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR","Wave2_Causal_Custom","wave2"
-93019,"[Wave2] Incident Prediabetes age >= 18","Wave2_Causal_Custom","wave2"
-93020,"[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18","Wave2_Causal_Custom","wave2"
-93021,"[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18","Wave2_Causal_Custom","wave2"
-93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)","Wave2_Causal_Custom","wave2"
-93023,"[Wave2] First Unprovoked Seizure age >= 18","Wave2_Causal_Custom","wave2"
-93024,"[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18","Wave2_Causal_Custom","wave2;wave2c"
-93025,"[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991)","Wave2_Causal_Custom","wave2"
-93026,"[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40","Wave2_Causal_Custom","wave2;wave2c"
-93027,"[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991)","Wave2_Causal_Custom","wave2"
-93028,"[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy","Wave2_Causal_Custom","wave2"
-93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)","Wave2_Causal_Custom","wave2"
-93030,"[Wave2] New ADT User nested in Prostate Cancer (PL#1030)","Wave2_Causal_Custom","wave2"
-93031,"[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791)","Wave2_Causal_Custom","wave2"
-93032,"[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy","Wave2_Causal_Custom","wave2"
-93033,"[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290)","Wave2_Causal_Custom","wave2"
-93034,"[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739)","Wave2_Causal_Custom",""
-93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)","Wave2_Causal_Custom","wave2;wave2c"
-93036,"[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18","Wave2_Causal_Custom","wave2"
-93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)","Wave2_Causal_Custom","wave2"
-93038,"[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571)","Wave2_Causal_Custom","wave2;wave2c"
-93039,"[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy)","Wave2_Causal_Custom","wave2;wave2c"
-93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)","Wave2_Causal_Custom","wave2"
-93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)","Wave2_Causal_Custom","wave2"
-93042,"[Wave2] Incident Obstructive Sleep Apnea age >= 18","Wave2_Causal_Custom","wave2"
-93043,"[Wave2] New Systemic Benzodiazepine User age >= 18","Wave2_Causal_Custom",""
-93044,"[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18","Wave2_Causal_Custom","wave2"
-93045,"[Wave2] Ventral or Incisional Hernia Repair age >= 18","Wave2_Causal_Custom","wave2"
-93046,"[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50)","Wave2_Causal_Custom","wave2"
-93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)","Wave2_Causal_Custom","wave2"
-93048,"[Wave2] Acute Chest Syndrome IP/ED (14d ERA)","Wave2_Causal_Custom","wave2;wave2c"
-93049,"[Wave2] Sickle Cell VOC Inpatient Discharge Alive","Wave2_Causal_Custom","wave2"
-93050,"[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3","Wave2_Causal_Custom","wave2"
-93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)","Wave2_Causal_Custom","wave2"
-93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)","Wave2_Causal_Custom","wave2"
-93053,"[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134)","Wave2_Causal_Custom","wave2"
-93054,"[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine)","Wave2_Causal_Custom","wave2"
-93055,"[Wave2] Bariatric Surgery Inpatient Discharge Alive","Wave2_Causal_Custom","wave2"
-93056,"[Wave2] Parkinson's Disease age >= 65","Wave2_Causal_Custom","wave2"
-93057,"[Wave2] Mild Cognitive Impairment age >= 65","Wave2_Causal_Custom","wave2"
-93058,"[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979)","Wave2_Causal_Custom","wave2"
-93059,"[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090)","Wave2_Causal_Custom","wave2"
-93060,"[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18","Wave2_Causal_Custom","wave2"
-93061,"[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18","Wave2_Causal_Custom","wave2"
-93062,"[Wave2C] Pure Primary Immune Thrombocytopenia age >= 18 (excl. Pancytopenia/Aplastic)","Wave2C_Polish_Prod","wave2;wave2c"
-93063,"[Wave2C] New Oral Benzodiazepine User age >= 18 (excl. IV midazolam sedation)","Wave2C_Polish_Prod","wave2;wave2c"
-93064,"[Wave2C] Major Lower-Extremity Amputation (AKA/BKA/Knee/Hip, excl. minor toe/foot)","Wave2C_Polish_Prod","wave2;wave2c"
-93065,"[Wave2C] True Sickle Cell Disease ICD-10 Era (>=2016, excl. Hemoglobinopathy/Trait)","Wave2C_Polish_Prod","wave2;wave2c"
-94001,"[IPCI] Adults aged >=18 with newly recorded community-acquired pneumonia episode in ... (target)","Erasmus MC GP study JSON (IpciBenchmark): Incident_COPD_to_Pneumonia_3y_outcome.json","general_practice"
-94002,"[IPCI] Adults aged >=18 with newly recorded heart failure (365-day prior observation) (target)","Erasmus MC OHDSI study JSON (SAS): 1005.json","general_practice"
-94003,"[IPCI] General primary-care adults aged >=18 without prior type 2 diabetes (target)","Erasmus MC OHDSI study JSON (SAS): 1001.json",""
-94004,"[IPCI] Incident type 2 diabetes mellitus diagnosis (SignalAdaptiveStudy 2010.json) (outcome)","Erasmus MC OHDSI study JSON (SAS): 2010.json","general_practice"
-94005,"[IPCI] Adults aged >=18 (or >=35) with recorded COPD (365-day prior observation) (target)","Erasmus MC OHDSI study JSON (SAS): 1003.json","general_practice"
-94006,"[IPCI] Adults with newly recorded hypertension without prior heart failure (365-day ... (target)","Erasmus MC GP study JSON (IpciBenchmark): Incident_HTN_to_HF_3y_target.json","general_practice"
-94007,"[IPCI] Incident heart failure diagnosis (outcome)","Erasmus MC GP study JSON (IpciBenchmark): Incident_HTN_to_HF_3y_outcome.json","general_practice"
-94008,"[IPCI] Adults with newly recorded type 2 diabetes mellitus and no prior myocardial i... (target)","Erasmus MC OHDSI study JSON (SAS): 1008.json","general_practice"
-94009,"[IPCI] Incident acute myocardial infarction (GP-compatible non-visit-restricted MI) (outcome)","Erasmus MC OHDSI study JSON (SAS): 2009.json","general_practice"
-94010,"[IPCI] Incident hip fracture diagnosis (SignalAdaptiveStudy 2007.json) (outcome)","Erasmus MC OHDSI study JSON (SAS): 2007.json","general_practice"
-94011,"[IPCI] Incident GP-recorded COPD diagnosis (SignalAdaptiveStudy 2004.json) (outcome)","Erasmus MC OHDSI study JSON (SAS): 2004.json","general_practice"
-94012,"[IPCI] Adults with newly recorded type 2 diabetes mellitus without prior atrial fibr... (target)","Erasmus MC GP study JSON (IpciBenchmark): Incident_T2DM_to_HF_5y_target.json","general_practice"
-94013,"[IPCI] Incident atrial fibrillation diagnosis (outcome)","Erasmus MC GP study JSON (IpciBenchmark): Incident_T2DM_to_AF_5y_outcome.json","general_practice"
-94014,"[IPCI] Incident diabetic retinopathy diagnosis within 5 years (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94015,"[IPCI] 5-year incident stroke (ischemic or hemorrhagic) (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94016,"[IPCI] Moderate-to-severe acute COPD exacerbation within 180 days (oral corticostero... (outcome)","GP-adapted / modified Circe JSON",""
-94017,"[IPCI] Older adults aged >= 65 years attending a routine primary care GP visit (target)","GP-adapted / modified Circe JSON","general_practice"
-94018,"[IPCI] Adults aged >=18 with recorded asthma (excluding comorbid COPD if using narro... (target)","GP-adapted / modified Circe JSON","general_practice"
-94019,"[IPCI] New users of oral anticoagulants (VKA or DOAC: ATC B01AA / B01AF / B01AE) in ... (target)","GP-adapted / modified Circe JSON","general_practice"
-94020,"[IPCI] General adult primary-care population with routine blood tests and no prior c... (target)","GP-adapted / modified Circe JSON","general_practice"
-94021,"[IPCI] Incident diabetic neuropathy (SNOMED 4044391 Neuropathy due to diabetes melli... (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94022,"[IPCI] Adults aged >= 50 years at a routine primary care GP visit (target)","GP-adapted / modified Circe JSON","general_practice"
-94023,"[IPCI] Major osteoporotic fracture (composite of hip, clinical vertebral, distal rad... (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94024,"[IPCI] Incident colorectal cancer (colon, rectosigmoid, or rectal malignancy) (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94025,"[IPCI] Men aged >= 50 years at a routine primary care GP visit with no prior prostat... (target)","GP-adapted / modified Circe JSON","general_practice"
-94026,"[IPCI] Women aged >= 40 years at a routine primary care GP visit with no prior breas... (target)","GP-adapted / modified Circe JSON","general_practice"
-94027,"[IPCI] Adults aged >=18 with newly recorded peripheral artery disease / intermittent... (target)","GP-adapted / modified Circe JSON","general_practice"
-94028,"[IPCI] Major adverse cardiovascular event or all-cause mortality within 3 years (GP-... (outcome)","GP-adapted / modified Circe JSON","general_practice"
-94029,"[IPCI] General primary-care adults aged >=40 years without prior atherosclerotic car... (target)","GP-adapted / modified Circe JSON","general_practice"
-94030,"[IPCI] Adults with type 2 diabetes initiating first-line metformin monotherapy (with... (target)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94031,"[IPCI] Glycemic deterioration or metformin failure within 1 year: follow-up HbA1c >=... (outcome)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94032,"[IPCI] Adults with lab-defined CKD Stage 3 (baseline eGFR 30-59 mL/min/1.73m2, no pr... (target)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94033,"[IPCI] CKD progression composite: >=40% eGFR decline from baseline, sustained eGFR <... (outcome)","Custom multi-dialect OHDSI SQL (relative eGFR >=40% decline / ESRD)","general_practice"
-94034,"[IPCI] Lab-defined hyperkalemia (serum potassium LOINC 3005456 >= 5.5 mmol/L) (outcome)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94035,"[IPCI] Adults with type 2 diabetes and baseline eGFR >= 60 mL/min/1.73m2 (no prior s... (target)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94036,"[IPCI] Lab-defined incident CKD (sustained eGFR < 60 mL/min/1.73m2 on >=2 outpatient... (outcome)","Custom lab-rule Circe JSON (IPCI GP)","general_practice"
-94037,"[IPCI] Adult women (aged >= 18 years) presenting with an acute uncomplicated urinary... (target)","GP-adapted / modified Circe JSON","general_practice"
-94038,"[IPCI] Adults initiating systemic corticosteroid prescriptions or injections (target)","GP-adapted / modified Circe JSON","general_practice"
-94039,"[IPCI] Adults with newly recorded acute herpes zoster (shingles) in primary care (target)","GP-adapted / modified Circe JSON","general_practice"
-94040,"[IPCI] Postherpetic neuralgia (PHN) within 180 days (PHN diagnosis code or new neuro... (outcome)","GP-adapted / modified Circe JSON",""
-94041,"[GP] Incident primary malignant neoplasm of breast (PriorDays=0, excl. metastatic-to-breast)","Curated GP Circe JSON (Primary Breast Cancer, PriorDays=0)","general_practice"
-94042,"[GP] Acute COPD exacerbation (clean single-ingredient oral systemic glucocorticoids or SNOMED 257004 AECOPD)","Curated GP Circe JSON (Clean Oral Systemic Glucocorticoids + AECOPD dx)","general_practice"
-94043,"[GP] Primary-care adults aged 40-100 indexed at observation period start + 365 days (COPD screening)","Curated GP Circe JSON (Adults 40-100, ObservationPeriod +365d)","general_practice"
-94044,"[GP] Diabetes-free primary-care adults aged 18-100 (excl. prior T1DM & ATC A10 antidiabetics/insulins)","Curated GP Circe JSON (Diabetes-Free Adults 18-100, excl. T1DM & ATC A10)","general_practice"
-94045,"[GP] Severe asthma exacerbation (clean single-ingredient oral systemic glucocorticoids or acute asthma dx)","Curated GP Circe JSON (Clean Oral Systemic Glucocorticoids + Acute Asthma dx)","general_practice"
-94046,"[GP] Acute gastrointestinal hemorrhage (derived from PL #417 excl. anal & hemorrhoidal bleeding)","Curated GP Circe JSON (derived from PL #417 excl. anal/hemorrhoidal bleeding)","general_practice"
-94047,"[GP] Adults aged >=18 with MDD initiating first-line antidepressant (excl. bipolar/psychosis/dementia/mania & OTC)","Curated GP Circe JSON (MDD + 1st-Line Antidepressant Initiator, Age >= 18)","general_practice"
-94048,"[GP] Treatment-resistant depression proxy (cleaned from PL #1009, DrugEra esketamine, excl. OTC supplements)","Curated GP Circe JSON (Cleaned TRD Proxy from PL #1009, DrugEra)","general_practice"
-94049,"[GP] Fragility-relevant bone fracture (derived from PL #990 excl. skull/facial/finger/toe fractures)","Curated GP Circe JSON (Bone Fracture excl. Skull/Face/Finger/Toe)","general_practice"
-94050,"[GP] Uncomplicated urinary tract infection outcome (derived from PL #410 excl. pregnancy UTI, pyelonephritis, CAUTI)","Curated GP Circe JSON (Uncomplicated UTI excl. Pregnancy/Pyelonephritis/CAUTI)","general_practice"
-94051,"[GP] Postherpetic neuralgia composite (SNOMED 4071164 PHN or neuropathic pain Rx per Forbes 2016 CPRD)","Curated GP Circe JSON (Forbes 2016 CPRD PHN: PHN dx or Neuropathic Pain Rx)","general_practice"
-95001,"[Hospital/ICU] Adults with acute coronary syndrome / acute MI discharged alive from inpati... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95002,"[Hospital/ICU] All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262) (outcome)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95003,"[Hospital/ICU] Adults with liver cirrhosis discharged alive from inpatient stay (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95004,"[Hospital/ICU] Adult patients (>=18y) admitted to hospital for an acute inpatient stay (target)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95005,"[Hospital/ICU] 30-day all-cause mortality (in-hospital or post-discharge via linked state ... (outcome)","Direct OMOP Death Table OHDSI SQL + Circe Reference JSON","hospital_icu"
-95006,"[Hospital/ICU] All adult emergency department presentations in MIMIC-IV (ED discharged 920... (target)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95007,"[Hospital/ICU] Adults discharged alive after a sepsis hospitalization (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95008,"[Hospital/ICU] Adults with pneumonia (SNOMED 255848 excluding VAP 259992) discharged alive... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95009,"[Hospital/ICU] Adult patients (>=18y) hospitalized with acute ischemic stroke (target)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95010,"[Hospital/ICU] Adult patients (>=18y) hospitalized with heart failure (discharged alive or... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95011,"[Hospital/ICU] Adult patients (>=18y) admitted initially to non-ICU general hospital wards... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95012,"[Hospital/ICU] Unplanned transfer to an intensive care unit (ICU) within 7 days of ward ad... (outcome)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95013,"[Hospital/ICU] Adults hospitalized with acute gastrointestinal hemorrhage (SNOMED 192671 +... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95014,"[Hospital/ICU] Adult patients (>=18y) hospitalized with acute pneumonia (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95015,"[Hospital/ICU] Adults hospitalized with sepsis or septic shock (SNOMED 132797 / 196236 + d... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95016,"[Hospital/ICU] Adults hospitalized with spontaneous / non-traumatic intracerebral hemorrha... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95017,"[Hospital/ICU] Adult patients (>=18y) undergoing major inpatient non-cardiac or gastrointe... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95018,"[Hospital/ICU] Postoperative acute kidney injury within 30 days (KDIGO Cr rise >=0.3 mg/dL... (outcome)","Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON","hospital_icu"
-95019,"[Hospital/ICU] Hospitalized adults initiated on systemic nephrotoxic drugs (vancomycin, ac... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95020,"[Hospital/ICU] Adult patients (>=18y) hospitalized with liver cirrhosis or advanced chroni... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95021,"[Hospital/ICU] Adults with malignant neoplastic disease (SNOMED 443392) discharged alive f... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95022,"[Hospital/ICU] Adult patients (>=18y) hospitalized with atrial fibrillation or atrial flutter (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95023,"[Hospital/ICU] Hospitalized adult patients (>=18y) with atrial fibrillation receiving or d... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95024,"[Hospital/ICU] Hospital-returning major gastrointestinal bleeding within 1 year (Phenotype... (outcome)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95025,"[Hospital/ICU] Adult patients (>=18y) discharged alive from a non-psychiatric acute inpati... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95026,"[Hospital/ICU] Adults hospitalized with hip or proximal femur fracture (SNOMED 433856/4230... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95027,"[Hospital/ICU] Adult patients (>=18y) discharged directly from the Emergency Department (n... (target)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95028,"[Hospital/ICU] Unplanned ED revisit or inpatient hospital admission within 30 days of ED d... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95029,"[Hospital/ICU] Adult patients (>=40y) hospitalized with COPD / acute exacerbation of COPD ... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95030,"[Hospital/ICU] Composite of all-cause hospital readmission or all-cause mortality within 9... (outcome)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95031,"[Hospital/ICU] Prolonged hospital length of stay (>7 days from index admission) (outcome)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95032,"[Hospital/ICU] Adults discharged alive from an Intensive Care Unit stay (visit_detail 32037) (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95033,"[Hospital/ICU] Initiation of invasive mechanical ventilation / endotracheal intubation wit... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95034,"[Hospital/ICU] Initiation of intravenous vasopressor infusion (norepinephrine, epinephrine... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95035,"[Hospital/ICU] KDIGO Stage 2-3 acute kidney injury (>=2.0x baseline serum creatinine, Cr >... (outcome)","Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON","hospital_icu"
-95036,"[Hospital/ICU] Hospitalized adult patients (>=18y) with diabetes mellitus or receiving inp... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95037,"[Hospital/ICU] Laboratory or point-of-care confirmed inpatient hypoglycemia (blood glucose... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95038,"[Hospital/ICU] ICU admissions without prior dialysis or ESRD (visit_detail 32037 excluding... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95039,"[Hospital/ICU] Acute renal replacement therapy initiation within 14 days (CRRT 37018292, h... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95040,"[Hospital/ICU] Laboratory-confirmed hyperkalemia (serum potassium >=5.5 mmol/L) within 30 ... (outcome)","Hospital/ICU Pure Circe JSON","hospital_icu"
-95041,"[Hospital/ICU] Hospitalized adults developing lab-defined KDIGO Acute Kidney Injury (first... (target)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95042,"[Hospital/ICU] Renal-eligible adult hospital admissions (excl. ESRD/CKD-5, dialysis/transplant, day-0 SCr>=3.0 & AKI)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95043,"[Hospital/ICU] Adult hospital admissions with acute coronary syndrome (AMI + unstable angina, excl. old MI; admission-indexed)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95044,"[Hospital/ICU] Adult hospital admissions with heart failure (SNOMED 316139; admission-indexed)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95045,"[Hospital/ICU] Renal-eligible adults undergoing major non-cardiac inpatient surgery (portable concept hierarchy, excl. ESRD/KRT/pre-op AKI)","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95046,"[Hospital/ICU] Adult ICU admissions without same-stay or day-0 parenteral/IV vasopressor exposure","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95047,"[Hospital/ICU] Adult ICU admissions without same-stay or day-0 invasive mechanical ventilation","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95048,"[Hospital/ICU] Adult hospital admissions free of baseline ESRD/dialysis and admission day-0 hyperkalemia","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-95049,"[Hospital/ICU] Adult hospital admissions lasting >=1 calendar day and alive past admission day 0","Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON","hospital_icu"
-96020,"Major Depressive Disorder (Stock PL #1020, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered",""
-96031,"Coronary Artery Disease (Stock PL #1031, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
-96054,"Pediatric First Febrile Seizure (Age 0-5, causal from PL #1054)","Wave1B_Repaired_Causal","wave1"
-96066,"Rheumatoid Arthritis on bDMARD (Stock PL #1066, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
-96071,"Adults at risk at start of year 2012-2022 (Stock PL #1071, Age 18-100)","PhenotypeLibrary_v3.37.0_AgeFiltered","general_practice"
-96074,"Intracerebral Hemorrhage (Stock PL #74, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1;wave1c"
-96088,"Deep Vein Thrombosis (Stock PL #1088, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave2"
-96333,"Alcohol Use Disorder (Stock PL #333, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1;wave1c"
-96367,"Stimulant Use Disorder (Stock PL #1367, Age 15-64)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1;wave1c"
-96405,"Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","general_practice;wave1"
-96512,"Adult ICU Admission (Age >= 18, Visit-Anchored OHDSI SQL)","Hospital_ICU_Visit_Anchored_SQL","hospital_icu"
-96571,"Schizophrenia (Stock PL #571, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1;wave1c"
-96770,"Essential Hypertension (Stock PL #770, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
-96771,"Essential Hypertension (Stock PL #770, Age >= 40)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
-96775,"Inflammatory Bowel Disease (Stock PL #775, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave2"
-96864,"[GP] Older adults aged 65-100 at first neurodegenerative or vascular dementia diagnosis (excl. senility/amnestic/toxic)","Curated GP Circe JSON (derived from PL #864, Age 65-100)","general_practice"
-96924,"Pure Chronic Kidney Disease excl. AKI/ATN (Age >= 18, from #91924)","Wave1C_Polished_Prod","wave1;wave1c"
-96930,"Chronic Maintenance Hemodialysis (Age >= 18, causal from PL #930)","Wave1B_Repaired_Causal","wave1;wave2"
-96957,"Type 2 Diabetes Mellitus (Age >= 18, causal from PL #957)","Wave1B_Repaired_Causal","wave1;wave1c;wave2"
-96986,"Acute Pancreatitis Inpatient (Stock PL #986, Age >= 18)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
-96990,"Sentinel Fragility Bone Fracture (Stock PL #990, Age >= 50)","PhenotypeLibrary_v3.37.0_AgeFiltered","wave1"
+cohortId,cohortName,source,wave
+23,"Inpatient Hospitalization (1Pe, 0Era)",PhenotypeLibrary_v3.37.0,wave1;wave1c;wave2;wave1a;wave1b
+25,All cause mortality,PhenotypeLibrary_v3.37.0,general_practice;wave1;wave2;wave1a;wave1b
+74,Hemorrhagic stroke (intracerebral bleeding) with inpatient admission,PhenotypeLibrary_v3.37.0,wave1a
+75,Ischemic stroke with inpatient admission,PhenotypeLibrary_v3.37.0,wave1;wave2;wave1a
+77,Gastrointestinal bleeding with inpatient admission,PhenotypeLibrary_v3.37.0,wave2
+249,Ischemic (Non-hemorrhagic) Stroke In Inpatient,PhenotypeLibrary_v3.37.0,wave1a
+274,Cardiac arrest or Pathological Ventricular tachycardia,PhenotypeLibrary_v3.37.0,wave2
+333,Alcohol Use Disorder,PhenotypeLibrary_v3.37.0,wave1a
+334,Asthma,PhenotypeLibrary_v3.37.0,wave2
+403,Acute Respiratory Failure in inpatient or Emergency room,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave1a;wave1b
+405,Atrial Fibrillation or Flutter,PhenotypeLibrary_v3.37.0,general_practice;wave1;wave1c;wave2;wave1a;wave1b
+410,Acute Urinary tract infections UTI,PhenotypeLibrary_v3.37.0,
+417,Acute gastrointestinal bleeding events,PhenotypeLibrary_v3.37.0,
+571,Schizophrenia,PhenotypeLibrary_v3.37.0,wave1a
+710,Cirrhosis of liver or its sequela,PhenotypeLibrary_v3.37.0,general_practice;wave2
+768,Sickle Cell Anemia,PhenotypeLibrary_v3.37.0,
+770,Essential Hypertension,PhenotypeLibrary_v3.37.0,wave1a;wave1b
+775,Inflammatory Bowel Disease,PhenotypeLibrary_v3.37.0,
+789,Glioblastoma multiforme (GBM),PhenotypeLibrary_v3.37.0,wave1a
+790,Colorectal Cancer,PhenotypeLibrary_v3.37.0,wave2;wave2c
+854,Distant metastasis following colorectal cancer (medium),PhenotypeLibrary_v3.37.0,wave1b
+858,Earliest event of Rheumatoid Arthritis,PhenotypeLibrary_v3.37.0,wave1a
+864,Earliest event of Dementia,PhenotypeLibrary_v3.37.0,wave2
+865,"Major Non Cardiac Surgery, adults, inpt stay, no ED",PhenotypeLibrary_v3.37.0,wave1;wave1a
+868,"Carotid Endarterectomy, adults, inpt stay, no ED",PhenotypeLibrary_v3.37.0,wave1;wave1a
+875,"Coronary Artery Bypass Graft, adults, inpt stay, no ED",PhenotypeLibrary_v3.37.0,wave1;wave1a
+898,Acute renal failure events,PhenotypeLibrary_v3.37.0,wave2
+938,Hospitalization with heart failure events,PhenotypeLibrary_v3.37.0,wave1;wave2;wave1a
+965,3-point MACE,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave2;wave1b
+982,Stroke (ischemic or hemorrhagic) in inpatient,PhenotypeLibrary_v3.37.0,wave1;wave1a
+986,Acute pancreatitis2,PhenotypeLibrary_v3.37.0,wave1;wave1a;wave1b
+990,Bone Fracture,PhenotypeLibrary_v3.37.0,wave1;wave2;wave1a
+991,Breast cancer Malignant tumor of breast,PhenotypeLibrary_v3.37.0,
+999,Lower extremity amputation,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave1b
+1005,Venous thromboembolism,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave2;wave1a;wave1b
+1007,Earliest event of Epilepsy,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave2;wave2c;wave1a
+1009,Earliest event of Treatment resistant depression (TRD),PhenotypeLibrary_v3.37.0,wave1;wave1b
+1020,"Earliest event of Major depressive disorder, with NO occurrence of certain psychiatric disorder",PhenotypeLibrary_v3.37.0,
+1030,"Earliest event of Prostate cancer, among adult males",PhenotypeLibrary_v3.37.0,general_practice
+1031,Earliest event of Coronary artery disease (CAD),PhenotypeLibrary_v3.37.0,wave1a
+1066,New users of Tumor Necrosis Factor alpha (TNFa) inhibitors nested in Rheumatoid arthritis,PhenotypeLibrary_v3.37.0,wave1a
+1071,persons at risk at start of year 2012-2022 with 365d prior observation,PhenotypeLibrary_v3.37.0,
+1074,Serious Infection,PhenotypeLibrary_v3.37.0,wave1;wave2;wave1a;wave1b
+1088,Deep Vein Thrombosis (DVT),PhenotypeLibrary_v3.37.0,
+1105,Clostridium difficile - first episode,PhenotypeLibrary_v3.37.0,wave2
+1272,Chronic Interstitial lung disease (ILD) not including Acute Respiratory Distress Syndrome,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave1a
+1334,Liver cirrhosis from alcohol,PhenotypeLibrary_v3.37.0,wave1;wave1c;wave1a
+1367,[P] Stimulant Use Disorder,PhenotypeLibrary_v3.37.0,wave1b
+91036,"[Wave1B] HIV infection (causal, no +Inf look-ahead, from PL#36)",Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91054,"[Wave1B] Febrile seizure (causal, no +42d look-ahead, from PL#54)",Wave1B_Repaired_Causal,wave1;wave1b
+91072,[Wave1B] Pure Influenza excl. COVID-19 tests & concurrent inpatient (from PL#72),Wave1B_Repaired_Causal,wave1;wave1b
+91075,[Wave1B] Ischemic stroke inpatient discharge alive (from PL#75),Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91123,[Wave1B] ED or Inpatient Suicide Attempt or Self-Harm (from PL#123),Wave1B_Repaired_Causal,wave1;wave1b
+91254,"[Wave1B] Causal Drug-Resistant Epilepsy (Refractory dx or 3rd ASM, from PL#254)",Wave1B_Repaired_Causal,wave1;wave1b
+91267,[Wave1B] Hospitalized or ED AKI in CKD (from PL#267),Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91350,"[Wave1B] Outpatient psychiatric disorders (excl. dementia/ADHD/autism/inpatient, from PL#1350)",Wave1B_Repaired_Causal,wave1;wave1b
+91351,[Wave1B] Acute psychiatric inpatient discharge alive (from PL#1350),Wave1B_Repaired_Causal,wave1;wave1b
+91362,"[Wave1B] Hospitalized AKI discharge alive (no prior ESKD/tx, from PL#362)",Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91411,[Wave1B] Sepsis inpatient discharge alive (from PL#411),Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91576,[Wave1B] New Lithium users nested in Bipolar disorder (from PL#576),Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91730,"[Wave1B] Acute pancreatitis inpatient discharge alive (causal, from PL#730)",Wave1B_Repaired_Causal,wave1;wave1b
+91748,"[Wave1B] Psoriatic arthritis direct dx (causal, no +60d/RA/AS mix, from PL#748)",Wave1B_Repaired_Causal,wave1;wave1b
+91789,"[Wave1C] Primary Malignant Brain Neoplasm (C71 claims-universal, replaces EHR-only PL#789)",Wave1C_Polished_Prod,wave1;wave1c
+91805,[Wave1B] Intestinal obstruction inpatient discharge alive (from PL#805),Wave1B_Repaired_Causal,wave1;wave1b
+91813,"[Wave1B] Curative CRC resection (causal CRC dx <= day 0, from PL#813)",Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91854,"[Wave1C] Distant Organ Metastasis (OMOP Oncology Measurement 36769180, replaces PL#854)",Wave1C_Polished_Prod,wave1;wave1c
+91858,"[Wave1C] Incident Rheumatoid Arthritis ICD-10 era (>=2016, from PL#858)",Wave1C_Polished_Prod,wave1;wave1c
+91923,"[Wave1B] Chronic kidney disease (causal, no +Inf look-ahead, from PL#923)",Wave1B_Repaired_Causal,wave1b
+91924,"[Wave1C] Pure Chronic Kidney Disease excl. AKI/ATN (causal, from #91923)",Wave1C_Polished_Prod,wave1;wave1c
+91930,"[Wave1B] Incident ESRD or Dialysis (causal, no +90d look-ahead, from PL#930)",Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+91931,"[Wave1B] ED or Inpatient Fall (Obs+Cond, from PL#931)",Wave1B_Repaired_Causal,wave1;wave2;wave2c;wave1b
+91957,"[Wave1B] Type 2 diabetes mellitus (causal, no +Inf look-ahead, from PL#957)",Wave1B_Repaired_Causal,wave2;wave1b
+91996,[Wave1B] Severe Hypoglycemia requiring ED or Inpatient care (from PL#996),Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+92007,[Wave1B] New antiseizure medication users nested in Epilepsy (PL#1007 + PL#254 ASM),Wave1B_Repaired_Causal,wave1;wave1b
+92020,[Wave1B] New Antidepressant users nested in Major Depressive Disorder (PL#1020 + PL#1009),Wave1B_Repaired_Causal,wave1;wave1b
+92021,"[Wave1B] Myasthenia Gravis age >= 18 (causal, no +365d/+60d look-ahead, from PL#1021)",Wave1B_Repaired_Causal,wave1;wave1c;wave1b
+92026,[Wave1B] New MS DMT users nested in Multiple Sclerosis (from PL#1026),Wave1B_Repaired_Causal,wave1;wave1b
+92249,"[Wave1C] Recurrent Ischemic Stroke Inpatient (14d ERA, fixes PL#249 365d collapse)",Wave1C_Polished_Prod,wave1;wave1c
+92261,"[Wave1B] Outpatient Acute Typical Pneumonia (excl. concurrent inpatient, from PL#1261)",Wave1B_Repaired_Causal,wave1;wave1b
+92262,[Wave1B] Hospitalized or ED Acute Pneumonia (from PL#1261),Wave1B_Repaired_Causal,wave1;wave1b
+92301,"[Wave1B] Outpatient Acute UTI (excl. concurrent inpatient, from PL#1301)",Wave1B_Repaired_Causal,wave1;wave1b
+92330,[Wave1B] ED or Inpatient Drug Overdose excl. alcohol intoxication (from PL#1330),Wave1B_Repaired_Causal,wave1;wave1c;wave2;wave1b
+92433,[Wave1B] Delivery / Live Birth anchored on delivery date (replaces PL#1433),Wave1B_Repaired_Causal,wave1;wave2;wave1b
+92805,"[Wave1B] Recurrent Hospitalized/ED Intestinal Obstruction (Limit=All, from PL#805)",Wave1B_Repaired_Causal,wave1;wave1b
+93001,[Wave2] AMI inpatient discharge alive (from PL#71),Wave2_Causal_Custom,wave2;wave2c
+93002,[Wave2] Recurrent AMI or Ischemic Stroke IP/ED (14d ERA),Wave2_Causal_Custom,wave2;wave2c
+93003,[Wave2] Outpatient Carotid Artery Stenosis age >= 40,Wave2_Causal_Custom,wave2
+93004,[Wave2] Post-thrombotic syndrome or chronic venous insufficiency,Wave2_Causal_Custom,wave2
+93005,"[Wave2] Outpatient Heart Failure (from PL#938 CS, excl. IP)",Wave2_Causal_Custom,wave2
+93006,[Wave2] Incident Heart Failure age >= 18 (from PL#938 CS),Wave2_Causal_Custom,wave2
+93007,"[Wave2] ED Syncope discharged home (from PL#954, ED excl. IP)",Wave2_Causal_Custom,wave2
+93008,"[Wave2] Serious Arrhythmia, Cardiac Arrest, or Pacemaker/ICD",Wave2_Causal_Custom,wave2
+93009,[Wave2] CABG inpatient discharge alive (from PL#1299),Wave2_Causal_Custom,wave2
+93010,[Wave2] PAD/CLTI Lower-Extremity Revascularization,Wave2_Causal_Custom,wave2;wave2c
+93011,[Wave2] Incident MASLD / NAFLD age >= 18,Wave2_Causal_Custom,wave2
+93012,[Wave2] IBD Flare Hospitalization or ED Visit (14d ERA),Wave2_Causal_Custom,wave2
+93013,[Wave2] New Systemic Oral NSAID User age >= 18 (excl. topical/ophth),Wave2_Causal_Custom,wave2
+93014,[Wave2] New Outpatient PPI User age >= 18,Wave2_Causal_Custom,wave2
+93015,[Wave2] New Second-Generation Antipsychotic User age >= 18,Wave2_Causal_Custom,wave2
+93016,[Wave2] New Oral ACE Inhibitor User age >= 18,Wave2_Causal_Custom,wave2
+93017,"[Wave2] Acute Angioedema ED or Inpatient (causal, from PL#220)",Wave2_Causal_Custom,wave2
+93018,[Wave2] Vision-Threatening DR/DME Procedure or Proliferative DR,Wave2_Causal_Custom,wave2
+93019,[Wave2] Incident Prediabetes age >= 18,Wave2_Causal_Custom,wave2
+93020,[Wave2] Primary Bariatric Surgery (RYGB or Sleeve) age >= 18,Wave2_Causal_Custom,wave2
+93021,[Wave2] Type 1 Diabetes Mellitus with Insulin age >= 18,Wave2_Causal_Custom,wave2
+93022,"[Wave2] Diabetic Ketoacidosis ED or Inpatient (causal, from PL#992)",Wave2_Causal_Custom,wave2
+93023,[Wave2] First Unprovoked Seizure age >= 18,Wave2_Causal_Custom,wave2
+93024,[Wave2] Acute Traumatic Brain Injury IP/ED excl. CVA age >= 18,Wave2_Causal_Custom,wave2;wave2c
+93025,[Wave2] New Aromatase Inhibitor User nested in Breast Cancer (PL#991),Wave2_Causal_Custom,wave2
+93026,[Wave2] Newly Recorded Hematochezia / Rectal Bleeding age >= 40,Wave2_Causal_Custom,wave2;wave2c
+93027,[Wave2] New HER2/Trastuzumab User nested in Breast Cancer (PL#991),Wave2_Causal_Custom,wave2
+93028,[Wave2] DLBCL/NHL Initiating R-CHOP / Anthracycline Therapy,Wave2_Causal_Custom,wave2
+93029,"[Wave2] Causal Febrile Neutropenia IP/ED (from PL#208, 0 look-ahead)",Wave2_Causal_Custom,wave2
+93030,[Wave2] New ADT User nested in Prostate Cancer (PL#1030),Wave2_Causal_Custom,wave2
+93031,[Wave2] New Systemic Antimyeloma User nested in Multiple Myeloma (PL#791),Wave2_Causal_Custom,wave2
+93032,[Wave2] New Immune Checkpoint Inhibitor User nested in Malignancy,Wave2_Causal_Custom,wave2
+93033,[Wave2] Causal Thyroid Dysfunction (replaces +365d PL#290),Wave2_Causal_Custom,wave2
+93034,[Wave2] Causal Primary Immune Thrombocytopenia age >= 18 (replaces +7d PL#739),Wave2_Causal_Custom,
+93035,"[Wave2] Severe Bleeding Hospitalization or ED (ICH + GI Bleed, 14d ERA)",Wave2_Causal_Custom,wave2;wave2c
+93036,[Wave2] Lumbar Spine Surgery (Decompression/Fusion) age >= 18,Wave2_Causal_Custom,wave2
+93037,"[Wave2] Postoperative Surgical Site Infection (Limit=All, from PL#852)",Wave2_Causal_Custom,wave2
+93038,[Wave2] Non-Clozapine Antipsychotic Initiator nested in Schizophrenia (PL#571),Wave2_Causal_Custom,wave2;wave2c
+93039,[Wave2] Clozapine Initiation (Treatment-Resistant Schizophrenia Proxy),Wave2_Causal_Custom,wave2;wave2c
+93040,"[Wave2] Outpatient COPD age >= 40 (from PL#1271, excl. IP)",Wave2_Causal_Custom,wave2
+93041,"[Wave2] Severe COPD Exacerbation IP/ED (from PL#1271, 14d ERA)",Wave2_Causal_Custom,wave2
+93042,[Wave2] Incident Obstructive Sleep Apnea age >= 18,Wave2_Causal_Custom,wave2
+93043,[Wave2] New Systemic Benzodiazepine User age >= 18,Wave2_Causal_Custom,
+93044,[Wave2] New MOUD User nested in Opioid Use Disorder age >= 18,Wave2_Causal_Custom,wave2
+93045,[Wave2] Ventral or Incisional Hernia Repair age >= 18,Wave2_Causal_Custom,wave2
+93046,[Wave2] Delivery with Gestational Diabetes Mellitus (female 18-50),Wave2_Causal_Custom,wave2
+93047,"[Wave2] Severe Maternal Morbidity Composite (CDC SMM, IP/ED)",Wave2_Causal_Custom,wave2
+93048,[Wave2] Acute Chest Syndrome IP/ED (14d ERA),Wave2_Causal_Custom,wave2;wave2c
+93049,[Wave2] Sickle Cell VOC Inpatient Discharge Alive,Wave2_Causal_Custom,wave2
+93050,[Wave2] Pediatric Wheeze / Bronchiolitis / Eczema age 0-3,Wave2_Causal_Custom,wave2
+93051,"[Wave2] Pediatric Asthma age 5-17 (from PL#334, excl. IP)",Wave2_Causal_Custom,wave2
+93052,"[Wave2] Severe Asthma Exacerbation IP/ED (from PL#334, 14d ERA)",Wave2_Causal_Custom,wave2
+93053,[Wave2] Causal Youth/Young Adult ADHD age 12-35 (replaces +365d PL#134),Wave2_Causal_Custom,wave2
+93054,[Wave2] Incident Substance Use Disorder (excl. Tobacco/Nicotine),Wave2_Causal_Custom,wave2
+93055,[Wave2] Bariatric Surgery Inpatient Discharge Alive,Wave2_Causal_Custom,wave2
+93056,[Wave2] Parkinson's Disease age >= 65,Wave2_Causal_Custom,wave2
+93057,[Wave2] Mild Cognitive Impairment age >= 65,Wave2_Causal_Custom,wave2
+93058,[Wave2] Heart Failure Inpatient Discharge Alive (from PL#979),Wave2_Causal_Custom,wave2
+93059,[Wave2] Acute Pulmonary Embolism IP/ED age >= 18 (from PL#1090),Wave2_Causal_Custom,wave2
+93060,[Wave2] Incident Acute Myeloid Leukemia (AML) age >= 18,Wave2_Causal_Custom,wave2
+93061,[Wave2] New Systemic Antineoplastic User excl. celecoxib nested in Malignancy age >= 18,Wave2_Causal_Custom,wave2
+93062,[Wave2C] Pure Primary Immune Thrombocytopenia age >= 18 (excl. Pancytopenia/Aplastic),Wave2C_Polish_Prod,wave2;wave2c
+93063,[Wave2C] New Oral Benzodiazepine User age >= 18 (excl. IV midazolam sedation),Wave2C_Polish_Prod,wave2;wave2c
+93064,"[Wave2C] Major Lower-Extremity Amputation (AKA/BKA/Knee/Hip, excl. minor toe/foot)",Wave2C_Polish_Prod,wave2;wave2c
+93065,"[Wave2C] True Sickle Cell Disease ICD-10 Era (>=2016, excl. Hemoglobinopathy/Trait)",Wave2C_Polish_Prod,wave2;wave2c
+94001,[IPCI] Adults aged >=18 with newly recorded community-acquired pneumonia episode in ... (target),Erasmus MC GP study JSON (IpciBenchmark): Incident_COPD_to_Pneumonia_3y_outcome.json,general_practice
+94002,[IPCI] Adults aged >=18 with newly recorded heart failure (365-day prior observation) (target),Erasmus MC OHDSI study JSON (SAS): 1005.json,general_practice
+94003,[IPCI] General primary-care adults aged >=18 without prior type 2 diabetes (target),Erasmus MC OHDSI study JSON (SAS): 1001.json,
+94004,[IPCI] Incident type 2 diabetes mellitus diagnosis (SignalAdaptiveStudy 2010.json) (outcome),Erasmus MC OHDSI study JSON (SAS): 2010.json,general_practice
+94005,[IPCI] Adults aged >=18 (or >=35) with recorded COPD (365-day prior observation) (target),Erasmus MC OHDSI study JSON (SAS): 1003.json,general_practice
+94006,[IPCI] Adults with newly recorded hypertension without prior heart failure (365-day ... (target),Erasmus MC GP study JSON (IpciBenchmark): Incident_HTN_to_HF_3y_target.json,general_practice
+94007,[IPCI] Incident heart failure diagnosis (outcome),Erasmus MC GP study JSON (IpciBenchmark): Incident_HTN_to_HF_3y_outcome.json,general_practice
+94008,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior stroke (target),Erasmus MC OHDSI study JSON (SAS): 1008.json,general_practice
+94009,[IPCI] Incident acute myocardial infarction (GP-compatible non-visit-restricted MI) (outcome),Erasmus MC OHDSI study JSON (SAS): 2009.json,general_practice
+94010,[IPCI] Incident hip fracture diagnosis (SignalAdaptiveStudy 2007.json) (outcome),Erasmus MC OHDSI study JSON (SAS): 2007.json,general_practice
+94011,[IPCI] Incident GP-recorded COPD diagnosis (SignalAdaptiveStudy 2004.json) (outcome),Erasmus MC OHDSI study JSON (SAS): 2004.json,general_practice
+94012,[GP] Adults aged >=18 with newly recorded Type 2 diabetes mellitus and no prior heart failure (target),Erasmus MC GP study JSON (IpciBenchmark): Incident_T2DM_to_HF_5y_target.json,general_practice
+94013,[IPCI] Incident atrial fibrillation diagnosis (outcome),Erasmus MC GP study JSON (IpciBenchmark): Incident_T2DM_to_AF_5y_outcome.json,general_practice
+94014,[IPCI] Incident diabetic retinopathy diagnosis within 5 years (outcome),GP-adapted / modified Circe JSON,general_practice
+94015,[IPCI] 5-year incident stroke (ischemic or hemorrhagic) (outcome),GP-adapted / modified Circe JSON,general_practice
+94016,[IPCI] Moderate-to-severe acute COPD exacerbation within 180 days (oral corticostero... (outcome),GP-adapted / modified Circe JSON,
+94017,[IPCI] Older adults aged >= 65 years attending a routine primary care GP visit (target),GP-adapted / modified Circe JSON,general_practice
+94018,[IPCI] Adults aged >=18 with recorded asthma (excluding comorbid COPD if using narro... (target),GP-adapted / modified Circe JSON,general_practice
+94019,[IPCI] New users of oral anticoagulants (VKA or DOAC: ATC B01AA / B01AF / B01AE) in ... (target),GP-adapted / modified Circe JSON,general_practice
+94020,[IPCI] General adult primary-care population with routine blood tests and no prior c... (target),GP-adapted / modified Circe JSON,general_practice
+94021,[IPCI] Incident diabetic neuropathy (SNOMED 4044391 Neuropathy due to diabetes melli... (outcome),GP-adapted / modified Circe JSON,general_practice
+94022,[IPCI] Adults aged >= 50 years at a routine primary care GP visit (target),GP-adapted / modified Circe JSON,general_practice
+94023,"[IPCI] Major osteoporotic fracture (composite of hip, clinical vertebral, distal rad... (outcome)",GP-adapted / modified Circe JSON,general_practice
+94024,"[IPCI] Incident colorectal cancer (colon, rectosigmoid, or rectal malignancy) (outcome)",GP-adapted / modified Circe JSON,general_practice
+94025,[IPCI] Men aged >= 50 years at a routine primary care GP visit with no prior prostat... (target),GP-adapted / modified Circe JSON,general_practice
+94026,[IPCI] Women aged >= 40 years at a routine primary care GP visit with no prior breas... (target),GP-adapted / modified Circe JSON,general_practice
+94027,[IPCI] Adults aged >=18 with newly recorded peripheral artery disease / intermittent... (target),GP-adapted / modified Circe JSON,general_practice
+94028,[IPCI] Major adverse cardiovascular event or all-cause mortality within 3 years (GP-... (outcome),GP-adapted / modified Circe JSON,general_practice
+94029,[IPCI] General primary-care adults aged >=40 years without prior atherosclerotic car... (target),GP-adapted / modified Circe JSON,general_practice
+94030,[IPCI] Adults with type 2 diabetes initiating first-line metformin monotherapy (with... (target),Custom lab-rule Circe JSON (IPCI GP),general_practice
+94031,[IPCI] Glycemic deterioration or metformin failure within 1 year: follow-up HbA1c >=... (outcome),Custom lab-rule Circe JSON (IPCI GP),general_practice
+94032,"[IPCI] Adults with lab-defined CKD Stage 3 (baseline eGFR 30-59 mL/min/1.73m2, no pr... (target)",Custom lab-rule Circe JSON (IPCI GP),general_practice
+94033,"[IPCI] CKD progression composite: >=40% eGFR decline from baseline, sustained eGFR <... (outcome)",Custom multi-dialect OHDSI SQL (relative eGFR >=40% decline / ESRD),general_practice
+94034,[IPCI] Lab-defined hyperkalemia (serum potassium LOINC 3005456 >= 5.5 mmol/L) (outcome),Custom lab-rule Circe JSON (IPCI GP),general_practice
+94035,[IPCI] Adults with type 2 diabetes and baseline eGFR >= 60 mL/min/1.73m2 (no prior s... (target),Custom lab-rule Circe JSON (IPCI GP),general_practice
+94036,[IPCI] Lab-defined incident CKD (sustained eGFR < 60 mL/min/1.73m2 on >=2 outpatient... (outcome),Custom lab-rule Circe JSON (IPCI GP),general_practice
+94037,[IPCI] Adult women (aged >= 18 years) presenting with an acute uncomplicated urinary... (target),GP-adapted / modified Circe JSON,general_practice
+94038,[IPCI] Adults initiating systemic corticosteroid prescriptions or injections (target),GP-adapted / modified Circe JSON,general_practice
+94039,[IPCI] Adults with newly recorded acute herpes zoster (shingles) in primary care (target),GP-adapted / modified Circe JSON,general_practice
+94040,[IPCI] Postherpetic neuralgia (PHN) within 180 days (PHN diagnosis code or new neuro... (outcome),GP-adapted / modified Circe JSON,
+94041,"[GP] Incident primary malignant neoplasm of breast (PriorDays=0, excl. metastatic-to-breast)","Curated GP Circe JSON (Primary Breast Cancer, PriorDays=0)",general_practice
+94042,[GP] Acute COPD exacerbation (clean single-ingredient oral systemic glucocorticoids or SNOMED 257004 AECOPD),Curated GP Circe JSON (Clean Oral Systemic Glucocorticoids + AECOPD dx),general_practice
+94043,[GP] Primary-care adults aged 40-100 indexed at observation period start + 365 days (COPD screening),"Curated GP Circe JSON (Adults 40-100, ObservationPeriod +365d)",general_practice
+94044,[GP] Diabetes-free primary-care adults aged 18-100 (excl. prior T1DM & ATC A10 antidiabetics/insulins),"Curated GP Circe JSON (Diabetes-Free Adults 18-100, excl. T1DM & ATC A10)",general_practice
+94045,[GP] Severe asthma exacerbation (clean single-ingredient oral systemic glucocorticoids or acute asthma dx),Curated GP Circe JSON (Clean Oral Systemic Glucocorticoids + Acute Asthma dx),general_practice
+94046,[GP] Acute gastrointestinal hemorrhage (derived from PL #417 excl. anal & hemorrhoidal bleeding),Curated GP Circe JSON (derived from PL #417 excl. anal/hemorrhoidal bleeding),general_practice
+94047,[GP] Adults aged >=18 with MDD initiating first-line antidepressant (excl. bipolar/psychosis/dementia/mania & OTC),"Curated GP Circe JSON (MDD + 1st-Line Antidepressant Initiator, Age >= 18)",general_practice
+94048,"[GP] Treatment-resistant depression proxy (cleaned from PL #1009, DrugEra esketamine, excl. OTC supplements)","Curated GP Circe JSON (Cleaned TRD Proxy from PL #1009, DrugEra)",general_practice
+94049,[GP] Fragility-relevant bone fracture (derived from PL #990 excl. skull/facial/finger/toe fractures),Curated GP Circe JSON (Bone Fracture excl. Skull/Face/Finger/Toe),general_practice
+94050,"[GP] Uncomplicated urinary tract infection outcome (derived from PL #410 excl. pregnancy UTI, pyelonephritis, CAUTI)",Curated GP Circe JSON (Uncomplicated UTI excl. Pregnancy/Pyelonephritis/CAUTI),general_practice
+94051,[GP] Postherpetic neuralgia composite (SNOMED 4071164 PHN or neuropathic pain Rx per Forbes 2016 CPRD),Curated GP Circe JSON (Forbes 2016 CPRD PHN: PHN dx or Neuropathic Pain Rx),general_practice
+94052,[GP] Adults aged >=18 with newly recorded Type 2 diabetes mellitus and no prior atrial fibrillation or flutter (target),"Curated GP Circe JSON (Incident T2DM without prior AF/Flutter, IgnoreObservationPeriod)",general_practice
+94053,[GP] Adults aged 50-100 indexed at observation start + 365d with no prior colorectal cancer (target),"Curated GP Circe JSON (Adults 50-100 without prior CRC, IgnoreObservationPeriod)",general_practice
+94054,[GP] Adults aged 50-100 indexed at observation start + 365d with no prior hip or proximal femur fracture (target),"Curated GP Circe JSON (Adults 50-100 without prior hip fracture, IgnoreObservationPeriod)",general_practice
+94055,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior myocardial infarction (target),"Curated GP Circe JSON (T2DM without prior MI, IgnoreObservationPeriod)",general_practice
+94056,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior diabetic retinopathy (target),"Curated GP Circe JSON (T2DM without prior diabetic retinopathy, IgnoreObservationPeriod)",general_practice
+94057,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior diabetic neuropathy (target),"Curated GP Circe JSON (T2DM without prior diabetic neuropathy, IgnoreObservationPeriod)",general_practice
+94058,[GP] Adults aged >=18 with laboratory CKD Stage 3 (eGFR 30-59.99) and no prior hyperkalemia (K+ 5.5-12 mmol/L) (target),"Curated GP Circe JSON (Lab CKD3 without prior hyperkalemia, IgnoreObservationPeriod)",general_practice
+95001,[Hospital/ICU] Adults with acute coronary syndrome / acute MI discharged alive from inpati... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95002,"[Hospital/ICU] All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262) (outcome)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95003,[Hospital/ICU] Adults with liver cirrhosis discharged alive from inpatient stay (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95004,[Hospital/ICU] Adult patients (>=18y) admitted to hospital for an acute inpatient stay (target),Hospital/ICU Pure Circe JSON,hospital_icu
+95005,[Hospital/ICU] 30-day all-cause mortality (in-hospital or post-discharge via linked state ... (outcome),Direct OMOP Death Table OHDSI SQL + Circe Reference JSON,hospital_icu
+95006,[Hospital/ICU] All adult emergency department presentations in MIMIC-IV (ED discharged 920... (target),Hospital/ICU Pure Circe JSON,hospital_icu
+95007,[Hospital/ICU] Adults discharged alive after a sepsis hospitalization (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95008,[Hospital/ICU] Adults with pneumonia (SNOMED 255848 excluding VAP 259992) discharged alive... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95009,[Hospital/ICU] Adult patients (>=18y) hospitalized with acute ischemic stroke (target),Hospital/ICU Pure Circe JSON,hospital_icu
+95010,[Hospital/ICU] Adult patients (>=18y) hospitalized with heart failure (discharged alive or... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95011,[Hospital/ICU] Adult patients (>=18y) admitted initially to non-ICU general hospital wards... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95012,[Hospital/ICU] Unplanned transfer to an intensive care unit (ICU) within 7 days of ward ad... (outcome),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95013,[Hospital/ICU] Adults hospitalized with acute gastrointestinal hemorrhage (SNOMED 192671 +... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95014,[Hospital/ICU] Adult patients (>=18y) hospitalized with acute pneumonia (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95015,[Hospital/ICU] Adults hospitalized with sepsis or septic shock (SNOMED 132797 / 196236 + d... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95016,[Hospital/ICU] Adults hospitalized with spontaneous / non-traumatic intracerebral hemorrha... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95017,[Hospital/ICU] Adult patients (>=18y) undergoing major inpatient non-cardiac or gastrointe... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95018,[Hospital/ICU] Postoperative acute kidney injury within 30 days (KDIGO Cr rise >=0.3 mg/dL... (outcome),Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON,hospital_icu
+95019,"[Hospital/ICU] Hospitalized adults initiated on systemic nephrotoxic drugs (vancomycin, ac... (target)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95020,[Hospital/ICU] Adult patients (>=18y) hospitalized with liver cirrhosis or advanced chroni... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95021,[Hospital/ICU] Adults with malignant neoplastic disease (SNOMED 443392) discharged alive f... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95022,[Hospital/ICU] Adult patients (>=18y) hospitalized with atrial fibrillation or atrial flutter (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95023,[Hospital/ICU] Hospitalized adult patients (>=18y) with atrial fibrillation receiving or d... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95024,[Hospital/ICU] Hospital-returning major gastrointestinal bleeding within 1 year (Phenotype... (outcome),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95025,[Hospital/ICU] Adult patients (>=18y) discharged alive from a non-psychiatric acute inpati... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95026,[Hospital/ICU] Adults hospitalized with hip or proximal femur fracture (SNOMED 433856/4230... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95027,[Hospital/ICU] Adult patients (>=18y) discharged directly from the Emergency Department (n... (target),Hospital/ICU Pure Circe JSON,hospital_icu
+95028,[Hospital/ICU] Unplanned ED revisit or inpatient hospital admission within 30 days of ED d... (outcome),Hospital/ICU Pure Circe JSON,hospital_icu
+95029,[Hospital/ICU] Adult patients (>=40y) hospitalized with COPD / acute exacerbation of COPD ... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95030,[Hospital/ICU] Composite of all-cause hospital readmission or all-cause mortality within 9... (outcome),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95031,[Hospital/ICU] Prolonged hospital length of stay (>7 days from index admission) (outcome),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95032,[Hospital/ICU] Adults discharged alive from an Intensive Care Unit stay (visit_detail 32037) (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95033,[Hospital/ICU] Initiation of invasive mechanical ventilation / endotracheal intubation wit... (outcome),Hospital/ICU Pure Circe JSON,hospital_icu
+95034,"[Hospital/ICU] Initiation of intravenous vasopressor infusion (norepinephrine, epinephrine... (outcome)",Hospital/ICU Pure Circe JSON,hospital_icu
+95035,"[Hospital/ICU] KDIGO Stage 2-3 acute kidney injury (>=2.0x baseline serum creatinine, Cr >... (outcome)",Inpatient Lab-Threshold OHDSI SQL + Circe Reference JSON,hospital_icu
+95036,[Hospital/ICU] Hospitalized adult patients (>=18y) with diabetes mellitus or receiving inp... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95037,[Hospital/ICU] Laboratory or point-of-care confirmed inpatient hypoglycemia (blood glucose... (outcome),Hospital/ICU Pure Circe JSON,hospital_icu
+95038,[Hospital/ICU] ICU admissions without prior dialysis or ESRD (visit_detail 32037 excluding... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95039,"[Hospital/ICU] Acute renal replacement therapy initiation within 14 days (CRRT 37018292, h... (outcome)",Hospital/ICU Pure Circe JSON,hospital_icu
+95040,[Hospital/ICU] Laboratory-confirmed hyperkalemia (serum potassium >=5.5 mmol/L) within 30 ... (outcome),Hospital/ICU Pure Circe JSON,hospital_icu
+95041,[Hospital/ICU] Hospitalized adults developing lab-defined KDIGO Acute Kidney Injury (first... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95042,"[Hospital/ICU] Renal-eligible adult hospital admissions (excl. ESRD/CKD-5, dialysis/transplant, day-0 SCr>=3.0 & AKI)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95043,"[Hospital/ICU] Adult hospital admissions with acute coronary syndrome (AMI + unstable angina, excl. old MI; admission-indexed)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95044,[Hospital/ICU] Adult hospital admissions with heart failure (SNOMED 316139; admission-indexed),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95045,"[Hospital/ICU] Renal-eligible adults undergoing major non-cardiac inpatient surgery (portable concept hierarchy, excl. ESRD/KRT/pre-op AKI)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95046,[Hospital/ICU] Adult ICU admissions without same-stay or day-0 parenteral/IV vasopressor exposure,Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95047,[Hospital/ICU] Adult ICU admissions without same-stay or day-0 invasive mechanical ventilation,Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95048,[Hospital/ICU] Adult hospital admissions free of baseline ESRD/dialysis and admission day-0 hyperkalemia,Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+95049,[Hospital/ICU] Adult hospital admissions lasting >=1 calendar day and alive past admission day 0,Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
+96020,"Major Depressive Disorder (Stock PL #1020, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,
+96031,"Coronary Artery Disease (Stock PL #1031, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
+96054,"Pediatric First Febrile Seizure (Age 0-5, causal from PL #1054)",Wave1B_Repaired_Causal,wave1
+96066,"Rheumatoid Arthritis on bDMARD (Stock PL #1066, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
+96071,"Adults at risk at start of year 2012-2022 (Stock PL #1071, Age 18-100)",PhenotypeLibrary_v3.37.0_AgeFiltered,general_practice
+96074,"Intracerebral Hemorrhage (Stock PL #74, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
+96088,"Deep Vein Thrombosis (Stock PL #1088, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave2
+96333,"Alcohol Use Disorder (Stock PL #333, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
+96367,"Stimulant Use Disorder (Stock PL #1367, Age 15-64)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
+96405,"Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,general_practice;wave1
+96512,"Adult ICU Admission (Age >= 18, Visit-Anchored OHDSI SQL)",Hospital_ICU_Visit_Anchored_SQL,hospital_icu
+96571,"Schizophrenia (Stock PL #571, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
+96770,"Essential Hypertension (Stock PL #770, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
+96771,"Essential Hypertension (Stock PL #770, Age >= 40)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
+96775,"Inflammatory Bowel Disease (Stock PL #775, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave2
+96864,[GP] Older adults aged 65-100 at first neurodegenerative or vascular dementia diagnosis (excl. senility/amnestic/toxic),"Curated GP Circe JSON (derived from PL #864, Age 65-100)",general_practice
+96924,"Pure Chronic Kidney Disease excl. AKI/ATN (Age >= 18, from #91924)",Wave1C_Polished_Prod,wave1;wave1c
+96930,"Chronic Maintenance Hemodialysis (Age >= 18, causal from PL #930)",Wave1B_Repaired_Causal,wave1;wave2
+96957,"Type 2 Diabetes Mellitus (Age >= 18, causal from PL #957)",Wave1B_Repaired_Causal,wave1;wave1c;wave2
+96986,"Acute Pancreatitis Inpatient (Stock PL #986, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
+96990,"Sentinel Fragility Bone Fracture (Stock PL #990, Age >= 50)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
