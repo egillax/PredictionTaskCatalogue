@@ -162,7 +162,7 @@ Proceed to patient-level phenotype validation—whether clinician chart review o
 - Compile every Circe JSON canonically via `CirceR` (`generateStats = TRUE`) and verify SQL rendering across all 8 OHDSI SQL dialects (`spark`, `postgresql`, `redshift`, `snowflake`, `bigquery`, `sql server`, `oracle`, `duckdb`).
 - Enforce machine-checkable invariants automatically on every pull request in `python/tests/test_catalogue.py` and `pkg/tests/testthat/test-catalogue.R`:
   - Zero target look-ahead (`StartWindow.End <= 0`) across all causal prediction tasks
-  - `IgnoreObservationPeriod: true` prior-outcome guards across all incident GP targets (`removePriorOutcome = TRUE`)
+  - `IgnoreObservationPeriod: true` enforced across all incident GP targets (`removePriorOutcome = TRUE`) and every lifetime all-prior (`-Inf..0`) `Count == 0` exclusion across all target cohorts
   - Explicit `PrimaryCriteriaLimit` and `ExpressionLimit` across all 278 cohorts
   - No `EraPad > 0` paired with unbounded `observationExit()`
   - Strict consistency between task CSV metadata (`minAge`, `maxAge`, `sex`) and compiled cohort JSON/SQL

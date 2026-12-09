@@ -269,6 +269,33 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
                         f"{jf.name} pairs EraPad={era_pad} with unbounded observationExit()",
                     )
 
+        # 3. Every lifetime all-prior non-overlap Count==0 exclusion on any target cohort must
+        #    set IgnoreObservationPeriod=True so pre-observation EHR history cannot escape.
+        def _check_lifetime_exclusions(group, cid: int, ctx: str):
+            if not isinstance(group, dict):
+                return
+            for crit in group.get("CriteriaList", []):
+                occ = crit.get("Occurrence") or {}
+                sw = crit.get("StartWindow") or {}
+                ew = crit.get("EndWindow")
+                if occ.get("Type") == 0 and occ.get("Count") == 0 and not ew:
+                    start = sw.get("Start") or {}
+                    if start.get("Days") is None and start.get("Coeff") == -1:
+                        self.assertTrue(
+                            crit.get("IgnoreObservationPeriod") is True,
+                            f"Target #{cid} lifetime exclusion '{ctx}' missing IgnoreObservationPeriod=True",
+                        )
+            for idx, sub in enumerate(group.get("Groups", [])):
+                _check_lifetime_exclusions(sub, cid, f"{ctx}/Group[{idx}]")
+
+        target_ids = {t.target_id for t in ptc.get_tasks()}
+        cohort_map = {c.cohort_id: c for c in cohorts}
+        for tid in sorted(target_ids):
+            tj = cohort_map[tid].json
+            _check_lifetime_exclusions(tj.get("AdditionalCriteria"), tid, "AdditionalCriteria")
+            for ir in tj.get("InclusionRules", []):
+                _check_lifetime_exclusions(ir.get("expression"), tid, ir.get("name", "?"))
+
     def test_consistent_errors_and_close_match_hints(self):
         with self.assertRaises(KeyError) as cm1:
             ptc.get_task("af_to_mortality_1yr")
