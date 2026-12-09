@@ -206,6 +206,7 @@ cohortId,cohortName,source,wave
 94056,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior diabetic retinopathy (target),"Curated GP Circe JSON (T2DM without prior diabetic retinopathy, IgnoreObservationPeriod)",general_practice
 94057,[GP] Adults aged >=18 with Type 2 diabetes mellitus and no prior diabetic neuropathy (target),"Curated GP Circe JSON (T2DM without prior diabetic neuropathy, IgnoreObservationPeriod)",general_practice
 94058,[GP] Adults aged >=18 with laboratory CKD Stage 3 (eGFR 30-59.99) and no prior hyperkalemia (K+ 5.5-12 mmol/L) (target),"Curated GP Circe JSON (Lab CKD3 without prior hyperkalemia, IgnoreObservationPeriod)",general_practice
+94059,[GP] Adults >=18 with non-valvular AF or flutter (target),Curated GP Circe JSON (PL #405 + Age>=18 + Valvular AF Excl),general_practice
 95001,[Hospital/ICU] Adults with acute coronary syndrome / acute MI discharged alive from inpati... (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
 95002,"[Hospital/ICU] All-cause 30-day inpatient hospital readmission (visit_concept_id 9201, 262) (outcome)",Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
 95003,[Hospital/ICU] Adults with liver cirrhosis discharged alive from inpatient stay (target),Hospital/ICU Visit-Anchored OHDSI SQL + Circe Reference JSON,hospital_icu
@@ -264,7 +265,7 @@ cohortId,cohortName,source,wave
 96088,"Deep Vein Thrombosis (Stock PL #1088, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave2
 96333,"Alcohol Use Disorder (Stock PL #333, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
 96367,"Stimulant Use Disorder (Stock PL #1367, Age 15-64)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
-96405,"Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,general_practice;wave1
+96405,"Atrial Fibrillation or Flutter (Stock PL #405, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1
 96512,"Adult ICU Admission (Age >= 18, Visit-Anchored OHDSI SQL)",Hospital_ICU_Visit_Anchored_SQL,hospital_icu
 96571,"Schizophrenia (Stock PL #571, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1;wave1c
 96770,"Essential Hypertension (Stock PL #770, Age >= 18)",PhenotypeLibrary_v3.37.0_AgeFiltered,wave1

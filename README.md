@@ -1,6 +1,6 @@
 # PredictionTaskCatalogue
 
-A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`) — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`277` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
+A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organized by **clinical care setting** (`general_practice`, `hospital_icu`, `claims`, `hospital_ehr`) — shipped as a **zero-dependency Python package** (`prediction_task_catalogue`) with a companion **R API** (`PredictionTaskCatalogue`) and **`278` pre-compiled OHDSI Circe JSON & 8-dialect SQL cohorts**.
 
 - **170 unique causal prediction tasks** (`0` target look-ahead criteria, verified programmatically)
 - **General Practice (`35` primary tasks):** `35/35` validated on IPCI version S, ranked `#1` to `#35`

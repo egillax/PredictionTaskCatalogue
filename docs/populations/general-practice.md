@@ -5,7 +5,7 @@ hide:
 
 # General Practice / Primary Care (35 Tasks)
 
-Longitudinal primary-care prediction tasks validated on IPCI version S (Dutch General Practice OMOP CDM; 35/35 [`PASS_V3`](../methodology.md#verdict)). Every target cohort enforces zero look-ahead and self-contained age/sex eligibility across 62 pre-compiled OHDSI cohorts (4 unmodified Stock PhenotypeLibrary cohorts, 2 age-filtered Stock PL target wrappers `#96xxx`, and 56 primary-care or lab-rule cohorts).
+Longitudinal primary-care prediction tasks validated on IPCI version S (Dutch General Practice OMOP CDM; 35/35 [`PASS_V3`](../methodology.md#verdict)). Every target cohort enforces zero look-ahead and self-contained age/sex eligibility across 62 pre-compiled OHDSI cohorts (4 unmodified Stock PhenotypeLibrary cohorts, 1 age-filtered Stock PL target wrappers `#96xxx`, and 57 primary-care or lab-rule cohorts).
 
 Tasks are ordered #1 to #35 by literature precedent, cohort portability, event count, and diagnostic metrics. Click any task ID to open its full specification, paper deviations, and code snippets in the [Task Explorer](../explorer.md?setting=general_practice).
 
@@ -35,7 +35,7 @@ Tasks are ordered #1 to #35 by literature precedent, cohort portability, event c
 
 | Rank | Task ID | Cohorts (T → O) | TAR (d) | IPCI Events | Site+Yr AUC | Clinical Precedent & Notes |
 |:---:|---|---|---:|---:|---:|---|
-| **#1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `96405 → 25` | `1..365` | 3,424 | 0.567 | Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567). |
+| **#1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `94059 → 25` | `1..365` | 3,424 | 0.567 | Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567). |
 | **#2** | [`dementia_to_mortality_1y`](../explorer.md?setting=general_practice&task=dementia_to_mortality_1y) | `96864 → 25` | `1..365` | 1,728 | 0.562 | Curated GP `#96864` (Age 65-100, neurodegenerative/vascular dementia) → `#25`, [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/); early-event ratio 0.29. |
 | **#3** | [`adults_to_incident_af_6m`](../explorer.md?setting=general_practice&task=adults_to_incident_af_6m) | `96071 → 405` | `1..180` | 2,954 | 0.632 | Curated GP `#96071` (2012-2030, Age 18-100) → Stock PL `#405`, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/); 6-month screening. |
 | **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?setting=general_practice&task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 22,011 | 0.615 | [SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 25,266 events, 0.2% zero sites). |
@@ -55,7 +55,7 @@ Low [Site+Yr AUC](../methodology.md#m5) (< 0.70) confirms that GP practice ID an
 
 | # | Task ID | Domain | TAR (d) | Grade | Events (Rate) | ER / syAUC | Provenance (T / O) | Precedent |
 |:---:|---|---|---:|:---:|---:|---:|---|---|
-| **1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `cardiovascular` | `1..365` | **A** | 3,424 (6.72%) | 0.48 / 0.567 | Stock PL #405 (+Age >= 18) / Stock PL #25 | [PMID 29273652](https://pubmed.ncbi.nlm.nih.gov/29273652/): GARFIELD-AF Integrated Risk Tool (and ABC-death score) |
+| **1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `cardiovascular` | `1..365` | **A** | 3,424 (6.72%) | 0.48 / 0.567 | GP-Adapted Circe / Stock PL #25 | [PMID 29273652](https://pubmed.ncbi.nlm.nih.gov/29273652/): GARFIELD-AF Integrated Risk Tool (and ABC-death score) |
 | **2** | [`dementia_to_mortality_1y`](../explorer.md?setting=general_practice&task=dementia_to_mortality_1y) | `msk_geriatric` | `1..365` | **A** | 1,728 (10.28%) | 0.29 / 0.562 | GP-Adapted Circe / Stock PL #25 | [PMID 36156062](https://pubmed.ncbi.nlm.nih.gov/36156062/): Deardorff Dementia Mortality Model (2022) / Haaksma Survival Time Tool (2020) / ADEPT |
 | **3** | [`adults_to_incident_af_6m`](../explorer.md?setting=general_practice&task=adults_to_incident_af_6m) | `cardiovascular` | `1..180` | **A** | 2,954 (0.15%) | 0.96 / 0.632 | Stock PL #1071 (+Age 18-100) / Stock PL #405 | [PMID 31951272](https://pubmed.ncbi.nlm.nih.gov/31951272/): UCHealth OMOP CDM Incident AF Prediction Study |
 | **4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?setting=general_practice&task=adults40_to_ascvd_mace_5y) | `cardiovascular` | `1..1825` | **A** | 22,011 (2.70%) | 0.69 / 0.615 | GP-Adapted Circe / GP-Adapted Circe | [PMID 34120177](https://pubmed.ncbi.nlm.nih.gov/34120177/): SCORE2 (ESC European CVD algorithm) / QRISK3 |

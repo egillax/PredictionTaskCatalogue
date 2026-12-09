@@ -87,7 +87,7 @@ test_that("bundled care settings, waves, aliases, and pre-compiled cohorts load 
   expect_error(getCatalogueTasks("wave1", onlyTasks = "not_a_real_task"), "Unknown taskId")
 })
 
-test_that("all 277 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
+test_that("all 278 wave1 + wave2 + wave2c + general_practice + hospital_icu pre-compiled cohort SQL scripts translate across all 8 OHDSI SQL dialects", {
   cids <- sort(unique(c(
     getCatalogueCohorts("wave1")$cohortId,
     getCatalogueCohorts("wave2")$cohortId,
