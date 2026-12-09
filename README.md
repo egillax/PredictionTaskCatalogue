@@ -7,7 +7,7 @@ A curated, zero-lookahead **OMOP CDM clinical prediction task catalogue** organi
 - **Hospital & ICU (`38` tasks):** `38/38` validated on MIMIC-IV v3.1 OMOP CDM, 100% Grade A external precedent
 - **Claims & Hospital EHR (`97` tasks):** `44/44` Wave 1 verified + `53` Wave 2 screened across 6 US databases (`45/53` clean on initial screening, `8` queued for polish confirmation)
 - **Classic OHDSI Studies (`classic_studies`):** Separate, explicitly look-ahead-audited collection of 5 landmark published OHDSI PLP studies (`50` Circe JSON & 8-dialect SQL cohorts, including predictor cohorts for Seek COVER and Walters Dementia) with lazy `.to_prognos()` adapters
-- **Documentation & Interactive Task Explorer:** [egillax.github.io/PredictionTaskCatalogue](https://egillax.github.io/PredictionTaskCatalogue/)
+- **Documentation & Interactive Task Explorer:** [egillax.github.io/PredictionTaskCatalogue](https://egillax.github.io/PredictionTaskCatalogue/) (including the formal [Cohort Design Rules & Specification](docs/cohort-design-rules.md))
 
 ## Installation
 
@@ -36,7 +36,7 @@ ptc.list_settings()
 
 # Fetch General Practice tasks (already ranked #1 -> #35 by plug-and-play quality)
 gp_tasks = ptc.get_tasks("general_practice")
-top = gp_tasks[0]  # #1: af_to_mortality_1y (Stock PL #405 + Age >= 18 -> #25)
+top = gp_tasks[0]  # #1: af_to_mortality_1y (Non-valvular AF/flutter #94059 -> #25)
 
 # Pull parsed Circe JSON (dict) and parameterized OHDSI SQL directly
 target, outcome = ptc.get_task_cohorts("af_to_mortality_1y")

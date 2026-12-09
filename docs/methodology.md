@@ -1,8 +1,3 @@
----
-hide:
-  - navigation
----
-
 # Methodology and Quality Assurance
 
 Pairing arbitrary cohort definitions from a phenotype library introduces four recurring methodological errors in observational OMOP CDM databases:
@@ -12,7 +7,7 @@ Pairing arbitrary cohort definitions from a phenotype library introduces four re
 - Outcomes cluster in the first 7 days of the Time-at-Risk window because baseline diagnostic workups or discharge billing carry over past index.
 - Coding transitions (such as ICD-9 to ICD-10) or clinic-level recording gaps let models achieve inflated AUROC purely from care-site ID or calendar year.
 
-Every task in `PredictionTaskCatalogue` is verified against three quality checks:
+Every task in `PredictionTaskCatalogue` is verified against three quality checks (and authored under the formal [Cohort Design Rules and Specification](cohort-design-rules.md)):
 
 1. **Zero target look-ahead:** Enforced programmatically in CI across all 170 target cohorts.
 2. **Clinical literature precedent:** Matched to peer-reviewed multivariable prediction models with verified PubMed PMIDs and documented OMOP deviations.
@@ -65,11 +60,11 @@ All 73 tasks with a `primary_pmid` (35 General Practice, 38 Hospital & ICU) reco
 
 #### Example: `af_to_mortality_1y` vs. GARFIELD-AF (PMID 29273652)
 
-| Dimension | GARFIELD-AF Paper (PMID 29273652) | Bundled OMOP Task (`#96405 → #25`) | Reason for Adaptation |
+| Dimension | GARFIELD-AF Paper (PMID 29273652) | Bundled OMOP Task (`#94059 → #25`) | Reason for Adaptation |
 |---|---|---|---|
-| **Population** | 39,898 adults (>=18) with newly diagnosed non-valvular AF (excluding mechanical valves, severe valve disease, and reversible AF) | Adults (>=18) with newly recorded AF or atrial flutter (`Stock PL #405 + Age >= 18`) | Standard primary-care coding (ICPC-1 K78.00, unspecified ICD-10 I48) already combines AF and flutter under `313217`, ESC/AHA guidelines risk-stratify both arrhythmias together, and routine GP EHRs lack reliable echocardiographic valve severity or reversible-cause adjudication. |
+| **Population** | 39,898 adults (>=18) with newly diagnosed non-valvular AF (excluding mechanical valves, severe valve disease, and reversible AF) | Adults (>=18) with newly recorded non-valvular AF or atrial flutter (`#94059`: AF `313217` + Flutter `314665`, excluding prior mitral stenosis `315273`, prosthetic heart valve status `42538119`, and mechanical valve replacement `44783274` with `IgnoreObservationPeriod = true`) | Standard primary-care coding (ICPC-1 `K78.00`, unspecified ICD-10 `I48`) already merges AF and flutter under `313217`. Both the **2023 ACC/AHA/ACCP/HRS Guideline** ([PMID 38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/), Class 1 LOE B-NR) — *"For patients with AFL, anticoagulant therapy is recommended according to the same risk profile used for AF"* — and **2024 ESC Guidelines** ([PMID 39210723](https://pubmed.ncbi.nlm.nih.gov/39210723/), Class I LOE B) manage flutter under the same risk framework and narrow the DOAC valvular exclusion to mechanical valves and moderate-to-severe mitral stenosis. Encoding those three exclusions as `Count == 0` (`IgnoreObservationPeriod = true`) excludes valvular AF on granular ICD-10/SNOMED databases while degrading gracefully with zero attrition on coarse ICPC primary-care EHRs (see [Sensitivity-First Graceful Degradation](cohort-design-rules.md#graceful-degradation)). |
 | **Risk-factor gate** | Required >=1 investigator-judged (non-prespecified) stroke risk factor and envisaged follow-up | No subjective risk-factor gate | Non-prespecified clinician judgment and prospective follow-up intent are unavailable in retrospective EHRs. |
-| **Index & window** | Prospective enrollment within 6 weeks of diagnosis (Mar 2010–Jul 2015, 35 countries) | Day-0 first recorded adult AF/flutter after 365-day prior observation across all database years | Eliminates enrollment delay, enforces zero look-ahead, and runs on any historical or current OMOP CDM. |
+| **Index & window** | Prospective enrollment within 6 weeks of diagnosis (Mar 2010–Jul 2015, 35 countries) | Day-0 first recorded AF/flutter after 365-day prior observation across all database years | Eliminates enrollment delay, enforces zero look-ahead, and runs on any historical or current OMOP CDM. |
 | **Outcome** | 1-year all-cause mortality via 4-monthly follow-up interviews and hospital records | 1-year all-cause mortality (`#25`) over days 1–365 with observation-period censoring | Standardized OMOP `death` table ascertainment matching the 1-year mortality endpoint. |
 
 ## 3. Empirical Screening (`TaskDiagnosticsV3`) { #diagnostics }

@@ -35,10 +35,10 @@ Tasks are ordered #1 to #35 by literature precedent, cohort portability, event c
 
 | Rank | Task ID | Cohorts (T → O) | TAR (d) | IPCI Events | Site+Yr AUC | Clinical Precedent & Notes |
 |:---:|---|---|---:|---:|---:|---|
-| **#1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `94059 → 25` | `1..365` | 3,424 | 0.567 | Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567). |
+| **#1** | [`af_to_mortality_1y`](../explorer.md?setting=general_practice&task=af_to_mortality_1y) | `94059 → 25` | `1..365` | 3,424 | 0.567 | Curated non-valvular AF/flutter `#94059` → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567). |
 | **#2** | [`dementia_to_mortality_1y`](../explorer.md?setting=general_practice&task=dementia_to_mortality_1y) | `96864 → 25` | `1..365` | 1,728 | 0.562 | Curated GP `#96864` (Age 65-100, neurodegenerative/vascular dementia) → `#25`, [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/); early-event ratio 0.29. |
 | **#3** | [`adults_to_incident_af_6m`](../explorer.md?setting=general_practice&task=adults_to_incident_af_6m) | `96071 → 405` | `1..180` | 2,954 | 0.632 | Curated GP `#96071` (2012-2030, Age 18-100) → Stock PL `#405`, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/); 6-month screening. |
-| **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?setting=general_practice&task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 22,011 | 0.615 | [SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 25,266 events, 0.2% zero sites). |
+| **#4** | [`adults40_to_ascvd_mace_5y`](../explorer.md?setting=general_practice&task=adults40_to_ascvd_mace_5y) | `94029 → 94028` | `1..1825` | 22,011 | 0.615 | [SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 22,011 events, 0.2% zero sites). |
 | **#5** | [`hf_to_mortality_1y`](../explorer.md?setting=general_practice&task=hf_to_mortality_1y) | `94002 → 25` | `1..365` | 5,455 | 0.581 | [MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/) incident HF (5,455 events, 16.9%; 0.9% zero sites). |
 
 </div>

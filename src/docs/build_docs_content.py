@@ -331,10 +331,10 @@ def main() -> None:
         "|:---:|---|---|---:|---:|---:|---|",
     ]
     why_gp = {
-        "af_to_mortality_1y": "Stock PL `#405` (+ Age >= 18) → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567).",
+        "af_to_mortality_1y": "Curated non-valvular AF/flutter `#94059` → Stock PL `#25`, [GARFIELD-AF (PMID 29273652)](https://pubmed.ncbi.nlm.nih.gov/29273652/); lowest site/year confounding (0.567).",
         "dementia_to_mortality_1y": "Curated GP `#96864` (Age 65-100, neurodegenerative/vascular dementia) → `#25`, [Deardorff 2022 (PMID 36156062)](https://pubmed.ncbi.nlm.nih.gov/36156062/); early-event ratio 0.29.",
         "adults_to_incident_af_6m": "Curated GP `#96071` (2012-2030, Age 18-100) → Stock PL `#405`, [UCHealth OMOP AF (PMID 31951272)](https://pubmed.ncbi.nlm.nih.gov/31951272/); 6-month screening.",
-        "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 25,266 events, 0.2% zero sites).",
+        "adults40_to_ascvd_mace_5y": "[SCORE2 (PMID 34120177)](https://pubmed.ncbi.nlm.nih.gov/34120177/) primary-prevention benchmark (Age 40-69, ASCVD- and diabetes-free; 22,011 events, 0.2% zero sites).",
         "hf_to_mortality_1y": "[MAGGIC Score (PMID 23095984)](https://pubmed.ncbi.nlm.nih.gov/23095984/) incident HF (5,455 events, 16.9%; 0.9% zero sites).",
     }
     for t in gp_tasks[:5]:

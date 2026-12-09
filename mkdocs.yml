@@ -2,7 +2,7 @@ site_name: PredictionTaskCatalogue
 site_description: >-
   Standardized OMOP CDM clinical prediction tasks with zero target look-ahead
   across General Practice, Hospital/ICU, Claims, and Hospital EHR, shipped as a
-  Python package and companion R package with 250 pre-compiled OHDSI cohorts.
+  Python package and companion R package with 278 pre-compiled OHDSI cohorts.
 site_url: https://egillax.github.io/PredictionTaskCatalogue/
 dev_addr: 127.0.0.1:8001
 repo_url: https://github.com/egillax/PredictionTaskCatalogue
@@ -118,7 +118,9 @@ nav:
       - General Practice: populations/general-practice.md
       - Hospital & ICU: populations/hospital-icu.md
       - Claims & Hospital EHR: populations/claims-and-ehr.md
-  - Methodology: methodology.md
+  - Methodology:
+      - Quality Assurance & Diagnostics: methodology.md
+      - Cohort Design Rules: cohort-design-rules.md
   - Guides:
       - OHDSI & PatientLevelPrediction: guides/ohdsi-plp.md
       - Python Pipelines (Polars / prognos): guides/python-pipelines.md

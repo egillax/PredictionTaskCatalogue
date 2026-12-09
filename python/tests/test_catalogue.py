@@ -221,6 +221,54 @@ class TestPredictionTaskCatalogue(unittest.TestCase):
             )
         self.assertEqual(checked, 20)
 
+    def test_circe_silent_trap_invariants(self):
+        # Enforce machine-checkable OHDSI Circe silent-trap invariants across all bundled cohorts:
+        # 1. Explicit PrimaryCriteriaLimit and ExpressionLimit (never rely on parser defaults).
+        # 2. Never pair EraPad > 0 with default observationExit (EndStrategy absent), which
+        #    stretches the first event to observation end and swallows all recurrences.
+        valid_limits = {"First", "All", "Last"}
+        cohorts = ptc.get_cohorts()
+        self.assertGreaterEqual(len(cohorts), 252)
+        for c in cohorts:
+            j = c.json
+            pcl = (j.get("PrimaryCriteria") or {}).get("PrimaryCriteriaLimit", {}).get("Type")
+            el = (j.get("ExpressionLimit") or {}).get("Type")
+            self.assertIn(
+                pcl,
+                valid_limits,
+                f"Cohort #{c.cohort_id} missing explicit PrimaryCriteriaLimit",
+            )
+            self.assertIn(
+                el,
+                valid_limits,
+                f"Cohort #{c.cohort_id} missing explicit ExpressionLimit",
+            )
+            era_pad = (j.get("CollapseSettings") or {}).get("EraPad", 0) or 0
+            end_strategy = j.get("EndStrategy")
+            if era_pad > 0:
+                self.assertTrue(
+                    bool(end_strategy),
+                    f"Cohort #{c.cohort_id} pairs EraPad={era_pad} with unbounded observationExit()",
+                )
+
+        # Also validate all bundled cohort JSONs on disk (including superseded/auxiliary definitions)
+        json_dir = Path(__file__).resolve().parents[2] / "pkg" / "inst" / "cohorts" / "json"
+        if json_dir.is_dir():
+            json_files = sorted(json_dir.glob("*.json"))
+            self.assertGreaterEqual(len(json_files), 278)
+            for jf in json_files:
+                j = json.loads(jf.read_text(encoding="utf-8"))
+                pcl = (j.get("PrimaryCriteria") or {}).get("PrimaryCriteriaLimit", {}).get("Type")
+                el = (j.get("ExpressionLimit") or {}).get("Type")
+                self.assertIn(pcl, valid_limits, f"{jf.name} missing explicit PrimaryCriteriaLimit")
+                self.assertIn(el, valid_limits, f"{jf.name} missing explicit ExpressionLimit")
+                era_pad = (j.get("CollapseSettings") or {}).get("EraPad", 0) or 0
+                if era_pad > 0:
+                    self.assertTrue(
+                        bool(j.get("EndStrategy")),
+                        f"{jf.name} pairs EraPad={era_pad} with unbounded observationExit()",
+                    )
+
     def test_consistent_errors_and_close_match_hints(self):
         with self.assertRaises(KeyError) as cm1:
             ptc.get_task("af_to_mortality_1yr")

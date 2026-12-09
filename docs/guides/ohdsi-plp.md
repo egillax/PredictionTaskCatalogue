@@ -8,7 +8,7 @@ This guide shows how to materialize cohorts with `CohortGenerator` and fit a cli
 library(PredictionTaskCatalogue)
 library(CohortGenerator)
 
-# Pick task #1 in General Practice: AF -> 1-year all-cause mortality (Stock PL #405 + Age >= 18 -> #25)
+# Pick task #1 in General Practice: Non-valvular AF/flutter (#94059) -> 1-year all-cause mortality (#25)
 task    <- getCatalogueTasks(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 cohorts <- getCatalogueCohorts(setting = "general_practice", onlyTasks = "af_to_mortality_1y")
 
